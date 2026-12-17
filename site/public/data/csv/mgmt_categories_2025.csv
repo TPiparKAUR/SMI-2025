@@ -1,0 +1,27 @@
+dataset,source_sheet,indicator,unit,year,owner,mgmt_category,forest_scope,species,land_category,harvest_group,harvest_type,age_class,county,value,rel_error_pct,provenance,method_version
+mgmt_categories_2025,4.,area,1000 ha,2025,all,all,forest_land,,,,,,,2360.2,1.20217270792949,smi_estimate,SMI 2025
+mgmt_categories_2025,4.,area,1000 ha,2025,all,commercial,forest_land,,,,,,,1638.105,1.73413277862977,smi_estimate,SMI 2025
+mgmt_categories_2025,4.,area,1000 ha,2025,all,managed,forest_land,,,,,,,1884.047,1.47649020320734,smi_estimate,SMI 2025
+mgmt_categories_2025,4.,area,1000 ha,2025,all,non_managed,forest_land,,,,,,,476.153,4.19331473676338,smi_estimate,SMI 2025
+mgmt_categories_2025,4.,area,1000 ha,2025,all,restricted,forest_land,,,,,,,245.942,5.29033556412001,smi_estimate,SMI 2025
+mgmt_categories_2025,4.,area,1000 ha,2025,other,all,forest_land,,,,,,,1272.092,1.79959690028889,smi_estimate,SMI 2025
+mgmt_categories_2025,4.,area,1000 ha,2025,other,commercial,forest_land,,,,,,,1094.332,2.03610766827514,smi_estimate,SMI 2025
+mgmt_categories_2025,4.,area,1000 ha,2025,other,managed,forest_land,,,,,,,1200.078,1.84152450706718,smi_estimate,SMI 2025
+mgmt_categories_2025,4.,area,1000 ha,2025,other,non_managed,forest_land,,,,,,,72.014,8.86522277607323,smi_estimate,SMI 2025
+mgmt_categories_2025,4.,area,1000 ha,2025,other,restricted,forest_land,,,,,,,105.746,6.95213475296234,smi_estimate,SMI 2025
+mgmt_categories_2025,4.,area,1000 ha,2025,rmk,all,forest_land,,,,,,,1088.108,2.48353203396799,smi_estimate,SMI 2025
+mgmt_categories_2025,4.,area,1000 ha,2025,rmk,commercial,forest_land,,,,,,,543.773,3.74607403682686,smi_estimate,SMI 2025
+mgmt_categories_2025,4.,area,1000 ha,2025,rmk,managed,forest_land,,,,,,,683.969,3.21545528955349,smi_estimate,SMI 2025
+mgmt_categories_2025,4.,area,1000 ha,2025,rmk,non_managed,forest_land,,,,,,,404.139,4.66377862008257,smi_estimate,SMI 2025
+mgmt_categories_2025,4.,area,1000 ha,2025,rmk,restricted,forest_land,,,,,,,140.196,7.32826098812847,smi_estimate,SMI 2025
+mgmt_categories_2025,4.,share,%,2025,all,all,forest_land,,,,,,,100.0,,smi_estimate,SMI 2025
+mgmt_categories_2025,4.,share,%,2025,all,commercial,forest_land,,,,,,,69.40534700449115,,smi_estimate,SMI 2025
+mgmt_categories_2025,4.,share,%,2025,all,non_managed,forest_land,,,,,,,20.174264892805695,,smi_estimate,SMI 2025
+mgmt_categories_2025,4.,share,%,2025,all,restricted,forest_land,,,,,,,10.420388102703162,,smi_estimate,SMI 2025
+mgmt_categories_2025,4.,share,%,2025,other,commercial,forest_land,,,,,,,86.02616791867254,,smi_estimate,SMI 2025
+mgmt_categories_2025,4.,share,%,2025,other,non_managed,forest_land,,,,,,,5.661068539067928,,smi_estimate,SMI 2025
+mgmt_categories_2025,4.,share,%,2025,other,restricted,forest_land,,,,,,,8.312763542259521,,smi_estimate,SMI 2025
+mgmt_categories_2025,4.,share,%,2025,rmk,all,forest_land,,,,,,,100.00000000000001,,smi_estimate,SMI 2025
+mgmt_categories_2025,4.,share,%,2025,rmk,commercial,forest_land,,,,,,,49.97417535759319,,smi_estimate,SMI 2025
+mgmt_categories_2025,4.,share,%,2025,rmk,non_managed,forest_land,,,,,,,37.14144184217008,,smi_estimate,SMI 2025
+mgmt_categories_2025,4.,share,%,2025,rmk,restricted,forest_land,,,,,,,12.884382800236741,,smi_estimate,SMI 2025

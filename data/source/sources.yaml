@@ -1,0 +1,14 @@
+# Source files for the pipeline. One entry per file in this folder.
+# The pipeline refuses to run if a file's SHA-256 does not match.
+files:
+  - file: SMI_2025_tulemused.xlsx
+    title: "SMI 2025 tulemused"
+    publisher: Keskkonnaagentuur
+    published_url: "https://keskkonnaportaal.ee/sites/default/files/Teemad/Mets/SMI%20tulemused%202025/SMI%202025%20tulemused.xlsx"
+    landing_page: "https://keskkonnaportaal.ee/et/teemad/mets/metsastatistika-sh-smi"
+    inventory_year: 2025
+    # Copy taken from the project's working files on 2026-12-17. The landing page lists
+    # the file as current from 2026-08-18. Compare the checksum with a fresh download
+    # before each release.
+    obtained: "2026-12-17"
+    sha256: "84c46eb2d0846f568bbb8fdf6cca02eca18bb5db34d4286a1259a138c6f0d99e"

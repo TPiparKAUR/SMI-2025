@@ -1,0 +1,649 @@
+dataset,source_sheet,indicator,unit,year,owner,mgmt_category,forest_scope,species,land_category,harvest_group,harvest_type,age_class,county,value,rel_error_pct,provenance,method_version
+forest_land_series,25.,area,1000 ha,1999,all,all,forest_land,aspen,,,,,,132.9388157571,,smi_estimate,SMI 2025
+forest_land_series,25.,area,1000 ha,1999,all,all,forest_land,birch,,,,,,660.013800583837,,smi_estimate,SMI 2025
+forest_land_series,25.,area,1000 ha,1999,all,all,forest_land,black_alder,,,,,,60.1032426635991,,smi_estimate,SMI 2025
+forest_land_series,25.,area,1000 ha,1999,all,all,forest_land,grey_alder,,,,,,200.014160668542,,smi_estimate,SMI 2025
+forest_land_series,25.,area,1000 ha,1999,all,all,forest_land,other,,,,,,37.2791194713582,,smi_estimate,SMI 2025
+forest_land_series,25.,area,1000 ha,1999,all,all,forest_land,pine,,,,,,711.261453408188,,smi_estimate,SMI 2025
+forest_land_series,25.,area,1000 ha,1999,all,all,forest_land,spruce,,,,,,390.94543372301,,smi_estimate,SMI 2025
+forest_land_series,25.,area,1000 ha,1999,all,all,forest_land,total,,,,,,2192.55602627563,,smi_estimate,SMI 2025
+forest_land_series,25.,area,1000 ha,2000,all,all,forest_land,aspen,,,,,,123.571055022225,,smi_estimate,SMI 2025
+forest_land_series,25.,area,1000 ha,2000,all,all,forest_land,birch,,,,,,680.114971347607,,smi_estimate,SMI 2025
+forest_land_series,25.,area,1000 ha,2000,all,all,forest_land,black_alder,,,,,,63.4252594141086,,smi_estimate,SMI 2025
+forest_land_series,25.,area,1000 ha,2000,all,all,forest_land,grey_alder,,,,,,178.250498351748,,smi_estimate,SMI 2025
+forest_land_series,25.,area,1000 ha,2000,all,all,forest_land,other,,,,,,32.9731275346068,,smi_estimate,SMI 2025
+forest_land_series,25.,area,1000 ha,2000,all,all,forest_land,pine,,,,,,753.802198332547,,smi_estimate,SMI 2025
+forest_land_series,25.,area,1000 ha,2000,all,all,forest_land,spruce,,,,,,410.913378520023,,smi_estimate,SMI 2025
+forest_land_series,25.,area,1000 ha,2000,all,all,forest_land,total,,,,,,2243.05048852286,,smi_estimate,SMI 2025
+forest_land_series,25.,area,1000 ha,2001,all,all,forest_land,aspen,,,,,,121.535805736255,,smi_estimate,SMI 2025
+forest_land_series,25.,area,1000 ha,2001,all,all,forest_land,birch,,,,,,688.526329144936,,smi_estimate,SMI 2025
+forest_land_series,25.,area,1000 ha,2001,all,all,forest_land,black_alder,,,,,,65.6083718959191,,smi_estimate,SMI 2025
+forest_land_series,25.,area,1000 ha,2001,all,all,forest_land,grey_alder,,,,,,187.432301011262,,smi_estimate,SMI 2025
+forest_land_series,25.,area,1000 ha,2001,all,all,forest_land,other,,,,,,31.9646366185403,,smi_estimate,SMI 2025
+forest_land_series,25.,area,1000 ha,2001,all,all,forest_land,pine,,,,,,729.014135647235,,smi_estimate,SMI 2025
+forest_land_series,25.,area,1000 ha,2001,all,all,forest_land,spruce,,,,,,411.315838140879,,smi_estimate,SMI 2025
+forest_land_series,25.,area,1000 ha,2001,all,all,forest_land,total,,,,,,2235.39741819503,,smi_estimate,SMI 2025
+forest_land_series,25.,area,1000 ha,2002,all,all,forest_land,aspen,,,,,,124.197350044494,,smi_estimate,SMI 2025
+forest_land_series,25.,area,1000 ha,2002,all,all,forest_land,birch,,,,,,691.685732286101,,smi_estimate,SMI 2025
+forest_land_series,25.,area,1000 ha,2002,all,all,forest_land,black_alder,,,,,,61.2267374116361,,smi_estimate,SMI 2025
+forest_land_series,25.,area,1000 ha,2002,all,all,forest_land,grey_alder,,,,,,185.190863684724,,smi_estimate,SMI 2025
+forest_land_series,25.,area,1000 ha,2002,all,all,forest_land,other,,,,,,31.6113443295597,,smi_estimate,SMI 2025
+forest_land_series,25.,area,1000 ha,2002,all,all,forest_land,pine,,,,,,716.238836821394,,smi_estimate,SMI 2025
+forest_land_series,25.,area,1000 ha,2002,all,all,forest_land,spruce,,,,,,405.022815077984,,smi_estimate,SMI 2025
+forest_land_series,25.,area,1000 ha,2002,all,all,forest_land,total,,,,,,2215.17367965589,,smi_estimate,SMI 2025
+forest_land_series,25.,area,1000 ha,2003,all,all,forest_land,aspen,,,,,,127.666145366787,,smi_estimate,SMI 2025
+forest_land_series,25.,area,1000 ha,2003,all,all,forest_land,birch,,,,,,700.96491393927,,smi_estimate,SMI 2025
+forest_land_series,25.,area,1000 ha,2003,all,all,forest_land,black_alder,,,,,,66.3939210165089,,smi_estimate,SMI 2025
+forest_land_series,25.,area,1000 ha,2003,all,all,forest_land,grey_alder,,,,,,200.686059652285,,smi_estimate,SMI 2025
+forest_land_series,25.,area,1000 ha,2003,all,all,forest_land,other,,,,,,37.1840496321421,,smi_estimate,SMI 2025
+forest_land_series,25.,area,1000 ha,2003,all,all,forest_land,pine,,,,,,717.978036260728,,smi_estimate,SMI 2025
+forest_land_series,25.,area,1000 ha,2003,all,all,forest_land,spruce,,,,,,404.646476833593,,smi_estimate,SMI 2025
+forest_land_series,25.,area,1000 ha,2003,all,all,forest_land,total,,,,,,2255.51960270131,,smi_estimate,SMI 2025
+forest_land_series,25.,area,1000 ha,2004,all,all,forest_land,aspen,,,,,,127.112064229656,,smi_estimate,SMI 2025
+forest_land_series,25.,area,1000 ha,2004,all,all,forest_land,birch,,,,,,699.951366595762,,smi_estimate,SMI 2025
+forest_land_series,25.,area,1000 ha,2004,all,all,forest_land,black_alder,,,,,,69.4291153199478,,smi_estimate,SMI 2025
+forest_land_series,25.,area,1000 ha,2004,all,all,forest_land,grey_alder,,,,,,202.41529861754,,smi_estimate,SMI 2025
+forest_land_series,25.,area,1000 ha,2004,all,all,forest_land,other,,,,,,36.7264298450428,,smi_estimate,SMI 2025
+forest_land_series,25.,area,1000 ha,2004,all,all,forest_land,pine,,,,,,739.627696357605,,smi_estimate,SMI 2025
+forest_land_series,25.,area,1000 ha,2004,all,all,forest_land,spruce,,,,,,407.001959923212,,smi_estimate,SMI 2025
+forest_land_series,25.,area,1000 ha,2004,all,all,forest_land,total,,,,,,2282.26393088876,,smi_estimate,SMI 2025
+forest_land_series,25.,area,1000 ha,2005,all,all,forest_land,aspen,,,,,,124.073057195462,,smi_estimate,SMI 2025
+forest_land_series,25.,area,1000 ha,2005,all,all,forest_land,birch,,,,,,702.884090540947,,smi_estimate,SMI 2025
+forest_land_series,25.,area,1000 ha,2005,all,all,forest_land,black_alder,,,,,,68.2121472242547,,smi_estimate,SMI 2025
+forest_land_series,25.,area,1000 ha,2005,all,all,forest_land,grey_alder,,,,,,207.242970474321,,smi_estimate,SMI 2025
+forest_land_series,25.,area,1000 ha,2005,all,all,forest_land,other,,,,,,36.3654890138508,,smi_estimate,SMI 2025
+forest_land_series,25.,area,1000 ha,2005,all,all,forest_land,pine,,,,,,729.801441476007,,smi_estimate,SMI 2025
+forest_land_series,25.,area,1000 ha,2005,all,all,forest_land,spruce,,,,,,402.404480174392,,smi_estimate,SMI 2025
+forest_land_series,25.,area,1000 ha,2005,all,all,forest_land,total,,,,,,2270.98367609923,,smi_estimate,SMI 2025
+forest_land_series,25.,area,1000 ha,2006,all,all,forest_land,aspen,,,,,,124.737645774415,,smi_estimate,SMI 2025
+forest_land_series,25.,area,1000 ha,2006,all,all,forest_land,birch,,,,,,687.634625243601,,smi_estimate,SMI 2025
+forest_land_series,25.,area,1000 ha,2006,all,all,forest_land,black_alder,,,,,,66.1993897365066,,smi_estimate,SMI 2025
+forest_land_series,25.,area,1000 ha,2006,all,all,forest_land,grey_alder,,,,,,208.393015712953,,smi_estimate,SMI 2025
+forest_land_series,25.,area,1000 ha,2006,all,all,forest_land,other,,,,,,39.6604716906577,,smi_estimate,SMI 2025
+forest_land_series,25.,area,1000 ha,2006,all,all,forest_land,pine,,,,,,746.776770573101,,smi_estimate,SMI 2025
+forest_land_series,25.,area,1000 ha,2006,all,all,forest_land,spruce,,,,,,395.302507879944,,smi_estimate,SMI 2025
+forest_land_series,25.,area,1000 ha,2006,all,all,forest_land,total,,,,,,2268.70442661118,,smi_estimate,SMI 2025
+forest_land_series,25.,area,1000 ha,2007,all,all,forest_land,aspen,,,,,,120.999027499129,,smi_estimate,SMI 2025
+forest_land_series,25.,area,1000 ha,2007,all,all,forest_land,birch,,,,,,681.01889159223,,smi_estimate,SMI 2025
+forest_land_series,25.,area,1000 ha,2007,all,all,forest_land,black_alder,,,,,,68.851315113856,,smi_estimate,SMI 2025
+forest_land_series,25.,area,1000 ha,2007,all,all,forest_land,grey_alder,,,,,,196.32247002525,,smi_estimate,SMI 2025
+forest_land_series,25.,area,1000 ha,2007,all,all,forest_land,other,,,,,,40.2716683112996,,smi_estimate,SMI 2025
+forest_land_series,25.,area,1000 ha,2007,all,all,forest_land,pine,,,,,,769.892762525356,,smi_estimate,SMI 2025
+forest_land_series,25.,area,1000 ha,2007,all,all,forest_land,spruce,,,,,,387.568515166727,,smi_estimate,SMI 2025
+forest_land_series,25.,area,1000 ha,2007,all,all,forest_land,total,,,,,,2264.92465023385,,smi_estimate,SMI 2025
+forest_land_series,25.,area,1000 ha,2008,all,all,forest_land,aspen,,,,,,120.929553327236,,smi_estimate,SMI 2025
+forest_land_series,25.,area,1000 ha,2008,all,all,forest_land,birch,,,,,,670.733091504376,,smi_estimate,SMI 2025
+forest_land_series,25.,area,1000 ha,2008,all,all,forest_land,black_alder,,,,,,68.7190423828307,,smi_estimate,SMI 2025
+forest_land_series,25.,area,1000 ha,2008,all,all,forest_land,grey_alder,,,,,,184.052238200028,,smi_estimate,SMI 2025
+forest_land_series,25.,area,1000 ha,2008,all,all,forest_land,other,,,,,,37.1113431452558,,smi_estimate,SMI 2025
+forest_land_series,25.,area,1000 ha,2008,all,all,forest_land,pine,,,,,,758.678309313722,,smi_estimate,SMI 2025
+forest_land_series,25.,area,1000 ha,2008,all,all,forest_land,spruce,,,,,,389.066349813634,,smi_estimate,SMI 2025
+forest_land_series,25.,area,1000 ha,2008,all,all,forest_land,total,,,,,,2229.28992768708,,smi_estimate,SMI 2025
+forest_land_series,25.,area,1000 ha,2009,all,all,forest_land,aspen,,,,,,120.882092254829,,smi_estimate,SMI 2025
+forest_land_series,25.,area,1000 ha,2009,all,all,forest_land,birch,,,,,,677.53548765171,,smi_estimate,SMI 2025
+forest_land_series,25.,area,1000 ha,2009,all,all,forest_land,black_alder,,,,,,70.4983931596785,,smi_estimate,SMI 2025
+forest_land_series,25.,area,1000 ha,2009,all,all,forest_land,grey_alder,,,,,,184.664755872946,,smi_estimate,SMI 2025
+forest_land_series,25.,area,1000 ha,2009,all,all,forest_land,other,,,,,,36.4643434427363,,smi_estimate,SMI 2025
+forest_land_series,25.,area,1000 ha,2009,all,all,forest_land,pine,,,,,,750.809099199749,,smi_estimate,SMI 2025
+forest_land_series,25.,area,1000 ha,2009,all,all,forest_land,spruce,,,,,,375.775804627406,,smi_estimate,SMI 2025
+forest_land_series,25.,area,1000 ha,2009,all,all,forest_land,total,,,,,,2216.62997620906,,smi_estimate,SMI 2025
+forest_land_series,25.,area,1000 ha,2010,all,all,forest_land,aspen,,,,,,123.647167582168,,smi_estimate,SMI 2025
+forest_land_series,25.,area,1000 ha,2010,all,all,forest_land,birch,,,,,,681.350743793207,,smi_estimate,SMI 2025
+forest_land_series,25.,area,1000 ha,2010,all,all,forest_land,black_alder,,,,,,71.7799122061619,,smi_estimate,SMI 2025
+forest_land_series,25.,area,1000 ha,2010,all,all,forest_land,grey_alder,,,,,,187.291905128468,,smi_estimate,SMI 2025
+forest_land_series,25.,area,1000 ha,2010,all,all,forest_land,other,,,,,,37.2441627792326,,smi_estimate,SMI 2025
+forest_land_series,25.,area,1000 ha,2010,all,all,forest_land,pine,,,,,,744.271831586659,,smi_estimate,SMI 2025
+forest_land_series,25.,area,1000 ha,2010,all,all,forest_land,spruce,,,,,,376.614513617434,,smi_estimate,SMI 2025
+forest_land_series,25.,area,1000 ha,2010,all,all,forest_land,total,,,,,,2222.20023669333,,smi_estimate,SMI 2025
+forest_land_series,25.,area,1000 ha,2011,all,all,forest_land,aspen,,,,,,129.496703999409,,smi_estimate,SMI 2025
+forest_land_series,25.,area,1000 ha,2011,all,all,forest_land,birch,,,,,,700.459803748876,,smi_estimate,SMI 2025
+forest_land_series,25.,area,1000 ha,2011,all,all,forest_land,black_alder,,,,,,74.4240442893269,,smi_estimate,SMI 2025
+forest_land_series,25.,area,1000 ha,2011,all,all,forest_land,grey_alder,,,,,,184.18596887848,,smi_estimate,SMI 2025
+forest_land_series,25.,area,1000 ha,2011,all,all,forest_land,other,,,,,,34.7327494055227,,smi_estimate,SMI 2025
+forest_land_series,25.,area,1000 ha,2011,all,all,forest_land,pine,,,,,,726.07155380851,,smi_estimate,SMI 2025
+forest_land_series,25.,area,1000 ha,2011,all,all,forest_land,spruce,,,,,,385.183744028517,,smi_estimate,SMI 2025
+forest_land_series,25.,area,1000 ha,2011,all,all,forest_land,total,,,,,,2234.55456815864,,smi_estimate,SMI 2025
+forest_land_series,25.,area,1000 ha,2012,all,all,forest_land,aspen,,,,,,129.351560478397,,smi_estimate,SMI 2025
+forest_land_series,25.,area,1000 ha,2012,all,all,forest_land,birch,,,,,,701.860031219821,,smi_estimate,SMI 2025
+forest_land_series,25.,area,1000 ha,2012,all,all,forest_land,black_alder,,,,,,78.3702853889876,,smi_estimate,SMI 2025
+forest_land_series,25.,area,1000 ha,2012,all,all,forest_land,grey_alder,,,,,,196.427842375814,,smi_estimate,SMI 2025
+forest_land_series,25.,area,1000 ha,2012,all,all,forest_land,other,,,,,,37.0983569881102,,smi_estimate,SMI 2025
+forest_land_series,25.,area,1000 ha,2012,all,all,forest_land,pine,,,,,,721.904426889874,,smi_estimate,SMI 2025
+forest_land_series,25.,area,1000 ha,2012,all,all,forest_land,spruce,,,,,,384.563055920581,,smi_estimate,SMI 2025
+forest_land_series,25.,area,1000 ha,2012,all,all,forest_land,total,,,,,,2249.57555926159,,smi_estimate,SMI 2025
+forest_land_series,25.,area,1000 ha,2013,all,all,forest_land,aspen,,,,,,128.521231613298,,smi_estimate,SMI 2025
+forest_land_series,25.,area,1000 ha,2013,all,all,forest_land,birch,,,,,,697.473893872074,,smi_estimate,SMI 2025
+forest_land_series,25.,area,1000 ha,2013,all,all,forest_land,black_alder,,,,,,77.9917572683607,,smi_estimate,SMI 2025
+forest_land_series,25.,area,1000 ha,2013,all,all,forest_land,grey_alder,,,,,,205.107062176822,,smi_estimate,SMI 2025
+forest_land_series,25.,area,1000 ha,2013,all,all,forest_land,other,,,,,,37.9401377727992,,smi_estimate,SMI 2025
+forest_land_series,25.,area,1000 ha,2013,all,all,forest_land,pine,,,,,,733.35788716404,,smi_estimate,SMI 2025
+forest_land_series,25.,area,1000 ha,2013,all,all,forest_land,spruce,,,,,,388.068549920137,,smi_estimate,SMI 2025
+forest_land_series,25.,area,1000 ha,2013,all,all,forest_land,total,,,,,,2268.46051978753,,smi_estimate,SMI 2025
+forest_land_series,25.,area,1000 ha,2014,all,all,forest_land,aspen,,,,,,131.009955565145,,smi_estimate,SMI 2025
+forest_land_series,25.,area,1000 ha,2014,all,all,forest_land,birch,,,,,,689.907839514847,,smi_estimate,SMI 2025
+forest_land_series,25.,area,1000 ha,2014,all,all,forest_land,black_alder,,,,,,75.4602919989534,,smi_estimate,SMI 2025
+forest_land_series,25.,area,1000 ha,2014,all,all,forest_land,grey_alder,,,,,,207.818785079975,,smi_estimate,SMI 2025
+forest_land_series,25.,area,1000 ha,2014,all,all,forest_land,other,,,,,,38.1027385690399,,smi_estimate,SMI 2025
+forest_land_series,25.,area,1000 ha,2014,all,all,forest_land,pine,,,,,,743.647543043314,,smi_estimate,SMI 2025
+forest_land_series,25.,area,1000 ha,2014,all,all,forest_land,spruce,,,,,,409.581889877952,,smi_estimate,SMI 2025
+forest_land_series,25.,area,1000 ha,2014,all,all,forest_land,total,,,,,,2295.52904364923,,smi_estimate,SMI 2025
+forest_land_series,25.,area,1000 ha,2015,all,all,forest_land,aspen,,,,,,134.453003726017,,smi_estimate,SMI 2025
+forest_land_series,25.,area,1000 ha,2015,all,all,forest_land,birch,,,,,,691.904465977459,,smi_estimate,SMI 2025
+forest_land_series,25.,area,1000 ha,2015,all,all,forest_land,black_alder,,,,,,78.3176540066577,,smi_estimate,SMI 2025
+forest_land_series,25.,area,1000 ha,2015,all,all,forest_land,grey_alder,,,,,,210.019791035353,,smi_estimate,SMI 2025
+forest_land_series,25.,area,1000 ha,2015,all,all,forest_land,other,,,,,,37.1538725874899,,smi_estimate,SMI 2025
+forest_land_series,25.,area,1000 ha,2015,all,all,forest_land,pine,,,,,,739.670283462494,,smi_estimate,SMI 2025
+forest_land_series,25.,area,1000 ha,2015,all,all,forest_land,spruce,,,,,,419.031292178275,,smi_estimate,SMI 2025
+forest_land_series,25.,area,1000 ha,2015,all,all,forest_land,total,,,,,,2310.55036297375,,smi_estimate,SMI 2025
+forest_land_series,25.,area,1000 ha,2016,all,all,forest_land,aspen,,,,,,138.329136995842,,smi_estimate,SMI 2025
+forest_land_series,25.,area,1000 ha,2016,all,all,forest_land,birch,,,,,,681.731260337418,,smi_estimate,SMI 2025
+forest_land_series,25.,area,1000 ha,2016,all,all,forest_land,black_alder,,,,,,82.7665101842621,,smi_estimate,SMI 2025
+forest_land_series,25.,area,1000 ha,2016,all,all,forest_land,grey_alder,,,,,,208.43026238509,,smi_estimate,SMI 2025
+forest_land_series,25.,area,1000 ha,2016,all,all,forest_land,other,,,,,,37.5724251284968,,smi_estimate,SMI 2025
+forest_land_series,25.,area,1000 ha,2016,all,all,forest_land,pine,,,,,,736.14468467361,,smi_estimate,SMI 2025
+forest_land_series,25.,area,1000 ha,2016,all,all,forest_land,spruce,,,,,,428.642127930631,,smi_estimate,SMI 2025
+forest_land_series,25.,area,1000 ha,2016,all,all,forest_land,total,,,,,,2313.61640763535,,smi_estimate,SMI 2025
+forest_land_series,25.,area,1000 ha,2017,all,all,forest_land,aspen,,,,,,143.615455609454,,smi_estimate,SMI 2025
+forest_land_series,25.,area,1000 ha,2017,all,all,forest_land,birch,,,,,,687.070071323312,,smi_estimate,SMI 2025
+forest_land_series,25.,area,1000 ha,2017,all,all,forest_land,black_alder,,,,,,86.8391231271533,,smi_estimate,SMI 2025
+forest_land_series,25.,area,1000 ha,2017,all,all,forest_land,grey_alder,,,,,,204.977752365439,,smi_estimate,SMI 2025
+forest_land_series,25.,area,1000 ha,2017,all,all,forest_land,other,,,,,,38.5291937814924,,smi_estimate,SMI 2025
+forest_land_series,25.,area,1000 ha,2017,all,all,forest_land,pine,,,,,,731.869330842623,,smi_estimate,SMI 2025
+forest_land_series,25.,area,1000 ha,2017,all,all,forest_land,spruce,,,,,,438.245184836256,,smi_estimate,SMI 2025
+forest_land_series,25.,area,1000 ha,2017,all,all,forest_land,total,,,,,,2331.14611188573,,smi_estimate,SMI 2025
+forest_land_series,25.,area,1000 ha,2018,all,all,forest_land,aspen,,,,,,145.813843196779,,smi_estimate,SMI 2025
+forest_land_series,25.,area,1000 ha,2018,all,all,forest_land,birch,,,,,,683.500887424096,,smi_estimate,SMI 2025
+forest_land_series,25.,area,1000 ha,2018,all,all,forest_land,black_alder,,,,,,88.4750136804342,,smi_estimate,SMI 2025
+forest_land_series,25.,area,1000 ha,2018,all,all,forest_land,grey_alder,,,,,,208.402087102222,,smi_estimate,SMI 2025
+forest_land_series,25.,area,1000 ha,2018,all,all,forest_land,other,,,,,,37.0490606726461,,smi_estimate,SMI 2025
+forest_land_series,25.,area,1000 ha,2018,all,all,forest_land,pine,,,,,,729.343898549083,,smi_estimate,SMI 2025
+forest_land_series,25.,area,1000 ha,2018,all,all,forest_land,spruce,,,,,,438.701860802904,,smi_estimate,SMI 2025
+forest_land_series,25.,area,1000 ha,2018,all,all,forest_land,total,,,,,,2331.28665142816,,smi_estimate,SMI 2025
+forest_land_series,25.,area,1000 ha,2019,all,all,forest_land,aspen,,,,,,149.008948392675,,smi_estimate,SMI 2025
+forest_land_series,25.,area,1000 ha,2019,all,all,forest_land,birch,,,,,,683.115387141955,,smi_estimate,SMI 2025
+forest_land_series,25.,area,1000 ha,2019,all,all,forest_land,black_alder,,,,,,91.3002745505206,,smi_estimate,SMI 2025
+forest_land_series,25.,area,1000 ha,2019,all,all,forest_land,grey_alder,,,,,,208.703458837697,,smi_estimate,SMI 2025
+forest_land_series,25.,area,1000 ha,2019,all,all,forest_land,other,,,,,,35.9414932771349,,smi_estimate,SMI 2025
+forest_land_series,25.,area,1000 ha,2019,all,all,forest_land,pine,,,,,,724.977897034924,,smi_estimate,SMI 2025
+forest_land_series,25.,area,1000 ha,2019,all,all,forest_land,spruce,,,,,,440.102617710033,,smi_estimate,SMI 2025
+forest_land_series,25.,area,1000 ha,2019,all,all,forest_land,total,,,,,,2333.15007694494,,smi_estimate,SMI 2025
+forest_land_series,25.,area,1000 ha,2020,all,all,forest_land,aspen,,,,,,151.495504446465,,smi_estimate,SMI 2025
+forest_land_series,25.,area,1000 ha,2020,all,all,forest_land,birch,,,,,,683.918095046143,,smi_estimate,SMI 2025
+forest_land_series,25.,area,1000 ha,2020,all,all,forest_land,black_alder,,,,,,95.0745643473559,,smi_estimate,SMI 2025
+forest_land_series,25.,area,1000 ha,2020,all,all,forest_land,grey_alder,,,,,,210.135077883214,,smi_estimate,SMI 2025
+forest_land_series,25.,area,1000 ha,2020,all,all,forest_land,other,,,,,,35.1861605875389,,smi_estimate,SMI 2025
+forest_land_series,25.,area,1000 ha,2020,all,all,forest_land,pine,,,,,,710.749682191298,,smi_estimate,SMI 2025
+forest_land_series,25.,area,1000 ha,2020,all,all,forest_land,spruce,,,,,,438.902835029571,,smi_estimate,SMI 2025
+forest_land_series,25.,area,1000 ha,2020,all,all,forest_land,total,,,,,,2325.46191953159,,smi_estimate,SMI 2025
+forest_land_series,25.,area,1000 ha,2021,all,all,forest_land,aspen,,,,,,149.035404288328,,smi_estimate,SMI 2025
+forest_land_series,25.,area,1000 ha,2021,all,all,forest_land,birch,,,,,,686.441419821296,,smi_estimate,SMI 2025
+forest_land_series,25.,area,1000 ha,2021,all,all,forest_land,black_alder,,,,,,95.3600820988021,,smi_estimate,SMI 2025
+forest_land_series,25.,area,1000 ha,2021,all,all,forest_land,grey_alder,,,,,,218.981855907849,,smi_estimate,SMI 2025
+forest_land_series,25.,area,1000 ha,2021,all,all,forest_land,other,,,,,,35.3565594818564,,smi_estimate,SMI 2025
+forest_land_series,25.,area,1000 ha,2021,all,all,forest_land,pine,,,,,,709.061262256103,,smi_estimate,SMI 2025
+forest_land_series,25.,area,1000 ha,2021,all,all,forest_land,spruce,,,,,,431.40898254427,,smi_estimate,SMI 2025
+forest_land_series,25.,area,1000 ha,2021,all,all,forest_land,total,,,,,,2325.6455663985,,smi_estimate,SMI 2025
+forest_land_series,25.,area,1000 ha,2022,all,all,forest_land,aspen,,,,,,149.80542457893,,smi_estimate,SMI 2025
+forest_land_series,25.,area,1000 ha,2022,all,all,forest_land,birch,,,,,,686.454380627823,,smi_estimate,SMI 2025
+forest_land_series,25.,area,1000 ha,2022,all,all,forest_land,black_alder,,,,,,95.2198072475292,,smi_estimate,SMI 2025
+forest_land_series,25.,area,1000 ha,2022,all,all,forest_land,grey_alder,,,,,,226.792332444628,,smi_estimate,SMI 2025
+forest_land_series,25.,area,1000 ha,2022,all,all,forest_land,other,,,,,,35.6937200652866,,smi_estimate,SMI 2025
+forest_land_series,25.,area,1000 ha,2022,all,all,forest_land,pine,,,,,,705.102424942585,,smi_estimate,SMI 2025
+forest_land_series,25.,area,1000 ha,2022,all,all,forest_land,spruce,,,,,,425.951801822932,,smi_estimate,SMI 2025
+forest_land_series,25.,area,1000 ha,2022,all,all,forest_land,total,,,,,,2325.01989172971,,smi_estimate,SMI 2025
+forest_land_series,25.,area,1000 ha,2023,all,all,forest_land,aspen,,,,,,152.590959344989,,smi_estimate,SMI 2025
+forest_land_series,25.,area,1000 ha,2023,all,all,forest_land,birch,,,,,,696.768944926088,,smi_estimate,SMI 2025
+forest_land_series,25.,area,1000 ha,2023,all,all,forest_land,black_alder,,,,,,97.6194388378181,,smi_estimate,SMI 2025
+forest_land_series,25.,area,1000 ha,2023,all,all,forest_land,grey_alder,,,,,,229.777765352216,,smi_estimate,SMI 2025
+forest_land_series,25.,area,1000 ha,2023,all,all,forest_land,other,,,,,,36.0937437856646,,smi_estimate,SMI 2025
+forest_land_series,25.,area,1000 ha,2023,all,all,forest_land,pine,,,,,,696.349657710283,,smi_estimate,SMI 2025
+forest_land_series,25.,area,1000 ha,2023,all,all,forest_land,spruce,,,,,,424.976829682529,,smi_estimate,SMI 2025
+forest_land_series,25.,area,1000 ha,2023,all,all,forest_land,total,,,,,,2334.17733963959,,smi_estimate,SMI 2025
+forest_land_series,25.,area,1000 ha,2024,all,all,forest_land,aspen,,,,,,158.597597774272,,smi_estimate,SMI 2025
+forest_land_series,25.,area,1000 ha,2024,all,all,forest_land,birch,,,,,,701.598942904795,,smi_estimate,SMI 2025
+forest_land_series,25.,area,1000 ha,2024,all,all,forest_land,black_alder,,,,,,98.4587055708071,,smi_estimate,SMI 2025
+forest_land_series,25.,area,1000 ha,2024,all,all,forest_land,grey_alder,,,,,,228.599773689316,,smi_estimate,SMI 2025
+forest_land_series,25.,area,1000 ha,2024,all,all,forest_land,other,,,,,,36.4144286236172,,smi_estimate,SMI 2025
+forest_land_series,25.,area,1000 ha,2024,all,all,forest_land,pine,,,,,,695.235793729611,,smi_estimate,SMI 2025
+forest_land_series,25.,area,1000 ha,2024,all,all,forest_land,spruce,,,,,,431.913640837196,,smi_estimate,SMI 2025
+forest_land_series,25.,area,1000 ha,2024,all,all,forest_land,total,,,,,,2350.81888312961,,smi_estimate,SMI 2025
+forest_land_series,25.,area,1000 ha,2025,all,all,forest_land,aspen,,,,,,161.161044436572,,smi_estimate,SMI 2025
+forest_land_series,25.,area,1000 ha,2025,all,all,forest_land,birch,,,,,,706.046082639954,,smi_estimate,SMI 2025
+forest_land_series,25.,area,1000 ha,2025,all,all,forest_land,black_alder,,,,,,97.370199161832,,smi_estimate,SMI 2025
+forest_land_series,25.,area,1000 ha,2025,all,all,forest_land,grey_alder,,,,,,225.009372320429,,smi_estimate,SMI 2025
+forest_land_series,25.,area,1000 ha,2025,all,all,forest_land,other,,,,,,37.713541862549,,smi_estimate,SMI 2025
+forest_land_series,25.,area,1000 ha,2025,all,all,forest_land,pine,,,,,,695.049461192265,,smi_estimate,SMI 2025
+forest_land_series,25.,area,1000 ha,2025,all,all,forest_land,spruce,,,,,,437.850671031928,,smi_estimate,SMI 2025
+forest_land_series,25.,area,1000 ha,2025,all,all,forest_land,total,,,,,,2360.20037264553,,smi_estimate,SMI 2025
+forest_land_series,25.,growing_stock,1000 m3,1999,all,all,forest_land,aspen,,,,,,38708.1151544919,,smi_recomputed,SMI 2025
+forest_land_series,25.,growing_stock,1000 m3,1999,all,all,forest_land,birch,,,,,,115988.951781554,,smi_recomputed,SMI 2025
+forest_land_series,25.,growing_stock,1000 m3,1999,all,all,forest_land,black_alder,,,,,,12392.0913243298,,smi_recomputed,SMI 2025
+forest_land_series,25.,growing_stock,1000 m3,1999,all,all,forest_land,grey_alder,,,,,,38979.4617860769,,smi_recomputed,SMI 2025
+forest_land_series,25.,growing_stock,1000 m3,1999,all,all,forest_land,other,,,,,,7431.2793705312,,smi_recomputed,SMI 2025
+forest_land_series,25.,growing_stock,1000 m3,1999,all,all,forest_land,pine,,,,,,139705.547953935,,smi_recomputed,SMI 2025
+forest_land_series,25.,growing_stock,1000 m3,1999,all,all,forest_land,spruce,,,,,,83875.1797327731,,smi_recomputed,SMI 2025
+forest_land_series,25.,growing_stock,1000 m3,1999,all,all,forest_land,total,,,,,,437080.627103691,,smi_recomputed,SMI 2025
+forest_land_series,25.,growing_stock,1000 m3,2000,all,all,forest_land,aspen,,,,,,33690.2883288744,,smi_recomputed,SMI 2025
+forest_land_series,25.,growing_stock,1000 m3,2000,all,all,forest_land,birch,,,,,,118337.301792243,,smi_recomputed,SMI 2025
+forest_land_series,25.,growing_stock,1000 m3,2000,all,all,forest_land,black_alder,,,,,,13801.8277841869,,smi_recomputed,SMI 2025
+forest_land_series,25.,growing_stock,1000 m3,2000,all,all,forest_land,grey_alder,,,,,,33742.1894402944,,smi_recomputed,SMI 2025
+forest_land_series,25.,growing_stock,1000 m3,2000,all,all,forest_land,other,,,,,,6232.2541656611,,smi_recomputed,SMI 2025
+forest_land_series,25.,growing_stock,1000 m3,2000,all,all,forest_land,pine,,,,,,154906.356123424,,smi_recomputed,SMI 2025
+forest_land_series,25.,growing_stock,1000 m3,2000,all,all,forest_land,spruce,,,,,,91071.0565611392,,smi_recomputed,SMI 2025
+forest_land_series,25.,growing_stock,1000 m3,2000,all,all,forest_land,total,,,,,,451781.274195822,,smi_recomputed,SMI 2025
+forest_land_series,25.,growing_stock,1000 m3,2001,all,all,forest_land,aspen,,,,,,35044.8215041135,,smi_recomputed,SMI 2025
+forest_land_series,25.,growing_stock,1000 m3,2001,all,all,forest_land,birch,,,,,,117354.61273544,,smi_recomputed,SMI 2025
+forest_land_series,25.,growing_stock,1000 m3,2001,all,all,forest_land,black_alder,,,,,,14638.4983541041,,smi_recomputed,SMI 2025
+forest_land_series,25.,growing_stock,1000 m3,2001,all,all,forest_land,grey_alder,,,,,,34268.6823450559,,smi_recomputed,SMI 2025
+forest_land_series,25.,growing_stock,1000 m3,2001,all,all,forest_land,other,,,,,,6346.55125233226,,smi_recomputed,SMI 2025
+forest_land_series,25.,growing_stock,1000 m3,2001,all,all,forest_land,pine,,,,,,147159.878590281,,smi_recomputed,SMI 2025
+forest_land_series,25.,growing_stock,1000 m3,2001,all,all,forest_land,spruce,,,,,,89487.0092857545,,smi_recomputed,SMI 2025
+forest_land_series,25.,growing_stock,1000 m3,2001,all,all,forest_land,total,,,,,,444300.054067081,,smi_recomputed,SMI 2025
+forest_land_series,25.,growing_stock,1000 m3,2002,all,all,forest_land,aspen,,,,,,34660.6377116452,,smi_recomputed,SMI 2025
+forest_land_series,25.,growing_stock,1000 m3,2002,all,all,forest_land,birch,,,,,,116455.154096992,,smi_recomputed,SMI 2025
+forest_land_series,25.,growing_stock,1000 m3,2002,all,all,forest_land,black_alder,,,,,,13788.3714093035,,smi_recomputed,SMI 2025
+forest_land_series,25.,growing_stock,1000 m3,2002,all,all,forest_land,grey_alder,,,,,,33110.3527774589,,smi_recomputed,SMI 2025
+forest_land_series,25.,growing_stock,1000 m3,2002,all,all,forest_land,other,,,,,,6444.59873892054,,smi_recomputed,SMI 2025
+forest_land_series,25.,growing_stock,1000 m3,2002,all,all,forest_land,pine,,,,,,147664.821366874,,smi_recomputed,SMI 2025
+forest_land_series,25.,growing_stock,1000 m3,2002,all,all,forest_land,spruce,,,,,,86938.5293193607,,smi_recomputed,SMI 2025
+forest_land_series,25.,growing_stock,1000 m3,2002,all,all,forest_land,total,,,,,,439062.465420555,,smi_recomputed,SMI 2025
+forest_land_series,25.,growing_stock,1000 m3,2003,all,all,forest_land,aspen,,,,,,33469.0191893591,,smi_recomputed,SMI 2025
+forest_land_series,25.,growing_stock,1000 m3,2003,all,all,forest_land,birch,,,,,,117733.741861231,,smi_recomputed,SMI 2025
+forest_land_series,25.,growing_stock,1000 m3,2003,all,all,forest_land,black_alder,,,,,,14805.7174092945,,smi_recomputed,SMI 2025
+forest_land_series,25.,growing_stock,1000 m3,2003,all,all,forest_land,grey_alder,,,,,,35502.6167065987,,smi_recomputed,SMI 2025
+forest_land_series,25.,growing_stock,1000 m3,2003,all,all,forest_land,other,,,,,,7454.88558631826,,smi_recomputed,SMI 2025
+forest_land_series,25.,growing_stock,1000 m3,2003,all,all,forest_land,pine,,,,,,147513.798503098,,smi_recomputed,SMI 2025
+forest_land_series,25.,growing_stock,1000 m3,2003,all,all,forest_land,spruce,,,,,,86735.8283552222,,smi_recomputed,SMI 2025
+forest_land_series,25.,growing_stock,1000 m3,2003,all,all,forest_land,total,,,,,,443215.607611122,,smi_recomputed,SMI 2025
+forest_land_series,25.,growing_stock,1000 m3,2004,all,all,forest_land,aspen,,,,,,32518.9996392466,,smi_recomputed,SMI 2025
+forest_land_series,25.,growing_stock,1000 m3,2004,all,all,forest_land,birch,,,,,,117208.741602457,,smi_recomputed,SMI 2025
+forest_land_series,25.,growing_stock,1000 m3,2004,all,all,forest_land,black_alder,,,,,,15236.8071839906,,smi_recomputed,SMI 2025
+forest_land_series,25.,growing_stock,1000 m3,2004,all,all,forest_land,grey_alder,,,,,,35366.799219393,,smi_recomputed,SMI 2025
+forest_land_series,25.,growing_stock,1000 m3,2004,all,all,forest_land,other,,,,,,6959.23757965401,,smi_recomputed,SMI 2025
+forest_land_series,25.,growing_stock,1000 m3,2004,all,all,forest_land,pine,,,,,,155486.358478921,,smi_recomputed,SMI 2025
+forest_land_series,25.,growing_stock,1000 m3,2004,all,all,forest_land,spruce,,,,,,86349.0748784838,,smi_recomputed,SMI 2025
+forest_land_series,25.,growing_stock,1000 m3,2004,all,all,forest_land,total,,,,,,449126.018582146,,smi_recomputed,SMI 2025
+forest_land_series,25.,growing_stock,1000 m3,2005,all,all,forest_land,aspen,,,,,,32280.8765436841,,smi_recomputed,SMI 2025
+forest_land_series,25.,growing_stock,1000 m3,2005,all,all,forest_land,birch,,,,,,117198.883909201,,smi_recomputed,SMI 2025
+forest_land_series,25.,growing_stock,1000 m3,2005,all,all,forest_land,black_alder,,,,,,15030.5798417252,,smi_recomputed,SMI 2025
+forest_land_series,25.,growing_stock,1000 m3,2005,all,all,forest_land,grey_alder,,,,,,35677.3093183154,,smi_recomputed,SMI 2025
+forest_land_series,25.,growing_stock,1000 m3,2005,all,all,forest_land,other,,,,,,6811.9735405476,,smi_recomputed,SMI 2025
+forest_land_series,25.,growing_stock,1000 m3,2005,all,all,forest_land,pine,,,,,,155165.253047232,,smi_recomputed,SMI 2025
+forest_land_series,25.,growing_stock,1000 m3,2005,all,all,forest_land,spruce,,,,,,84343.1828743012,,smi_recomputed,SMI 2025
+forest_land_series,25.,growing_stock,1000 m3,2005,all,all,forest_land,total,,,,,,446508.059075007,,smi_recomputed,SMI 2025
+forest_land_series,25.,growing_stock,1000 m3,2006,all,all,forest_land,aspen,,,,,,31174.7254698513,,smi_recomputed,SMI 2025
+forest_land_series,25.,growing_stock,1000 m3,2006,all,all,forest_land,birch,,,,,,115401.406006314,,smi_recomputed,SMI 2025
+forest_land_series,25.,growing_stock,1000 m3,2006,all,all,forest_land,black_alder,,,,,,14177.9341431546,,smi_recomputed,SMI 2025
+forest_land_series,25.,growing_stock,1000 m3,2006,all,all,forest_land,grey_alder,,,,,,35985.998563885,,smi_recomputed,SMI 2025
+forest_land_series,25.,growing_stock,1000 m3,2006,all,all,forest_land,other,,,,,,7093.27302043281,,smi_recomputed,SMI 2025
+forest_land_series,25.,growing_stock,1000 m3,2006,all,all,forest_land,pine,,,,,,161963.639371268,,smi_recomputed,SMI 2025
+forest_land_series,25.,growing_stock,1000 m3,2006,all,all,forest_land,spruce,,,,,,83196.6411249261,,smi_recomputed,SMI 2025
+forest_land_series,25.,growing_stock,1000 m3,2006,all,all,forest_land,total,,,,,,448993.617699832,,smi_recomputed,SMI 2025
+forest_land_series,25.,growing_stock,1000 m3,2007,all,all,forest_land,aspen,,,,,,30551.0226280521,,smi_recomputed,SMI 2025
+forest_land_series,25.,growing_stock,1000 m3,2007,all,all,forest_land,birch,,,,,,114636.473428901,,smi_recomputed,SMI 2025
+forest_land_series,25.,growing_stock,1000 m3,2007,all,all,forest_land,black_alder,,,,,,15113.0435924838,,smi_recomputed,SMI 2025
+forest_land_series,25.,growing_stock,1000 m3,2007,all,all,forest_land,grey_alder,,,,,,34067.7888542404,,smi_recomputed,SMI 2025
+forest_land_series,25.,growing_stock,1000 m3,2007,all,all,forest_land,other,,,,,,6961.61798923375,,smi_recomputed,SMI 2025
+forest_land_series,25.,growing_stock,1000 m3,2007,all,all,forest_land,pine,,,,,,169472.824917477,,smi_recomputed,SMI 2025
+forest_land_series,25.,growing_stock,1000 m3,2007,all,all,forest_land,spruce,,,,,,81186.66239597,,smi_recomputed,SMI 2025
+forest_land_series,25.,growing_stock,1000 m3,2007,all,all,forest_land,total,,,,,,451989.433806357,,smi_recomputed,SMI 2025
+forest_land_series,25.,growing_stock,1000 m3,2008,all,all,forest_land,aspen,,,,,,30822.8518941788,,smi_recomputed,SMI 2025
+forest_land_series,25.,growing_stock,1000 m3,2008,all,all,forest_land,birch,,,,,,113649.484212021,,smi_recomputed,SMI 2025
+forest_land_series,25.,growing_stock,1000 m3,2008,all,all,forest_land,black_alder,,,,,,15634.6794875287,,smi_recomputed,SMI 2025
+forest_land_series,25.,growing_stock,1000 m3,2008,all,all,forest_land,grey_alder,,,,,,31746.5165256738,,smi_recomputed,SMI 2025
+forest_land_series,25.,growing_stock,1000 m3,2008,all,all,forest_land,other,,,,,,6158.06483152862,,smi_recomputed,SMI 2025
+forest_land_series,25.,growing_stock,1000 m3,2008,all,all,forest_land,pine,,,,,,170687.118569994,,smi_recomputed,SMI 2025
+forest_land_series,25.,growing_stock,1000 m3,2008,all,all,forest_land,spruce,,,,,,80968.1274366684,,smi_recomputed,SMI 2025
+forest_land_series,25.,growing_stock,1000 m3,2008,all,all,forest_land,total,,,,,,449666.842957594,,smi_recomputed,SMI 2025
+forest_land_series,25.,growing_stock,1000 m3,2009,all,all,forest_land,aspen,,,,,,31092.0557268317,,smi_recomputed,SMI 2025
+forest_land_series,25.,growing_stock,1000 m3,2009,all,all,forest_land,birch,,,,,,116741.79989883,,smi_recomputed,SMI 2025
+forest_land_series,25.,growing_stock,1000 m3,2009,all,all,forest_land,black_alder,,,,,,15957.2427656683,,smi_recomputed,SMI 2025
+forest_land_series,25.,growing_stock,1000 m3,2009,all,all,forest_land,grey_alder,,,,,,31635.5320026177,,smi_recomputed,SMI 2025
+forest_land_series,25.,growing_stock,1000 m3,2009,all,all,forest_land,other,,,,,,6592.81978869053,,smi_recomputed,SMI 2025
+forest_land_series,25.,growing_stock,1000 m3,2009,all,all,forest_land,pine,,,,,,171976.647096917,,smi_recomputed,SMI 2025
+forest_land_series,25.,growing_stock,1000 m3,2009,all,all,forest_land,spruce,,,,,,80073.1088424872,,smi_recomputed,SMI 2025
+forest_land_series,25.,growing_stock,1000 m3,2009,all,all,forest_land,total,,,,,,454069.206122043,,smi_recomputed,SMI 2025
+forest_land_series,25.,growing_stock,1000 m3,2010,all,all,forest_land,aspen,,,,,,31512.0682219949,,smi_recomputed,SMI 2025
+forest_land_series,25.,growing_stock,1000 m3,2010,all,all,forest_land,birch,,,,,,119743.203097539,,smi_recomputed,SMI 2025
+forest_land_series,25.,growing_stock,1000 m3,2010,all,all,forest_land,black_alder,,,,,,16054.1525574656,,smi_recomputed,SMI 2025
+forest_land_series,25.,growing_stock,1000 m3,2010,all,all,forest_land,grey_alder,,,,,,32270.467304393,,smi_recomputed,SMI 2025
+forest_land_series,25.,growing_stock,1000 m3,2010,all,all,forest_land,other,,,,,,6667.57068614527,,smi_recomputed,SMI 2025
+forest_land_series,25.,growing_stock,1000 m3,2010,all,all,forest_land,pine,,,,,,171055.055397437,,smi_recomputed,SMI 2025
+forest_land_series,25.,growing_stock,1000 m3,2010,all,all,forest_land,spruce,,,,,,81324.5012856786,,smi_recomputed,SMI 2025
+forest_land_series,25.,growing_stock,1000 m3,2010,all,all,forest_land,total,,,,,,458627.018550654,,smi_recomputed,SMI 2025
+forest_land_series,25.,growing_stock,1000 m3,2011,all,all,forest_land,aspen,,,,,,32830.024594156,,smi_recomputed,SMI 2025
+forest_land_series,25.,growing_stock,1000 m3,2011,all,all,forest_land,birch,,,,,,125742.980316949,,smi_recomputed,SMI 2025
+forest_land_series,25.,growing_stock,1000 m3,2011,all,all,forest_land,black_alder,,,,,,17389.1151724722,,smi_recomputed,SMI 2025
+forest_land_series,25.,growing_stock,1000 m3,2011,all,all,forest_land,grey_alder,,,,,,31672.5021122503,,smi_recomputed,SMI 2025
+forest_land_series,25.,growing_stock,1000 m3,2011,all,all,forest_land,other,,,,,,6169.63925250252,,smi_recomputed,SMI 2025
+forest_land_series,25.,growing_stock,1000 m3,2011,all,all,forest_land,pine,,,,,,171113.608016783,,smi_recomputed,SMI 2025
+forest_land_series,25.,growing_stock,1000 m3,2011,all,all,forest_land,spruce,,,,,,83149.6206368189,,smi_recomputed,SMI 2025
+forest_land_series,25.,growing_stock,1000 m3,2011,all,all,forest_land,total,,,,,,468067.490101932,,smi_recomputed,SMI 2025
+forest_land_series,25.,growing_stock,1000 m3,2012,all,all,forest_land,aspen,,,,,,32482.1534954412,,smi_recomputed,SMI 2025
+forest_land_series,25.,growing_stock,1000 m3,2012,all,all,forest_land,birch,,,,,,128099.629439558,,smi_recomputed,SMI 2025
+forest_land_series,25.,growing_stock,1000 m3,2012,all,all,forest_land,black_alder,,,,,,18195.0260079617,,smi_recomputed,SMI 2025
+forest_land_series,25.,growing_stock,1000 m3,2012,all,all,forest_land,grey_alder,,,,,,33529.5624675779,,smi_recomputed,SMI 2025
+forest_land_series,25.,growing_stock,1000 m3,2012,all,all,forest_land,other,,,,,,6565.85915757046,,smi_recomputed,SMI 2025
+forest_land_series,25.,growing_stock,1000 m3,2012,all,all,forest_land,pine,,,,,,172557.365939668,,smi_recomputed,SMI 2025
+forest_land_series,25.,growing_stock,1000 m3,2012,all,all,forest_land,spruce,,,,,,83523.3467127981,,smi_recomputed,SMI 2025
+forest_land_series,25.,growing_stock,1000 m3,2012,all,all,forest_land,total,,,,,,474952.943220575,,smi_recomputed,SMI 2025
+forest_land_series,25.,growing_stock,1000 m3,2013,all,all,forest_land,aspen,,,,,,32881.4218519904,,smi_recomputed,SMI 2025
+forest_land_series,25.,growing_stock,1000 m3,2013,all,all,forest_land,birch,,,,,,130422.343747038,,smi_recomputed,SMI 2025
+forest_land_series,25.,growing_stock,1000 m3,2013,all,all,forest_land,black_alder,,,,,,18649.7040234225,,smi_recomputed,SMI 2025
+forest_land_series,25.,growing_stock,1000 m3,2013,all,all,forest_land,grey_alder,,,,,,35000.3691690778,,smi_recomputed,SMI 2025
+forest_land_series,25.,growing_stock,1000 m3,2013,all,all,forest_land,other,,,,,,6907.1825958861,,smi_recomputed,SMI 2025
+forest_land_series,25.,growing_stock,1000 m3,2013,all,all,forest_land,pine,,,,,,176244.440231751,,smi_recomputed,SMI 2025
+forest_land_series,25.,growing_stock,1000 m3,2013,all,all,forest_land,spruce,,,,,,85043.9364227033,,smi_recomputed,SMI 2025
+forest_land_series,25.,growing_stock,1000 m3,2013,all,all,forest_land,total,,,,,,485149.39804187,,smi_recomputed,SMI 2025
+forest_land_series,25.,growing_stock,1000 m3,2014,all,all,forest_land,aspen,,,,,,32478.6619205195,,smi_recomputed,SMI 2025
+forest_land_series,25.,growing_stock,1000 m3,2014,all,all,forest_land,birch,,,,,,128828.542562543,,smi_recomputed,SMI 2025
+forest_land_series,25.,growing_stock,1000 m3,2014,all,all,forest_land,black_alder,,,,,,18429.1179004212,,smi_recomputed,SMI 2025
+forest_land_series,25.,growing_stock,1000 m3,2014,all,all,forest_land,grey_alder,,,,,,34800.3879452171,,smi_recomputed,SMI 2025
+forest_land_series,25.,growing_stock,1000 m3,2014,all,all,forest_land,other,,,,,,6754.69709782181,,smi_recomputed,SMI 2025
+forest_land_series,25.,growing_stock,1000 m3,2014,all,all,forest_land,pine,,,,,,180193.000145203,,smi_recomputed,SMI 2025
+forest_land_series,25.,growing_stock,1000 m3,2014,all,all,forest_land,spruce,,,,,,89943.1837869398,,smi_recomputed,SMI 2025
+forest_land_series,25.,growing_stock,1000 m3,2014,all,all,forest_land,total,,,,,,491427.591358665,,smi_recomputed,SMI 2025
+forest_land_series,25.,growing_stock,1000 m3,2015,all,all,forest_land,aspen,,,,,,32558.3421062677,,smi_recomputed,SMI 2025
+forest_land_series,25.,growing_stock,1000 m3,2015,all,all,forest_land,birch,,,,,,129486.72044518,,smi_recomputed,SMI 2025
+forest_land_series,25.,growing_stock,1000 m3,2015,all,all,forest_land,black_alder,,,,,,19486.2180957189,,smi_recomputed,SMI 2025
+forest_land_series,25.,growing_stock,1000 m3,2015,all,all,forest_land,grey_alder,,,,,,34097.5417620372,,smi_recomputed,SMI 2025
+forest_land_series,25.,growing_stock,1000 m3,2015,all,all,forest_land,other,,,,,,6766.94366822732,,smi_recomputed,SMI 2025
+forest_land_series,25.,growing_stock,1000 m3,2015,all,all,forest_land,pine,,,,,,180251.874186658,,smi_recomputed,SMI 2025
+forest_land_series,25.,growing_stock,1000 m3,2015,all,all,forest_land,spruce,,,,,,90589.3423896444,,smi_recomputed,SMI 2025
+forest_land_series,25.,growing_stock,1000 m3,2015,all,all,forest_land,total,,,,,,493236.982653734,,smi_recomputed,SMI 2025
+forest_land_series,25.,growing_stock,1000 m3,2016,all,all,forest_land,aspen,,,,,,33299.9507537685,,smi_recomputed,SMI 2025
+forest_land_series,25.,growing_stock,1000 m3,2016,all,all,forest_land,birch,,,,,,127810.904682906,,smi_recomputed,SMI 2025
+forest_land_series,25.,growing_stock,1000 m3,2016,all,all,forest_land,black_alder,,,,,,19863.3630917091,,smi_recomputed,SMI 2025
+forest_land_series,25.,growing_stock,1000 m3,2016,all,all,forest_land,grey_alder,,,,,,33188.1575158151,,smi_recomputed,SMI 2025
+forest_land_series,25.,growing_stock,1000 m3,2016,all,all,forest_land,other,,,,,,7329.9276604335,,smi_recomputed,SMI 2025
+forest_land_series,25.,growing_stock,1000 m3,2016,all,all,forest_land,pine,,,,,,178860.150880594,,smi_recomputed,SMI 2025
+forest_land_series,25.,growing_stock,1000 m3,2016,all,all,forest_land,spruce,,,,,,93456.3573960818,,smi_recomputed,SMI 2025
+forest_land_series,25.,growing_stock,1000 m3,2016,all,all,forest_land,total,,,,,,493808.811981309,,smi_recomputed,SMI 2025
+forest_land_series,25.,growing_stock,1000 m3,2017,all,all,forest_land,aspen,,,,,,34468.1141784699,,smi_recomputed,SMI 2025
+forest_land_series,25.,growing_stock,1000 m3,2017,all,all,forest_land,birch,,,,,,128066.130963865,,smi_recomputed,SMI 2025
+forest_land_series,25.,growing_stock,1000 m3,2017,all,all,forest_land,black_alder,,,,,,20441.6407558008,,smi_recomputed,SMI 2025
+forest_land_series,25.,growing_stock,1000 m3,2017,all,all,forest_land,grey_alder,,,,,,32176.1629065896,,smi_recomputed,SMI 2025
+forest_land_series,25.,growing_stock,1000 m3,2017,all,all,forest_land,other,,,,,,7943.30593815078,,smi_recomputed,SMI 2025
+forest_land_series,25.,growing_stock,1000 m3,2017,all,all,forest_land,pine,,,,,,177363.491898611,,smi_recomputed,SMI 2025
+forest_land_series,25.,growing_stock,1000 m3,2017,all,all,forest_land,spruce,,,,,,96325.6232271512,,smi_recomputed,SMI 2025
+forest_land_series,25.,growing_stock,1000 m3,2017,all,all,forest_land,total,,,,,,496784.469868639,,smi_recomputed,SMI 2025
+forest_land_series,25.,growing_stock,1000 m3,2018,all,all,forest_land,aspen,,,,,,34064.3702990155,,smi_recomputed,SMI 2025
+forest_land_series,25.,growing_stock,1000 m3,2018,all,all,forest_land,birch,,,,,,126011.47128932,,smi_recomputed,SMI 2025
+forest_land_series,25.,growing_stock,1000 m3,2018,all,all,forest_land,black_alder,,,,,,19901.806439313,,smi_recomputed,SMI 2025
+forest_land_series,25.,growing_stock,1000 m3,2018,all,all,forest_land,grey_alder,,,,,,31555.0623954152,,smi_recomputed,SMI 2025
+forest_land_series,25.,growing_stock,1000 m3,2018,all,all,forest_land,other,,,,,,7515.5556339576,,smi_recomputed,SMI 2025
+forest_land_series,25.,growing_stock,1000 m3,2018,all,all,forest_land,pine,,,,,,175389.101974367,,smi_recomputed,SMI 2025
+forest_land_series,25.,growing_stock,1000 m3,2018,all,all,forest_land,spruce,,,,,,96021.9338830894,,smi_recomputed,SMI 2025
+forest_land_series,25.,growing_stock,1000 m3,2018,all,all,forest_land,total,,,,,,490459.301914478,,smi_recomputed,SMI 2025
+forest_land_series,25.,growing_stock,1000 m3,2019,all,all,forest_land,aspen,,,,,,34725.514173138,,smi_recomputed,SMI 2025
+forest_land_series,25.,growing_stock,1000 m3,2019,all,all,forest_land,birch,,,,,,126182.762403918,,smi_recomputed,SMI 2025
+forest_land_series,25.,growing_stock,1000 m3,2019,all,all,forest_land,black_alder,,,,,,20054.3834331672,,smi_recomputed,SMI 2025
+forest_land_series,25.,growing_stock,1000 m3,2019,all,all,forest_land,grey_alder,,,,,,30856.5808279474,,smi_recomputed,SMI 2025
+forest_land_series,25.,growing_stock,1000 m3,2019,all,all,forest_land,other,,,,,,7160.79119762989,,smi_recomputed,SMI 2025
+forest_land_series,25.,growing_stock,1000 m3,2019,all,all,forest_land,pine,,,,,,173845.850199411,,smi_recomputed,SMI 2025
+forest_land_series,25.,growing_stock,1000 m3,2019,all,all,forest_land,spruce,,,,,,94392.9824410426,,smi_recomputed,SMI 2025
+forest_land_series,25.,growing_stock,1000 m3,2019,all,all,forest_land,total,,,,,,487218.864676254,,smi_recomputed,SMI 2025
+forest_land_series,25.,growing_stock,1000 m3,2020,all,all,forest_land,aspen,,,,,,34936.5057189938,,smi_recomputed,SMI 2025
+forest_land_series,25.,growing_stock,1000 m3,2020,all,all,forest_land,birch,,,,,,124347.948208408,,smi_recomputed,SMI 2025
+forest_land_series,25.,growing_stock,1000 m3,2020,all,all,forest_land,black_alder,,,,,,20109.8802658121,,smi_recomputed,SMI 2025
+forest_land_series,25.,growing_stock,1000 m3,2020,all,all,forest_land,grey_alder,,,,,,30205.9251259926,,smi_recomputed,SMI 2025
+forest_land_series,25.,growing_stock,1000 m3,2020,all,all,forest_land,other,,,,,,6947.80286039524,,smi_recomputed,SMI 2025
+forest_land_series,25.,growing_stock,1000 m3,2020,all,all,forest_land,pine,,,,,,170385.965202129,,smi_recomputed,SMI 2025
+forest_land_series,25.,growing_stock,1000 m3,2020,all,all,forest_land,spruce,,,,,,93333.6331655794,,smi_recomputed,SMI 2025
+forest_land_series,25.,growing_stock,1000 m3,2020,all,all,forest_land,total,,,,,,480267.66054731,,smi_recomputed,SMI 2025
+forest_land_series,25.,growing_stock,1000 m3,2021,all,all,forest_land,aspen,,,,,,33832.4485448572,,smi_recomputed,SMI 2025
+forest_land_series,25.,growing_stock,1000 m3,2021,all,all,forest_land,birch,,,,,,122738.177915726,,smi_recomputed,SMI 2025
+forest_land_series,25.,growing_stock,1000 m3,2021,all,all,forest_land,black_alder,,,,,,19893.969567022,,smi_recomputed,SMI 2025
+forest_land_series,25.,growing_stock,1000 m3,2021,all,all,forest_land,grey_alder,,,,,,31080.0588826687,,smi_recomputed,SMI 2025
+forest_land_series,25.,growing_stock,1000 m3,2021,all,all,forest_land,other,,,,,,6762.7283077583,,smi_recomputed,SMI 2025
+forest_land_series,25.,growing_stock,1000 m3,2021,all,all,forest_land,pine,,,,,,168195.814329336,,smi_recomputed,SMI 2025
+forest_land_series,25.,growing_stock,1000 m3,2021,all,all,forest_land,spruce,,,,,,90364.3981030275,,smi_recomputed,SMI 2025
+forest_land_series,25.,growing_stock,1000 m3,2021,all,all,forest_land,total,,,,,,472867.595650396,,smi_recomputed,SMI 2025
+forest_land_series,25.,growing_stock,1000 m3,2022,all,all,forest_land,aspen,,,,,,33608.0466443847,,smi_recomputed,SMI 2025
+forest_land_series,25.,growing_stock,1000 m3,2022,all,all,forest_land,birch,,,,,,122218.79123594,,smi_recomputed,SMI 2025
+forest_land_series,25.,growing_stock,1000 m3,2022,all,all,forest_land,black_alder,,,,,,19939.3823843962,,smi_recomputed,SMI 2025
+forest_land_series,25.,growing_stock,1000 m3,2022,all,all,forest_land,grey_alder,,,,,,31603.7238927827,,smi_recomputed,SMI 2025
+forest_land_series,25.,growing_stock,1000 m3,2022,all,all,forest_land,other,,,,,,6351.11063379448,,smi_recomputed,SMI 2025
+forest_land_series,25.,growing_stock,1000 m3,2022,all,all,forest_land,pine,,,,,,165049.554143331,,smi_recomputed,SMI 2025
+forest_land_series,25.,growing_stock,1000 m3,2022,all,all,forest_land,spruce,,,,,,87369.7681077876,,smi_recomputed,SMI 2025
+forest_land_series,25.,growing_stock,1000 m3,2022,all,all,forest_land,total,,,,,,466140.377042416,,smi_recomputed,SMI 2025
+forest_land_series,25.,growing_stock,1000 m3,2023,all,all,forest_land,aspen,,,,,,35240.7480452071,,smi_recomputed,SMI 2025
+forest_land_series,25.,growing_stock,1000 m3,2023,all,all,forest_land,birch,,,,,,122869.317515832,,smi_recomputed,SMI 2025
+forest_land_series,25.,growing_stock,1000 m3,2023,all,all,forest_land,black_alder,,,,,,20543.6833693551,,smi_recomputed,SMI 2025
+forest_land_series,25.,growing_stock,1000 m3,2023,all,all,forest_land,grey_alder,,,,,,32318.681820418,,smi_recomputed,SMI 2025
+forest_land_series,25.,growing_stock,1000 m3,2023,all,all,forest_land,other,,,,,,6433.84643725828,,smi_recomputed,SMI 2025
+forest_land_series,25.,growing_stock,1000 m3,2023,all,all,forest_land,pine,,,,,,162388.873795004,,smi_recomputed,SMI 2025
+forest_land_series,25.,growing_stock,1000 m3,2023,all,all,forest_land,spruce,,,,,,85426.6543279833,,smi_recomputed,SMI 2025
+forest_land_series,25.,growing_stock,1000 m3,2023,all,all,forest_land,total,,,,,,465221.805311058,,smi_recomputed,SMI 2025
+forest_land_series,25.,growing_stock,1000 m3,2024,all,all,forest_land,aspen,,,,,,35131.8939773306,,smi_recomputed,SMI 2025
+forest_land_series,25.,growing_stock,1000 m3,2024,all,all,forest_land,birch,,,,,,123530.73023949,,smi_recomputed,SMI 2025
+forest_land_series,25.,growing_stock,1000 m3,2024,all,all,forest_land,black_alder,,,,,,21201.5587970309,,smi_recomputed,SMI 2025
+forest_land_series,25.,growing_stock,1000 m3,2024,all,all,forest_land,grey_alder,,,,,,32135.9322427803,,smi_recomputed,SMI 2025
+forest_land_series,25.,growing_stock,1000 m3,2024,all,all,forest_land,other,,,,,,6747.23986237533,,smi_recomputed,SMI 2025
+forest_land_series,25.,growing_stock,1000 m3,2024,all,all,forest_land,pine,,,,,,162514.208707171,,smi_recomputed,SMI 2025
+forest_land_series,25.,growing_stock,1000 m3,2024,all,all,forest_land,spruce,,,,,,83854.8767564275,,smi_recomputed,SMI 2025
+forest_land_series,25.,growing_stock,1000 m3,2024,all,all,forest_land,total,,,,,,465116.440582606,,smi_recomputed,SMI 2025
+forest_land_series,25.,growing_stock,1000 m3,2025,all,all,forest_land,aspen,,,,,,34915.6243957286,,smi_recomputed,SMI 2025
+forest_land_series,25.,growing_stock,1000 m3,2025,all,all,forest_land,birch,,,,,,124447.670269026,,smi_recomputed,SMI 2025
+forest_land_series,25.,growing_stock,1000 m3,2025,all,all,forest_land,black_alder,,,,,,20952.2163685917,,smi_recomputed,SMI 2025
+forest_land_series,25.,growing_stock,1000 m3,2025,all,all,forest_land,grey_alder,,,,,,31666.6338051152,,smi_recomputed,SMI 2025
+forest_land_series,25.,growing_stock,1000 m3,2025,all,all,forest_land,other,,,,,,6982.4870457304,,smi_recomputed,SMI 2025
+forest_land_series,25.,growing_stock,1000 m3,2025,all,all,forest_land,pine,,,,,,163463.830046539,,smi_recomputed,SMI 2025
+forest_land_series,25.,growing_stock,1000 m3,2025,all,all,forest_land,spruce,,,,,,83813.0495009647,,smi_recomputed,SMI 2025
+forest_land_series,25.,growing_stock,1000 m3,2025,all,all,forest_land,total,,,,,,466241.511431696,,smi_recomputed,SMI 2025
+forest_land_series,25.,stock_per_ha,m3/ha,1999,all,all,forest_land,aspen,,,,,,291.172408404914,,smi_recomputed,SMI 2025
+forest_land_series,25.,stock_per_ha,m3/ha,1999,all,all,forest_land,birch,,,,,,175.737161372916,,smi_recomputed,SMI 2025
+forest_land_series,25.,stock_per_ha,m3/ha,1999,all,all,forest_land,black_alder,,,,,,206.180079063105,,smi_recomputed,SMI 2025
+forest_land_series,25.,stock_per_ha,m3/ha,1999,all,all,forest_land,grey_alder,,,,,,194.8835105264,,smi_recomputed,SMI 2025
+forest_land_series,25.,stock_per_ha,m3/ha,1999,all,all,forest_land,other,,,,,,199.34160130152,,smi_recomputed,SMI 2025
+forest_land_series,25.,stock_per_ha,m3/ha,1999,all,all,forest_land,pine,,,,,,196.419400045511,,smi_recomputed,SMI 2025
+forest_land_series,25.,stock_per_ha,m3/ha,1999,all,all,forest_land,spruce,,,,,,214.544467073121,,smi_recomputed,SMI 2025
+forest_land_series,25.,stock_per_ha,m3/ha,1999,all,all,forest_land,total,,,,,,199.347529488738,,smi_recomputed,SMI 2025
+forest_land_series,25.,stock_per_ha,m3/ha,2000,all,all,forest_land,aspen,,,,,,272.638995619283,,smi_recomputed,SMI 2025
+forest_land_series,25.,stock_per_ha,m3/ha,2000,all,all,forest_land,birch,,,,,,173.996025345192,,smi_recomputed,SMI 2025
+forest_land_series,25.,stock_per_ha,m3/ha,2000,all,all,forest_land,black_alder,,,,,,217.607746687698,,smi_recomputed,SMI 2025
+forest_land_series,25.,stock_per_ha,m3/ha,2000,all,all,forest_land,grey_alder,,,,,,189.296466221989,,smi_recomputed,SMI 2025
+forest_land_series,25.,stock_per_ha,m3/ha,2000,all,all,forest_land,other,,,,,,189.010101001795,,smi_recomputed,SMI 2025
+forest_land_series,25.,stock_per_ha,m3/ha,2000,all,all,forest_land,pine,,,,,,205.500005792083,,smi_recomputed,SMI 2025
+forest_land_series,25.,stock_per_ha,m3/ha,2000,all,all,forest_land,spruce,,,,,,221.63078965486,,smi_recomputed,SMI 2025
+forest_land_series,25.,stock_per_ha,m3/ha,2000,all,all,forest_land,total,,,,,,201.413778471539,,smi_recomputed,SMI 2025
+forest_land_series,25.,stock_per_ha,m3/ha,2001,all,all,forest_land,aspen,,,,,,288.349768957507,,smi_recomputed,SMI 2025
+forest_land_series,25.,stock_per_ha,m3/ha,2001,all,all,forest_land,birch,,,,,,170.443173728999,,smi_recomputed,SMI 2025
+forest_land_series,25.,stock_per_ha,m3/ha,2001,all,all,forest_land,black_alder,,,,,,223.119366188915,,smi_recomputed,SMI 2025
+forest_land_series,25.,stock_per_ha,m3/ha,2001,all,all,forest_land,grey_alder,,,,,,182.832319510375,,smi_recomputed,SMI 2025
+forest_land_series,25.,stock_per_ha,m3/ha,2001,all,all,forest_land,other,,,,,,198.549144420779,,smi_recomputed,SMI 2025
+forest_land_series,25.,stock_per_ha,m3/ha,2001,all,all,forest_land,pine,,,,,,201.861488542508,,smi_recomputed,SMI 2025
+forest_land_series,25.,stock_per_ha,m3/ha,2001,all,all,forest_land,spruce,,,,,,217.562760749088,,smi_recomputed,SMI 2025
+forest_land_series,25.,stock_per_ha,m3/ha,2001,all,all,forest_land,total,,,,,,198.756628441412,,smi_recomputed,SMI 2025
+forest_land_series,25.,stock_per_ha,m3/ha,2002,all,all,forest_land,aspen,,,,,,279.07711154246,,smi_recomputed,SMI 2025
+forest_land_series,25.,stock_per_ha,m3/ha,2002,all,all,forest_land,birch,,,,,,168.36425657082,,smi_recomputed,SMI 2025
+forest_land_series,25.,stock_per_ha,m3/ha,2002,all,all,forest_land,black_alder,,,,,,225.201798955942,,smi_recomputed,SMI 2025
+forest_land_series,25.,stock_per_ha,m3/ha,2002,all,all,forest_land,grey_alder,,,,,,178.790422587084,,smi_recomputed,SMI 2025
+forest_land_series,25.,stock_per_ha,m3/ha,2002,all,all,forest_land,other,,,,,,203.869809260032,,smi_recomputed,SMI 2025
+forest_land_series,25.,stock_per_ha,m3/ha,2002,all,all,forest_land,pine,,,,,,206.167012699559,,smi_recomputed,SMI 2025
+forest_land_series,25.,stock_per_ha,m3/ha,2002,all,all,forest_land,spruce,,,,,,214.650943311975,,smi_recomputed,SMI 2025
+forest_land_series,25.,stock_per_ha,m3/ha,2002,all,all,forest_land,total,,,,,,198.206790489114,,smi_recomputed,SMI 2025
+forest_land_series,25.,stock_per_ha,m3/ha,2003,all,all,forest_land,aspen,,,,,,262.160489714811,,smi_recomputed,SMI 2025
+forest_land_series,25.,stock_per_ha,m3/ha,2003,all,all,forest_land,birch,,,,,,167.959536233552,,smi_recomputed,SMI 2025
+forest_land_series,25.,stock_per_ha,m3/ha,2003,all,all,forest_land,black_alder,,,,,,222.998087514865,,smi_recomputed,SMI 2025
+forest_land_series,25.,stock_per_ha,m3/ha,2003,all,all,forest_land,grey_alder,,,,,,176.9062423574,,smi_recomputed,SMI 2025
+forest_land_series,25.,stock_per_ha,m3/ha,2003,all,all,forest_land,other,,,,,,200.486113268153,,smi_recomputed,SMI 2025
+forest_land_series,25.,stock_per_ha,m3/ha,2003,all,all,forest_land,pine,,,,,,205.457257817187,,smi_recomputed,SMI 2025
+forest_land_series,25.,stock_per_ha,m3/ha,2003,all,all,forest_land,spruce,,,,,,214.349644247345,,smi_recomputed,SMI 2025
+forest_land_series,25.,stock_per_ha,m3/ha,2003,all,all,forest_land,total,,,,,,196.50266265933,,smi_recomputed,SMI 2025
+forest_land_series,25.,stock_per_ha,m3/ha,2004,all,all,forest_land,aspen,,,,,,255.829372580198,,smi_recomputed,SMI 2025
+forest_land_series,25.,stock_per_ha,m3/ha,2004,all,all,forest_land,birch,,,,,,167.452693424267,,smi_recomputed,SMI 2025
+forest_land_series,25.,stock_per_ha,m3/ha,2004,all,all,forest_land,black_alder,,,,,,219.458466578111,,smi_recomputed,SMI 2025
+forest_land_series,25.,stock_per_ha,m3/ha,2004,all,all,forest_land,grey_alder,,,,,,174.723943599826,,smi_recomputed,SMI 2025
+forest_land_series,25.,stock_per_ha,m3/ha,2004,all,all,forest_land,other,,,,,,189.488540242453,,smi_recomputed,SMI 2025
+forest_land_series,25.,stock_per_ha,m3/ha,2004,all,all,forest_land,pine,,,,,,210.222466309245,,smi_recomputed,SMI 2025
+forest_land_series,25.,stock_per_ha,m3/ha,2004,all,all,forest_land,spruce,,,,,,212.158867477629,,smi_recomputed,SMI 2025
+forest_land_series,25.,stock_per_ha,m3/ha,2004,all,all,forest_land,total,,,,,,196.789693121622,,smi_recomputed,SMI 2025
+forest_land_series,25.,stock_per_ha,m3/ha,2005,all,all,forest_land,aspen,,,,,,260.176361196852,,smi_recomputed,SMI 2025
+forest_land_series,25.,stock_per_ha,m3/ha,2005,all,all,forest_land,birch,,,,,,166.739986701085,,smi_recomputed,SMI 2025
+forest_land_series,25.,stock_per_ha,m3/ha,2005,all,all,forest_land,black_alder,,,,,,220.350486729447,,smi_recomputed,SMI 2025
+forest_land_series,25.,stock_per_ha,m3/ha,2005,all,all,forest_land,grey_alder,,,,,,172.152084274125,,smi_recomputed,SMI 2025
+forest_land_series,25.,stock_per_ha,m3/ha,2005,all,all,forest_land,other,,,,,,187.319728821825,,smi_recomputed,SMI 2025
+forest_land_series,25.,stock_per_ha,m3/ha,2005,all,all,forest_land,pine,,,,,,212.61297145894,,smi_recomputed,SMI 2025
+forest_land_series,25.,stock_per_ha,m3/ha,2005,all,all,forest_land,spruce,,,,,,209.598021467726,,smi_recomputed,SMI 2025
+forest_land_series,25.,stock_per_ha,m3/ha,2005,all,all,forest_land,total,,,,,,196.614385111721,,smi_recomputed,SMI 2025
+forest_land_series,25.,stock_per_ha,m3/ha,2006,all,all,forest_land,aspen,,,,,,249.922349233927,,smi_recomputed,SMI 2025
+forest_land_series,25.,stock_per_ha,m3/ha,2006,all,all,forest_land,birch,,,,,,167.823727557977,,smi_recomputed,SMI 2025
+forest_land_series,25.,stock_per_ha,m3/ha,2006,all,all,forest_land,black_alder,,,,,,214.170163797386,,smi_recomputed,SMI 2025
+forest_land_series,25.,stock_per_ha,m3/ha,2006,all,all,forest_land,grey_alder,,,,,,172.683323578623,,smi_recomputed,SMI 2025
+forest_land_series,25.,stock_per_ha,m3/ha,2006,all,all,forest_land,other,,,,,,178.849940962847,,smi_recomputed,SMI 2025
+forest_land_series,25.,stock_per_ha,m3/ha,2006,all,all,forest_land,pine,,,,,,216.883606659285,,smi_recomputed,SMI 2025
+forest_land_series,25.,stock_per_ha,m3/ha,2006,all,all,forest_land,spruce,,,,,,210.463226178655,,smi_recomputed,SMI 2025
+forest_land_series,25.,stock_per_ha,m3/ha,2006,all,all,forest_land,total,,,,,,197.907498408907,,smi_recomputed,SMI 2025
+forest_land_series,25.,stock_per_ha,m3/ha,2007,all,all,forest_land,aspen,,,,,,252.489819624973,,smi_recomputed,SMI 2025
+forest_land_series,25.,stock_per_ha,m3/ha,2007,all,all,forest_land,birch,,,,,,168.330827300369,,smi_recomputed,SMI 2025
+forest_land_series,25.,stock_per_ha,m3/ha,2007,all,all,forest_land,black_alder,,,,,,219.502613239733,,smi_recomputed,SMI 2025
+forest_land_series,25.,stock_per_ha,m3/ha,2007,all,all,forest_land,grey_alder,,,,,,173.529748529849,,smi_recomputed,SMI 2025
+forest_land_series,25.,stock_per_ha,m3/ha,2007,all,all,forest_land,other,,,,,,172.866391712916,,smi_recomputed,SMI 2025
+forest_land_series,25.,stock_per_ha,m3/ha,2007,all,all,forest_land,pine,,,,,,220.125234534719,,smi_recomputed,SMI 2025
+forest_land_series,25.,stock_per_ha,m3/ha,2007,all,all,forest_land,spruce,,,,,,209.476929159337,,smi_recomputed,SMI 2025
+forest_land_series,25.,stock_per_ha,m3/ha,2007,all,all,forest_land,total,,,,,,199.560472689319,,smi_recomputed,SMI 2025
+forest_land_series,25.,stock_per_ha,m3/ha,2008,all,all,forest_land,aspen,,,,,,254.882706882841,,smi_recomputed,SMI 2025
+forest_land_series,25.,stock_per_ha,m3/ha,2008,all,all,forest_land,birch,,,,,,169.440699514495,,smi_recomputed,SMI 2025
+forest_land_series,25.,stock_per_ha,m3/ha,2008,all,all,forest_land,black_alder,,,,,,227.515968578674,,smi_recomputed,SMI 2025
+forest_land_series,25.,stock_per_ha,m3/ha,2008,all,all,forest_land,grey_alder,,,,,,172.486446435776,,smi_recomputed,SMI 2025
+forest_land_series,25.,stock_per_ha,m3/ha,2008,all,all,forest_land,other,,,,,,165.934841200051,,smi_recomputed,SMI 2025
+forest_land_series,25.,stock_per_ha,m3/ha,2008,all,all,forest_land,pine,,,,,,224.979568381746,,smi_recomputed,SMI 2025
+forest_land_series,25.,stock_per_ha,m3/ha,2008,all,all,forest_land,spruce,,,,,,208.108790378435,,smi_recomputed,SMI 2025
+forest_land_series,25.,stock_per_ha,m3/ha,2008,all,all,forest_land,total,,,,,,201.708551845533,,smi_recomputed,SMI 2025
+forest_land_series,25.,stock_per_ha,m3/ha,2009,all,all,forest_land,aspen,,,,,,257.209774805081,,smi_recomputed,SMI 2025
+forest_land_series,25.,stock_per_ha,m3/ha,2009,all,all,forest_land,birch,,,,,,172.303594463293,,smi_recomputed,SMI 2025
+forest_land_series,25.,stock_per_ha,m3/ha,2009,all,all,forest_land,black_alder,,,,,,226.349027977492,,smi_recomputed,SMI 2025
+forest_land_series,25.,stock_per_ha,m3/ha,2009,all,all,forest_land,grey_alder,,,,,,171.313317763698,,smi_recomputed,SMI 2025
+forest_land_series,25.,stock_per_ha,m3/ha,2009,all,all,forest_land,other,,,,,,180.801823541508,,smi_recomputed,SMI 2025
+forest_land_series,25.,stock_per_ha,m3/ha,2009,all,all,forest_land,pine,,,,,,229.055091740655,,smi_recomputed,SMI 2025
+forest_land_series,25.,stock_per_ha,m3/ha,2009,all,all,forest_land,spruce,,,,,,213.087452295877,,smi_recomputed,SMI 2025
+forest_land_series,25.,stock_per_ha,m3/ha,2009,all,all,forest_land,total,,,,,,204.84664152138,,smi_recomputed,SMI 2025
+forest_land_series,25.,stock_per_ha,m3/ha,2010,all,all,forest_land,aspen,,,,,,254.854751938042,,smi_recomputed,SMI 2025
+forest_land_series,25.,stock_per_ha,m3/ha,2010,all,all,forest_land,birch,,,,,,175.743850268521,,smi_recomputed,SMI 2025
+forest_land_series,25.,stock_per_ha,m3/ha,2010,all,all,forest_land,black_alder,,,,,,223.658013280314,,smi_recomputed,SMI 2025
+forest_land_series,25.,stock_per_ha,m3/ha,2010,all,all,forest_land,grey_alder,,,,,,172.300384697662,,smi_recomputed,SMI 2025
+forest_land_series,25.,stock_per_ha,m3/ha,2010,all,all,forest_land,other,,,,,,179.023239847483,,smi_recomputed,SMI 2025
+forest_land_series,25.,stock_per_ha,m3/ha,2010,all,all,forest_land,pine,,,,,,229.828737482618,,smi_recomputed,SMI 2025
+forest_land_series,25.,stock_per_ha,m3/ha,2010,all,all,forest_land,spruce,,,,,,215.935653951691,,smi_recomputed,SMI 2025
+forest_land_series,25.,stock_per_ha,m3/ha,2010,all,all,forest_land,total,,,,,,206.384200207403,,smi_recomputed,SMI 2025
+forest_land_series,25.,stock_per_ha,m3/ha,2011,all,all,forest_land,aspen,,,,,,253.520155959382,,smi_recomputed,SMI 2025
+forest_land_series,25.,stock_per_ha,m3/ha,2011,all,all,forest_land,birch,,,,,,179.514912410347,,smi_recomputed,SMI 2025
+forest_land_series,25.,stock_per_ha,m3/ha,2011,all,all,forest_land,black_alder,,,,,,233.649156512796,,smi_recomputed,SMI 2025
+forest_land_series,25.,stock_per_ha,m3/ha,2011,all,all,forest_land,grey_alder,,,,,,171.959364250741,,smi_recomputed,SMI 2025
+forest_land_series,25.,stock_per_ha,m3/ha,2011,all,all,forest_land,other,,,,,,177.631755565009,,smi_recomputed,SMI 2025
+forest_land_series,25.,stock_per_ha,m3/ha,2011,all,all,forest_land,pine,,,,,,235.670447518884,,smi_recomputed,SMI 2025
+forest_land_series,25.,stock_per_ha,m3/ha,2011,all,all,forest_land,spruce,,,,,,215.870015092493,,smi_recomputed,SMI 2025
+forest_land_series,25.,stock_per_ha,m3/ha,2011,all,all,forest_land,total,,,,,,209.467916680879,,smi_recomputed,SMI 2025
+forest_land_series,25.,stock_per_ha,m3/ha,2012,all,all,forest_land,aspen,,,,,,251.1152812947,,smi_recomputed,SMI 2025
+forest_land_series,25.,stock_per_ha,m3/ha,2012,all,all,forest_land,birch,,,,,,182.514495400063,,smi_recomputed,SMI 2025
+forest_land_series,25.,stock_per_ha,m3/ha,2012,all,all,forest_land,black_alder,,,,,,232.167407808349,,smi_recomputed,SMI 2025
+forest_land_series,25.,stock_per_ha,m3/ha,2012,all,all,forest_land,grey_alder,,,,,,170.696587927834,,smi_recomputed,SMI 2025
+forest_land_series,25.,stock_per_ha,m3/ha,2012,all,all,forest_land,other,,,,,,176.985173755128,,smi_recomputed,SMI 2025
+forest_land_series,25.,stock_per_ha,m3/ha,2012,all,all,forest_land,pine,,,,,,239.030762954431,,smi_recomputed,SMI 2025
+forest_land_series,25.,stock_per_ha,m3/ha,2012,all,all,forest_land,spruce,,,,,,217.190251187434,,smi_recomputed,SMI 2025
+forest_land_series,25.,stock_per_ha,m3/ha,2012,all,all,forest_land,total,,,,,,211.130024624057,,smi_recomputed,SMI 2025
+forest_land_series,25.,stock_per_ha,m3/ha,2013,all,all,forest_land,aspen,,,,,,255.844279106553,,smi_recomputed,SMI 2025
+forest_land_series,25.,stock_per_ha,m3/ha,2013,all,all,forest_land,birch,,,,,,186.992437843071,,smi_recomputed,SMI 2025
+forest_land_series,25.,stock_per_ha,m3/ha,2013,all,all,forest_land,black_alder,,,,,,239.124039214182,,smi_recomputed,SMI 2025
+forest_land_series,25.,stock_per_ha,m3/ha,2013,all,all,forest_land,grey_alder,,,,,,170.644388338536,,smi_recomputed,SMI 2025
+forest_land_series,25.,stock_per_ha,m3/ha,2013,all,all,forest_land,other,,,,,,182.05475787276,,smi_recomputed,SMI 2025
+forest_land_series,25.,stock_per_ha,m3/ha,2013,all,all,forest_land,pine,,,,,,240.325280898395,,smi_recomputed,SMI 2025
+forest_land_series,25.,stock_per_ha,m3/ha,2013,all,all,forest_land,spruce,,,,,,219.146685399281,,smi_recomputed,SMI 2025
+forest_land_series,25.,stock_per_ha,m3/ha,2013,all,all,forest_land,total,,,,,,213.867243361727,,smi_recomputed,SMI 2025
+forest_land_series,25.,stock_per_ha,m3/ha,2014,all,all,forest_land,aspen,,,,,,247.909876622845,,smi_recomputed,SMI 2025
+forest_land_series,25.,stock_per_ha,m3/ha,2014,all,all,forest_land,birch,,,,,,186.732973860881,,smi_recomputed,SMI 2025
+forest_land_series,25.,stock_per_ha,m3/ha,2014,all,all,forest_land,black_alder,,,,,,244.222721808137,,smi_recomputed,SMI 2025
+forest_land_series,25.,stock_per_ha,m3/ha,2014,all,all,forest_land,grey_alder,,,,,,167.455448899024,,smi_recomputed,SMI 2025
+forest_land_series,25.,stock_per_ha,m3/ha,2014,all,all,forest_land,other,,,,,,177.275895421079,,smi_recomputed,SMI 2025
+forest_land_series,25.,stock_per_ha,m3/ha,2014,all,all,forest_land,pine,,,,,,242.309682632419,,smi_recomputed,SMI 2025
+forest_land_series,25.,stock_per_ha,m3/ha,2014,all,all,forest_land,spruce,,,,,,219.597560365135,,smi_recomputed,SMI 2025
+forest_land_series,25.,stock_per_ha,m3/ha,2014,all,all,forest_land,total,,,,,,214.0803196188,,smi_recomputed,SMI 2025
+forest_land_series,25.,stock_per_ha,m3/ha,2015,all,all,forest_land,aspen,,,,,,242.154070225264,,smi_recomputed,SMI 2025
+forest_land_series,25.,stock_per_ha,m3/ha,2015,all,all,forest_land,birch,,,,,,187.145374560132,,smi_recomputed,SMI 2025
+forest_land_series,25.,stock_per_ha,m3/ha,2015,all,all,forest_land,black_alder,,,,,,248.810033227787,,smi_recomputed,SMI 2025
+forest_land_series,25.,stock_per_ha,m3/ha,2015,all,all,forest_land,grey_alder,,,,,,162.353945758843,,smi_recomputed,SMI 2025
+forest_land_series,25.,stock_per_ha,m3/ha,2015,all,all,forest_land,other,,,,,,182.132929812163,,smi_recomputed,SMI 2025
+forest_land_series,25.,stock_per_ha,m3/ha,2015,all,all,forest_land,pine,,,,,,243.692193963607,,smi_recomputed,SMI 2025
+forest_land_series,25.,stock_per_ha,m3/ha,2015,all,all,forest_land,spruce,,,,,,216.187535586492,,smi_recomputed,SMI 2025
+forest_land_series,25.,stock_per_ha,m3/ha,2015,all,all,forest_land,total,,,,,,213.471643188475,,smi_recomputed,SMI 2025
+forest_land_series,25.,stock_per_ha,m3/ha,2016,all,all,forest_land,aspen,,,,,,240.729838101784,,smi_recomputed,SMI 2025
+forest_land_series,25.,stock_per_ha,m3/ha,2016,all,all,forest_land,birch,,,,,,187.479894378977,,smi_recomputed,SMI 2025
+forest_land_series,25.,stock_per_ha,m3/ha,2016,all,all,forest_land,black_alder,,,,,,239.992758514133,,smi_recomputed,SMI 2025
+forest_land_series,25.,stock_per_ha,m3/ha,2016,all,all,forest_land,grey_alder,,,,,,159.22907324512,,smi_recomputed,SMI 2025
+forest_land_series,25.,stock_per_ha,m3/ha,2016,all,all,forest_land,other,,,,,,195.087957068657,,smi_recomputed,SMI 2025
+forest_land_series,25.,stock_per_ha,m3/ha,2016,all,all,forest_land,pine,,,,,,242.968745960445,,smi_recomputed,SMI 2025
+forest_land_series,25.,stock_per_ha,m3/ha,2016,all,all,forest_land,spruce,,,,,,218.028866754801,,smi_recomputed,SMI 2025
+forest_land_series,25.,stock_per_ha,m3/ha,2016,all,all,forest_land,total,,,,,,213.435905084201,,smi_recomputed,SMI 2025
+forest_land_series,25.,stock_per_ha,m3/ha,2017,all,all,forest_land,aspen,,,,,,240.002818862352,,smi_recomputed,SMI 2025
+forest_land_series,25.,stock_per_ha,m3/ha,2017,all,all,forest_land,birch,,,,,,186.394570669054,,smi_recomputed,SMI 2025
+forest_land_series,25.,stock_per_ha,m3/ha,2017,all,all,forest_land,black_alder,,,,,,235.396673983791,,smi_recomputed,SMI 2025
+forest_land_series,25.,stock_per_ha,m3/ha,2017,all,all,forest_land,grey_alder,,,,,,156.973927830105,,smi_recomputed,SMI 2025
+forest_land_series,25.,stock_per_ha,m3/ha,2017,all,all,forest_land,other,,,,,,206.163305238076,,smi_recomputed,SMI 2025
+forest_land_series,25.,stock_per_ha,m3/ha,2017,all,all,forest_land,pine,,,,,,242.343112935758,,smi_recomputed,SMI 2025
+forest_land_series,25.,stock_per_ha,m3/ha,2017,all,all,forest_land,spruce,,,,,,219.798474826693,,smi_recomputed,SMI 2025
+forest_land_series,25.,stock_per_ha,m3/ha,2017,all,all,forest_land,total,,,,,,213.107392683668,,smi_recomputed,SMI 2025
+forest_land_series,25.,stock_per_ha,m3/ha,2018,all,all,forest_land,aspen,,,,,,233.615475404792,,smi_recomputed,SMI 2025
+forest_land_series,25.,stock_per_ha,m3/ha,2018,all,all,forest_land,birch,,,,,,184.361825431155,,smi_recomputed,SMI 2025
+forest_land_series,25.,stock_per_ha,m3/ha,2018,all,all,forest_land,black_alder,,,,,,224.942677163034,,smi_recomputed,SMI 2025
+forest_land_series,25.,stock_per_ha,m3/ha,2018,all,all,forest_land,grey_alder,,,,,,151.414330029897,,smi_recomputed,SMI 2025
+forest_land_series,25.,stock_per_ha,m3/ha,2018,all,all,forest_land,other,,,,,,202.854147919233,,smi_recomputed,SMI 2025
+forest_land_series,25.,stock_per_ha,m3/ha,2018,all,all,forest_land,pine,,,,,,240.475175460131,,smi_recomputed,SMI 2025
+forest_land_series,25.,stock_per_ha,m3/ha,2018,all,all,forest_land,spruce,,,,,,218.877425564943,,smi_recomputed,SMI 2025
+forest_land_series,25.,stock_per_ha,m3/ha,2018,all,all,forest_land,total,,,,,,210.38137957596,,smi_recomputed,SMI 2025
+forest_land_series,25.,stock_per_ha,m3/ha,2019,all,all,forest_land,aspen,,,,,,233.043146386268,,smi_recomputed,SMI 2025
+forest_land_series,25.,stock_per_ha,m3/ha,2019,all,all,forest_land,birch,,,,,,184.716615639191,,smi_recomputed,SMI 2025
+forest_land_series,25.,stock_per_ha,m3/ha,2019,all,all,forest_land,black_alder,,,,,,219.653046301303,,smi_recomputed,SMI 2025
+forest_land_series,25.,stock_per_ha,m3/ha,2019,all,all,forest_land,grey_alder,,,,,,147.848919226316,,smi_recomputed,SMI 2025
+forest_land_series,25.,stock_per_ha,m3/ha,2019,all,all,forest_land,other,,,,,,199.234660129867,,smi_recomputed,SMI 2025
+forest_land_series,25.,stock_per_ha,m3/ha,2019,all,all,forest_land,pine,,,,,,239.794690169756,,smi_recomputed,SMI 2025
+forest_land_series,25.,stock_per_ha,m3/ha,2019,all,all,forest_land,spruce,,,,,,214.47948419892,,smi_recomputed,SMI 2025
+forest_land_series,25.,stock_per_ha,m3/ha,2019,all,all,forest_land,total,,,,,,208.824485613127,,smi_recomputed,SMI 2025
+forest_land_series,25.,stock_per_ha,m3/ha,2020,all,all,forest_land,aspen,,,,,,230.610841203803,,smi_recomputed,SMI 2025
+forest_land_series,25.,stock_per_ha,m3/ha,2020,all,all,forest_land,birch,,,,,,181.81701743104,,smi_recomputed,SMI 2025
+forest_land_series,25.,stock_per_ha,m3/ha,2020,all,all,forest_land,black_alder,,,,,,211.516933092014,,smi_recomputed,SMI 2025
+forest_land_series,25.,stock_per_ha,m3/ha,2020,all,all,forest_land,grey_alder,,,,,,143.745277705515,,smi_recomputed,SMI 2025
+forest_land_series,25.,stock_per_ha,m3/ha,2020,all,all,forest_land,other,,,,,,197.458396835027,,smi_recomputed,SMI 2025
+forest_land_series,25.,stock_per_ha,m3/ha,2020,all,all,forest_land,pine,,,,,,239.727107125557,,smi_recomputed,SMI 2025
+forest_land_series,25.,stock_per_ha,m3/ha,2020,all,all,forest_land,spruce,,,,,,212.652153771782,,smi_recomputed,SMI 2025
+forest_land_series,25.,stock_per_ha,m3/ha,2020,all,all,forest_land,total,,,,,,206.52570421108,,smi_recomputed,SMI 2025
+forest_land_series,25.,stock_per_ha,m3/ha,2021,all,all,forest_land,aspen,,,,,,227.009472725045,,smi_recomputed,SMI 2025
+forest_land_series,25.,stock_per_ha,m3/ha,2021,all,all,forest_land,birch,,,,,,178.803572120807,,smi_recomputed,SMI 2025
+forest_land_series,25.,stock_per_ha,m3/ha,2021,all,all,forest_land,black_alder,,,,,,208.61946769729,,smi_recomputed,SMI 2025
+forest_land_series,25.,stock_per_ha,m3/ha,2021,all,all,forest_land,grey_alder,,,,,,141.929835939228,,smi_recomputed,SMI 2025
+forest_land_series,25.,stock_per_ha,m3/ha,2021,all,all,forest_land,other,,,,,,191.272239348646,,smi_recomputed,SMI 2025
+forest_land_series,25.,stock_per_ha,m3/ha,2021,all,all,forest_land,pine,,,,,,237.209142964837,,smi_recomputed,SMI 2025
+forest_land_series,25.,stock_per_ha,m3/ha,2021,all,all,forest_land,spruce,,,,,,209.463413510994,,smi_recomputed,SMI 2025
+forest_land_series,25.,stock_per_ha,m3/ha,2021,all,all,forest_land,total,,,,,,203.327455603082,,smi_recomputed,SMI 2025
+forest_land_series,25.,stock_per_ha,m3/ha,2022,all,all,forest_land,aspen,,,,,,224.344657337006,,smi_recomputed,SMI 2025
+forest_land_series,25.,stock_per_ha,m3/ha,2022,all,all,forest_land,birch,,,,,,178.043573884924,,smi_recomputed,SMI 2025
+forest_land_series,25.,stock_per_ha,m3/ha,2022,all,all,forest_land,black_alder,,,,,,209.403725556414,,smi_recomputed,SMI 2025
+forest_land_series,25.,stock_per_ha,m3/ha,2022,all,all,forest_land,grey_alder,,,,,,139.350936392432,,smi_recomputed,SMI 2025
+forest_land_series,25.,stock_per_ha,m3/ha,2022,all,all,forest_land,other,,,,,,177.93355868141,,smi_recomputed,SMI 2025
+forest_land_series,25.,stock_per_ha,m3/ha,2022,all,all,forest_land,pine,,,,,,234.078834939152,,smi_recomputed,SMI 2025
+forest_land_series,25.,stock_per_ha,m3/ha,2022,all,all,forest_land,spruce,,,,,,205.116559511837,,smi_recomputed,SMI 2025
+forest_land_series,25.,stock_per_ha,m3/ha,2022,all,all,forest_land,total,,,,,,200.488769451185,,smi_recomputed,SMI 2025
+forest_land_series,25.,stock_per_ha,m3/ha,2023,all,all,forest_land,aspen,,,,,,230.949121733564,,smi_recomputed,SMI 2025
+forest_land_series,25.,stock_per_ha,m3/ha,2023,all,all,forest_land,birch,,,,,,176.341552548479,,smi_recomputed,SMI 2025
+forest_land_series,25.,stock_per_ha,m3/ha,2023,all,all,forest_land,black_alder,,,,,,210.446644786452,,smi_recomputed,SMI 2025
+forest_land_series,25.,stock_per_ha,m3/ha,2023,all,all,forest_land,grey_alder,,,,,,140.651911079726,,smi_recomputed,SMI 2025
+forest_land_series,25.,stock_per_ha,m3/ha,2023,all,all,forest_land,other,,,,,,178.253784796179,,smi_recomputed,SMI 2025
+forest_land_series,25.,stock_per_ha,m3/ha,2023,all,all,forest_land,pine,,,,,,233.200191882002,,smi_recomputed,SMI 2025
+forest_land_series,25.,stock_per_ha,m3/ha,2023,all,all,forest_land,spruce,,,,,,201.014851543318,,smi_recomputed,SMI 2025
+forest_land_series,25.,stock_per_ha,m3/ha,2023,all,all,forest_land,total,,,,,,199.308680369115,,smi_recomputed,SMI 2025
+forest_land_series,25.,stock_per_ha,m3/ha,2024,all,all,forest_land,aspen,,,,,,221.515927544709,,smi_recomputed,SMI 2025
+forest_land_series,25.,stock_per_ha,m3/ha,2024,all,all,forest_land,birch,,,,,,176.070291280717,,smi_recomputed,SMI 2025
+forest_land_series,25.,stock_per_ha,m3/ha,2024,all,all,forest_land,black_alder,,,,,,215.334527039701,,smi_recomputed,SMI 2025
+forest_land_series,25.,stock_per_ha,m3/ha,2024,all,all,forest_land,grey_alder,,,,,,140.577270590195,,smi_recomputed,SMI 2025
+forest_land_series,25.,stock_per_ha,m3/ha,2024,all,all,forest_land,other,,,,,,185.290285126135,,smi_recomputed,SMI 2025
+forest_land_series,25.,stock_per_ha,m3/ha,2024,all,all,forest_land,pine,,,,,,233.754087710817,,smi_recomputed,SMI 2025
+forest_land_series,25.,stock_per_ha,m3/ha,2024,all,all,forest_land,spruce,,,,,,194.147322121821,,smi_recomputed,SMI 2025
+forest_land_series,25.,stock_per_ha,m3/ha,2024,all,all,forest_land,total,,,,,,197.8529455929,,smi_recomputed,SMI 2025
+forest_land_series,25.,stock_per_ha,m3/ha,2025,all,all,forest_land,aspen,,,,,,216.650521953339,,smi_recomputed,SMI 2025
+forest_land_series,25.,stock_per_ha,m3/ha,2025,all,all,forest_land,birch,,,,,,176.259982639813,,smi_recomputed,SMI 2025
+forest_land_series,25.,stock_per_ha,m3/ha,2025,all,all,forest_land,black_alder,,,,,,215.180995304,,smi_recomputed,SMI 2025
+forest_land_series,25.,stock_per_ha,m3/ha,2025,all,all,forest_land,grey_alder,,,,,,140.734732418255,,smi_recomputed,SMI 2025
+forest_land_series,25.,stock_per_ha,m3/ha,2025,all,all,forest_land,other,,,,,,185.145353655162,,smi_recomputed,SMI 2025
+forest_land_series,25.,stock_per_ha,m3/ha,2025,all,all,forest_land,pine,,,,,,235.183018149728,,smi_recomputed,SMI 2025
+forest_land_series,25.,stock_per_ha,m3/ha,2025,all,all,forest_land,spruce,,,,,,191.419255572759,,smi_recomputed,SMI 2025
+forest_land_series,25.,stock_per_ha,m3/ha,2025,all,all,forest_land,total,,,,,,197.543190330527,,smi_recomputed,SMI 2025

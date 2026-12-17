@@ -1,0 +1,220 @@
+---
+import Base from "../layouts/Base.astro";
+
+const steps = [
+  { n: "1", name: "Valim", lines: ["Traktid 800 × 800 m üle Eesti", "Alalised traktid: kordusmõõtmine iga 5 aasta järel", "Ajutised traktid: mõõdetakse üks kord"] },
+  { n: "2", name: "Mõõtmine", lines: ["Rinnasdiameeter igal puul", "Kõrgus 2–4 mudelpuul", "Maakasutus ja puistu kirjeldus kohapeal"] },
+  { n: "3", name: "Puu maht", lines: ["Kõrgus mudelist teistele puudele", "Maht valemist diameetri ja kõrguse järgi"], changed: true },
+  { n: "4", name: "Proovitükk", lines: ["Tagavara, juurdekasv, surnud puit", "Kasvukohaproovitükkidele mitmene imputeerimine"], changed: true },
+  { n: "5", name: "Laiendamine", lines: ["Üks proovitükk esindab umbes 156,2 ha", "Hinnang kogu Eestile koos veaga"] },
+  { n: "6", name: "Avaldamine", lines: ["Aasta hinnang viie aasta mõõtmistest", "Tabelid ja aegread igal aastal"] },
+];
+
+const changes = [
+  {
+    what: "Puu kõrguse mudel",
+    before: "Üks mudel kogu aegreale; sisendid puuliik, kõrgusindeks H100, diameeter, mereäärsus",
+    after: "Igale aastale uus mudel viimase 6 aasta andmetel; arvestab puu suurust võrreldes proovitüki keskmisega",
+    effect: "Kõrguse prognoosiviga väiksem 30% (RMSE 2,54 → 1,77 m); mahu prognoosiviga väiksem 24% (RMSE 0,068 → 0,052 m³)",
+  },
+  {
+    what: "Kasvukohaproovitükkide tagavara",
+    before: "Üks mudel kogu aegreale; sisendid enamuspuuliik, H100, vanus, mereäärsus",
+    after: "Mitmene imputeerimine: igale proovitükile leitakse sobivaim tagavara 20 korda, mudel 6 aasta andmetel",
+    effect: "Tagavarahinnangu täpsus paraneb 12–15% ja vea saab arvutada nõuetekohaselt",
+  },
+  {
+    what: "Alla 8 cm puude maht",
+    before: "Varasem hindamisviis",
+    after: "Täiendatud metoodika",
+    effect: "Peenpuude maht täpsem",
+  },
+  {
+    what: "Juurdekasv, suremus, netojuurdekasv",
+    before: "Varasem mudel",
+    after: "Uus meetod (mudelipõhine ja mitmene imputeerimine)",
+    effect: "Täpsem süsiniku sidumise ja tagavara muutuse hinnang",
+  },
+];
+---
+
+<Base title="Metoodika" description="Kuidas statistiline metsainventuur (SMI) töötab, mis muutus 2025. aastal ja kuidas tulemusi lugeda.">
+  <div class="wrap">
+    <h1>Kuidas SMI töötab</h1>
+    <p class="lead">
+      Statistiline metsainventuur on valikuuring: kogu Eesti metsa ei mõõdeta, vaid
+      süstemaatiliselt paigutatud proovitükke. Nende põhjal arvutatakse hinnang kogu riigile
+      koos veaga. SMI on Eestis tehtud alates 1999. aastast.
+    </p>
+
+    <h2 id="valim">1. Valim: traktid ja proovitükid</h2>
+    <div class="two">
+      <div class="prose">
+        <p>
+          Proovitükid asuvad 800 × 800 m ruudukujuliste <strong>traktide</strong> külgedel.
+          Traktid on paigutatud süstemaatiliselt üle kogu Eesti, nii et iga maakategooria on
+          valimis esindatud oma pindala järgi.
+        </p>
+        <ul>
+          <li><strong>Alalised traktid (AL)</strong> mõõdetakse uuesti iga 5 aasta järel. Need näitavad, kuidas sama mets muutub.</li>
+          <li><strong>Ajutised traktid (AJ)</strong> mõõdetakse üks kord. Need suurendavad valimit.</li>
+          <li>Aastas mõõdetakse umbes 180 alalist ja 180 ajutist trakti (välitööde juhend 2023).</li>
+          <li><strong>Tagavaraproovitükil</strong> mõõdetakse iga puu (raadius 10 m alalistel, 7 m ajutistel). <strong>Kasvukohaproovitükil</strong> (raadius umbes 20 m) kirjeldatakse kasvukohta ja puistut.</li>
+        </ul>
+        <p class="muted">Joonis on skemaatiline. Alaliste proovitükkide asukohad ei ole avalikud.</p>
+      </div>
+      <figure class="diagram">
+        <svg viewBox="0 0 360 360" role="img" aria-label="Trakti skeem: 800 x 800 m ruut, proovitükid külgedel iga 200 m järel">
+          <rect x="60" y="60" width="240" height="240" fill="none" stroke="currentColor" stroke-opacity="0.5" stroke-width="2" />
+          <!-- plots every 200 m: tagavara at 400 and 800 m, kasvukoha at 200 and 600 m -->
+          {[0, 1, 2, 3].map((side) =>
+            [1, 2, 3, 4].map((k) => {
+              const t = (k * 240) / 4;
+              const [x, y] = side === 0 ? [60 + t, 60] : side === 1 ? [300, 60 + t] : side === 2 ? [300 - t, 300] : [60, 300 - t];
+              const stock = k % 2 === 0;
+              return stock ? (
+                <g><circle cx={x} cy={y} r="13" fill="#0B6E4F" fill-opacity="0.15" stroke="#0B6E4F" /><circle cx={x} cy={y} r="5" fill="#0B6E4F" /></g>
+              ) : (
+                <circle cx={x} cy={y} r="13" fill="#E69F00" fill-opacity="0.2" stroke="#E69F00" />
+              );
+            }),
+          )}
+          <text x="180" y="40" text-anchor="middle" font-size="13" fill="currentColor">800 m</text>
+          <text x="40" y="180" text-anchor="middle" font-size="13" fill="currentColor" transform="rotate(-90 40 180)">800 m</text>
+          <text x="180" y="185" text-anchor="middle" font-size="13" fill="currentColor" opacity="0.7">trakt</text>
+        </svg>
+        <figcaption>
+          <span><svg width="14" height="14" aria-hidden="true"><circle cx="7" cy="7" r="5" fill="#0B6E4F" /></svg> tagavaraproovitükk (iga 400 m)</span>
+          <span><svg width="14" height="14" aria-hidden="true"><circle cx="7" cy="7" r="6" fill="#E69F00" fill-opacity="0.4" stroke="#E69F00" /></svg> kasvukohaproovitükk (vahepunktid)</span>
+        </figcaption>
+      </figure>
+    </div>
+
+    <h2 id="voog">2. Puust Eesti hinnanguni</h2>
+    <ol class="flow">
+      {steps.map((s) => (
+        <li class:list={["step", { changed: s.changed }]}>
+          <span class="n">{s.n}</span>
+          <strong>{s.name}</strong>
+          <ul>{s.lines.map((l) => <li>{l}</li>)}</ul>
+          {s.changed && <span class="badge recomputed">Muutus 2025</span>}
+        </li>
+      ))}
+    </ol>
+    <p class="prose">
+      Aasta hinnang põhineb ligikaudu 28 000 proovitükil ja üks proovitükk esindab umbes
+      156,2 ha (SMI 2025 ettekanne).
+    </p>
+
+    <h2 id="viis-aastat">3. Iga aasta hinnang tugineb viiele aastale</h2>
+    <div class="prose">
+      <p>
+        SMI 2025 tulemus arvutatakse aastatel 2021–2025 tehtud mõõtmistest, SMI 2024 tulemus
+        aastatel 2020–2024 tehtud mõõtmistest. Kaks järjestikust aastat jagavad seega neli
+        viiendikku andmetest.
+      </p>
+    </div>
+    <figure class="diagram wide">
+      <svg viewBox="0 0 720 150" role="img" aria-label="SMI 2024 kasutab aastaid 2020 kuni 2024, SMI 2025 aastaid 2021 kuni 2025">
+        {[2020, 2021, 2022, 2023, 2024, 2025].map((y, i) => (
+          <text x={150 + i * 95 + 42} y="22" text-anchor="middle" font-size="13" fill="currentColor">{y}</text>
+        ))}
+        <text x="10" y="64" font-size="14" font-weight="600" fill="currentColor">SMI 2024</text>
+        {[0, 1, 2, 3, 4].map((i) => (
+          <rect x={150 + i * 95} y="44" width="85" height="30" rx="6" fill="#A8B5AD" fill-opacity="0.6" />
+        ))}
+        <text x="10" y="114" font-size="14" font-weight="600" fill="currentColor">SMI 2025</text>
+        {[1, 2, 3, 4, 5].map((i) => (
+          <rect x={150 + i * 95} y="94" width="85" height="30" rx="6" fill="#0B6E4F" fill-opacity={i === 5 ? 1 : 0.6} />
+        ))}
+      </svg>
+      <figcaption class="muted">Neli viiest aastast on mõlemas hinnangus samad. Seepärast muutub hinnang aastast aastasse sujuvalt ja väike muutus ei pruugi olla päris muutus.</figcaption>
+    </figure>
+
+    <h2 id="muutused-2025">4. Mis muutus 2025. aastal</h2>
+    <p class="prose">
+      2025. aastal võttis Keskkonnaagentuur kasutusele Tartu Ülikooli matemaatika ja
+      statistika instituudi välja töötatud meetodid. <strong>Muutusid kõik mahtu näitavad
+      hinnangud</strong> (tagavara, hektaritagavara, juurdekasv). Aegread on 2025. a
+      meetodiga ümber arvutatud, seepärast võivad need erineda varem avaldatud numbritest.
+    </p>
+    <div class="table-scroll">
+      <table class="data changes">
+        <thead><tr><th scope="col">Mis</th><th scope="col">Varem</th><th scope="col">2025</th><th scope="col">Mõju</th></tr></thead>
+        <tbody>
+          {changes.map((c) => (
+            <tr><th scope="row">{c.what}</th><td>{c.before}</td><td>{c.after}</td><td>{c.effect}</td></tr>
+          ))}
+        </tbody>
+      </table>
+    </div>
+    <p class="muted small">
+      Allikad: SMI 2025 ettekanne; TÜ MSI lõpparuanne „SMI ja LULUCF andmehõive metoodika
+      arendamine“ (v4, 19.12.2025); TÜ MSI lõpparuanne „SMI arendamine“ (v2.0, 2024).
+    </p>
+
+    <h2 id="viga">5. Kuidas lugeda viga</h2>
+    <div class="prose">
+      <p>
+        SMI tulemused on statistilised hinnangud. Tabelites on iga hinnangu juures
+        <strong>suhteline viga ±%</strong>. Mida väiksem osakogum (näiteks üks puuliik ühes
+        maakonnas), seda suurem viga.
+      </p>
+      <ul>
+        <li>Pindalaliste tunnuste usalduspiirid arvutatakse binoomjaotuse, teiste tunnuste puhul valdavalt normaaljaotuse alusel.</li>
+        <li>Mudelite prognoosivead (näiteks kõrgusmudeli viga) veahinnangus ei kajastu.</li>
+        <li>Leht näitab viga nii, nagu Keskkonnaagentuur selle avaldab, ega teisenda seda usaldusvahemikuks.</li>
+      </ul>
+      <p class="note">
+        Avalikest allikatest ei selgu, kas suhteline viga on standardviga või usaldusvahemiku
+        poollaius ja millise usaldusnivooga. Täpsustus on Keskkonnaagentuurilt küsitud.
+      </p>
+      <p class="muted small">Allikas: <a href="https://keskkonnaportaal.ee/et/statistiline-mets-20-aastat-statistilist-metsainventeerimist-eestis">„Statistiline mets: 20 aastat statistilist metsainventeerimist Eestis“</a>.</p>
+    </div>
+
+    <h2 id="majanduskategooriad">6. Majandatav ja mittemajandatav mets</h2>
+    <div class="cats">
+      <div class="cat"><strong>Majandusmets</strong><p>Majandamine metsaseaduse järgi, olulisi lisapiiranguid ei ole.</p></div>
+      <div class="cat"><strong>Majanduspiiranguga mets</strong><p>Raie on lubatud, kuid teised õigusaktid (eelkõige looduskaitseseadus) seavad olulisi piiranguid.</p></div>
+      <div class="cat"><strong>Mittemajandatav mets</strong><p>Puidu varumine majanduslikel eesmärkidel on keelatud (nt reservaadid, sihtkaitsevööndid).</p></div>
+    </div>
+    <div class="prose">
+      <p>
+        <strong>Majandatav mets</strong> = majandusmets + majanduspiiranguga mets; rahvusvaheliselt
+        <em>forest available for wood supply</em> (FAWS). Mittemajandatav mets vastab mõistele
+        <em>forest not available for wood supply</em> (FNAWS). Kategooria määratakse kaitsekihtide
+        järgi prioriteetsuse järjekorras (29 kihti, tulemuste faili tabel 4.1); iga metsaala saab
+        ühe kategooria.
+      </p>
+    </div>
+
+    <h2 id="kasutus">7. Milleks SMI sobib</h2>
+    <div class="grid grid-2">
+      <div class="note"><strong>Sobib</strong><ul><li>Eesti ja maakonna metsade seis ning trendid</li><li>Rahvusvaheline aruandlus: FRA, Forest Europe, LULUCF, JFSQ</li><li>Puuliikide, vanuse ja majandatavuse struktuur</li></ul></div>
+      <div class="note warn"><strong>Ei sobi</strong><ul><li>Konkreetse kinnistu või eraldise kirjeldamiseks</li><li>Väga väikeste osakogumite täpseks hindamiseks (viga on suur)</li><li>Aasta-aastase väikese muutuse tõlgendamiseks ilma veata</li></ul></div>
+    </div>
+  </div>
+</Base>
+
+<style>
+  .two { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 360px); gap: 32px; align-items: start; }
+  @media (max-width: 800px) { .two { grid-template-columns: 1fr; } }
+  .diagram { margin: 0; }
+  .diagram > svg { width: 100%; height: auto; color: var(--ink); }
+  .diagram figcaption { display: flex; flex-direction: column; gap: 6px; font-size: 0.9rem; margin-top: 8px; }
+  .diagram.wide { max-width: 760px; margin-top: 12px; }
+  .flow { list-style: none; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 16px; counter-reset: step; }
+  .step { position: relative; border: 1px solid var(--rule); border-radius: var(--radius); padding: 16px 16px 16px 56px; }
+  .step.changed { border: 2px solid var(--accent); background: var(--accent-soft); }
+  .step .n { position: absolute; left: 16px; top: 14px; width: 28px; height: 28px; border-radius: 50%; background: var(--accent); color: #fff; display: grid; place-items: center; font-weight: 700; }
+  .step ul { margin: 6px 0 0; padding-left: 18px; color: var(--ink-soft); font-size: 0.93rem; }
+  .step .badge { margin-top: 8px; }
+  .changes td, .changes th { text-align: left !important; vertical-align: top; }
+  .table-scroll { overflow-x: auto; }
+  .small { font-size: 0.88rem; }
+  .cats { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 16px; margin-bottom: 16px; }
+  .cat { border: 1px solid var(--rule); border-radius: var(--radius); padding: 16px; }
+  .cat p { margin: 6px 0 0; color: var(--ink-soft); }
+  .note ul { margin: 8px 0 0; padding-left: 18px; }
+  .note.warn { border-left-color: #E69F00; }
+</style>

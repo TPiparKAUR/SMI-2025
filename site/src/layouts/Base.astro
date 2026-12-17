@@ -1,0 +1,75 @@
+---
+import "../styles/global.css";
+
+interface Props {
+  title: string;
+  description: string;
+}
+const { title, description } = Astro.props;
+const base = import.meta.env.BASE_URL.replace(/\/$/, "");
+const nav = [
+  { href: `${base}/`, label: "Ülevaade" },
+  { href: `${base}/uurija/`, label: "Andmete uurija" },
+  { href: `${base}/metoodika/`, label: "Metoodika" },
+  { href: `${base}/andmed/`, label: "Andmed" },
+];
+const here = Astro.url.pathname.replace(/\/$/, "");
+---
+
+<!doctype html>
+<html lang="et">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{title} · SMI 2025</title>
+    <meta name="description" content={description} />
+    <link rel="icon" href={`${base}/favicon.svg`} type="image/svg+xml" />
+  </head>
+  <body>
+    <a class="sr-only" href="#sisu">Liigu sisu juurde</a>
+    <header class="site-header">
+      <div class="wrap bar">
+        <a class="brand" href={`${base}/`}>SMI 2025</a>
+        <nav aria-label="Peamenüü">
+          <ul>
+            {nav.map((item) => (
+              <li>
+                <a href={item.href} aria-current={here === item.href.replace(/\/$/, "") ? "page" : undefined}>
+                  {item.label}
+                </a>
+              </li>
+            ))}
+          </ul>
+        </nav>
+      </div>
+    </header>
+    <main id="sisu">
+      <slot />
+    </main>
+    <footer class="site-footer">
+      <div class="wrap">
+        <p>
+          Andmed: Keskkonnaagentuur, <a href="https://keskkonnaportaal.ee/et/teemad/mets/metsastatistika-sh-smi">statistiline metsainventuur (SMI) 2025</a>.{" "}
+          SMI tulemused on statistilised hinnangud. Kõik numbrid on koos veaga leitavad{" "}
+          <a href={`${base}/andmed/`}>andmete lehelt</a>.
+        </p>
+        <p class="muted">
+          Kood MIT litsentsiga · <a href="https://github.com/TPiparKAUR/SMI-2025">GitHub</a> ·
+          Leht ei kasuta küpsiseid ega jälgimist.
+        </p>
+      </div>
+    </footer>
+  </body>
+</html>
+
+<style>
+  .site-header { border-bottom: 1px solid var(--rule); position: sticky; top: 0; background: var(--bg); z-index: 10; }
+  .bar { display: flex; align-items: center; justify-content: space-between; gap: 16px; min-height: 60px; flex-wrap: wrap; }
+  .brand { font-weight: 700; text-decoration: none; color: var(--ink); letter-spacing: 0.02em; }
+  nav ul { list-style: none; display: flex; gap: 4px; margin: 0; padding: 0; flex-wrap: wrap; }
+  nav a { text-decoration: none; color: var(--ink-soft); padding: 8px 12px; border-radius: 8px; display: block; }
+  nav a:hover { background: var(--bg-soft); color: var(--ink); }
+  nav a[aria-current="page"] { color: var(--ink); background: var(--accent-soft); }
+  main { padding-bottom: 64px; }
+  .site-footer { border-top: 1px solid var(--rule); padding: 24px 0 40px; font-size: 0.92rem; }
+</style>

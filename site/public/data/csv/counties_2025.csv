@@ -1,0 +1,145 @@
+dataset,source_sheet,indicator,unit,year,owner,mgmt_category,forest_scope,species,land_category,harvest_group,harvest_type,age_class,county,value,rel_error_pct,provenance,method_version
+counties_2025,24.,area,1000 ha,2025,all,all,forest_land,,forest_land,,,,harju,209.828,4.94713138095794,smi_estimate,SMI 2025
+counties_2025,24.,area,1000 ha,2025,all,all,forest_land,,forest_land,,,,hiiu,68.36,7.72504181126801,smi_estimate,SMI 2025
+counties_2025,24.,area,1000 ha,2025,all,all,forest_land,,forest_land,,,,ida_viru,183.73,4.66266908020776,smi_estimate,SMI 2025
+counties_2025,24.,area,1000 ha,2025,all,all,forest_land,,forest_land,,,,jarva,149.915,6.19730722398922,smi_estimate,SMI 2025
+counties_2025,24.,area,1000 ha,2025,all,all,forest_land,,forest_land,,,,jogeva,139.523,6.09627217372712,smi_estimate,SMI 2025
+counties_2025,24.,area,1000 ha,2025,all,all,forest_land,,forest_land,,,,laane,98.43,6.81520729562122,smi_estimate,SMI 2025
+counties_2025,24.,area,1000 ha,2025,all,all,forest_land,,forest_land,,,,laane_viru,200.147,5.57771853963825,smi_estimate,SMI 2025
+counties_2025,24.,area,1000 ha,2025,all,all,forest_land,,forest_land,,,,parnu,300.963,3.88668389203125,smi_estimate,SMI 2025
+counties_2025,24.,area,1000 ha,2025,all,all,forest_land,,forest_land,,,,polva,88.68,7.29846975027838,smi_estimate,SMI 2025
+counties_2025,24.,area,1000 ha,2025,all,all,forest_land,,forest_land,,,,rapla,145.677,6.20453366122201,smi_estimate,SMI 2025
+counties_2025,24.,area,1000 ha,2025,all,all,forest_land,,forest_land,,,,saare,174.822,4.94766942976031,smi_estimate,SMI 2025
+counties_2025,24.,area,1000 ha,2025,all,all,forest_land,,forest_land,,,,tartu,146.314,5.8417875925649,smi_estimate,SMI 2025
+counties_2025,24.,area,1000 ha,2025,all,all,forest_land,,forest_land,,,,total,2360.2,1.20217270792949,smi_estimate,SMI 2025
+counties_2025,24.,area,1000 ha,2025,all,all,forest_land,,forest_land,,,,valga,121.465,5.84528569477096,smi_estimate,SMI 2025
+counties_2025,24.,area,1000 ha,2025,all,all,forest_land,,forest_land,,,,viljandi,176.404,5.17663322813574,smi_estimate,SMI 2025
+counties_2025,24.,area,1000 ha,2025,all,all,forest_land,,forest_land,,,,voru,155.942,5.65426369003622,smi_estimate,SMI 2025
+counties_2025,24.,area,1000 ha,2025,all,non_managed,forest_land,,,,,,harju,42.582,14.6230865428981,smi_estimate,SMI 2025
+counties_2025,24.,area,1000 ha,2025,all,non_managed,forest_land,,,,,,hiiu,19.606,23.0872270124035,smi_estimate,SMI 2025
+counties_2025,24.,area,1000 ha,2025,all,non_managed,forest_land,,,,,,ida_viru,37.861,12.1041117186,smi_estimate,SMI 2025
+counties_2025,24.,area,1000 ha,2025,all,non_managed,forest_land,,,,,,jarva,27.274,17.9402228603586,smi_estimate,SMI 2025
+counties_2025,24.,area,1000 ha,2025,all,non_managed,forest_land,,,,,,jogeva,20.108,21.3853096857727,smi_estimate,SMI 2025
+counties_2025,24.,area,1000 ha,2025,all,non_managed,forest_land,,,,,,laane,28.531,19.4571615238111,smi_estimate,SMI 2025
+counties_2025,24.,area,1000 ha,2025,all,non_managed,forest_land,,,,,,laane_viru,47.48,13.2350055427717,smi_estimate,SMI 2025
+counties_2025,24.,area,1000 ha,2025,all,non_managed,forest_land,,,,,,parnu,69.68,11.99430984972,smi_estimate,SMI 2025
+counties_2025,24.,area,1000 ha,2025,all,non_managed,forest_land,,,,,,polva,12.908,23.1377312187319,smi_estimate,SMI 2025
+counties_2025,24.,area,1000 ha,2025,all,non_managed,forest_land,,,,,,rapla,32.149,19.7266398481928,smi_estimate,SMI 2025
+counties_2025,24.,area,1000 ha,2025,all,non_managed,forest_land,,,,,,saare,31.318,15.5467544570422,smi_estimate,SMI 2025
+counties_2025,24.,area,1000 ha,2025,all,non_managed,forest_land,,,,,,tartu,34.533,16.7432558257847,smi_estimate,SMI 2025
+counties_2025,24.,area,1000 ha,2025,all,non_managed,forest_land,,,,,,total,476.153,4.19331473676338,smi_estimate,SMI 2025
+counties_2025,24.,area,1000 ha,2025,all,non_managed,forest_land,,,,,,valga,18.14,21.3502079124048,smi_estimate,SMI 2025
+counties_2025,24.,area,1000 ha,2025,all,non_managed,forest_land,,,,,,viljandi,26.206,16.8581675912958,smi_estimate,SMI 2025
+counties_2025,24.,area,1000 ha,2025,all,non_managed,forest_land,,,,,,voru,27.777,20.2770261479969,smi_estimate,SMI 2025
+counties_2025,24.,area,1000 ha,2025,all,restricted,forest_land,,,,,,harju,27.704,17.6894347447534,smi_estimate,SMI 2025
+counties_2025,24.,area,1000 ha,2025,all,restricted,forest_land,,,,,,hiiu,5.092,29.2096282759335,smi_estimate,SMI 2025
+counties_2025,24.,area,1000 ha,2025,all,restricted,forest_land,,,,,,ida_viru,34.199,14.2652155795245,smi_estimate,SMI 2025
+counties_2025,24.,area,1000 ha,2025,all,restricted,forest_land,,,,,,jarva,13.463,22.2141878213127,smi_estimate,SMI 2025
+counties_2025,24.,area,1000 ha,2025,all,restricted,forest_land,,,,,,jogeva,7.782,29.2470329769057,smi_estimate,SMI 2025
+counties_2025,24.,area,1000 ha,2025,all,restricted,forest_land,,,,,,laane,9.559,23.6839054741477,smi_estimate,SMI 2025
+counties_2025,24.,area,1000 ha,2025,all,restricted,forest_land,,,,,,laane_viru,22.244,17.9624783275541,smi_estimate,SMI 2025
+counties_2025,24.,area,1000 ha,2025,all,restricted,forest_land,,,,,,parnu,45.371,13.8488120720219,smi_estimate,SMI 2025
+counties_2025,24.,area,1000 ha,2025,all,restricted,forest_land,,,,,,polva,4.454,30.9656492296502,smi_estimate,SMI 2025
+counties_2025,24.,area,1000 ha,2025,all,restricted,forest_land,,,,,,rapla,13.053,27.9507002145618,smi_estimate,SMI 2025
+counties_2025,24.,area,1000 ha,2025,all,restricted,forest_land,,,,,,saare,8.08,23.2957126720685,smi_estimate,SMI 2025
+counties_2025,24.,area,1000 ha,2025,all,restricted,forest_land,,,,,,tartu,6.868,21.9062305985856,smi_estimate,SMI 2025
+counties_2025,24.,area,1000 ha,2025,all,restricted,forest_land,,,,,,total,245.942,5.29033556412001,smi_estimate,SMI 2025
+counties_2025,24.,area,1000 ha,2025,all,restricted,forest_land,,,,,,valga,15.621,22.3791618220686,smi_estimate,SMI 2025
+counties_2025,24.,area,1000 ha,2025,all,restricted,forest_land,,,,,,viljandi,10.985,21.7758204221899,smi_estimate,SMI 2025
+counties_2025,24.,area,1000 ha,2025,all,restricted,forest_land,,,,,,voru,21.468,16.2473484677157,smi_estimate,SMI 2025
+counties_2025,24.,area,1000 ha,2025,all,,forest_land,,total,,,,harju,432.788000117068,,smi_estimate,SMI 2025
+counties_2025,24.,area,1000 ha,2025,all,,forest_land,,total,,,,hiiu,103.269388806616,,smi_estimate,SMI 2025
+counties_2025,24.,area,1000 ha,2025,all,,forest_land,,total,,,,ida_viru,297.14827892336,,smi_estimate,SMI 2025
+counties_2025,24.,area,1000 ha,2025,all,,forest_land,,total,,,,jarva,267.438680399888,,smi_estimate,SMI 2025
+counties_2025,24.,area,1000 ha,2025,all,,forest_land,,total,,,,jogeva,254.527319393859,,smi_estimate,SMI 2025
+counties_2025,24.,area,1000 ha,2025,all,,forest_land,,total,,,,laane,181.478406573474,,smi_estimate,SMI 2025
+counties_2025,24.,area,1000 ha,2025,all,,forest_land,,total,,,,laane_viru,369.527834501785,,smi_estimate,SMI 2025
+counties_2025,24.,area,1000 ha,2025,all,,forest_land,,total,,,,parnu,541.94039156027,,smi_estimate,SMI 2025
+counties_2025,24.,area,1000 ha,2025,all,,forest_land,,total,,,,polva,182.304379524781,,smi_estimate,SMI 2025
+counties_2025,24.,area,1000 ha,2025,all,,forest_land,,total,,,,rapla,276.453246055625,,smi_estimate,SMI 2025
+counties_2025,24.,area,1000 ha,2025,all,,forest_land,,total,,,,saare,293.862243996229,,smi_estimate,SMI 2025
+counties_2025,24.,area,1000 ha,2025,all,,forest_land,,total,,,,tartu,334.914574907262,,smi_estimate,SMI 2025
+counties_2025,24.,area,1000 ha,2025,all,,forest_land,,total,,,,total,4346.662562918815,,smi_estimate,SMI 2025
+counties_2025,24.,area,1000 ha,2025,all,,forest_land,,total,,,,valga,191.255660557975,,smi_estimate,SMI 2025
+counties_2025,24.,area,1000 ha,2025,all,,forest_land,,total,,,,viljandi,342.032450807988,,smi_estimate,SMI 2025
+counties_2025,24.,area,1000 ha,2025,all,,forest_land,,total,,,,voru,277.721706792635,,smi_estimate,SMI 2025
+counties_2025,24.,forest_cover,%,2025,all,,forest_land,,,,,,harju,48.48285995527651,,smi_estimate,SMI 2025
+counties_2025,24.,forest_cover,%,2025,all,,forest_land,,,,,,hiiu,66.19580186342739,,smi_estimate,SMI 2025
+counties_2025,24.,forest_cover,%,2025,all,,forest_land,,,,,,ida_viru,61.831083345223526,,smi_estimate,SMI 2025
+counties_2025,24.,forest_cover,%,2025,all,,forest_land,,,,,,jarva,56.055840455030435,,smi_estimate,SMI 2025
+counties_2025,24.,forest_cover,%,2025,all,,forest_land,,,,,,jogeva,54.81651255836323,,smi_estimate,SMI 2025
+counties_2025,24.,forest_cover,%,2025,all,,forest_land,,,,,,laane,54.23785774763748,,smi_estimate,SMI 2025
+counties_2025,24.,forest_cover,%,2025,all,,forest_land,,,,,,laane_viru,54.1629023074399,,smi_estimate,SMI 2025
+counties_2025,24.,forest_cover,%,2025,all,,forest_land,,,,,,parnu,55.534336374802116,,smi_estimate,SMI 2025
+counties_2025,24.,forest_cover,%,2025,all,,forest_land,,,,,,polva,48.64392190202186,,smi_estimate,SMI 2025
+counties_2025,24.,forest_cover,%,2025,all,,forest_land,,,,,,rapla,52.69498625119721,,smi_estimate,SMI 2025
+counties_2025,24.,forest_cover,%,2025,all,,forest_land,,,,,,saare,59.49114034610157,,smi_estimate,SMI 2025
+counties_2025,24.,forest_cover,%,2025,all,,forest_land,,,,,,tartu,43.68696108269233,,smi_estimate,SMI 2025
+counties_2025,24.,forest_cover,%,2025,all,,forest_land,,,,,,total,54.299131019158494,,smi_estimate,SMI 2025
+counties_2025,24.,forest_cover,%,2025,all,,forest_land,,,,,,valga,63.509231384647315,,smi_estimate,SMI 2025
+counties_2025,24.,forest_cover,%,2025,all,,forest_land,,,,,,viljandi,51.575223223199544,,smi_estimate,SMI 2025
+counties_2025,24.,forest_cover,%,2025,all,,forest_land,,,,,,voru,56.15045428063583,,smi_estimate,SMI 2025
+counties_2025,24.,growing_stock,1000 m3,2025,all,all,forest_land,,,,,,harju,42853.952,6.01731160399032,smi_estimate,SMI 2025
+counties_2025,24.,growing_stock,1000 m3,2025,all,all,forest_land,,,,,,hiiu,14284.499,10.7094264876866,smi_estimate,SMI 2025
+counties_2025,24.,growing_stock,1000 m3,2025,all,all,forest_land,,,,,,ida_viru,36096.306,6.4254219683715,smi_estimate,SMI 2025
+counties_2025,24.,growing_stock,1000 m3,2025,all,all,forest_land,,,,,,jarva,27698.353,7.85757818674743,smi_estimate,SMI 2025
+counties_2025,24.,growing_stock,1000 m3,2025,all,all,forest_land,,,,,,jogeva,25350.176,7.32406589282758,smi_estimate,SMI 2025
+counties_2025,24.,growing_stock,1000 m3,2025,all,all,forest_land,,,,,,laane,17133.131,9.1903580214091,smi_estimate,SMI 2025
+counties_2025,24.,growing_stock,1000 m3,2025,all,all,forest_land,,,,,,laane_viru,38822.211,6.96774873986321,smi_estimate,SMI 2025
+counties_2025,24.,growing_stock,1000 m3,2025,all,all,forest_land,,,,,,parnu,60363.518,5.73814915644594,smi_estimate,SMI 2025
+counties_2025,24.,growing_stock,1000 m3,2025,all,all,forest_land,,,,,,polva,18584.113,9.71535539263411,smi_estimate,SMI 2025
+counties_2025,24.,growing_stock,1000 m3,2025,all,all,forest_land,,,,,,rapla,27055.938,8.42852730019491,smi_estimate,SMI 2025
+counties_2025,24.,growing_stock,1000 m3,2025,all,all,forest_land,,,,,,saare,33087.027,6.41134610090459,smi_estimate,SMI 2025
+counties_2025,24.,growing_stock,1000 m3,2025,all,all,forest_land,,,,,,tartu,31671.158,7.30309786903404,smi_estimate,SMI 2025
+counties_2025,24.,growing_stock,1000 m3,2025,all,all,forest_land,,,,,,total,466241.511,1.65654249277234,smi_estimate,SMI 2025
+counties_2025,24.,growing_stock,1000 m3,2025,all,all,forest_land,,,,,,valga,24792.782,7.39876038911541,smi_estimate,SMI 2025
+counties_2025,24.,growing_stock,1000 m3,2025,all,all,forest_land,,,,,,viljandi,33937.781,6.2127489814631,smi_estimate,SMI 2025
+counties_2025,24.,growing_stock,1000 m3,2025,all,all,forest_land,,,,,,voru,34510.566,7.89366476591505,smi_estimate,SMI 2025
+counties_2025,24.,share,%,2025,all,non_managed,forest_land,,,,,,harju,20.29376441656976,,smi_estimate,SMI 2025
+counties_2025,24.,share,%,2025,all,non_managed,forest_land,,,,,,hiiu,28.680514921006438,,smi_estimate,SMI 2025
+counties_2025,24.,share,%,2025,all,non_managed,forest_land,,,,,,ida_viru,20.606868774832634,,smi_estimate,SMI 2025
+counties_2025,24.,share,%,2025,all,non_managed,forest_land,,,,,,jarva,18.19297601974452,,smi_estimate,SMI 2025
+counties_2025,24.,share,%,2025,all,non_managed,forest_land,,,,,,jogeva,14.411960751990712,,smi_estimate,SMI 2025
+counties_2025,24.,share,%,2025,all,non_managed,forest_land,,,,,,laane,28.986081479223813,,smi_estimate,SMI 2025
+counties_2025,24.,share,%,2025,all,non_managed,forest_land,,,,,,laane_viru,23.72256391552209,,smi_estimate,SMI 2025
+counties_2025,24.,share,%,2025,all,non_managed,forest_land,,,,,,parnu,23.15234763077189,,smi_estimate,SMI 2025
+counties_2025,24.,share,%,2025,all,non_managed,forest_land,,,,,,polva,14.55570590888588,,smi_estimate,SMI 2025
+counties_2025,24.,share,%,2025,all,non_managed,forest_land,,,,,,rapla,22.06868620303823,,smi_estimate,SMI 2025
+counties_2025,24.,share,%,2025,all,non_managed,forest_land,,,,,,saare,17.914221322259213,,smi_estimate,SMI 2025
+counties_2025,24.,share,%,2025,all,non_managed,forest_land,,,,,,tartu,23.601979304782866,,smi_estimate,SMI 2025
+counties_2025,24.,share,%,2025,all,non_managed,forest_land,,,,,,total,20.174264892805695,,smi_estimate,SMI 2025
+counties_2025,24.,share,%,2025,all,non_managed,forest_land,,,,,,valga,14.934343226443831,,smi_estimate,SMI 2025
+counties_2025,24.,share,%,2025,all,non_managed,forest_land,,,,,,viljandi,14.855672206979435,,smi_estimate,SMI 2025
+counties_2025,24.,share,%,2025,all,non_managed,forest_land,,,,,,voru,17.812391786689926,,smi_estimate,SMI 2025
+counties_2025,24.,share,%,2025,all,restricted,forest_land,,,,,,harju,13.20319499780773,,smi_estimate,SMI 2025
+counties_2025,24.,share,%,2025,all,restricted,forest_land,,,,,,hiiu,7.448800468110004,,smi_estimate,SMI 2025
+counties_2025,24.,share,%,2025,all,restricted,forest_land,,,,,,ida_viru,18.613726664126705,,smi_estimate,SMI 2025
+counties_2025,24.,share,%,2025,all,restricted,forest_land,,,,,,jarva,8.980422239268918,,smi_estimate,SMI 2025
+counties_2025,24.,share,%,2025,all,restricted,forest_land,,,,,,jogeva,5.577575023472833,,smi_estimate,SMI 2025
+counties_2025,24.,share,%,2025,all,restricted,forest_land,,,,,,laane,9.711470080260082,,smi_estimate,SMI 2025
+counties_2025,24.,share,%,2025,all,restricted,forest_land,,,,,,laane_viru,11.113831333969532,,smi_estimate,SMI 2025
+counties_2025,24.,share,%,2025,all,restricted,forest_land,,,,,,parnu,15.075275033808142,,smi_estimate,SMI 2025
+counties_2025,24.,share,%,2025,all,restricted,forest_land,,,,,,polva,5.022552999548939,,smi_estimate,SMI 2025
+counties_2025,24.,share,%,2025,all,restricted,forest_land,,,,,,rapla,8.960233942214627,,smi_estimate,SMI 2025
+counties_2025,24.,share,%,2025,all,restricted,forest_land,,,,,,saare,4.621843932685818,,smi_estimate,SMI 2025
+counties_2025,24.,share,%,2025,all,restricted,forest_land,,,,,,tartu,4.694014243339667,,smi_estimate,SMI 2025
+counties_2025,24.,share,%,2025,all,restricted,forest_land,,,,,,total,10.420388102703162,,smi_estimate,SMI 2025
+counties_2025,24.,share,%,2025,all,restricted,forest_land,,,,,,valga,12.860494792738649,,smi_estimate,SMI 2025
+counties_2025,24.,share,%,2025,all,restricted,forest_land,,,,,,viljandi,6.227183057073535,,smi_estimate,SMI 2025
+counties_2025,24.,share,%,2025,all,restricted,forest_land,,,,,,voru,13.766656833951082,,smi_estimate,SMI 2025
+counties_2025,24.,stock_per_ha,m3/ha,2025,all,all,forest_land,,,,,,harju,204.233,3.16246091198563,smi_estimate,SMI 2025
+counties_2025,24.,stock_per_ha,m3/ha,2025,all,all,forest_land,,,,,,hiiu,208.959,5.78867981109406,smi_estimate,SMI 2025
+counties_2025,24.,stock_per_ha,m3/ha,2025,all,all,forest_land,,,,,,ida_viru,196.464,3.8372533126518,smi_estimate,SMI 2025
+counties_2025,24.,stock_per_ha,m3/ha,2025,all,all,forest_land,,,,,,jarva,184.761,4.23361505373969,smi_estimate,SMI 2025
+counties_2025,24.,stock_per_ha,m3/ha,2025,all,all,forest_land,,,,,,jogeva,181.692,3.4290748082645,smi_estimate,SMI 2025
+counties_2025,24.,stock_per_ha,m3/ha,2025,all,all,forest_land,,,,,,laane,174.063,4.64558420008754,smi_estimate,SMI 2025
+counties_2025,24.,stock_per_ha,m3/ha,2025,all,all,forest_land,,,,,,laane_viru,193.969,3.91342509525745,smi_estimate,SMI 2025
+counties_2025,24.,stock_per_ha,m3/ha,2025,all,all,forest_land,,,,,,parnu,200.568,3.54859699640575,smi_estimate,SMI 2025
+counties_2025,24.,stock_per_ha,m3/ha,2025,all,all,forest_land,,,,,,polva,209.564,5.65569080204055,smi_estimate,SMI 2025
+counties_2025,24.,stock_per_ha,m3/ha,2025,all,all,forest_land,,,,,,rapla,185.726,4.14048073567472,smi_estimate,SMI 2025
+counties_2025,24.,stock_per_ha,m3/ha,2025,all,all,forest_land,,,,,,saare,189.261,2.89256581990136,smi_estimate,SMI 2025
+counties_2025,24.,stock_per_ha,m3/ha,2025,all,all,forest_land,,,,,,tartu,216.46,4.02391387945956,smi_estimate,SMI 2025
+counties_2025,24.,stock_per_ha,m3/ha,2025,all,all,forest_land,,,,,,total,197.543,1.02146488894613,smi_estimate,SMI 2025
+counties_2025,24.,stock_per_ha,m3/ha,2025,all,all,forest_land,,,,,,valga,204.115,4.11527928827192,smi_estimate,SMI 2025
+counties_2025,24.,stock_per_ha,m3/ha,2025,all,all,forest_land,,,,,,viljandi,192.387,3.53539400154188,smi_estimate,SMI 2025
+counties_2025,24.,stock_per_ha,m3/ha,2025,all,all,forest_land,,,,,,voru,221.303,4.52997459523641,smi_estimate,SMI 2025

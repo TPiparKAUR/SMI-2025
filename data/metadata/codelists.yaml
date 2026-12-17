@@ -1,0 +1,110 @@
+# Code lists for the dimension columns of the processed datasets.
+# Codes are stable identifiers; labels are for display. Estonian labels follow
+# the SMI 2025 tables; English labels follow FRA / Forest Europe usage where one exists.
+
+species:
+  pine: {et: "Mänd", en: "Scots pine"}
+  spruce: {et: "Kuusk", en: "Norway spruce"}
+  birch: {et: "Kask", en: "Birch"}
+  aspen: {et: "Haab", en: "Aspen"}
+  black_alder: {et: "Sanglepp", en: "Black alder"}
+  grey_alder: {et: "Hall lepp", en: "Grey alder"}
+  other: {et: "Teised", en: "Other species"}
+  total: {et: "Kokku", en: "Total"}
+
+owner:
+  all: {et: "Kõik valdajad", en: "All owners"}
+  rmk: {et: "Riigimetskonnad (RMK)", en: "State Forest Management Centre (RMK)"}
+  other: {et: "Teised valdajad", en: "Other owners"}
+  other_state: {et: "Muu riigimaa", en: "Other state land"}
+  private_individuals: {et: "Füüsiliste isikute maa", en: "Private individuals"}
+  legal_entities: {et: "Juriidiliste isikute maa", en: "Legal entities"}
+  undetermined: {et: "Omand määramata", en: "Ownership undetermined"}
+
+mgmt_category:
+  all: {et: "Kõik metsad", en: "All forests"}
+  managed: {et: "Majandatav mets", en: "Forest available for wood supply (FAWS)"}
+  non_managed: {et: "Mittemajandatav mets", en: "Forest not available for wood supply (FNAWS)"}
+  commercial: {et: "Majandusmets", en: "Commercial forest"}
+  restricted: {et: "Majanduspiiranguga mets", en: "Forest with management restrictions"}
+
+forest_scope:
+  forest_land: {et: "Metsamaa", en: "Forest land"}
+  stands: {et: "Puistud", en: "Stands (stocked forest land)"}
+
+land_category:
+  forest_land: {et: "Metsamaa", en: "Forest land"}
+  forest_land_stocked: {et: "Metsaga metsamaa", en: "Stocked forest land"}
+  forest_land_unstocked: {et: "Metsata metsamaa", en: "Unstocked forest land"}
+  shrubland: {et: "Põõsastik", en: "Shrubland"}
+  agricultural_land: {et: "Põllumajandusmaa", en: "Agricultural land"}
+  arable_land: {et: "Haritav maa", en: "Arable land"}
+  natural_grassland: {et: "Looduslik rohumaa", en: "Natural grassland"}
+  mire: {et: "Soo", en: "Mire"}
+  inland_water: {et: "Siseveed", en: "Inland water"}
+  other_water: {et: "Muud veekogud", en: "Other water bodies"}
+  settlement: {et: "Asustusala", en: "Settlement"}
+  roads: {et: "Teed", en: "Roads"}
+  utility_corridors: {et: "Trassid", en: "Utility corridors"}
+  quarries: {et: "Karjäärid", en: "Quarries"}
+  other_land: {et: "Muud maad", en: "Other land"}
+  total: {et: "Kokku", en: "Total"}
+
+harvest_type:
+  cleaning: {et: "Valgustusraie", en: "Cleaning"}
+  thinning: {et: "Harvendusraie", en: "Thinning"}
+  sanitary: {et: "Sanitaarraie", en: "Sanitary cutting"}
+  clear_cut: {et: "Lageraie", en: "Clear-cut"}
+  shelterwood: {et: "Aegjärkne raie", en: "Shelterwood cutting"}
+  selective: {et: "Valikraie", en: "Selective cutting"}
+  other: {et: "Muud raied", en: "Other cuttings"}
+  subtotal: {et: "Kokku", en: "Subtotal"}
+  total: {et: "Raied kokku", en: "All cuttings"}
+
+harvest_group:
+  tending: {et: "Hooldusraie", en: "Tending"}
+  regeneration: {et: "Uuendusraie", en: "Regeneration cutting"}
+  other: {et: "Muud raied", en: "Other cuttings"}
+  total: {et: "Raied kokku", en: "All cuttings"}
+
+county:
+  harju: {et: "Harju maakond", en: "Harju County"}
+  hiiu: {et: "Hiiu maakond", en: "Hiiu County"}
+  ida_viru: {et: "Ida-Viru maakond", en: "Ida-Viru County"}
+  jogeva: {et: "Jõgeva maakond", en: "Jõgeva County"}
+  jarva: {et: "Järva maakond", en: "Järva County"}
+  laane: {et: "Lääne maakond", en: "Lääne County"}
+  laane_viru: {et: "Lääne-Viru maakond", en: "Lääne-Viru County"}
+  polva: {et: "Põlva maakond", en: "Põlva County"}
+  parnu: {et: "Pärnu maakond", en: "Pärnu County"}
+  rapla: {et: "Rapla maakond", en: "Rapla County"}
+  saare: {et: "Saare maakond", en: "Saare County"}
+  tartu: {et: "Tartu maakond", en: "Tartu County"}
+  valga: {et: "Valga maakond", en: "Valga County"}
+  viljandi: {et: "Viljandi maakond", en: "Viljandi County"}
+  voru: {et: "Võru maakond", en: "Võru County"}
+  total: {et: "Kokku", en: "Total"}
+
+provenance:
+  smi_estimate: {et: "SMI statistiline hinnang (5 aasta mõõtmised)", en: "NFI statistical estimate (5-year measurements)"}
+  smi_recomputed: {et: "SMI aegrida, arvutatud 2025. a meetodiga", en: "NFI series computed with the 2025 method"}
+  derived: {et: "Tuletatud (selle lehe arvutus)", en: "Derived (computed by this site)"}
+
+age_class:
+  open_area: {et: "Lage ala", en: "Open area (no trees yet)"}
+  unclassified_area: {et: "Selguseta ala", en: "Area without clear age class"}
+  "0-10": {et: "…10", en: "≤10 years"}
+  "11-20": {et: "11…20", en: "11–20 years"}
+  "21-30": {et: "21…30", en: "21–30 years"}
+  "31-40": {et: "31…40", en: "31–40 years"}
+  "41-50": {et: "41…50", en: "41–50 years"}
+  "51-60": {et: "51…60", en: "51–60 years"}
+  "61-70": {et: "61…70", en: "61–70 years"}
+  "71-80": {et: "71…80", en: "71–80 years"}
+  "81-90": {et: "81…90", en: "81–90 years"}
+  "91-100": {et: "91…100", en: "91–100 years"}
+  "101-110": {et: "101…110", en: "101–110 years"}
+  "111-120": {et: "111…120", en: "111–120 years"}
+  "121-130": {et: "121…130", en: "121–130 years"}
+  "131-140": {et: "131…140", en: "131–140 years"}
+  "141+": {et: "141…", en: "≥141 years"}
