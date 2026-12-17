@@ -1,0 +1,53 @@
+[project]
+name = "smi-pipeline"
+version = "0.1.0"
+description = "Turns the published SMI (Estonian NFI) result workbook into tidy, provenance-labelled datasets."
+readme = "README.md"
+requires-python = ">=3.12"
+license = "MIT"
+dependencies = [
+    "openpyxl>=3.1",   # reads the published .xlsx
+    "polars>=1.0",     # tidy tables, Parquet and CSV output
+    "pyyaml>=6.0",     # code lists and source manifest
+]
+
+[project.scripts]
+smi-pipeline = "smi_pipeline.cli:main"
+
+[dependency-groups]
+dev = [
+    "mypy>=1.10",
+    "pytest>=8.0",
+    "ruff>=0.5",
+    "types-PyYAML",
+    "types-openpyxl",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/smi_pipeline"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py312"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP", "N", "SIM", "RUF", "D"]
+ignore = ["D203", "D213", "RUF001", "RUF002", "RUF003"]
+
+[tool.ruff.lint.per-file-ignores]
+"tests/*" = ["D"]
+
+[tool.mypy]
+strict = true
+python_version = "3.12"
+
+[[tool.mypy.overrides]]
+module = ["polars.*"]
+ignore_missing_imports = true
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
