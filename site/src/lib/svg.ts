@@ -30,3 +30,17 @@ export function ticks(lo: number, hi: number, count = 5): number[] {
 export function pathOf(points: [number, number][]): string {
   return points.map(([x, y], i) => `${i === 0 ? "M" : "L"}${x.toFixed(1)},${y.toFixed(1)}`).join(" ");
 }
+
+/** Greedy word wrap into lines of at most `max` characters (a single long word is kept whole). */
+export function wrapText(text: string, max: number): string[] {
+  const out: string[] = [];
+  let line = "";
+  for (const w of text.split(/\s+/)) {
+    if (line && (line + " " + w).length > max) {
+      out.push(line);
+      line = w;
+    } else line = line ? `${line} ${w}` : w;
+  }
+  if (line) out.push(line);
+  return out;
+}

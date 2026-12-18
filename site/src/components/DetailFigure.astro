@@ -55,8 +55,15 @@ const ui = useUi(lang);
   .dfig { margin: 0 0 24px; padding: 20px; border: 1px solid var(--rule); border-radius: var(--radius); background: var(--bg); min-width: 0; }
   h3 { margin: 0; }
   .sub { margin: 4px 0 12px; font-size: 0.92rem; }
-  .canvas { width: 100%; overflow-x: auto; }
-  .canvas > :global(svg) { display: block; width: 100%; height: auto; min-width: 320px; font-family: inherit; }
+  .canvas { width: 100%; overflow-x: auto; container-type: inline-size; }
+  .canvas > :global(svg) { display: block; width: 100%; height: auto; font-family: inherit; }
+  .canvas > :global(svg.vd) { min-width: 320px; }
+  /* Narrow drawing (own viewBox, text 12 px or larger) instead of a shrunken desktop one. */
+  .canvas > :global(svg.vm) { display: none; max-width: 420px; margin-inline: auto; }
+  @container (max-width: 560px) {
+    .canvas > :global(svg.vd) { display: none; }
+    .canvas > :global(svg.vm) { display: block; }
+  }
   .note-line { margin: 10px 0 0; font-size: 0.9rem; color: var(--ink-soft); }
   figcaption { display: flex; flex-wrap: wrap; gap: 8px 12px; align-items: center; font-size: 0.85rem; margin-top: 10px; }
   .badge.recomputed, .badge.provisional, .badge.unverified { background: var(--warn-soft); }
