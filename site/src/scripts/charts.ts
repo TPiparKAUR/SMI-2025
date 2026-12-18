@@ -5,6 +5,7 @@
  */
 import * as Plot from "@observablehq/plot";
 import { fmt } from "../lib/format";
+import { addKeyboard, buildToolbar, visibleData, type ViewState } from "./chart-controls";
 
 interface Point {
   x: number | string;
@@ -304,18 +305,53 @@ const RENDERERS = {
   "grouped-bar": groupedBar,
 } as const;
 
+const states = new WeakMap<HTMLElement, ViewState>();
+
 export function renderSpec(el: HTMLElement, spec: Spec): void {
+  let state = states.get(el);
+  if (!state || state.spec !== spec) {
+    state = { spec, hidden: new Set() };
+    states.set(el, state);
+  }
+  // The container used to be a role="img" with the chart summary; the interactive wrapper
+  // below takes over that name so that the readout and the legend buttons stay reachable.
+  const label = el.dataset.label ?? el.getAttribute("aria-label") ?? "";
+  if (label) el.dataset.label = label;
+  el.removeAttribute("role");
+  el.removeAttribute("aria-label");
+
+  const focused = document.activeElement instanceof HTMLElement && el.contains(document.activeElement)
+    ? document.activeElement.getAttribute("data-ctl")
+    : null;
+  const rerender = () => renderSpec(el, spec);
+  const view: Spec = { ...spec, data: visibleData(state) };
   const width = Math.max(280, Math.floor(el.clientWidth));
-  const chart = RENDERERS[spec.kind](spec, width);
+  const chart = RENDERERS[spec.kind](view, width);
   chart.setAttribute("aria-hidden", "true");
-  el.replaceChildren(chart);
+  chart.querySelectorAll('[class*="-swatches"]').forEach((n) => n.remove());
+
+  const wrap = document.createElement("div");
+  wrap.className = "chart-plot";
+  if (label) wrap.dataset.label = label;
+  wrap.append(chart);
+  const readout = addKeyboard(wrap, chart, state, view.data);
+  const toolbar = buildToolbar(state, rerender);
+  el.replaceChildren(...(toolbar ? [toolbar] : []), wrap, readout);
+  if (focused) el.querySelector<HTMLElement>(`[data-ctl="${CSS.escape(focused)}"]`)?.focus();
 }
 
+const specs = new WeakMap<HTMLElement, Spec>();
+
 function renderOne(el: HTMLElement): void {
-  const id = el.dataset.chart;
-  const script = document.querySelector<HTMLScriptElement>(`script[data-spec="${id}"]`);
-  if (!script?.textContent) return;
-  renderSpec(el, JSON.parse(script.textContent) as Spec);
+  let spec = specs.get(el);
+  if (!spec) {
+    const id = el.dataset.chart;
+    const script = document.querySelector<HTMLScriptElement>(`script[data-spec="${id}"]`);
+    if (!script?.textContent) return;
+    spec = JSON.parse(script.textContent) as Spec;
+    specs.set(el, spec);
+  }
+  renderSpec(el, spec);
 }
 
 let started = false;

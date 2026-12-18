@@ -53,6 +53,9 @@ AGE_CLASSES: Final[dict[str, str]] = {
     "141…": "141+",
 }
 
+# Tables 13 and 15 also carry a "Kokku" row: all age classes together.
+AGE_CLASSES_WITH_TOTAL: Final[dict[str, str]] = {**AGE_CLASSES, "kokku": "total"}
+
 # The published workbook labels the 81-90 column "81…100". The columns either side
 # are 71…80 and 91…100, so the label is a typo; the parser corrects it and says so.
 AGE_CLASS_TYPOS: Final[dict[str, str]] = {"81…100": "81…90"}

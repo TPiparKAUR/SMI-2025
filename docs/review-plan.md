@@ -127,3 +127,14 @@ Tehniline valik: jääda Observable Plot'i juurde (pointer/tip + väike vanilla 
 
 ## G. Hinnang
 A ~ 1 sessioon PR-i kohta (väiksemad kiiremini); B1–B2 automaatskriptid ~ 1 sessioon; C1 ~ 1–2 sessiooni; C2 (K1) ~ 1 sessioon + piiriallika selgitamine. Alusta B1-st (kasutaja teatatud viga), kuna see on kõige odavam ja nähtavam.
+
+## Teostus: interaktiivsuse API (PR "chart interactivity", 2026-12-18)
+
+Jagatud diagrammikomponent (`site/src/scripts/charts.ts` + `chart-controls.ts`) annab igale `renderSpec(el, spec)` diagrammile automaatselt:
+
+- **Legend filtrina**: mitme seeriaga diagrammidel (`line`, `area-stack`, `bar-stack`, `grouped-bar`) on legendi nupud (`aria-pressed`); vähemalt üks seeria jääb nähtavale. Plot'i enda legend asendatakse.
+- **Aastavahemik**: kui x on ≥8 aastat (`line`, `area-stack`, `bar-stack`, `facets`), kuvatakse „Algus/Lõpp" valikud ja „Lähtesta".
+- **Klaviatuur ja ekraanilugeja**: diagrammi ala on fokuseeritav (`tabindex=0`, `role=group`), nooleklahvid/Home/End liigutavad kursorit, Esc tühistab; kursoriasukoht kuvatakse elavas lugemis-reas (`aria-live=polite`) ja joonisel on punktiirjoon (`line`, `area-stack`, `bar-stack`).
+- Olek (peidetud seeriad, vahemik, kursor) elab `WeakMap<HTMLElement, ViewState>`-is; uus `spec`-objekt lähtestab oleku, suuruse muutmine mitte.
+- Uue diagrammi tegijale: ära lisa omaenda legendi (`color.legend`) ega `role="img"`-i konteinerile; anna `spec.order`, `spec.labels`, `spec.colors` ja `spec.digits`. Vead (`err`) on absoluutsed poolilatused. Tooltip-värvid tulevad CSS-ist (`--tooltip-*`).
+- Veel tegemata: seeria esiletõstmine hoverile, brush-valik hiirega, olek URL-is, PNG/SVG eksport.

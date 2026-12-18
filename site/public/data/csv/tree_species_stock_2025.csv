@@ -8,6 +8,15 @@ tree_species_stock_2025,19.,deadwood_per_ha,m3/ha,2025,other,all,forest_land,,,,
 tree_species_stock_2025,19.,deadwood_per_ha,m3/ha,2025,rmk,all,forest_land,,,,,,,,,,,,downed,,10.898230202412785,,smi_estimate,SMI 2025
 tree_species_stock_2025,19.,deadwood_per_ha,m3/ha,2025,rmk,all,forest_land,,,,,,,,,,,,dry_standing,,8.526770074946755,,smi_estimate,SMI 2025
 tree_species_stock_2025,19.,deadwood_per_ha,m3/ha,2025,rmk,all,forest_land,,,,,,,,,,,,total,,19.42500027735954,,smi_estimate,SMI 2025
+tree_species_stock_2025,19.,deadwood_share_of_stock,%,2025,all,all,forest_land,,,,,,,,,,,,downed,,4.5128417096336815,,smi_estimate,SMI 2025
+tree_species_stock_2025,19.,deadwood_share_of_stock,%,2025,all,all,forest_land,,,,,,,,,,,,dry_standing,,3.2186594509899358,,smi_estimate,SMI 2025
+tree_species_stock_2025,19.,deadwood_share_of_stock,%,2025,all,all,forest_land,,,,,,,,,,,,total,,7.731501160623616,,smi_estimate,SMI 2025
+tree_species_stock_2025,19.,deadwood_share_of_stock,%,2025,other,all,forest_land,,,,,,,,,,,,downed,,4.4793897462699555,,smi_estimate,SMI 2025
+tree_species_stock_2025,19.,deadwood_share_of_stock,%,2025,other,all,forest_land,,,,,,,,,,,,dry_standing,,2.8521386951221546,,smi_estimate,SMI 2025
+tree_species_stock_2025,19.,deadwood_share_of_stock,%,2025,other,all,forest_land,,,,,,,,,,,,total,,7.33152844139211,,smi_estimate,SMI 2025
+tree_species_stock_2025,19.,deadwood_share_of_stock,%,2025,rmk,all,forest_land,,,,,,,,,,,,downed,,4.543525677560231,,smi_estimate,SMI 2025
+tree_species_stock_2025,19.,deadwood_share_of_stock,%,2025,rmk,all,forest_land,,,,,,,,,,,,dry_standing,,3.554852307450402,,smi_estimate,SMI 2025
+tree_species_stock_2025,19.,deadwood_share_of_stock,%,2025,rmk,all,forest_land,,,,,,,,,,,,total,,8.098377985010632,,smi_estimate,SMI 2025
 tree_species_stock_2025,19.,deadwood_stock,1000 m3,2025,all,all,forest_land,,,,,,,,,,,,downed,,22582.129172609115,,smi_estimate,SMI 2025
 tree_species_stock_2025,19.,deadwood_stock,1000 m3,2025,all,all,forest_land,,,,,,,,,,,,dry_standing,,16106.078644356843,,smi_estimate,SMI 2025
 tree_species_stock_2025,19.,deadwood_stock,1000 m3,2025,all,all,forest_land,,,,,,,,,,,,total,,38688.20781696596,,smi_estimate,SMI 2025
