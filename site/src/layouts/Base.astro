@@ -84,6 +84,19 @@ const otherLang: Lang = lang === "et" ? "en" : "et";
       </div>
     </footer>
     <script is:inline>
+      // Keritavad alad peavad olema klaviatuuriga fokuseeritavad ja nimega (WCAG 2.1.1, 4.1.2).
+      (function () {
+        var en = document.documentElement.lang === "en";
+        document.querySelectorAll(".table-scroll").forEach(function (el) {
+          if (el.hasAttribute("tabindex")) return;
+          var scope = el.closest("figure, section, article") || document.querySelector("main");
+          var h = scope && scope.querySelector("h2, h3");
+          var name = (h && h.textContent.trim()) || document.title;
+          el.setAttribute("tabindex", "0");
+          el.setAttribute("role", "region");
+          el.setAttribute("aria-label", name + (en ? " (scrollable)" : " (keritav)"));
+        });
+      })();
       // Püsilingid: lisa ankruga pealkirjadele nähtav link.
       document.querySelectorAll("h2[id], h3[id]").forEach(function (h) {
         var a = document.createElement("a");

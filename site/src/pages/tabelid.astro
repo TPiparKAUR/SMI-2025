@@ -35,7 +35,7 @@ const groups = GROUPS.map((g) => ({ name: g, tables: TABLES.filter((t) => t.grou
       </fieldset>
       <fieldset>
         <legend>Näitaja</legend>
-        <select name="indicator" id="tbl-indicator"></select>
+        <select name="indicator" id="tbl-indicator" aria-label="Näitaja"></select>
       </fieldset>
       <div id="tbl-filters" class="filters"></div>
     </form>
@@ -169,7 +169,7 @@ const groups = GROUPS.map((g) => ({ name: g, tables: TABLES.filter((t) => t.grou
         values,
         (resetFilters ? undefined : kept.get(dim) || params.get(dim) || undefined) ?? t.defaults?.[dim],
       );
-      fieldset.innerHTML = `<legend>${DIM_TITLES[dim]}</legend><select name="${dim}">${values
+      fieldset.innerHTML = `<legend>${DIM_TITLES[dim]}</legend><select name="${dim}" aria-label="${DIM_TITLES[dim]}">${values
         .map((v) => `<option value="${v}">${label(dim, v)}</option>`)
         .join("")}</select>`;
       fieldset.querySelector("select")!.value = initial;

@@ -104,7 +104,7 @@ function areaStack(spec: Spec, width: number) {
     ...base(width),
     height: 320,
     x: yearAxis,
-    y: { label: spec.yLabel ?? null, grid: true, tickFormat: (d: number) => fmt(d, 0) },
+    y: { label: spec.yLabel ?? null, grid: true, tickFormat: (d: number) => fmt(d, 0), ticks: 6 },
     color: { ...color(spec), legend: true },
     marks: [
       Plot.areaY(spec.data, { x: "x", y: "y", fill: "series", order: spec.order, fillOpacity: 0.85 }),
@@ -164,7 +164,7 @@ function facets(spec: Spec, width: number) {
     height: Math.ceil(order.length / cols) * 170 + 30,
     marginTop: 24,
     x: { ...yearAxis, ticks: 3 },
-    y: { label: spec.yLabel ?? null, grid: true, tickFormat: (d: number) => fmt(d, 0), ticks: 3 },
+    y: { label: spec.yLabel ?? null, grid: true, tickFormat: (d: number) => fmt(d, 0), ticks: 3, insetTop: 24 },
     fx: { axis: null },
     fy: { axis: null },
     color: color(spec),
@@ -228,31 +228,68 @@ function hbarError(spec: Spec, width: number) {
   });
 }
 
+/** Truncate a category label so it fits the left margin of a horizontal chart. */
+function clip(text: string, maxChars: number): string {
+  return text.length <= maxChars ? text : `${text.slice(0, Math.max(1, maxChars - 1))}…`;
+}
+
 function groupedBar(spec: Spec, width: number) {
   const digits = spec.digits ?? 0;
-  const cats = [...new Set(spec.data.map((d) => String(d.x)))];
+  const cats = spec.catOrder ?? [...new Set(spec.data.map((d) => String(d.x)))];
+  const nSeries = spec.order?.length ?? new Set(spec.data.map((d) => d.series)).size;
+  const longest = Math.max(...cats.map((c) => c.length));
+  // Many or long category labels are unreadable when rotated; lay the bars out horizontally.
+  const horizontal = cats.length > 6 || longest > 12;
+  const showLegend = spec.order === undefined || spec.order.length > 1;
+  const tip = (d: Point) =>
+    `${d.x} · ${lab(spec, d.series)}\n${fmt(d.y, digits)} ${spec.yLabel ?? ""}${d.err !== undefined ? ` (± ${fmt(d.err, digits)}, suhteline viga)` : ""}`;
+  const withErr = spec.data.filter((d) => d.err !== undefined);
+
+  if (horizontal) {
+    const marginLeft = Math.min(190, Math.max(96, Math.round(width * 0.36)));
+    const maxChars = Math.floor((marginLeft - 12) / 7);
+    return Plot.plot({
+      ...base(width),
+      marginLeft,
+      marginBottom: 40,
+      height: cats.length * (nSeries * 15 + 10) + 70,
+      x: { label: spec.yLabel ?? null, grid: true, tickFormat: (d: number) => fmt(d, 0) },
+      y: { axis: null, domain: spec.order },
+      fy: { label: null, domain: cats, padding: 0.2, tickFormat: (c: string) => clip(c, maxChars) },
+      color: { ...color(spec), legend: showLegend },
+      marks: [
+        Plot.barX(spec.data, { fy: "x", y: "series", x: "y", fill: "series", tip: true, title: tip }),
+        Plot.ruleY(withErr, {
+          fy: "x",
+          y: "series",
+          x1: (d: Point) => d.y - (d.err ?? 0),
+          x2: (d: Point) => d.y + (d.err ?? 0),
+          stroke: "currentColor",
+          strokeWidth: 1.2,
+        }),
+        Plot.ruleX([0]),
+      ],
+    });
+  }
+
   return Plot.plot({
     ...base(width),
-    height: 376,
-    marginBottom: 100,
+    height: 340,
+    marginBottom: 40,
     x: { axis: null, domain: spec.order },
-    fx: { label: spec.xLabel ?? null, domain: spec.catOrder ?? cats, padding: 0.15, tickRotate: -45 },
+    fx: { label: spec.xLabel ?? null, domain: cats, padding: 0.15 },
     y: { label: spec.yLabel ?? null, grid: true, tickFormat: (d: number) => fmt(d, 0) },
-    color: { ...color(spec), legend: spec.order === undefined || spec.order.length > 1 },
+    color: { ...color(spec), legend: showLegend },
     marks: [
-      Plot.barY(spec.data, {
+      Plot.barY(spec.data, { fx: "x", x: "series", y: "y", fill: "series", tip: true, title: tip }),
+      Plot.ruleX(withErr, {
         fx: "x",
         x: "series",
-        y: "y",
-        fill: "series",
-        tip: true,
-        title: (d: Point) =>
-          `${d.x} · ${lab(spec, d.series)}\n${fmt(d.y, digits)} ${spec.yLabel ?? ""}${d.err !== undefined ? ` (± ${fmt(d.err, digits)}, suhteline viga)` : ""}`,
+        y1: (d: Point) => d.y - (d.err ?? 0),
+        y2: (d: Point) => d.y + (d.err ?? 0),
+        stroke: "currentColor",
+        strokeWidth: 1.2,
       }),
-      Plot.ruleX(
-        spec.data.filter((d) => d.err !== undefined),
-        { fx: "x", x: "series", y1: (d: Point) => d.y - (d.err ?? 0), y2: (d: Point) => d.y + (d.err ?? 0), stroke: "currentColor", strokeWidth: 1.2 },
-      ),
       Plot.ruleY([0]),
     ],
   });
