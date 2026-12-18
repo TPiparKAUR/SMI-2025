@@ -10,6 +10,7 @@ const et = {
   navLabel: "Peamenüü",
   langSwitch: "Language",
   nav: { tables: "2025. aasta tabelid", stories: "Lood", details: "Detailid", home: "Ülevaade", explorer: "Andmete uurija", methodology: "Metoodika", data: "Andmed" },
+  footerLinks: { collected: "Mida SMI kogub", glossary: "Sõnastik ja KKK", resources: "Allikad ja metaandmed" },
   footerSource:
     'Andmed: Keskkonnaagentuur, <a href="https://keskkonnaportaal.ee/et/teemad/mets/metsastatistika-sh-smi">statistiline metsainventuur (SMI) 2025</a>.',
   footerEstimates: "SMI tulemused on statistilised hinnangud. Kõik numbrid on koos veaga leitavad",
@@ -37,7 +38,8 @@ const en: Strings = {
   skip: "Skip to content",
   navLabel: "Main menu",
   langSwitch: "Keel",
-  nav: { tables: "2025 tables (in Estonian)", stories: "Stories", details: "Details", home: "Overview", explorer: "Data explorer", methodology: "Methodology", data: "Data" },
+  nav: { tables: "2025 tables", stories: "Stories", details: "Details", home: "Overview", explorer: "Data explorer", methodology: "Methodology", data: "Data" },
+  footerLinks: { collected: "What the NFI collects", glossary: "Glossary and FAQ", resources: "Sources and metadata" },
   footerSource:
     'Data: Estonian Environment Agency (Keskkonnaagentuur), <a href="https://keskkonnaportaal.ee/et/teemad/mets/metsastatistika-sh-smi">National Forest Inventory (NFI, Estonian SMI) 2025</a>. The source portal is in Estonian.',
   footerEstimates: "NFI results are statistical estimates. Every number is available with its error on the",
