@@ -25,6 +25,7 @@ jobs:
       - name: Rebuild data and check that committed outputs are current
         run: |
           uv run smi-pipeline build
+          uv run smi-pipeline stories
           git diff --exit-code -- ../data ../site/public/data
 
   site:
