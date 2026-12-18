@@ -34,7 +34,7 @@ const x = addenda(lang);
               const [x, y] = side === 0 ? [60 + t, 60] : side === 1 ? [300, 60 + t] : side === 2 ? [300 - t, 300] : [60, 300 - t];
               const stock = k % 2 === 0;
               return stock ? (
-                <g><circle cx={x} cy={y} r="13" fill="#0B6E4F" fill-opacity="0.15" stroke="#0B6E4F" /><circle cx={x} cy={y} r="5" fill="#0B6E4F" /></g>
+                <g><circle cx={x} cy={y} r="13" fill="var(--accent)" fill-opacity="0.15" stroke="var(--accent)" /><circle cx={x} cy={y} r="5" fill="var(--accent)" /></g>
               ) : (
                 <circle cx={x} cy={y} r="13" fill="#E69F00" fill-opacity="0.2" stroke="#E69F00" />
               );
@@ -42,10 +42,10 @@ const x = addenda(lang);
           )}
           <text x="180" y="40" text-anchor="middle" font-size="13" fill="currentColor">800 m</text>
           <text x="40" y="180" text-anchor="middle" font-size="13" fill="currentColor" transform="rotate(-90 40 180)">800 m</text>
-          <text x="180" y="185" text-anchor="middle" font-size="13" fill="currentColor" opacity="0.7">{t.tract}</text>
+          <text x="180" y="185" text-anchor="middle" font-size="13" style="fill:var(--ink-soft)">{t.tract}</text>
         </svg>
         <figcaption>
-          <span><svg width="14" height="14" aria-hidden="true"><circle cx="7" cy="7" r="5" fill="#0B6E4F" /></svg> {t.legendStock}</span>
+          <span><svg width="14" height="14" aria-hidden="true"><circle cx="7" cy="7" r="5" fill="var(--accent)" /></svg> {t.legendStock}</span>
           <span><svg width="14" height="14" aria-hidden="true"><circle cx="7" cy="7" r="6" fill="#E69F00" fill-opacity="0.4" stroke="#E69F00" /></svg> {t.legendSite}</span>
         </figcaption>
       </figure>
@@ -77,7 +77,7 @@ const x = addenda(lang);
         ))}
         <text x="10" y="114" font-size="14" font-weight="600" fill="currentColor">{t.smi25}</text>
         {[1, 2, 3, 4, 5].map((i) => (
-          <rect x={150 + i * 95} y="94" width="85" height="30" rx="6" fill="#0B6E4F" fill-opacity={i === 5 ? 1 : 0.6} />
+          <rect x={150 + i * 95} y="94" width="85" height="30" rx="6" fill="var(--accent)" fill-opacity={i === 5 ? 1 : 0.6} />
         ))}
       </svg>
       <figcaption class="muted">{t.fiveCaption}</figcaption>
@@ -161,5 +161,5 @@ const x = addenda(lang);
   .note ul { margin: 8px 0 0; padding-left: 18px; }
   .faq details { border: 1px solid var(--rule); border-radius: var(--radius); padding: 10px 14px; margin-bottom: 8px; }
   .faq summary { cursor: pointer; font-weight: 600; }
-  .note.warn { border-left-color: #E69F00; }
+  .note.warn { border-left-color: var(--warn); }
 </style>

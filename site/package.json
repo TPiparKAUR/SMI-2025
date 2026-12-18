@@ -6,7 +6,8 @@
     "dev": "astro dev",
     "build": "astro build",
     "preview": "astro preview",
-    "check": "astro check"
+    "check": "astro check",
+    "check:contrast": "node scripts/check-contrast.mjs"
   },
   "dependencies": {
     "@observablehq/plot": "^0.6.19",
