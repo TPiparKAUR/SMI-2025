@@ -10,4 +10,8 @@ Working note, updated after every pushed step so work can resume if a session en
 4. Site: explorer pages and figures.
 
 ## Status
-- [ ] step 1  - [ ] step 2  - [ ] step 3  - [ ] step 4
+- [x] step 1 schema: new dimensions and indicators
+- [x] step 2 parsers (`parsers_cross.py`) and registry (`datasets_cross.py`): 20 datasets, sheets 3, 5-23
+- [x] step 3 checks (`validate.py`: additivity, owner split) and tests (`tests/test_cross_section.py`)
+- [ ] step 4 site: figures and explorer for the new datasets
+- [ ] docs: data-notes.md (assumptions: five-year mean period, increment provenance)

@@ -1,0 +1,25 @@
+dataset,source_sheet,indicator,unit,year,owner,mgmt_category,forest_scope,species,land_category,harvest_group,harvest_type,age_class,county,dev_class,site_class,forest_type,site_type,naturalness,deadwood_type,period,value,rel_error_pct,provenance,method_version
+stock_per_ha_2025,10.,stock_per_ha,m3/ha,2025,all,all,stands,aspen,,,,,,,,,,,,,236.756,4.24092733024782,smi_estimate,SMI 2025
+stock_per_ha_2025,10.,stock_per_ha,m3/ha,2025,all,all,stands,birch,,,,,,,,,,,,,189.43,1.59877439321492,smi_estimate,SMI 2025
+stock_per_ha_2025,10.,stock_per_ha,m3/ha,2025,all,all,stands,black_alder,,,,,,,,,,,,,233.495,3.67067808164956,smi_estimate,SMI 2025
+stock_per_ha_2025,10.,stock_per_ha,m3/ha,2025,all,all,stands,grey_alder,,,,,,,,,,,,,147.618,2.64788930271212,smi_estimate,SMI 2025
+stock_per_ha_2025,10.,stock_per_ha,m3/ha,2025,all,all,stands,other,,,,,,,,,,,,,194.371,6.15039684856853,smi_estimate,SMI 2025
+stock_per_ha_2025,10.,stock_per_ha,m3/ha,2025,all,all,stands,pine,,,,,,,,,,,,,249.892,1.58497996136173,smi_estimate,SMI 2025
+stock_per_ha_2025,10.,stock_per_ha,m3/ha,2025,all,all,stands,spruce,,,,,,,,,,,,,225.797,1.90650752612067,smi_estimate,SMI 2025
+stock_per_ha_2025,10.,stock_per_ha,m3/ha,2025,all,all,stands,total,,,,,,,,,,,,,214.875,0.981282420970476,smi_estimate,SMI 2025
+stock_per_ha_2025,10.,stock_per_ha,m3/ha,2025,other,all,stands,aspen,,,,,,,,,,,,,187.884,5.38887984772456,smi_estimate,SMI 2025
+stock_per_ha_2025,10.,stock_per_ha,m3/ha,2025,other,all,stands,birch,,,,,,,,,,,,,175.705,2.07520619351542,smi_estimate,SMI 2025
+stock_per_ha_2025,10.,stock_per_ha,m3/ha,2025,other,all,stands,black_alder,,,,,,,,,,,,,208.722,5.14483586520768,smi_estimate,SMI 2025
+stock_per_ha_2025,10.,stock_per_ha,m3/ha,2025,other,all,stands,grey_alder,,,,,,,,,,,,,141.505,2.99906466547828,smi_estimate,SMI 2025
+stock_per_ha_2025,10.,stock_per_ha,m3/ha,2025,other,all,stands,other,,,,,,,,,,,,,189.848,6.90845548554532,smi_estimate,SMI 2025
+stock_per_ha_2025,10.,stock_per_ha,m3/ha,2025,other,all,stands,pine,,,,,,,,,,,,,250.308,2.2919868202039,smi_estimate,SMI 2025
+stock_per_ha_2025,10.,stock_per_ha,m3/ha,2025,other,all,stands,spruce,,,,,,,,,,,,,223.323,2.7386950448398,smi_estimate,SMI 2025
+stock_per_ha_2025,10.,stock_per_ha,m3/ha,2025,other,all,stands,total,,,,,,,,,,,,,194.912,1.25843987457629,smi_estimate,SMI 2025
+stock_per_ha_2025,10.,stock_per_ha,m3/ha,2025,rmk,all,stands,aspen,,,,,,,,,,,,,334.938,5.9200223523408,smi_estimate,SMI 2025
+stock_per_ha_2025,10.,stock_per_ha,m3/ha,2025,rmk,all,stands,birch,,,,,,,,,,,,,209.781,2.49849090317044,smi_estimate,SMI 2025
+stock_per_ha_2025,10.,stock_per_ha,m3/ha,2025,rmk,all,stands,black_alder,,,,,,,,,,,,,270.554,5.37835343453447,smi_estimate,SMI 2025
+stock_per_ha_2025,10.,stock_per_ha,m3/ha,2025,rmk,all,stands,grey_alder,,,,,,,,,,,,,181.727,6.07201030107916,smi_estimate,SMI 2025
+stock_per_ha_2025,10.,stock_per_ha,m3/ha,2025,rmk,all,stands,other,,,,,,,,,,,,,214.115,14.1503119467543,smi_estimate,SMI 2025
+stock_per_ha_2025,10.,stock_per_ha,m3/ha,2025,rmk,all,stands,pine,,,,,,,,,,,,,249.673,2.08176841798407,smi_estimate,SMI 2025
+stock_per_ha_2025,10.,stock_per_ha,m3/ha,2025,rmk,all,stands,spruce,,,,,,,,,,,,,227.889,2.6160751177178,smi_estimate,SMI 2025
+stock_per_ha_2025,10.,stock_per_ha,m3/ha,2025,rmk,all,stands,total,,,,,,,,,,,,,237.42,1.41153054287069,smi_estimate,SMI 2025

@@ -1,0 +1,757 @@
+dataset,source_sheet,indicator,unit,year,owner,mgmt_category,forest_scope,species,land_category,harvest_group,harvest_type,age_class,county,dev_class,site_class,forest_type,site_type,naturalness,deadwood_type,period,value,rel_error_pct,provenance,method_version
+development_class_2025,16.,area,1000 ha,2025,all,all,forest_land,aspen,,,,,,mature,,,,,,,67.79,6.4626523373058,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,all,all,forest_land,aspen,,,,,,maturing,,,,,,,5.986,16.4368777845158,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,all,all,forest_land,aspen,,,,,,middle_aged,,,,,,,9.532,12.487577665995,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,all,all,forest_land,aspen,,,,,,open_area,,,,,,,5.824,17.118194729281,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,all,all,forest_land,aspen,,,,,,pole_stand,,,,,,,14.247,11.8185874244179,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,all,all,forest_land,aspen,,,,,,total,,,,,,,161.161,4.01134582398527,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,all,all,forest_land,aspen,,,,,,unclassified_area,,,,,,,10.362,12.9562670485366,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,all,all,forest_land,aspen,,,,,,young_stand,,,,,,,47.421,6.34421587566625,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,all,all,forest_land,birch,,,,,,mature,,,,,,,199.824,3.8037769673937,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,all,all,forest_land,birch,,,,,,maturing,,,,,,,79.544,5.04590759814812,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,all,all,forest_land,birch,,,,,,middle_aged,,,,,,,210.965,3.46163563842567,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,all,all,forest_land,birch,,,,,,open_area,,,,,,,33.711,7.31654334060801,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,all,all,forest_land,birch,,,,,,pole_stand,,,,,,,61.001,5.56668561216697,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,all,all,forest_land,birch,,,,,,total,,,,,,,706.046,2.12304035202733,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,all,all,forest_land,birch,,,,,,unclassified_area,,,,,,,20.245,9.37216298034461,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,all,all,forest_land,birch,,,,,,young_stand,,,,,,,100.756,4.54800401832045,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,all,all,forest_land,black_alder,,,,,,mature,,,,,,,34.0,8.45389374586676,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,all,all,forest_land,black_alder,,,,,,maturing,,,,,,,9.873,13.473353005284,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,all,all,forest_land,black_alder,,,,,,middle_aged,,,,,,,16.79,10.4395330186739,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,all,all,forest_land,black_alder,,,,,,open_area,,,,,,,4.041,21.2036001620248,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,all,all,forest_land,black_alder,,,,,,pole_stand,,,,,,,9.221,13.4860342307489,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,all,all,forest_land,black_alder,,,,,,total,,,,,,,97.37,5.55440762435253,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,all,all,forest_land,black_alder,,,,,,unclassified_area,,,,,,,4.768,19.8665442456891,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,all,all,forest_land,black_alder,,,,,,young_stand,,,,,,,18.676,9.80093966112251,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,all,all,forest_land,grey_alder,,,,,,mature,,,,,,,86.06,5.01271814498835,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,all,all,forest_land,grey_alder,,,,,,maturing,,,,,,,35.306,7.68772986955137,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,all,all,forest_land,grey_alder,,,,,,middle_aged,,,,,,,24.074,8.39022885276168,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,all,all,forest_land,grey_alder,,,,,,open_area,,,,,,,6.232,16.5269482897603,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,all,all,forest_land,grey_alder,,,,,,total,,,,,,,225.009,3.59859996332164,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,all,all,forest_land,grey_alder,,,,,,unclassified_area,,,,,,,6.088,15.9900551612717,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,all,all,forest_land,grey_alder,,,,,,young_stand,,,,,,,67.25,5.80093159242314,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,all,all,forest_land,other,,,,,,mature,,,,,,,9.224,13.1558204871921,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,all,all,forest_land,other,,,,,,maturing,,,,,,,5.747,17.4628086740455,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,all,all,forest_land,other,,,,,,middle_aged,,,,,,,14.439,11.6541030101728,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,all,all,forest_land,other,,,,,,open_area,,,,,,,0.751,44.8503356894675,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,all,all,forest_land,other,,,,,,pole_stand,,,,,,,1.841,27.6776387366479,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,all,all,forest_land,other,,,,,,total,,,,,,,37.714,7.37133294137344,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,all,all,forest_land,other,,,,,,unclassified_area,,,,,,,1.291,33.7819306582231,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,all,all,forest_land,other,,,,,,young_stand,,,,,,,4.42,20.4383524677903,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,all,all,forest_land,pine,,,,,,mature,,,,,,,194.784,4.54938817249538,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,all,all,forest_land,pine,,,,,,maturing,,,,,,,83.608,5.2184891105145,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,all,all,forest_land,pine,,,,,,middle_aged,,,,,,,304.563,3.46868883922825,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,all,all,forest_land,pine,,,,,,open_area,,,,,,,11.748,12.4210607035542,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,all,all,forest_land,pine,,,,,,pole_stand,,,,,,,31.162,8.39721364789804,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,all,all,forest_land,pine,,,,,,total,,,,,,,695.049,2.61825521710029,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,all,all,forest_land,pine,,,,,,unclassified_area,,,,,,,31.857,8.53460137772107,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,all,all,forest_land,pine,,,,,,young_stand,,,,,,,37.327,7.53886254258806,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,all,all,forest_land,spruce,,,,,,mature,,,,,,,103.914,4.6594630073203,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,all,all,forest_land,spruce,,,,,,maturing,,,,,,,42.718,6.6465602630352,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,all,all,forest_land,spruce,,,,,,middle_aged,,,,,,,131.661,4.57808229095428,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,all,all,forest_land,spruce,,,,,,open_area,,,,,,,14.885,11.1750855365248,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,all,all,forest_land,spruce,,,,,,pole_stand,,,,,,,31.579,7.43464577161877,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,all,all,forest_land,spruce,,,,,,total,,,,,,,437.851,2.79077148285978,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,all,all,forest_land,spruce,,,,,,unclassified_area,,,,,,,57.197,6.17102871776198,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,all,all,forest_land,spruce,,,,,,young_stand,,,,,,,55.896,6.32310808865464,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,all,all,forest_land,total,,,,,,mature,,,,,,,695.595,2.18433029866656,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,all,all,forest_land,total,,,,,,maturing,,,,,,,262.782,2.77554623072292,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,all,all,forest_land,total,,,,,,middle_aged,,,,,,,712.025,2.04966898585679,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,all,all,forest_land,total,,,,,,open_area,,,,,,,77.192,5.27587132113242,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,all,all,forest_land,total,,,,,,pole_stand,,,,,,,149.051,3.71571745028948,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,all,all,forest_land,total,,,,,,total,,,,,,,2360.2,1.20217270792949,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,all,all,forest_land,total,,,,,,unclassified_area,,,,,,,131.808,4.03901331053093,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,all,all,forest_land,total,,,,,,young_stand,,,,,,,331.746,2.66668753261544,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,all,managed,forest_land,aspen,,,,,,mature,,,,,,,45.31,7.05240195651186,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,all,managed,forest_land,aspen,,,,,,maturing,,,,,,,5.673,16.9142040801484,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,all,managed,forest_land,aspen,,,,,,middle_aged,,,,,,,9.064,12.7890031621144,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,all,managed,forest_land,aspen,,,,,,open_area,,,,,,,5.511,17.0989773151374,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,all,managed,forest_land,aspen,,,,,,pole_stand,,,,,,,13.507,12.1748328849708,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,all,managed,forest_land,aspen,,,,,,total,,,,,,,133.819,4.11561951084829,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,all,managed,forest_land,aspen,,,,,,unclassified_area,,,,,,,9.737,13.3687541879193,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,all,managed,forest_land,aspen,,,,,,young_stand,,,,,,,45.016,6.55775135475409,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,all,managed,forest_land,birch,,,,,,mature,,,,,,,141.359,4.07865124077766,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,all,managed,forest_land,birch,,,,,,maturing,,,,,,,67.803,5.56459777929673,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,all,managed,forest_land,birch,,,,,,middle_aged,,,,,,,186.372,3.71105157061104,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,all,managed,forest_land,birch,,,,,,open_area,,,,,,,31.993,7.51684338051126,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,all,managed,forest_land,birch,,,,,,pole_stand,,,,,,,55.58,5.88628813513678,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,all,managed,forest_land,birch,,,,,,total,,,,,,,594.364,2.39802684657886,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,all,managed,forest_land,birch,,,,,,unclassified_area,,,,,,,19.132,9.68673984213622,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,all,managed,forest_land,birch,,,,,,young_stand,,,,,,,92.124,4.72700746048026,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,all,managed,forest_land,black_alder,,,,,,mature,,,,,,,20.658,9.72513758648124,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,all,managed,forest_land,black_alder,,,,,,maturing,,,,,,,6.806,16.1677967304538,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,all,managed,forest_land,black_alder,,,,,,middle_aged,,,,,,,13.675,11.2982691341265,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,all,managed,forest_land,black_alder,,,,,,open_area,,,,,,,3.503,23.3678712965864,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,all,managed,forest_land,black_alder,,,,,,pole_stand,,,,,,,8.284,14.3461603501345,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,all,managed,forest_land,black_alder,,,,,,total,,,,,,,75.245,6.10391211341553,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,all,managed,forest_land,black_alder,,,,,,unclassified_area,,,,,,,4.612,20.2583586243272,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,all,managed,forest_land,black_alder,,,,,,young_stand,,,,,,,17.707,10.0727542029276,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,all,managed,forest_land,grey_alder,,,,,,mature,,,,,,,77.827,5.1304031361703,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,all,managed,forest_land,grey_alder,,,,,,maturing,,,,,,,34.213,7.88026930795644,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,all,managed,forest_land,grey_alder,,,,,,middle_aged,,,,,,,23.137,8.59680650056626,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,all,managed,forest_land,grey_alder,,,,,,open_area,,,,,,,6.076,16.9513761077625,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,all,managed,forest_land,grey_alder,,,,,,total,,,,,,,213.316,3.69275672806461,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,all,managed,forest_land,grey_alder,,,,,,unclassified_area,,,,,,,5.932,16.0917495630713,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,all,managed,forest_land,grey_alder,,,,,,young_stand,,,,,,,66.131,5.85419551220404,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,all,managed,forest_land,other,,,,,,mature,,,,,,,7.439,14.8058444569792,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,all,managed,forest_land,other,,,,,,maturing,,,,,,,4.966,18.5525913332107,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,all,managed,forest_land,other,,,,,,middle_aged,,,,,,,11.472,12.3145563209379,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,all,managed,forest_land,other,,,,,,open_area,,,,,,,0.751,44.8503356894675,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,all,managed,forest_land,other,,,,,,pole_stand,,,,,,,1.712,28.7932994117735,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,all,managed,forest_land,other,,,,,,total,,,,,,,31.869,7.68940593583096,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,all,managed,forest_land,other,,,,,,unclassified_area,,,,,,,1.291,33.7819306582231,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,all,managed,forest_land,other,,,,,,young_stand,,,,,,,4.237,20.8280551748769,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,all,managed,forest_land,pine,,,,,,mature,,,,,,,95.066,5.44974340424177,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,all,managed,forest_land,pine,,,,,,maturing,,,,,,,59.14,6.10471470281975,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,all,managed,forest_land,pine,,,,,,middle_aged,,,,,,,219.64,3.98361651010691,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,all,managed,forest_land,pine,,,,,,open_area,,,,,,,10.343,12.6937135492553,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,all,managed,forest_land,pine,,,,,,pole_stand,,,,,,,22.714,9.86463965725875,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,all,managed,forest_land,pine,,,,,,total,,,,,,,466.618,2.94850832538432,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,all,managed,forest_land,pine,,,,,,unclassified_area,,,,,,,29.203,8.95876171614566,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,all,managed,forest_land,pine,,,,,,young_stand,,,,,,,30.512,8.1520101649136,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,all,managed,forest_land,spruce,,,,,,mature,,,,,,,67.744,5.65526085513838,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,all,managed,forest_land,spruce,,,,,,maturing,,,,,,,34.365,7.36739860021079,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,all,managed,forest_land,spruce,,,,,,middle_aged,,,,,,,115.135,4.85221929834108,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,all,managed,forest_land,spruce,,,,,,open_area,,,,,,,13.324,11.5682578860192,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,all,managed,forest_land,spruce,,,,,,pole_stand,,,,,,,28.595,7.77545746094946,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,all,managed,forest_land,spruce,,,,,,total,,,,,,,368.817,3.07636118089515,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,all,managed,forest_land,spruce,,,,,,unclassified_area,,,,,,,56.543,6.1815209359849,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,all,managed,forest_land,spruce,,,,,,young_stand,,,,,,,53.112,6.492574368436,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,all,managed,forest_land,total,,,,,,mature,,,,,,,455.403,2.37518855911377,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,all,managed,forest_land,total,,,,,,maturing,,,,,,,212.966,3.14357771741318,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,all,managed,forest_land,total,,,,,,middle_aged,,,,,,,578.495,2.30138352630628,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,all,managed,forest_land,total,,,,,,open_area,,,,,,,71.501,5.42393192382508,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,all,managed,forest_land,total,,,,,,pole_stand,,,,,,,130.393,4.01972294500368,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,all,managed,forest_land,total,,,,,,total,,,,,,,1884.047,1.47649020320734,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,all,managed,forest_land,total,,,,,,unclassified_area,,,,,,,126.449,4.14924821847336,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,all,managed,forest_land,total,,,,,,young_stand,,,,,,,308.839,2.80178759373835,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,other,all,forest_land,aspen,,,,,,mature,,,,,,,35.285,7.99552276271244,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,other,all,forest_land,aspen,,,,,,maturing,,,,,,,3.849,20.7885525097446,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,other,all,forest_land,aspen,,,,,,middle_aged,,,,,,,7.008,14.4628240831446,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,other,all,forest_land,aspen,,,,,,open_area,,,,,,,3.815,20.7077286201214,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,other,all,forest_land,aspen,,,,,,pole_stand,,,,,,,10.917,13.2441612227743,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,other,all,forest_land,aspen,,,,,,total,,,,,,,108.301,4.60529347162861,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,other,all,forest_land,aspen,,,,,,unclassified_area,,,,,,,7.691,14.8050152411253,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,other,all,forest_land,aspen,,,,,,young_stand,,,,,,,39.735,6.92187099741172,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,other,all,forest_land,birch,,,,,,mature,,,,,,,106.437,4.61118564053335,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,other,all,forest_land,birch,,,,,,maturing,,,,,,,48.766,6.24564219007014,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,other,all,forest_land,birch,,,,,,middle_aged,,,,,,,116.545,4.51015451388827,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,other,all,forest_land,birch,,,,,,open_area,,,,,,,23.454,8.57950975978145,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,other,all,forest_land,birch,,,,,,pole_stand,,,,,,,41.452,7.03025016422869,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,other,all,forest_land,birch,,,,,,total,,,,,,,427.205,2.80280971905918,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,other,all,forest_land,birch,,,,,,unclassified_area,,,,,,,14.316,10.4580997283778,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,other,all,forest_land,birch,,,,,,young_stand,,,,,,,76.235,5.36481292224956,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,other,all,forest_land,black_alder,,,,,,mature,,,,,,,17.491,10.8452235791929,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,other,all,forest_land,black_alder,,,,,,maturing,,,,,,,5.667,15.7666667990472,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,other,all,forest_land,black_alder,,,,,,middle_aged,,,,,,,9.546,14.0709438254631,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,other,all,forest_land,black_alder,,,,,,open_area,,,,,,,2.828,27.0473872701212,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,other,all,forest_land,black_alder,,,,,,pole_stand,,,,,,,6.277,16.3183269782601,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,other,all,forest_land,black_alder,,,,,,total,,,,,,,58.672,6.95114349252838,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,other,all,forest_land,black_alder,,,,,,unclassified_area,,,,,,,2.766,25.2385210814888,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,other,all,forest_land,black_alder,,,,,,young_stand,,,,,,,14.098,11.4243479762486,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,other,all,forest_land,grey_alder,,,,,,mature,,,,,,,66.766,5.60359651902473,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,other,all,forest_land,grey_alder,,,,,,maturing,,,,,,,31.22,8.18299380142244,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,other,all,forest_land,grey_alder,,,,,,middle_aged,,,,,,,22.071,8.73224137031897,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,other,all,forest_land,grey_alder,,,,,,open_area,,,,,,,6.076,16.9513761077625,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,other,all,forest_land,grey_alder,,,,,,total,,,,,,,191.984,3.87402465068373,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,other,all,forest_land,grey_alder,,,,,,unclassified_area,,,,,,,5.543,16.8417529565878,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,other,all,forest_land,grey_alder,,,,,,young_stand,,,,,,,60.309,6.17751966776509,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,other,all,forest_land,other,,,,,,mature,,,,,,,7.741,14.5135140590961,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,other,all,forest_land,other,,,,,,maturing,,,,,,,5.111,18.7043345000038,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,other,all,forest_land,other,,,,,,middle_aged,,,,,,,10.986,12.840352456818,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,other,all,forest_land,other,,,,,,open_area,,,,,,,0.751,44.8503356894675,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,other,all,forest_land,other,,,,,,pole_stand,,,,,,,1.473,31.2342657414905,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,other,all,forest_land,other,,,,,,total,,,,,,,31.065,7.77151763236844,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,other,all,forest_land,other,,,,,,unclassified_area,,,,,,,1.291,33.7819306582231,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,other,all,forest_land,other,,,,,,young_stand,,,,,,,3.712,22.0983202718405,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,other,all,forest_land,pine,,,,,,mature,,,,,,,52.549,7.2020569758313,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,other,all,forest_land,pine,,,,,,maturing,,,,,,,31.536,7.87580019876758,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,other,all,forest_land,pine,,,,,,middle_aged,,,,,,,118.969,5.38303818373151,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,other,all,forest_land,pine,,,,,,open_area,,,,,,,7.716,14.6715237783704,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,other,all,forest_land,pine,,,,,,pole_stand,,,,,,,6.579,17.0910901559557,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,other,all,forest_land,pine,,,,,,total,,,,,,,245.014,3.82442591299681,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,other,all,forest_land,pine,,,,,,unclassified_area,,,,,,,12.627,12.6751488545668,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,other,all,forest_land,pine,,,,,,young_stand,,,,,,,15.037,11.3676049428378,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,other,all,forest_land,spruce,,,,,,mature,,,,,,,49.012,6.81893737839655,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,other,all,forest_land,spruce,,,,,,maturing,,,,,,,19.334,8.73496364087793,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,other,all,forest_land,spruce,,,,,,middle_aged,,,,,,,57.721,5.8487177200396,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,other,all,forest_land,spruce,,,,,,open_area,,,,,,,9.243,13.9112207563889,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,other,all,forest_land,spruce,,,,,,pole_stand,,,,,,,14.331,10.6737043585463,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,other,all,forest_land,spruce,,,,,,total,,,,,,,209.852,3.60083714923409,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,other,all,forest_land,spruce,,,,,,unclassified_area,,,,,,,33.015,8.23181316570062,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,other,all,forest_land,spruce,,,,,,young_stand,,,,,,,27.197,9.05327351622611,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,other,all,forest_land,total,,,,,,mature,,,,,,,335.281,2.82480785103017,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,other,all,forest_land,total,,,,,,maturing,,,,,,,145.482,3.68305946883088,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,other,all,forest_land,total,,,,,,middle_aged,,,,,,,342.845,2.81820278061372,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,other,all,forest_land,total,,,,,,open_area,,,,,,,53.883,6.24135914500839,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,other,all,forest_land,total,,,,,,pole_stand,,,,,,,81.029,5.02109960498843,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,other,all,forest_land,total,,,,,,total,,,,,,,1272.092,1.79959690028889,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,other,all,forest_land,total,,,,,,unclassified_area,,,,,,,77.248,5.24030726650851,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,other,all,forest_land,total,,,,,,young_stand,,,,,,,236.323,3.22880053460831,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,other,managed,forest_land,aspen,,,,,,mature,,,,,,,30.579,8.36304763728953,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,other,managed,forest_land,aspen,,,,,,maturing,,,,,,,3.537,21.7646799305014,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,other,managed,forest_land,aspen,,,,,,middle_aged,,,,,,,7.008,14.4628240831446,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,other,managed,forest_land,aspen,,,,,,open_area,,,,,,,3.503,20.5556800781485,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,other,managed,forest_land,aspen,,,,,,pole_stand,,,,,,,10.645,13.493454642139,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,other,managed,forest_land,aspen,,,,,,total,,,,,,,101.817,4.68176100887705,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,other,managed,forest_land,aspen,,,,,,unclassified_area,,,,,,,7.379,15.1450032351293,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,other,managed,forest_land,aspen,,,,,,young_stand,,,,,,,39.166,7.00108915209982,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,other,managed,forest_land,birch,,,,,,mature,,,,,,,99.261,4.77332248412719,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,other,managed,forest_land,birch,,,,,,maturing,,,,,,,45.526,6.40175872550913,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,other,managed,forest_land,birch,,,,,,middle_aged,,,,,,,113.486,4.5242779466956,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,other,managed,forest_land,birch,,,,,,open_area,,,,,,,22.986,8.62413605371643,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,other,managed,forest_land,birch,,,,,,pole_stand,,,,,,,40.047,7.09110814748787,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,other,managed,forest_land,birch,,,,,,total,,,,,,,408.06,2.84246775859991,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,other,managed,forest_land,birch,,,,,,unclassified_area,,,,,,,13.954,10.6646545757315,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,other,managed,forest_land,birch,,,,,,young_stand,,,,,,,72.799,5.41743074504666,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,other,managed,forest_land,black_alder,,,,,,mature,,,,,,,14.055,11.4500994382649,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,other,managed,forest_land,black_alder,,,,,,maturing,,,,,,,5.042,17.1772889785897,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,other,managed,forest_land,black_alder,,,,,,middle_aged,,,,,,,8.901,13.9857972076347,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,other,managed,forest_land,black_alder,,,,,,open_area,,,,,,,2.602,28.0868621295055,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,other,managed,forest_land,black_alder,,,,,,pole_stand,,,,,,,5.652,17.1463348040613,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,other,managed,forest_land,black_alder,,,,,,total,,,,,,,52.961,7.16415381177762,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,other,managed,forest_land,black_alder,,,,,,unclassified_area,,,,,,,2.766,25.2385210814888,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,other,managed,forest_land,black_alder,,,,,,young_stand,,,,,,,13.942,11.5013766835511,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,other,managed,forest_land,grey_alder,,,,,,mature,,,,,,,63.819,5.67282125688057,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,other,managed,forest_land,grey_alder,,,,,,maturing,,,,,,,30.595,8.34207190523119,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,other,managed,forest_land,grey_alder,,,,,,middle_aged,,,,,,,21.759,8.81361288606802,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,other,managed,forest_land,grey_alder,,,,,,open_area,,,,,,,6.076,16.9513761077625,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,other,managed,forest_land,grey_alder,,,,,,total,,,,,,,187.319,3.91617182729493,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,other,managed,forest_land,grey_alder,,,,,,unclassified_area,,,,,,,5.387,16.9630755259223,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,other,managed,forest_land,grey_alder,,,,,,young_stand,,,,,,,59.684,6.21416504197686,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,other,managed,forest_land,other,,,,,,mature,,,,,,,6.893,15.4659300283994,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,other,managed,forest_land,other,,,,,,maturing,,,,,,,4.798,19.3849024727009,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,other,managed,forest_land,other,,,,,,middle_aged,,,,,,,9.893,13.058703280474,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,other,managed,forest_land,other,,,,,,open_area,,,,,,,0.751,44.8503356894675,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,other,managed,forest_land,other,,,,,,pole_stand,,,,,,,1.473,31.2342657414905,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,other,managed,forest_land,other,,,,,,total,,,,,,,28.812,7.95510438667263,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,other,managed,forest_land,other,,,,,,unclassified_area,,,,,,,1.291,33.7819306582231,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,other,managed,forest_land,other,,,,,,young_stand,,,,,,,3.712,22.0983202718405,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,other,managed,forest_land,pine,,,,,,mature,,,,,,,43.605,7.72710141264218,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,other,managed,forest_land,pine,,,,,,maturing,,,,,,,28.725,8.25113418974235,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,other,managed,forest_land,pine,,,,,,middle_aged,,,,,,,111.146,5.5384305486001,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,other,managed,forest_land,pine,,,,,,open_area,,,,,,,7.716,14.6715237783704,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,other,managed,forest_land,pine,,,,,,pole_stand,,,,,,,6.111,17.7720027898547,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,other,managed,forest_land,pine,,,,,,total,,,,,,,223.2,3.84423174094593,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,other,managed,forest_land,pine,,,,,,unclassified_area,,,,,,,12.159,12.847155758177,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,other,managed,forest_land,pine,,,,,,young_stand,,,,,,,13.737,11.4486754113046,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,other,managed,forest_land,spruce,,,,,,mature,,,,,,,42.187,7.02731479638339,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,other,managed,forest_land,spruce,,,,,,maturing,,,,,,,17.763,9.21777432271698,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,other,managed,forest_land,spruce,,,,,,middle_aged,,,,,,,55.27,5.98929599458868,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,other,managed,forest_land,spruce,,,,,,open_area,,,,,,,8.93,14.137434505725,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,other,managed,forest_land,spruce,,,,,,pole_stand,,,,,,,14.174,10.734788834006,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,other,managed,forest_land,spruce,,,,,,total,,,,,,,197.911,3.69746182864395,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,other,managed,forest_land,spruce,,,,,,unclassified_area,,,,,,,32.702,8.22931498490287,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,other,managed,forest_land,spruce,,,,,,young_stand,,,,,,,26.884,9.11640985926695,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,other,managed,forest_land,total,,,,,,mature,,,,,,,300.4,2.88627580858884,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,other,managed,forest_land,total,,,,,,maturing,,,,,,,135.986,3.83412711051499,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,other,managed,forest_land,total,,,,,,middle_aged,,,,,,,327.462,2.89304560484518,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,other,managed,forest_land,total,,,,,,open_area,,,,,,,52.564,6.19540847923449,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,other,managed,forest_land,total,,,,,,pole_stand,,,,,,,78.103,5.06853808212762,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,other,managed,forest_land,total,,,,,,total,,,,,,,1200.078,1.84152450706718,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,other,managed,forest_land,total,,,,,,unclassified_area,,,,,,,75.638,5.31092524374352,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,other,managed,forest_land,total,,,,,,young_stand,,,,,,,229.925,3.27273627524714,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,rmk,all,forest_land,aspen,,,,,,mature,,,,,,,32.505,9.63286924301869,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,rmk,all,forest_land,aspen,,,,,,maturing,,,,,,,2.137,26.8168643404972,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,rmk,all,forest_land,aspen,,,,,,middle_aged,,,,,,,2.524,25.9443615772711,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,rmk,all,forest_land,aspen,,,,,,open_area,,,,,,,2.009,28.5336234469232,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,rmk,all,forest_land,aspen,,,,,,pole_stand,,,,,,,3.33,24.5435642309508,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,rmk,all,forest_land,aspen,,,,,,total,,,,,,,52.861,7.60009585295536,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,rmk,all,forest_land,aspen,,,,,,unclassified_area,,,,,,,2.671,27.0070335804178,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,rmk,all,forest_land,aspen,,,,,,young_stand,,,,,,,7.686,15.0248397079548,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,rmk,all,forest_land,birch,,,,,,mature,,,,,,,93.387,6.40458555922317,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,rmk,all,forest_land,birch,,,,,,maturing,,,,,,,30.777,8.65694942619765,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,rmk,all,forest_land,birch,,,,,,middle_aged,,,,,,,94.421,5.99498657475391,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,rmk,all,forest_land,birch,,,,,,open_area,,,,,,,10.256,14.1173571386804,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,rmk,all,forest_land,birch,,,,,,pole_stand,,,,,,,19.548,9.91373631434065,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,rmk,all,forest_land,birch,,,,,,total,,,,,,,278.841,3.82142630788438,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,rmk,all,forest_land,birch,,,,,,unclassified_area,,,,,,,5.929,20.6410288901173,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,rmk,all,forest_land,birch,,,,,,young_stand,,,,,,,24.521,8.90392493912636,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,rmk,all,forest_land,black_alder,,,,,,mature,,,,,,,16.509,11.9704831980903,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,rmk,all,forest_land,black_alder,,,,,,maturing,,,,,,,4.206,20.1238945091595,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,rmk,all,forest_land,black_alder,,,,,,middle_aged,,,,,,,7.245,15.7804762679078,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,rmk,all,forest_land,black_alder,,,,,,open_area,,,,,,,1.213,35.4559063052814,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,rmk,all,forest_land,black_alder,,,,,,pole_stand,,,,,,,2.944,25.118947231125,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,rmk,all,forest_land,black_alder,,,,,,total,,,,,,,38.698,8.95319845185339,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,rmk,all,forest_land,black_alder,,,,,,unclassified_area,,,,,,,2.003,32.4926333876665,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,rmk,all,forest_land,black_alder,,,,,,young_stand,,,,,,,4.578,19.7945489726713,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,rmk,all,forest_land,grey_alder,,,,,,mature,,,,,,,19.293,11.1156385193278,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,rmk,all,forest_land,grey_alder,,,,,,maturing,,,,,,,4.087,20.5210551381983,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,rmk,all,forest_land,grey_alder,,,,,,middle_aged,,,,,,,2.003,26.6534923161257,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,rmk,all,forest_land,grey_alder,,,,,,open_area,,,,,,,0.156,,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,rmk,all,forest_land,grey_alder,,,,,,total,,,,,,,33.025,8.66019827225967,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,rmk,all,forest_land,grey_alder,,,,,,unclassified_area,,,,,,,0.545,50.6800292839925,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,rmk,all,forest_land,grey_alder,,,,,,young_stand,,,,,,,6.941,16.2312281323237,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,rmk,all,forest_land,other,,,,,,mature,,,,,,,1.483,31.8097767197077,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,rmk,all,forest_land,other,,,,,,maturing,,,,,,,0.637,46.5297548625329,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,rmk,all,forest_land,other,,,,,,middle_aged,,,,,,,3.453,24.2336025134363,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,rmk,all,forest_land,other,,,,,,open_area,,,,,,,0.0,,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,rmk,all,forest_land,other,,,,,,pole_stand,,,,,,,0.368,59.4926017033937,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,rmk,all,forest_land,other,,,,,,total,,,,,,,6.649,17.5567904762907,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,rmk,all,forest_land,other,,,,,,unclassified_area,,,,,,,0.0,,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,rmk,all,forest_land,other,,,,,,young_stand,,,,,,,0.708,51.109358713307,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,rmk,all,forest_land,pine,,,,,,mature,,,,,,,142.235,5.77783788271443,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,rmk,all,forest_land,pine,,,,,,maturing,,,,,,,52.072,6.95689203078279,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,rmk,all,forest_land,pine,,,,,,middle_aged,,,,,,,185.595,4.54016505846453,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,rmk,all,forest_land,pine,,,,,,open_area,,,,,,,4.032,22.1592677951718,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,rmk,all,forest_land,pine,,,,,,pole_stand,,,,,,,24.583,9.5747981378083,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,rmk,all,forest_land,pine,,,,,,total,,,,,,,450.036,3.62258301972686,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,rmk,all,forest_land,pine,,,,,,unclassified_area,,,,,,,19.23,11.4108417467818,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,rmk,all,forest_land,pine,,,,,,young_stand,,,,,,,22.29,9.67093198881154,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,rmk,all,forest_land,spruce,,,,,,mature,,,,,,,54.903,6.76935547132822,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,rmk,all,forest_land,spruce,,,,,,maturing,,,,,,,23.384,9.54145491006227,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,rmk,all,forest_land,spruce,,,,,,middle_aged,,,,,,,73.939,6.46763691700368,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,rmk,all,forest_land,spruce,,,,,,open_area,,,,,,,5.643,19.4032411711721,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,rmk,all,forest_land,spruce,,,,,,pole_stand,,,,,,,17.249,10.3455827593183,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,rmk,all,forest_land,spruce,,,,,,total,,,,,,,227.999,4.32483946608749,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,rmk,all,forest_land,spruce,,,,,,unclassified_area,,,,,,,24.182,9.80342634363248,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,rmk,all,forest_land,spruce,,,,,,young_stand,,,,,,,28.699,8.88146378143149,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,rmk,all,forest_land,total,,,,,,mature,,,,,,,360.314,3.75662529563358,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,rmk,all,forest_land,total,,,,,,maturing,,,,,,,117.3,4.4980642001428,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,rmk,all,forest_land,total,,,,,,middle_aged,,,,,,,369.18,3.35294375502255,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,rmk,all,forest_land,total,,,,,,open_area,,,,,,,23.309,10.0202817284664,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,rmk,all,forest_land,total,,,,,,pole_stand,,,,,,,68.022,5.77551188693524,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,rmk,all,forest_land,total,,,,,,total,,,,,,,1088.108,2.48353203396799,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,rmk,all,forest_land,total,,,,,,unclassified_area,,,,,,,54.56,6.90630734901571,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,rmk,all,forest_land,total,,,,,,young_stand,,,,,,,95.423,5.25688731166909,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,rmk,managed,forest_land,aspen,,,,,,mature,,,,,,,14.731,13.022668338202,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,rmk,managed,forest_land,aspen,,,,,,maturing,,,,,,,2.137,26.8168643404972,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,rmk,managed,forest_land,aspen,,,,,,middle_aged,,,,,,,2.055,29.0088362147536,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,rmk,managed,forest_land,aspen,,,,,,open_area,,,,,,,2.009,28.5336234469232,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,rmk,managed,forest_land,aspen,,,,,,pole_stand,,,,,,,2.862,26.1105503191855,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,rmk,managed,forest_land,aspen,,,,,,total,,,,,,,32.002,8.61726994716954,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,rmk,managed,forest_land,aspen,,,,,,unclassified_area,,,,,,,2.359,28.7404031060986,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,rmk,managed,forest_land,aspen,,,,,,young_stand,,,,,,,5.851,17.734270915682,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,rmk,managed,forest_land,birch,,,,,,mature,,,,,,,42.098,7.99235876885195,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,rmk,managed,forest_land,birch,,,,,,maturing,,,,,,,22.278,10.5307977585889,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,rmk,managed,forest_land,birch,,,,,,middle_aged,,,,,,,72.886,6.93719979852686,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,rmk,managed,forest_land,birch,,,,,,open_area,,,,,,,9.007,15.4730282717045,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,rmk,managed,forest_land,birch,,,,,,pole_stand,,,,,,,15.533,11.4658482645897,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,rmk,managed,forest_land,birch,,,,,,total,,,,,,,186.304,4.75303428810495,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,rmk,managed,forest_land,birch,,,,,,unclassified_area,,,,,,,5.177,21.9794358373853,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,rmk,managed,forest_land,birch,,,,,,young_stand,,,,,,,19.325,9.13640016956712,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,rmk,managed,forest_land,black_alder,,,,,,mature,,,,,,,6.603,17.0431182163415,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,rmk,managed,forest_land,black_alder,,,,,,maturing,,,,,,,1.764,29.3239206958274,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,rmk,managed,forest_land,black_alder,,,,,,middle_aged,,,,,,,4.774,18.6024427997448,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,rmk,managed,forest_land,black_alder,,,,,,open_area,,,,,,,0.901,40.982933985178,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,rmk,managed,forest_land,black_alder,,,,,,pole_stand,,,,,,,2.632,26.8205723376896,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,rmk,managed,forest_land,black_alder,,,,,,total,,,,,,,22.285,11.1992730401361,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,rmk,managed,forest_land,black_alder,,,,,,unclassified_area,,,,,,,1.846,34.2107340682987,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,rmk,managed,forest_land,black_alder,,,,,,young_stand,,,,,,,3.764,21.7677214525799,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,rmk,managed,forest_land,grey_alder,,,,,,mature,,,,,,,14.008,12.8496704398234,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,rmk,managed,forest_land,grey_alder,,,,,,maturing,,,,,,,3.618,21.9379138992322,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,rmk,managed,forest_land,grey_alder,,,,,,middle_aged,,,,,,,1.379,31.4039971049678,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,rmk,managed,forest_land,grey_alder,,,,,,open_area,,,,,,,0.0,,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,rmk,managed,forest_land,grey_alder,,,,,,total,,,,,,,25.997,9.80390572917423,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,rmk,managed,forest_land,grey_alder,,,,,,unclassified_area,,,,,,,0.545,50.6800292839925,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,rmk,managed,forest_land,grey_alder,,,,,,young_stand,,,,,,,6.447,16.6050580721001,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,rmk,managed,forest_land,other,,,,,,mature,,,,,,,0.546,50.5492552279197,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,rmk,managed,forest_land,other,,,,,,maturing,,,,,,,0.168,71.7734289402123,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,rmk,managed,forest_land,other,,,,,,middle_aged,,,,,,,1.58,36.6510726928587,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,rmk,managed,forest_land,other,,,,,,open_area,,,,,,,0.0,,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,rmk,managed,forest_land,other,,,,,,pole_stand,,,,,,,0.239,74.012414560044,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,rmk,managed,forest_land,other,,,,,,total,,,,,,,3.057,25.2358744377767,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,rmk,managed,forest_land,other,,,,,,unclassified_area,,,,,,,0.0,,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,rmk,managed,forest_land,other,,,,,,young_stand,,,,,,,0.525,61.9691496485892,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,rmk,managed,forest_land,pine,,,,,,mature,,,,,,,51.461,7.49944593425119,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,rmk,managed,forest_land,pine,,,,,,maturing,,,,,,,30.415,8.77216292989286,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,rmk,managed,forest_land,pine,,,,,,middle_aged,,,,,,,108.494,5.80198731244749,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,rmk,managed,forest_land,pine,,,,,,open_area,,,,,,,2.627,25.0479501391356,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,rmk,managed,forest_land,pine,,,,,,pole_stand,,,,,,,16.603,11.8827621479845,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,rmk,managed,forest_land,pine,,,,,,total,,,,,,,243.418,4.58523482125612,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,rmk,managed,forest_land,pine,,,,,,unclassified_area,,,,,,,17.044,12.2572496651098,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,rmk,managed,forest_land,pine,,,,,,young_stand,,,,,,,16.775,11.2372096130278,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,rmk,managed,forest_land,spruce,,,,,,mature,,,,,,,25.557,9.67816947910587,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,rmk,managed,forest_land,spruce,,,,,,maturing,,,,,,,16.601,11.4276432145315,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,rmk,managed,forest_land,spruce,,,,,,middle_aged,,,,,,,59.865,7.37887933512147,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,rmk,managed,forest_land,spruce,,,,,,open_area,,,,,,,4.393,20.6230615742942,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,rmk,managed,forest_land,spruce,,,,,,pole_stand,,,,,,,14.421,11.3562648323808,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,rmk,managed,forest_land,spruce,,,,,,total,,,,,,,170.906,5.18832658122288,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,rmk,managed,forest_land,spruce,,,,,,unclassified_area,,,,,,,23.841,9.88747517818002,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,rmk,managed,forest_land,spruce,,,,,,young_stand,,,,,,,26.228,9.21503432230874,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,rmk,managed,forest_land,total,,,,,,mature,,,,,,,155.003,4.74645654524433,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,rmk,managed,forest_land,total,,,,,,maturing,,,,,,,76.98,5.67231774266397,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,rmk,managed,forest_land,total,,,,,,middle_aged,,,,,,,251.033,4.14480524005041,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,rmk,managed,forest_land,total,,,,,,open_area,,,,,,,18.937,11.1150992053068,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,rmk,managed,forest_land,total,,,,,,pole_stand,,,,,,,52.29,6.7826640916973,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,rmk,managed,forest_land,total,,,,,,total,,,,,,,683.969,3.21545528955349,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,rmk,managed,forest_land,total,,,,,,unclassified_area,,,,,,,50.812,7.12993657759363,smi_estimate,SMI 2025
+development_class_2025,16.,area,1000 ha,2025,rmk,managed,forest_land,total,,,,,,young_stand,,,,,,,78.915,5.75925691868396,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,all,all,forest_land,aspen,,,,,,mature,,,,,,,42.06352653557623,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,all,all,forest_land,aspen,,,,,,maturing,,,,,,,3.7142981242360125,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,all,all,forest_land,aspen,,,,,,middle_aged,,,,,,,5.91458231209784,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,all,all,forest_land,aspen,,,,,,open_area,,,,,,,3.613777526821005,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,all,all,forest_land,aspen,,,,,,pole_stand,,,,,,,8.840228094886479,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,all,all,forest_land,aspen,,,,,,total,,,,,,,100.00062049751492,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,all,all,forest_land,aspen,,,,,,unclassified_area,,,,,,,6.429595249471026,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,all,all,forest_land,aspen,,,,,,young_stand,,,,,,,29.42461265442632,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,all,all,forest_land,birch,,,,,,mature,,,,,,,28.30183869039694,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,all,all,forest_land,birch,,,,,,maturing,,,,,,,11.266121470839009,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,all,all,forest_land,birch,,,,,,middle_aged,,,,,,,29.879781204057526,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,all,all,forest_land,birch,,,,,,open_area,,,,,,,4.774618084374105,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,all,all,forest_land,birch,,,,,,pole_stand,,,,,,,8.639805338462365,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,all,all,forest_land,birch,,,,,,total,,,,,,,100.0,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,all,all,forest_land,birch,,,,,,unclassified_area,,,,,,,2.8673769131189752,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,all,all,forest_land,birch,,,,,,young_stand,,,,,,,14.270458298751072,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,all,all,forest_land,black_alder,,,,,,mature,,,,,,,34.918352675362016,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,all,all,forest_land,black_alder,,,,,,maturing,,,,,,,10.139673410701446,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,all,all,forest_land,black_alder,,,,,,middle_aged,,,,,,,17.24350415939201,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,all,all,forest_land,black_alder,,,,,,open_area,,,,,,,4.150148916504056,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,all,all,forest_land,black_alder,,,,,,pole_stand,,,,,,,9.47006264763274,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,all,all,forest_land,black_alder,,,,,,total,,,,,,,99.99897298962718,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,all,all,forest_land,black_alder,,,,,,unclassified_area,,,,,,,4.89678545753312,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,all,all,forest_land,black_alder,,,,,,young_stand,,,,,,,19.180445722501798,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,all,all,forest_land,grey_alder,,,,,,mature,,,,,,,38.247358994529115,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,all,all,forest_land,grey_alder,,,,,,maturing,,,,,,,15.690927918438819,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,all,all,forest_land,grey_alder,,,,,,middle_aged,,,,,,,10.699127590451939,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,all,all,forest_land,grey_alder,,,,,,open_area,,,,,,,2.769666991098134,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,all,all,forest_land,grey_alder,,,,,,total,,,,,,,100.00044442666739,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,all,all,forest_land,grey_alder,,,,,,unclassified_area,,,,,,,2.7056695509957382,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,all,all,forest_land,grey_alder,,,,,,young_stand,,,,,,,29.887693381153646,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,all,all,forest_land,other,,,,,,mature,,,,,,,24.457761043644272,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,all,all,forest_land,other,,,,,,maturing,,,,,,,15.238373017977407,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,all,all,forest_land,other,,,,,,middle_aged,,,,,,,38.285517314525116,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,all,all,forest_land,other,,,,,,open_area,,,,,,,1.991302964416397,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,all,all,forest_land,other,,,,,,pole_stand,,,,,,,4.8814763748210215,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,all,all,forest_land,other,,,,,,total,,,,,,,99.9973484647611,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,all,all,forest_land,other,,,,,,unclassified_area,,,,,,,3.4231319934241924,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,all,all,forest_land,other,,,,,,young_stand,,,,,,,11.719785755952698,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,all,all,forest_land,pine,,,,,,mature,,,,,,,28.024498992157387,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,all,all,forest_land,pine,,,,,,maturing,,,,,,,12.029079964146414,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,all,all,forest_land,pine,,,,,,middle_aged,,,,,,,43.818924996654914,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,all,all,forest_land,pine,,,,,,open_area,,,,,,,1.6902405441918482,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,all,all,forest_land,pine,,,,,,pole_stand,,,,,,,4.483424909610689,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,all,all,forest_land,pine,,,,,,total,,,,,,,100.00000000000001,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,all,all,forest_land,pine,,,,,,unclassified_area,,,,,,,4.5834178597480175,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,all,all,forest_land,pine,,,,,,young_stand,,,,,,,5.370412733490732,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,all,all,forest_land,spruce,,,,,,mature,,,,,,,23.732730997531124,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,all,all,forest_land,spruce,,,,,,maturing,,,,,,,9.756286956064963,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,all,all,forest_land,spruce,,,,,,middle_aged,,,,,,,30.069818271512457,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,all,all,forest_land,spruce,,,,,,open_area,,,,,,,3.399558297228966,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,all,all,forest_land,spruce,,,,,,pole_stand,,,,,,,7.212270840993855,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,all,all,forest_land,spruce,,,,,,total,,,,,,,99.99977161180402,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,all,all,forest_land,spruce,,,,,,unclassified_area,,,,,,,13.06311964572423,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,all,all,forest_land,spruce,,,,,,young_stand,,,,,,,12.765986602748425,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,all,all,forest_land,total,,,,,,mature,,,,,,,29.471866790949925,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,all,all,forest_land,total,,,,,,maturing,,,,,,,11.133886958732312,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,all,all,forest_land,total,,,,,,middle_aged,,,,,,,30.167994237776462,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,all,all,forest_land,total,,,,,,open_area,,,,,,,3.2705702906533345,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,all,all,forest_land,total,,,,,,pole_stand,,,,,,,6.315185153800526,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,all,all,forest_land,total,,,,,,total,,,,,,,99.99995763070928,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,all,all,forest_land,total,,,,,,unclassified_area,,,,,,,5.584611473603932,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,all,all,forest_land,total,,,,,,young_stand,,,,,,,14.055842725192779,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,all,managed,forest_land,aspen,,,,,,mature,,,,,,,33.85916798063056,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,all,managed,forest_land,aspen,,,,,,maturing,,,,,,,4.239308319446416,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,all,managed,forest_land,aspen,,,,,,middle_aged,,,,,,,6.7733281522055915,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,all,managed,forest_land,aspen,,,,,,open_area,,,,,,,4.118249277008497,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,all,managed,forest_land,aspen,,,,,,pole_stand,,,,,,,10.093484482771506,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,all,managed,forest_land,aspen,,,,,,total,,,,,,,99.99925272196027,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,all,managed,forest_land,aspen,,,,,,unclassified_area,,,,,,,7.276246272950777,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,all,managed,forest_land,aspen,,,,,,young_stand,,,,,,,33.639468236946925,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,all,managed,forest_land,birch,,,,,,mature,,,,,,,23.78323720817546,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,all,managed,forest_land,birch,,,,,,maturing,,,,,,,11.40765591455741,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,all,managed,forest_land,birch,,,,,,middle_aged,,,,,,,31.356542455465004,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,all,managed,forest_land,birch,,,,,,open_area,,,,,,,5.382728429043481,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,all,managed,forest_land,birch,,,,,,pole_stand,,,,,,,9.351172009071881,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,all,managed,forest_land,birch,,,,,,total,,,,,,,99.99983175293255,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,all,managed,forest_land,birch,,,,,,unclassified_area,,,,,,,3.2189028945225484,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,all,managed,forest_land,birch,,,,,,young_stand,,,,,,,15.49959284209676,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,all,managed,forest_land,black_alder,,,,,,mature,,,,,,,27.4543159013888,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,all,managed,forest_land,black_alder,,,,,,maturing,,,,,,,9.045119277028373,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,all,managed,forest_land,black_alder,,,,,,middle_aged,,,,,,,18.173965047511462,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,all,managed,forest_land,black_alder,,,,,,open_area,,,,,,,4.655458834474051,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,all,managed,forest_land,black_alder,,,,,,pole_stand,,,,,,,11.00936939331517,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,all,managed,forest_land,black_alder,,,,,,total,,,,,,,100.0,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,all,managed,forest_land,black_alder,,,,,,unclassified_area,,,,,,,6.129310917668948,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,all,managed,forest_land,black_alder,,,,,,young_stand,,,,,,,23.532460628613197,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,all,managed,forest_land,grey_alder,,,,,,mature,,,,,,,36.484370605111664,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,all,managed,forest_land,grey_alder,,,,,,maturing,,,,,,,16.03864689005982,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,all,managed,forest_land,grey_alder,,,,,,middle_aged,,,,,,,10.846350015938794,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,all,managed,forest_land,grey_alder,,,,,,open_area,,,,,,,2.848356428959853,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,all,managed,forest_land,grey_alder,,,,,,total,,,,,,,100.0,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,all,managed,forest_land,grey_alder,,,,,,unclassified_area,,,,,,,2.7808509441392117,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,all,managed,forest_land,grey_alder,,,,,,young_stand,,,,,,,31.00142511579066,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,all,managed,forest_land,other,,,,,,mature,,,,,,,23.342433085443535,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,all,managed,forest_land,other,,,,,,maturing,,,,,,,15.582541027330635,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,all,managed,forest_land,other,,,,,,middle_aged,,,,,,,35.9973642097336,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,all,managed,forest_land,other,,,,,,open_area,,,,,,,2.3565220119865704,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,all,managed,forest_land,other,,,,,,pole_stand,,,,,,,5.371991590573912,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,all,managed,forest_land,other,,,,,,total,,,,,,,99.99686215444476,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,all,managed,forest_land,other,,,,,,unclassified_area,,,,,,,4.050958611817126,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,all,managed,forest_land,other,,,,,,young_stand,,,,,,,13.295051617559384,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,all,managed,forest_land,pine,,,,,,mature,,,,,,,20.37341036993858,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,all,managed,forest_land,pine,,,,,,maturing,,,,,,,12.674178878654487,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,all,managed,forest_land,pine,,,,,,middle_aged,,,,,,,47.07062307926398,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,all,managed,forest_land,pine,,,,,,open_area,,,,,,,2.2165883013514267,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,all,managed,forest_land,pine,,,,,,pole_stand,,,,,,,4.867793355592797,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,all,managed,forest_land,pine,,,,,,total,,,,,,,100.00000000000001,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,all,managed,forest_land,pine,,,,,,unclassified_area,,,,,,,6.258438380002486,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,all,managed,forest_land,pine,,,,,,young_stand,,,,,,,6.538967635196243,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,all,managed,forest_land,spruce,,,,,,mature,,,,,,,18.36791688018719,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,all,managed,forest_land,spruce,,,,,,maturing,,,,,,,9.31762906807441,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,all,managed,forest_land,spruce,,,,,,middle_aged,,,,,,,31.217378808460566,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,all,managed,forest_land,spruce,,,,,,open_area,,,,,,,3.6126317387755984,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,all,managed,forest_land,spruce,,,,,,pole_stand,,,,,,,7.753167560063663,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,all,managed,forest_land,spruce,,,,,,total,,,,,,,100.00027113717643,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,all,managed,forest_land,spruce,,,,,,unclassified_area,,,,,,,15.330909366976034,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,all,managed,forest_land,spruce,,,,,,young_stand,,,,,,,14.400637714638966,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,all,managed,forest_land,total,,,,,,mature,,,,,,,24.17153075268292,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,all,managed,forest_land,total,,,,,,maturing,,,,,,,11.303645821999133,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,all,managed,forest_land,total,,,,,,middle_aged,,,,,,,30.70491341245733,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,all,managed,forest_land,total,,,,,,open_area,,,,,,,3.7950751759377552,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,all,managed,forest_land,total,,,,,,pole_stand,,,,,,,6.92089953169958,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,all,managed,forest_land,total,,,,,,total,,,,,,,99.99994692276783,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,all,managed,forest_land,total,,,,,,unclassified_area,,,,,,,6.71156292810105,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,all,managed,forest_land,total,,,,,,young_stand,,,,,,,16.392319299890076,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,other,all,forest_land,aspen,,,,,,mature,,,,,,,32.580493254909925,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,other,all,forest_land,aspen,,,,,,maturing,,,,,,,3.5539838043970047,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,other,all,forest_land,aspen,,,,,,middle_aged,,,,,,,6.470854378075917,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,other,all,forest_land,aspen,,,,,,open_area,,,,,,,3.522589819115243,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,other,all,forest_land,aspen,,,,,,pole_stand,,,,,,,10.080239332970148,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,other,all,forest_land,aspen,,,,,,total,,,,,,,99.9990766474917,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,other,all,forest_land,aspen,,,,,,unclassified_area,,,,,,,7.101504141235999,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,other,all,forest_land,aspen,,,,,,young_stand,,,,,,,36.68941191678747,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,other,all,forest_land,birch,,,,,,mature,,,,,,,24.914736484825788,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,other,all,forest_land,birch,,,,,,maturing,,,,,,,11.415128568251776,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,other,all,forest_land,birch,,,,,,middle_aged,,,,,,,27.280813660888803,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,other,all,forest_land,birch,,,,,,open_area,,,,,,,5.490104282487331,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,other,all,forest_land,birch,,,,,,pole_stand,,,,,,,9.703069954705585,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,other,all,forest_land,birch,,,,,,total,,,,,,,100.0,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,other,all,forest_land,birch,,,,,,unclassified_area,,,,,,,3.3510843740124767,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,other,all,forest_land,birch,,,,,,young_stand,,,,,,,17.845062674828245,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,other,all,forest_land,black_alder,,,,,,mature,,,,,,,29.811494409599128,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,other,all,forest_land,black_alder,,,,,,maturing,,,,,,,9.65878101990728,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,other,all,forest_land,black_alder,,,,,,middle_aged,,,,,,,16.270111808017454,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,other,all,forest_land,black_alder,,,,,,open_area,,,,,,,4.820016362148896,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,other,all,forest_land,black_alder,,,,,,pole_stand,,,,,,,10.698459230979003,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,other,all,forest_land,black_alder,,,,,,total,,,,,,,100.00170439050996,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,other,all,forest_land,black_alder,,,,,,unclassified_area,,,,,,,4.71434415053177,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,other,all,forest_land,black_alder,,,,,,young_stand,,,,,,,24.028497409326427,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,other,all,forest_land,grey_alder,,,,,,mature,,,,,,,29.672590874142816,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,other,all,forest_land,grey_alder,,,,,,maturing,,,,,,,13.875000555533335,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,other,all,forest_land,grey_alder,,,,,,middle_aged,,,,,,,9.808940975694307,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,other,all,forest_land,grey_alder,,,,,,open_area,,,,,,,2.700336430987205,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,other,all,forest_land,grey_alder,,,,,,total,,,,,,,85.32325373651722,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,other,all,forest_land,grey_alder,,,,,,unclassified_area,,,,,,,2.4634570172748647,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,other,all,forest_land,grey_alder,,,,,,young_stand,,,,,,,26.802927882884685,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,other,all,forest_land,other,,,,,,mature,,,,,,,24.918718815387088,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,other,all,forest_land,other,,,,,,maturing,,,,,,,16.452599388379202,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,other,all,forest_land,other,,,,,,middle_aged,,,,,,,35.36455818445196,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,other,all,forest_land,other,,,,,,open_area,,,,,,,2.4175116690809593,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,other,all,forest_land,other,,,,,,pole_stand,,,,,,,4.7416706904876875,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,other,all,forest_land,other,,,,,,total,,,,,,,100.0,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,other,all,forest_land,other,,,,,,unclassified_area,,,,,,,4.155802349911475,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,other,all,forest_land,other,,,,,,young_stand,,,,,,,11.949138902301627,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,other,all,forest_land,pine,,,,,,mature,,,,,,,21.447345865950513,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,other,all,forest_land,pine,,,,,,maturing,,,,,,,12.871101243194266,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,other,all,forest_land,pine,,,,,,middle_aged,,,,,,,48.55600088158227,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,other,all,forest_land,pine,,,,,,open_area,,,,,,,3.1492078003705912,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,other,all,forest_land,pine,,,,,,pole_stand,,,,,,,2.685152685152685,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,other,all,forest_land,pine,,,,,,total,,,,,,,99.99959186005695,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,other,all,forest_land,pine,,,,,,unclassified_area,,,,,,,5.1535830605598045,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,other,all,forest_land,pine,,,,,,young_stand,,,,,,,6.1372003232468355,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,other,all,forest_land,spruce,,,,,,mature,,,,,,,23.355507691134704,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,other,all,forest_land,spruce,,,,,,maturing,,,,,,,9.213159750681433,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,other,all,forest_land,spruce,,,,,,middle_aged,,,,,,,27.50557535787126,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,other,all,forest_land,spruce,,,,,,open_area,,,,,,,4.4045327182967045,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,other,all,forest_land,spruce,,,,,,pole_stand,,,,,,,6.829098602824847,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,other,all,forest_land,spruce,,,,,,total,,,,,,,100.00047652631378,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,other,all,forest_land,spruce,,,,,,unclassified_area,,,,,,,15.732516249547299,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,other,all,forest_land,spruce,,,,,,young_stand,,,,,,,12.960086155957532,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,other,all,forest_land,total,,,,,,mature,,,,,,,26.35666288287325,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,other,all,forest_land,total,,,,,,maturing,,,,,,,11.436436987261926,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,other,all,forest_land,total,,,,,,middle_aged,,,,,,,26.95127396446169,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,other,all,forest_land,total,,,,,,open_area,,,,,,,4.235778544319121,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,other,all,forest_land,total,,,,,,pole_stand,,,,,,,6.369743697782863,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,other,all,forest_land,total,,,,,,total,,,,,,,99.99992138933348,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,other,all,forest_land,total,,,,,,unclassified_area,,,,,,,6.072516767655169,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,other,all,forest_land,total,,,,,,young_stand,,,,,,,18.57750854497945,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,other,managed,forest_land,aspen,,,,,,mature,,,,,,,30.03329502931731,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,other,managed,forest_land,aspen,,,,,,maturing,,,,,,,3.4738796075311593,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,other,managed,forest_land,aspen,,,,,,middle_aged,,,,,,,6.882937034090575,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,other,managed,forest_land,aspen,,,,,,open_area,,,,,,,3.44048636278814,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,other,managed,forest_land,aspen,,,,,,pole_stand,,,,,,,10.455032067336496,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,other,managed,forest_land,aspen,,,,,,total,,,,,,,100.0,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,other,managed,forest_land,aspen,,,,,,unclassified_area,,,,,,,7.247316263492344,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,other,managed,forest_land,aspen,,,,,,young_stand,,,,,,,38.46705363544398,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,other,managed,forest_land,birch,,,,,,mature,,,,,,,24.325099250110277,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,other,managed,forest_land,birch,,,,,,maturing,,,,,,,11.15669264323874,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,other,managed,forest_land,birch,,,,,,middle_aged,,,,,,,27.8111062098711,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,other,managed,forest_land,birch,,,,,,open_area,,,,,,,5.6329951477723865,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,other,managed,forest_land,birch,,,,,,pole_stand,,,,,,,9.813997941479194,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,other,managed,forest_land,birch,,,,,,total,,,,,,,99.99975493799931,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,other,managed,forest_land,birch,,,,,,unclassified_area,,,,,,,3.4195951575748667,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,other,managed,forest_land,birch,,,,,,young_stand,,,,,,,17.840268587952753,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,other,managed,forest_land,black_alder,,,,,,mature,,,,,,,26.538396178319896,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,other,managed,forest_land,black_alder,,,,,,maturing,,,,,,,9.520212986914899,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,other,managed,forest_land,black_alder,,,,,,middle_aged,,,,,,,16.806706822001093,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,other,managed,forest_land,black_alder,,,,,,open_area,,,,,,,4.913049224901343,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,other,managed,forest_land,black_alder,,,,,,pole_stand,,,,,,,10.67200392741829,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,other,managed,forest_land,black_alder,,,,,,total,,,,,,,99.99811181813033,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,other,managed,forest_land,black_alder,,,,,,unclassified_area,,,,,,,5.222711051528483,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,other,managed,forest_land,black_alder,,,,,,young_stand,,,,,,,26.325031627046318,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,other,managed,forest_land,grey_alder,,,,,,mature,,,,,,,29.917587053948136,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,other,managed,forest_land,grey_alder,,,,,,maturing,,,,,,,14.342571583941194,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,other,managed,forest_land,grey_alder,,,,,,middle_aged,,,,,,,10.200360029252376,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,other,managed,forest_land,grey_alder,,,,,,open_area,,,,,,,2.848356428959853,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,other,managed,forest_land,grey_alder,,,,,,total,,,,,,,87.81338483751806,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,other,managed,forest_land,grey_alder,,,,,,unclassified_area,,,,,,,2.525361435616644,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,other,managed,forest_land,grey_alder,,,,,,young_stand,,,,,,,27.979148305799846,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,other,managed,forest_land,other,,,,,,mature,,,,,,,23.924059419686238,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,other,managed,forest_land,other,,,,,,maturing,,,,,,,16.65278356240455,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,other,managed,forest_land,other,,,,,,middle_aged,,,,,,,34.336387616271,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,other,managed,forest_land,other,,,,,,open_area,,,,,,,2.6065528252117174,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,other,managed,forest_land,other,,,,,,pole_stand,,,,,,,5.112453144523115,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,other,managed,forest_land,other,,,,,,total,,,,,,,99.99652922393446,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,other,managed,forest_land,other,,,,,,unclassified_area,,,,,,,4.480771900596973,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,other,managed,forest_land,other,,,,,,young_stand,,,,,,,12.883520755240871,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,other,managed,forest_land,pine,,,,,,mature,,,,,,,19.536290322580648,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,other,managed,forest_land,pine,,,,,,maturing,,,,,,,12.869623655913982,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,other,managed,forest_land,pine,,,,,,middle_aged,,,,,,,49.79659498207886,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,other,managed,forest_land,pine,,,,,,open_area,,,,,,,3.4569892473118284,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,other,managed,forest_land,pine,,,,,,pole_stand,,,,,,,2.7379032258064515,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,other,managed,forest_land,pine,,,,,,total,,,,,,,99.99955197132618,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,other,managed,forest_land,pine,,,,,,unclassified_area,,,,,,,5.447580645161291,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,other,managed,forest_land,pine,,,,,,young_stand,,,,,,,6.154569892473118,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,other,managed,forest_land,spruce,,,,,,mature,,,,,,,21.316147157055443,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,other,managed,forest_land,spruce,,,,,,maturing,,,,,,,8.975246449161492,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,other,managed,forest_land,spruce,,,,,,middle_aged,,,,,,,27.926694322195335,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,other,managed,forest_land,spruce,,,,,,open_area,,,,,,,4.512129189383106,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,other,managed,forest_land,spruce,,,,,,pole_stand,,,,,,,7.161805053786803,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,other,managed,forest_land,spruce,,,,,,total,,,,,,,99.9994947223752,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,other,managed,forest_land,spruce,,,,,,unclassified_area,,,,,,,16.523588885913366,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,other,managed,forest_land,spruce,,,,,,young_stand,,,,,,,13.583883664879668,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,other,managed,forest_land,total,,,,,,mature,,,,,,,25.031706272425623,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,other,managed,forest_land,total,,,,,,maturing,,,,,,,11.331430123708625,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,other,managed,forest_land,total,,,,,,middle_aged,,,,,,,27.286726362786418,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,other,managed,forest_land,total,,,,,,open_area,,,,,,,4.3800486301723724,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,other,managed,forest_land,total,,,,,,pole_stand,,,,,,,6.508160302913643,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,other,managed,forest_land,total,,,,,,total,,,,,,,100.0,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,other,managed,forest_land,total,,,,,,unclassified_area,,,,,,,6.302756987462482,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,other,managed,forest_land,total,,,,,,young_stand,,,,,,,19.15917132053083,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,rmk,all,forest_land,aspen,,,,,,mature,,,,,,,61.49145873138988,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,rmk,all,forest_land,aspen,,,,,,maturing,,,,,,,4.042677966742968,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,rmk,all,forest_land,aspen,,,,,,middle_aged,,,,,,,4.774786704753978,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,rmk,all,forest_land,aspen,,,,,,open_area,,,,,,,3.8005334745842867,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,rmk,all,forest_land,aspen,,,,,,pole_stand,,,,,,,6.299540303815668,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,rmk,all,forest_land,aspen,,,,,,total,,,,,,,100.001891753845,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,rmk,all,forest_land,aspen,,,,,,unclassified_area,,,,,,,5.052874519967462,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,rmk,all,forest_land,aspen,,,,,,young_stand,,,,,,,14.540020052590757,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,rmk,all,forest_land,birch,,,,,,mature,,,,,,,33.491129353287356,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,rmk,all,forest_land,birch,,,,,,maturing,,,,,,,11.0374729684659,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,rmk,all,forest_land,birch,,,,,,middle_aged,,,,,,,33.86195000017931,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,rmk,all,forest_land,birch,,,,,,open_area,,,,,,,3.6780817742010683,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,rmk,all,forest_land,birch,,,,,,pole_stand,,,,,,,7.010446813775592,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,rmk,all,forest_land,birch,,,,,,total,,,,,,,99.99928274536384,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,rmk,all,forest_land,birch,,,,,,unclassified_area,,,,,,,2.1263013688804735,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,rmk,all,forest_land,birch,,,,,,young_stand,,,,,,,8.79390046657414,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,rmk,all,forest_land,black_alder,,,,,,mature,,,,,,,42.66111943769704,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,rmk,all,forest_land,black_alder,,,,,,maturing,,,,,,,10.868778748255725,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,rmk,all,forest_land,black_alder,,,,,,middle_aged,,,,,,,18.721897772494703,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,rmk,all,forest_land,black_alder,,,,,,open_area,,,,,,,3.134528916223061,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,rmk,all,forest_land,black_alder,,,,,,pole_stand,,,,,,,7.607628301204196,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,rmk,all,forest_land,black_alder,,,,,,total,,,,,,,100.0,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,rmk,all,forest_land,black_alder,,,,,,unclassified_area,,,,,,,5.175978086722828,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,rmk,all,forest_land,black_alder,,,,,,young_stand,,,,,,,11.830068737402451,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,rmk,all,forest_land,grey_alder,,,,,,mature,,,,,,,58.41937925813777,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,rmk,all,forest_land,grey_alder,,,,,,maturing,,,,,,,12.37547312641938,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,rmk,all,forest_land,grey_alder,,,,,,middle_aged,,,,,,,6.0651021953065865,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,rmk,all,forest_land,grey_alder,,,,,,open_area,,,,,,,0.4723694171082513,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,rmk,all,forest_land,grey_alder,,,,,,total,,,,,,,100.0,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,rmk,all,forest_land,grey_alder,,,,,,unclassified_area,,,,,,,1.6502649507948526,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,rmk,all,forest_land,grey_alder,,,,,,young_stand,,,,,,,21.017411052233157,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,rmk,all,forest_land,other,,,,,,mature,,,,,,,22.304105880583545,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,rmk,all,forest_land,other,,,,,,maturing,,,,,,,9.580388028274928,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,rmk,all,forest_land,other,,,,,,middle_aged,,,,,,,51.932621446834105,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,rmk,all,forest_land,other,,,,,,open_area,,,,,,,0.0,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,rmk,all,forest_land,other,,,,,,pole_stand,,,,,,,5.534666867198075,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,rmk,all,forest_land,other,,,,,,total,,,,,,,100.0,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,rmk,all,forest_land,other,,,,,,unclassified_area,,,,,,,0.0,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,rmk,all,forest_land,other,,,,,,young_stand,,,,,,,10.64821777710934,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,rmk,all,forest_land,pine,,,,,,mature,,,,,,,31.60524935782916,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,rmk,all,forest_land,pine,,,,,,maturing,,,,,,,11.570629905163143,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,rmk,all,forest_land,pine,,,,,,middle_aged,,,,,,,41.240034130602886,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,rmk,all,forest_land,pine,,,,,,open_area,,,,,,,0.8959283257339412,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,rmk,all,forest_land,pine,,,,,,pole_stand,,,,,,,5.4624518927374694,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,rmk,all,forest_land,pine,,,,,,total,,,,,,,100.00022220444586,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,rmk,all,forest_land,pine,,,,,,unclassified_area,,,,,,,4.272991494013812,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,rmk,all,forest_land,pine,,,,,,young_stand,,,,,,,4.952937098365464,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,rmk,all,forest_land,spruce,,,,,,mature,,,,,,,24.080368773547253,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,rmk,all,forest_land,spruce,,,,,,maturing,,,,,,,10.256185334146203,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,rmk,all,forest_land,spruce,,,,,,middle_aged,,,,,,,32.42952819968508,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,rmk,all,forest_land,spruce,,,,,,open_area,,,,,,,2.4750108553107686,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,rmk,all,forest_land,spruce,,,,,,pole_stand,,,,,,,7.565384058702011,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,rmk,all,forest_land,spruce,,,,,,total,,,,,,,99.99999999999999,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,rmk,all,forest_land,spruce,,,,,,unclassified_area,,,,,,,10.606186869240654,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,rmk,all,forest_land,spruce,,,,,,young_stand,,,,,,,12.587335909368026,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,rmk,all,forest_land,total,,,,,,mature,,,,,,,33.113808555768365,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,rmk,all,forest_land,total,,,,,,maturing,,,,,,,10.780179908612013,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,rmk,all,forest_land,total,,,,,,middle_aged,,,,,,,33.92861737989244,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,rmk,all,forest_land,total,,,,,,open_area,,,,,,,2.1421586827778127,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,rmk,all,forest_land,total,,,,,,pole_stand,,,,,,,6.2514015152907625,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,rmk,all,forest_land,total,,,,,,total,,,,,,,100.0,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,rmk,all,forest_land,total,,,,,,unclassified_area,,,,,,,5.014208148455852,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,rmk,all,forest_land,total,,,,,,young_stand,,,,,,,8.769625809202763,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,rmk,managed,forest_land,aspen,,,,,,mature,,,,,,,46.03149803137303,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,rmk,managed,forest_land,aspen,,,,,,maturing,,,,,,,6.677707643272295,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,rmk,managed,forest_land,aspen,,,,,,middle_aged,,,,,,,6.421473657896382,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,rmk,managed,forest_land,aspen,,,,,,open_area,,,,,,,6.277732641709892,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,rmk,managed,forest_land,aspen,,,,,,pole_stand,,,,,,,8.943191050559339,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,rmk,managed,forest_land,aspen,,,,,,total,,,,,,,100.00624960939939,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,rmk,managed,forest_land,aspen,,,,,,unclassified_area,,,,,,,7.371414286607086,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,rmk,managed,forest_land,aspen,,,,,,young_stand,,,,,,,18.283232297981375,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,rmk,managed,forest_land,birch,,,,,,mature,,,,,,,22.596401580212984,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,rmk,managed,forest_land,birch,,,,,,maturing,,,,,,,11.957875300583991,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,rmk,managed,forest_land,birch,,,,,,middle_aged,,,,,,,39.122080041222944,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,rmk,managed,forest_land,birch,,,,,,open_area,,,,,,,4.834571453108897,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,rmk,managed,forest_land,birch,,,,,,pole_stand,,,,,,,8.3374484713157,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,rmk,managed,forest_land,birch,,,,,,total,,,,,,,100.0,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,rmk,managed,forest_land,birch,,,,,,unclassified_area,,,,,,,2.778791652353143,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,rmk,managed,forest_land,birch,,,,,,young_stand,,,,,,,10.372831501202336,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,rmk,managed,forest_land,black_alder,,,,,,mature,,,,,,,29.62979582678932,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,rmk,managed,forest_land,black_alder,,,,,,maturing,,,,,,,7.915638321741081,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,rmk,managed,forest_land,black_alder,,,,,,middle_aged,,,,,,,21.42248148979134,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,rmk,managed,forest_land,black_alder,,,,,,open_area,,,,,,,4.043078303791789,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,rmk,managed,forest_land,black_alder,,,,,,pole_stand,,,,,,,11.810634956248599,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,rmk,managed,forest_land,black_alder,,,,,,total,,,,,,,99.99551267668836,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,rmk,managed,forest_land,black_alder,,,,,,unclassified_area,,,,,,,8.28359883329594,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,rmk,managed,forest_land,black_alder,,,,,,young_stand,,,,,,,16.890284945030288,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,rmk,managed,forest_land,grey_alder,,,,,,mature,,,,,,,53.8831403623495,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,rmk,managed,forest_land,grey_alder,,,,,,maturing,,,,,,,13.916990421971764,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,rmk,managed,forest_land,grey_alder,,,,,,middle_aged,,,,,,,5.304458206716159,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,rmk,managed,forest_land,grey_alder,,,,,,open_area,,,,,,,0.0,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,rmk,managed,forest_land,grey_alder,,,,,,total,,,,,,,100.0,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,rmk,managed,forest_land,grey_alder,,,,,,unclassified_area,,,,,,,2.096395737969766,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,rmk,managed,forest_land,grey_alder,,,,,,young_stand,,,,,,,24.799015270992808,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,rmk,managed,forest_land,other,,,,,,mature,,,,,,,17.86064769381747,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,rmk,managed,forest_land,other,,,,,,maturing,,,,,,,5.4955839057899905,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,rmk,managed,forest_land,other,,,,,,middle_aged,,,,,,,51.68465816159634,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,rmk,managed,forest_land,other,,,,,,open_area,,,,,,,0.0,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,rmk,managed,forest_land,other,,,,,,pole_stand,,,,,,,7.8181223421655215,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,rmk,managed,forest_land,other,,,,,,total,,,,,,,100.03271180896304,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,rmk,managed,forest_land,other,,,,,,unclassified_area,,,,,,,0.0,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,rmk,managed,forest_land,other,,,,,,young_stand,,,,,,,17.17369970559372,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,rmk,managed,forest_land,pine,,,,,,mature,,,,,,,21.141000254705897,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,rmk,managed,forest_land,pine,,,,,,maturing,,,,,,,12.494967504457351,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,rmk,managed,forest_land,pine,,,,,,middle_aged,,,,,,,44.57106705338143,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,rmk,managed,forest_land,pine,,,,,,open_area,,,,,,,1.079213533921074,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,rmk,managed,forest_land,pine,,,,,,pole_stand,,,,,,,6.820777428127747,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,rmk,managed,forest_land,pine,,,,,,total,,,,,,,100.00041081596267,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,rmk,managed,forest_land,pine,,,,,,unclassified_area,,,,,,,7.001947267663032,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,rmk,managed,forest_land,pine,,,,,,young_stand,,,,,,,6.8914377737061345,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,rmk,managed,forest_land,spruce,,,,,,mature,,,,,,,14.953834271470864,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,rmk,managed,forest_land,spruce,,,,,,maturing,,,,,,,9.713526733994124,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,rmk,managed,forest_land,spruce,,,,,,middle_aged,,,,,,,35.02802710261781,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,rmk,managed,forest_land,spruce,,,,,,open_area,,,,,,,2.570418826723462,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,rmk,managed,forest_land,spruce,,,,,,pole_stand,,,,,,,8.437971750552935,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,rmk,managed,forest_land,spruce,,,,,,total,,,,,,,100.0,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,rmk,managed,forest_land,spruce,,,,,,unclassified_area,,,,,,,13.949773559734592,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,rmk,managed,forest_land,spruce,,,,,,young_stand,,,,,,,15.346447754906206,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,rmk,managed,forest_land,total,,,,,,mature,,,,,,,22.66228440177844,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,rmk,managed,forest_land,total,,,,,,maturing,,,,,,,11.254896055230573,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,rmk,managed,forest_land,total,,,,,,middle_aged,,,,,,,36.70239440676404,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,rmk,managed,forest_land,total,,,,,,open_area,,,,,,,2.768692733150187,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,rmk,managed,forest_land,total,,,,,,pole_stand,,,,,,,7.645083329800034,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,rmk,managed,forest_land,total,,,,,,total,,,,,,,100.00014620545667,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,rmk,managed,forest_land,total,,,,,,unclassified_area,,,,,,,7.428991664826914,,smi_estimate,SMI 2025
+development_class_2025,16.,share,%,2025,rmk,managed,forest_land,total,,,,,,young_stand,,,,,,,11.537803613906478,,smi_estimate,SMI 2025

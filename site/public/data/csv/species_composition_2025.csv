@@ -1,0 +1,241 @@
+dataset,source_sheet,indicator,unit,year,owner,mgmt_category,forest_scope,species,land_category,harvest_group,harvest_type,age_class,county,dev_class,site_class,forest_type,site_type,naturalness,deadwood_type,period,value,rel_error_pct,provenance,method_version
+species_composition_2025,6.,area,1000 ha,2025,all,all,forest_land,aspen,,,,,,,,,,,,,161.161,4.01134582398527,smi_estimate,SMI 2025
+species_composition_2025,6.,area,1000 ha,2025,all,all,forest_land,birch,,,,,,,,,,,,,706.046,2.12304035202733,smi_estimate,SMI 2025
+species_composition_2025,6.,area,1000 ha,2025,all,all,forest_land,black_alder,,,,,,,,,,,,,97.37,5.55440762435253,smi_estimate,SMI 2025
+species_composition_2025,6.,area,1000 ha,2025,all,all,forest_land,grey_alder,,,,,,,,,,,,,225.009,3.59859996332164,smi_estimate,SMI 2025
+species_composition_2025,6.,area,1000 ha,2025,all,all,forest_land,other,,,,,,,,,,,,,37.714,7.37133294137344,smi_estimate,SMI 2025
+species_composition_2025,6.,area,1000 ha,2025,all,all,forest_land,pine,,,,,,,,,,,,,695.049,2.61825521710029,smi_estimate,SMI 2025
+species_composition_2025,6.,area,1000 ha,2025,all,all,forest_land,spruce,,,,,,,,,,,,,437.851,2.79077148285978,smi_estimate,SMI 2025
+species_composition_2025,6.,area,1000 ha,2025,all,all,forest_land,total,,,,,,,,,,,,,2360.2,1.20217270792949,smi_estimate,SMI 2025
+species_composition_2025,6.,area,1000 ha,2025,all,managed,forest_land,aspen,,,,,,,,,,,,,133.819,4.11561951084829,smi_estimate,SMI 2025
+species_composition_2025,6.,area,1000 ha,2025,all,managed,forest_land,birch,,,,,,,,,,,,,594.364,2.39802684657886,smi_estimate,SMI 2025
+species_composition_2025,6.,area,1000 ha,2025,all,managed,forest_land,black_alder,,,,,,,,,,,,,75.245,6.10391211341553,smi_estimate,SMI 2025
+species_composition_2025,6.,area,1000 ha,2025,all,managed,forest_land,grey_alder,,,,,,,,,,,,,213.316,3.69275672806461,smi_estimate,SMI 2025
+species_composition_2025,6.,area,1000 ha,2025,all,managed,forest_land,other,,,,,,,,,,,,,31.869,7.68940593583096,smi_estimate,SMI 2025
+species_composition_2025,6.,area,1000 ha,2025,all,managed,forest_land,pine,,,,,,,,,,,,,466.618,2.94850832538432,smi_estimate,SMI 2025
+species_composition_2025,6.,area,1000 ha,2025,all,managed,forest_land,spruce,,,,,,,,,,,,,368.817,3.07636118089515,smi_estimate,SMI 2025
+species_composition_2025,6.,area,1000 ha,2025,all,managed,forest_land,total,,,,,,,,,,,,,1884.047,1.47649020320734,smi_estimate,SMI 2025
+species_composition_2025,6.,area,1000 ha,2025,other,all,forest_land,aspen,,,,,,,,,,,,,108.301,4.60529347162861,smi_estimate,SMI 2025
+species_composition_2025,6.,area,1000 ha,2025,other,all,forest_land,birch,,,,,,,,,,,,,427.205,2.80280971905918,smi_estimate,SMI 2025
+species_composition_2025,6.,area,1000 ha,2025,other,all,forest_land,black_alder,,,,,,,,,,,,,58.672,6.95114349252838,smi_estimate,SMI 2025
+species_composition_2025,6.,area,1000 ha,2025,other,all,forest_land,grey_alder,,,,,,,,,,,,,191.984,3.87402465068373,smi_estimate,SMI 2025
+species_composition_2025,6.,area,1000 ha,2025,other,all,forest_land,other,,,,,,,,,,,,,31.065,7.77151763236844,smi_estimate,SMI 2025
+species_composition_2025,6.,area,1000 ha,2025,other,all,forest_land,pine,,,,,,,,,,,,,245.014,3.82442591299681,smi_estimate,SMI 2025
+species_composition_2025,6.,area,1000 ha,2025,other,all,forest_land,spruce,,,,,,,,,,,,,209.852,3.60083714923409,smi_estimate,SMI 2025
+species_composition_2025,6.,area,1000 ha,2025,other,all,forest_land,total,,,,,,,,,,,,,1272.092,1.79959690028889,smi_estimate,SMI 2025
+species_composition_2025,6.,area,1000 ha,2025,other,managed,forest_land,aspen,,,,,,,,,,,,,101.817,4.68176100887705,smi_estimate,SMI 2025
+species_composition_2025,6.,area,1000 ha,2025,other,managed,forest_land,birch,,,,,,,,,,,,,408.06,2.84246775859991,smi_estimate,SMI 2025
+species_composition_2025,6.,area,1000 ha,2025,other,managed,forest_land,black_alder,,,,,,,,,,,,,52.961,7.16415381177762,smi_estimate,SMI 2025
+species_composition_2025,6.,area,1000 ha,2025,other,managed,forest_land,grey_alder,,,,,,,,,,,,,187.319,3.91617182729493,smi_estimate,SMI 2025
+species_composition_2025,6.,area,1000 ha,2025,other,managed,forest_land,other,,,,,,,,,,,,,28.812,7.95510438667263,smi_estimate,SMI 2025
+species_composition_2025,6.,area,1000 ha,2025,other,managed,forest_land,pine,,,,,,,,,,,,,223.2,3.84423174094593,smi_estimate,SMI 2025
+species_composition_2025,6.,area,1000 ha,2025,other,managed,forest_land,spruce,,,,,,,,,,,,,197.911,3.69746182864395,smi_estimate,SMI 2025
+species_composition_2025,6.,area,1000 ha,2025,other,managed,forest_land,total,,,,,,,,,,,,,1200.078,1.84152450706718,smi_estimate,SMI 2025
+species_composition_2025,6.,area,1000 ha,2025,rmk,all,forest_land,aspen,,,,,,,,,,,,,52.861,7.60009585295536,smi_estimate,SMI 2025
+species_composition_2025,6.,area,1000 ha,2025,rmk,all,forest_land,birch,,,,,,,,,,,,,278.841,3.82142630788438,smi_estimate,SMI 2025
+species_composition_2025,6.,area,1000 ha,2025,rmk,all,forest_land,black_alder,,,,,,,,,,,,,38.698,8.95319845185339,smi_estimate,SMI 2025
+species_composition_2025,6.,area,1000 ha,2025,rmk,all,forest_land,grey_alder,,,,,,,,,,,,,33.025,8.66019827225967,smi_estimate,SMI 2025
+species_composition_2025,6.,area,1000 ha,2025,rmk,all,forest_land,other,,,,,,,,,,,,,6.649,17.5567904762907,smi_estimate,SMI 2025
+species_composition_2025,6.,area,1000 ha,2025,rmk,all,forest_land,pine,,,,,,,,,,,,,450.036,3.62258301972686,smi_estimate,SMI 2025
+species_composition_2025,6.,area,1000 ha,2025,rmk,all,forest_land,spruce,,,,,,,,,,,,,227.999,4.32483946608749,smi_estimate,SMI 2025
+species_composition_2025,6.,area,1000 ha,2025,rmk,all,forest_land,total,,,,,,,,,,,,,1088.108,2.48353203396799,smi_estimate,SMI 2025
+species_composition_2025,6.,area,1000 ha,2025,rmk,managed,forest_land,aspen,,,,,,,,,,,,,32.002,8.61726994716954,smi_estimate,SMI 2025
+species_composition_2025,6.,area,1000 ha,2025,rmk,managed,forest_land,birch,,,,,,,,,,,,,186.304,4.75303428810495,smi_estimate,SMI 2025
+species_composition_2025,6.,area,1000 ha,2025,rmk,managed,forest_land,black_alder,,,,,,,,,,,,,22.285,11.1992730401361,smi_estimate,SMI 2025
+species_composition_2025,6.,area,1000 ha,2025,rmk,managed,forest_land,grey_alder,,,,,,,,,,,,,25.997,9.80390572917423,smi_estimate,SMI 2025
+species_composition_2025,6.,area,1000 ha,2025,rmk,managed,forest_land,other,,,,,,,,,,,,,3.057,25.2358744377767,smi_estimate,SMI 2025
+species_composition_2025,6.,area,1000 ha,2025,rmk,managed,forest_land,pine,,,,,,,,,,,,,243.418,4.58523482125612,smi_estimate,SMI 2025
+species_composition_2025,6.,area,1000 ha,2025,rmk,managed,forest_land,spruce,,,,,,,,,,,,,170.906,5.18832658122288,smi_estimate,SMI 2025
+species_composition_2025,6.,area,1000 ha,2025,rmk,managed,forest_land,total,,,,,,,,,,,,,683.969,3.21545528955349,smi_estimate,SMI 2025
+species_composition_2025,6.,growing_stock,1000 m3,2025,all,all,forest_land,aspen,,,,,,,,,,,,,34915.624,6.09542996898548,smi_estimate,SMI 2025
+species_composition_2025,6.,growing_stock,1000 m3,2025,all,all,forest_land,birch,,,,,,,,,,,,,124447.67,2.70234356659864,smi_estimate,SMI 2025
+species_composition_2025,6.,growing_stock,1000 m3,2025,all,all,forest_land,black_alder,,,,,,,,,,,,,20952.216,7.01126125024941,smi_estimate,SMI 2025
+species_composition_2025,6.,growing_stock,1000 m3,2025,all,all,forest_land,grey_alder,,,,,,,,,,,,,31666.634,4.43143192150695,smi_estimate,SMI 2025
+species_composition_2025,6.,growing_stock,1000 m3,2025,all,all,forest_land,other,,,,,,,,,,,,,6982.487,9.93568236909867,smi_estimate,SMI 2025
+species_composition_2025,6.,growing_stock,1000 m3,2025,all,all,forest_land,pine,,,,,,,,,,,,,163463.83,3.08262469591185,smi_estimate,SMI 2025
+species_composition_2025,6.,growing_stock,1000 m3,2025,all,all,forest_land,spruce,,,,,,,,,,,,,83813.05,3.44839451713089,smi_estimate,SMI 2025
+species_composition_2025,6.,growing_stock,1000 m3,2025,all,all,forest_land,total,,,,,,,,,,,,,466241.511,1.65654249277234,smi_estimate,SMI 2025
+species_composition_2025,6.,growing_stock,1000 m3,2025,all,managed,forest_land,aspen,,,,,,,,,,,,,23919.339,6.12528323888104,smi_estimate,SMI 2025
+species_composition_2025,6.,growing_stock,1000 m3,2025,all,managed,forest_land,birch,,,,,,,,,,,,,98030.805,2.90180489777927,smi_estimate,SMI 2025
+species_composition_2025,6.,growing_stock,1000 m3,2025,all,managed,forest_land,black_alder,,,,,,,,,,,,,14217.252,8.11826034316286,smi_estimate,SMI 2025
+species_composition_2025,6.,growing_stock,1000 m3,2025,all,managed,forest_land,grey_alder,,,,,,,,,,,,,29463.702,4.54199887015041,smi_estimate,SMI 2025
+species_composition_2025,6.,growing_stock,1000 m3,2025,all,managed,forest_land,other,,,,,,,,,,,,,5507.518,10.4055663593199,smi_estimate,SMI 2025
+species_composition_2025,6.,growing_stock,1000 m3,2025,all,managed,forest_land,pine,,,,,,,,,,,,,104776.723,3.37325492939377,smi_estimate,SMI 2025
+species_composition_2025,6.,growing_stock,1000 m3,2025,all,managed,forest_land,spruce,,,,,,,,,,,,,63033.653,3.82062658989964,smi_estimate,SMI 2025
+species_composition_2025,6.,growing_stock,1000 m3,2025,all,managed,forest_land,total,,,,,,,,,,,,,338948.992,1.78396284083713,smi_estimate,SMI 2025
+species_composition_2025,6.,growing_stock,1000 m3,2025,other,all,forest_land,aspen,,,,,,,,,,,,,18534.928,7.07923782240266,smi_estimate,SMI 2025
+species_composition_2025,6.,growing_stock,1000 m3,2025,other,all,forest_land,birch,,,,,,,,,,,,,69141.765,3.43661409605817,smi_estimate,SMI 2025
+species_composition_2025,6.,growing_stock,1000 m3,2025,other,all,forest_land,black_alder,,,,,,,,,,,,,11205.506,8.94772064158636,smi_estimate,SMI 2025
+species_composition_2025,6.,growing_stock,1000 m3,2025,other,all,forest_land,grey_alder,,,,,,,,,,,,,25783.985,4.88585873676721,smi_estimate,SMI 2025
+species_composition_2025,6.,growing_stock,1000 m3,2025,other,all,forest_land,other,,,,,,,,,,,,,5558.844,10.7152413658279,smi_estimate,SMI 2025
+species_composition_2025,6.,growing_stock,1000 m3,2025,other,all,forest_land,pine,,,,,,,,,,,,,56505.225,4.60855179365806,smi_estimate,SMI 2025
+species_composition_2025,6.,growing_stock,1000 m3,2025,other,all,forest_land,spruce,,,,,,,,,,,,,38155.238,4.71369365854419,smi_estimate,SMI 2025
+species_composition_2025,6.,growing_stock,1000 m3,2025,other,all,forest_land,total,,,,,,,,,,,,,224885.492,2.23390560911468,smi_estimate,SMI 2025
+species_composition_2025,6.,growing_stock,1000 m3,2025,other,managed,forest_land,aspen,,,,,,,,,,,,,16618.46,7.34526261302816,smi_estimate,SMI 2025
+species_composition_2025,6.,growing_stock,1000 m3,2025,other,managed,forest_land,birch,,,,,,,,,,,,,65686.144,3.50808386748239,smi_estimate,SMI 2025
+species_composition_2025,6.,growing_stock,1000 m3,2025,other,managed,forest_land,black_alder,,,,,,,,,,,,,9606.378,9.41083398557708,smi_estimate,SMI 2025
+species_composition_2025,6.,growing_stock,1000 m3,2025,other,managed,forest_land,grey_alder,,,,,,,,,,,,,24951.635,4.90318849430306,smi_estimate,SMI 2025
+species_composition_2025,6.,growing_stock,1000 m3,2025,other,managed,forest_land,other,,,,,,,,,,,,,4863.865,10.9216110401612,smi_estimate,SMI 2025
+species_composition_2025,6.,growing_stock,1000 m3,2025,other,managed,forest_land,pine,,,,,,,,,,,,,50765.642,4.57144447332817,smi_estimate,SMI 2025
+species_composition_2025,6.,growing_stock,1000 m3,2025,other,managed,forest_land,spruce,,,,,,,,,,,,,34617.387,4.83101465190396,smi_estimate,SMI 2025
+species_composition_2025,6.,growing_stock,1000 m3,2025,other,managed,forest_land,total,,,,,,,,,,,,,207109.51,2.22961846153011,smi_estimate,SMI 2025
+species_composition_2025,6.,growing_stock,1000 m3,2025,rmk,all,forest_land,aspen,,,,,,,,,,,,,16380.696,10.3169689074014,smi_estimate,SMI 2025
+species_composition_2025,6.,growing_stock,1000 m3,2025,rmk,all,forest_land,birch,,,,,,,,,,,,,55305.906,4.5974754051833,smi_estimate,SMI 2025
+species_composition_2025,6.,growing_stock,1000 m3,2025,rmk,all,forest_land,black_alder,,,,,,,,,,,,,9746.711,10.0137319894681,smi_estimate,SMI 2025
+species_composition_2025,6.,growing_stock,1000 m3,2025,rmk,all,forest_land,grey_alder,,,,,,,,,,,,,5882.648,10.2507054079436,smi_estimate,SMI 2025
+species_composition_2025,6.,growing_stock,1000 m3,2025,rmk,all,forest_land,other,,,,,,,,,,,,,1423.643,22.8914052856578,smi_estimate,SMI 2025
+species_composition_2025,6.,growing_stock,1000 m3,2025,rmk,all,forest_land,pine,,,,,,,,,,,,,106958.605,4.15473954361152,smi_estimate,SMI 2025
+species_composition_2025,6.,growing_stock,1000 m3,2025,rmk,all,forest_land,spruce,,,,,,,,,,,,,45657.812,4.9592587730437,smi_estimate,SMI 2025
+species_composition_2025,6.,growing_stock,1000 m3,2025,rmk,all,forest_land,total,,,,,,,,,,,,,241356.02,2.97135248845072,smi_estimate,SMI 2025
+species_composition_2025,6.,growing_stock,1000 m3,2025,rmk,managed,forest_land,aspen,,,,,,,,,,,,,7300.879,11.9219943140693,smi_estimate,SMI 2025
+species_composition_2025,6.,growing_stock,1000 m3,2025,rmk,managed,forest_land,birch,,,,,,,,,,,,,32344.662,5.40510992697508,smi_estimate,SMI 2025
+species_composition_2025,6.,growing_stock,1000 m3,2025,rmk,managed,forest_land,black_alder,,,,,,,,,,,,,4610.874,13.6689774288312,smi_estimate,SMI 2025
+species_composition_2025,6.,growing_stock,1000 m3,2025,rmk,managed,forest_land,grey_alder,,,,,,,,,,,,,4512.068,11.9238866194456,smi_estimate,SMI 2025
+species_composition_2025,6.,growing_stock,1000 m3,2025,rmk,managed,forest_land,other,,,,,,,,,,,,,643.653,35.8698401114628,smi_estimate,SMI 2025
+species_composition_2025,6.,growing_stock,1000 m3,2025,rmk,managed,forest_land,pine,,,,,,,,,,,,,54011.081,4.9998589120804,smi_estimate,SMI 2025
+species_composition_2025,6.,growing_stock,1000 m3,2025,rmk,managed,forest_land,spruce,,,,,,,,,,,,,28416.266,6.14988757793058,smi_estimate,SMI 2025
+species_composition_2025,6.,growing_stock,1000 m3,2025,rmk,managed,forest_land,total,,,,,,,,,,,,,131839.482,3.51735747162574,smi_estimate,SMI 2025
+species_composition_2025,6.,share,%,2025,all,all,forest_land,aspen,,,,,,,,,,,,,6.828277264638591,,smi_estimate,SMI 2025
+species_composition_2025,6.,share,%,2025,all,all,forest_land,birch,,,,,,,,,,,,,29.914668248453523,,smi_estimate,SMI 2025
+species_composition_2025,6.,share,%,2025,all,all,forest_land,black_alder,,,,,,,,,,,,,4.125497839166173,,smi_estimate,SMI 2025
+species_composition_2025,6.,share,%,2025,all,all,forest_land,grey_alder,,,,,,,,,,,,,9.533471739683078,,smi_estimate,SMI 2025
+species_composition_2025,6.,share,%,2025,all,all,forest_land,other,,,,,,,,,,,,,1.5979154308956869,,smi_estimate,SMI 2025
+species_composition_2025,6.,share,%,2025,all,all,forest_land,pine,,,,,,,,,,,,,29.448733158206934,,smi_estimate,SMI 2025
+species_composition_2025,6.,share,%,2025,all,all,forest_land,spruce,,,,,,,,,,,,,18.55143631895602,,smi_estimate,SMI 2025
+species_composition_2025,6.,share,%,2025,all,all,forest_land,total,,,,,,,,,,,,,100.0,,smi_estimate,SMI 2025
+species_composition_2025,6.,share,%,2025,all,managed,forest_land,aspen,,,,,,,,,,,,,7.102742129044551,,smi_estimate,SMI 2025
+species_composition_2025,6.,share,%,2025,all,managed,forest_land,birch,,,,,,,,,,,,,31.54719600944138,,smi_estimate,SMI 2025
+species_composition_2025,6.,share,%,2025,all,managed,forest_land,black_alder,,,,,,,,,,,,,3.99379633310634,,smi_estimate,SMI 2025
+species_composition_2025,6.,share,%,2025,all,managed,forest_land,grey_alder,,,,,,,,,,,,,11.322222853251537,,smi_estimate,SMI 2025
+species_composition_2025,6.,share,%,2025,all,managed,forest_land,other,,,,,,,,,,,,,1.6915183113797054,,smi_estimate,SMI 2025
+species_composition_2025,6.,share,%,2025,all,managed,forest_land,pine,,,,,,,,,,,,,24.766791911242127,,smi_estimate,SMI 2025
+species_composition_2025,6.,share,%,2025,all,managed,forest_land,spruce,,,,,,,,,,,,,19.575785529766506,,smi_estimate,SMI 2025
+species_composition_2025,6.,share,%,2025,all,managed,forest_land,total,,,,,,,,,,,,,100.00005307723215,,smi_estimate,SMI 2025
+species_composition_2025,6.,share,%,2025,other,all,forest_land,aspen,,,,,,,,,,,,,8.513613795228645,,smi_estimate,SMI 2025
+species_composition_2025,6.,share,%,2025,other,all,forest_land,birch,,,,,,,,,,,,,33.58286979243639,,smi_estimate,SMI 2025
+species_composition_2025,6.,share,%,2025,other,all,forest_land,black_alder,,,,,,,,,,,,,4.612245026303128,,smi_estimate,SMI 2025
+species_composition_2025,6.,share,%,2025,other,all,forest_land,grey_alder,,,,,,,,,,,,,15.091990201966524,,smi_estimate,SMI 2025
+species_composition_2025,6.,share,%,2025,other,all,forest_land,other,,,,,,,,,,,,,2.4420403555717667,,smi_estimate,SMI 2025
+species_composition_2025,6.,share,%,2025,other,all,forest_land,pine,,,,,,,,,,,,,19.260713847740572,,smi_estimate,SMI 2025
+species_composition_2025,6.,share,%,2025,other,all,forest_land,spruce,,,,,,,,,,,,,16.49660559141949,,smi_estimate,SMI 2025
+species_composition_2025,6.,share,%,2025,other,all,forest_land,total,,,,,,,,,,,,,100.0000786106665,,smi_estimate,SMI 2025
+species_composition_2025,6.,share,%,2025,other,managed,forest_land,aspen,,,,,,,,,,,,,8.484198527095739,,smi_estimate,SMI 2025
+species_composition_2025,6.,share,%,2025,other,managed,forest_land,birch,,,,,,,,,,,,,34.00278981866179,,smi_estimate,SMI 2025
+species_composition_2025,6.,share,%,2025,other,managed,forest_land,black_alder,,,,,,,,,,,,,4.413129813228807,,smi_estimate,SMI 2025
+species_composition_2025,6.,share,%,2025,other,managed,forest_land,grey_alder,,,,,,,,,,,,,15.608902088030943,,smi_estimate,SMI 2025
+species_composition_2025,6.,share,%,2025,other,managed,forest_land,other,,,,,,,,,,,,,2.400843945143566,,smi_estimate,SMI 2025
+species_composition_2025,6.,share,%,2025,other,managed,forest_land,pine,,,,,,,,,,,,,18.59879107857989,,smi_estimate,SMI 2025
+species_composition_2025,6.,share,%,2025,other,managed,forest_land,spruce,,,,,,,,,,,,,16.4915113850933,,smi_estimate,SMI 2025
+species_composition_2025,6.,share,%,2025,other,managed,forest_land,total,,,,,,,,,,,,,100.00016665583404,,smi_estimate,SMI 2025
+species_composition_2025,6.,share,%,2025,rmk,all,forest_land,aspen,,,,,,,,,,,,,4.8580655596687095,,smi_estimate,SMI 2025
+species_composition_2025,6.,share,%,2025,rmk,all,forest_land,birch,,,,,,,,,,,,,25.626224602704877,,smi_estimate,SMI 2025
+species_composition_2025,6.,share,%,2025,rmk,all,forest_land,black_alder,,,,,,,,,,,,,3.5564484407797754,,smi_estimate,SMI 2025
+species_composition_2025,6.,share,%,2025,rmk,all,forest_land,grey_alder,,,,,,,,,,,,,3.035084752616468,,smi_estimate,SMI 2025
+species_composition_2025,6.,share,%,2025,rmk,all,forest_land,other,,,,,,,,,,,,,0.6110606667720484,,smi_estimate,SMI 2025
+species_composition_2025,6.,share,%,2025,rmk,all,forest_land,pine,,,,,,,,,,,,,41.359497402831344,,smi_estimate,SMI 2025
+species_composition_2025,6.,share,%,2025,rmk,all,forest_land,spruce,,,,,,,,,,,,,20.9537104772688,,smi_estimate,SMI 2025
+species_composition_2025,6.,share,%,2025,rmk,all,forest_land,total,,,,,,,,,,,,,100.00009190264203,,smi_estimate,SMI 2025
+species_composition_2025,6.,share,%,2025,rmk,managed,forest_land,aspen,,,,,,,,,,,,,4.678867024675095,,smi_estimate,SMI 2025
+species_composition_2025,6.,share,%,2025,rmk,managed,forest_land,birch,,,,,,,,,,,,,27.23866140132082,,smi_estimate,SMI 2025
+species_composition_2025,6.,share,%,2025,rmk,managed,forest_land,black_alder,,,,,,,,,,,,,3.2581886021150077,,smi_estimate,SMI 2025
+species_composition_2025,6.,share,%,2025,rmk,managed,forest_land,grey_alder,,,,,,,,,,,,,3.8009032573113695,,smi_estimate,SMI 2025
+species_composition_2025,6.,share,%,2025,rmk,managed,forest_land,other,,,,,,,,,,,,,0.4469500810709257,,smi_estimate,SMI 2025
+species_composition_2025,6.,share,%,2025,rmk,managed,forest_land,pine,,,,,,,,,,,,,35.58903985414543,,smi_estimate,SMI 2025
+species_composition_2025,6.,share,%,2025,rmk,managed,forest_land,spruce,,,,,,,,,,,,,24.987389779361344,,smi_estimate,SMI 2025
+species_composition_2025,6.,share,%,2025,rmk,managed,forest_land,total,,,,,,,,,,,,,100.0,,smi_estimate,SMI 2025
+species_composition_2025,6.,share_growing_stock,%,2025,all,all,forest_land,aspen,,,,,,,,,,,,,7.488742030951423,,smi_estimate,SMI 2025
+species_composition_2025,6.,share_growing_stock,%,2025,all,all,forest_land,birch,,,,,,,,,,,,,26.691675250683545,,smi_estimate,SMI 2025
+species_composition_2025,6.,share_growing_stock,%,2025,all,all,forest_land,black_alder,,,,,,,,,,,,,4.493854688112488,,smi_estimate,SMI 2025
+species_composition_2025,6.,share_growing_stock,%,2025,all,all,forest_land,grey_alder,,,,,,,,,,,,,6.791895027124687,,smi_estimate,SMI 2025
+species_composition_2025,6.,share_growing_stock,%,2025,all,all,forest_land,other,,,,,,,,,,,,,1.4976116101339592,,smi_estimate,SMI 2025
+species_composition_2025,6.,share_growing_stock,%,2025,all,all,forest_land,pine,,,,,,,,,,,,,35.05990482258882,,smi_estimate,SMI 2025
+species_composition_2025,6.,share_growing_stock,%,2025,all,all,forest_land,spruce,,,,,,,,,,,,,17.976316570405075,,smi_estimate,SMI 2025
+species_composition_2025,6.,share_growing_stock,%,2025,all,all,forest_land,total,,,,,,,,,,,,,100.0,,smi_estimate,SMI 2025
+species_composition_2025,6.,share_growing_stock,%,2025,all,managed,forest_land,aspen,,,,,,,,,,,,,7.056914038558344,,smi_estimate,SMI 2025
+species_composition_2025,6.,share_growing_stock,%,2025,all,managed,forest_land,birch,,,,,,,,,,,,,28.921993371793235,,smi_estimate,SMI 2025
+species_composition_2025,6.,share_growing_stock,%,2025,all,managed,forest_land,black_alder,,,,,,,,,,,,,4.1945107775980635,,smi_estimate,SMI 2025
+species_composition_2025,6.,share_growing_stock,%,2025,all,managed,forest_land,grey_alder,,,,,,,,,,,,,8.692665473393706,,smi_estimate,SMI 2025
+species_composition_2025,6.,share_growing_stock,%,2025,all,managed,forest_land,other,,,,,,,,,,,,,1.6248810676504386,,smi_estimate,SMI 2025
+species_composition_2025,6.,share_growing_stock,%,2025,all,managed,forest_land,pine,,,,,,,,,,,,,30.912239148951354,,smi_estimate,SMI 2025
+species_composition_2025,6.,share_growing_stock,%,2025,all,managed,forest_land,spruce,,,,,,,,,,,,,18.596796122054844,,smi_estimate,SMI 2025
+species_composition_2025,6.,share_growing_stock,%,2025,all,managed,forest_land,total,,,,,,,,,,,,,99.99999999999999,,smi_estimate,SMI 2025
+species_composition_2025,6.,share_growing_stock,%,2025,other,all,forest_land,aspen,,,,,,,,,,,,,8.241940302667457,,smi_estimate,SMI 2025
+species_composition_2025,6.,share_growing_stock,%,2025,other,all,forest_land,birch,,,,,,,,,,,,,30.74532037842619,,smi_estimate,SMI 2025
+species_composition_2025,6.,share_growing_stock,%,2025,other,all,forest_land,black_alder,,,,,,,,,,,,,4.982760737629087,,smi_estimate,SMI 2025
+species_composition_2025,6.,share_growing_stock,%,2025,other,all,forest_land,grey_alder,,,,,,,,,,,,,11.465383903022076,,smi_estimate,SMI 2025
+species_composition_2025,6.,share_growing_stock,%,2025,other,all,forest_land,other,,,,,,,,,,,,,2.4718553209292846,,smi_estimate,SMI 2025
+species_composition_2025,6.,share_growing_stock,%,2025,other,all,forest_land,pine,,,,,,,,,,,,,25.126220681234518,,smi_estimate,SMI 2025
+species_composition_2025,6.,share_growing_stock,%,2025,other,all,forest_land,spruce,,,,,,,,,,,,,16.96651823142064,,smi_estimate,SMI 2025
+species_composition_2025,6.,share_growing_stock,%,2025,other,all,forest_land,total,,,,,,,,,,,,,99.99999955532925,,smi_estimate,SMI 2025
+species_composition_2025,6.,share_growing_stock,%,2025,other,managed,forest_land,aspen,,,,,,,,,,,,,8.02399658035983,,smi_estimate,SMI 2025
+species_composition_2025,6.,share_growing_stock,%,2025,other,managed,forest_land,birch,,,,,,,,,,,,,31.71565805935227,,smi_estimate,SMI 2025
+species_composition_2025,6.,share_growing_stock,%,2025,other,managed,forest_land,black_alder,,,,,,,,,,,,,4.638308496794764,,smi_estimate,SMI 2025
+species_composition_2025,6.,share_growing_stock,%,2025,other,managed,forest_land,grey_alder,,,,,,,,,,,,,12.047556386956831,,smi_estimate,SMI 2025
+species_composition_2025,6.,share_growing_stock,%,2025,other,managed,forest_land,other,,,,,,,,,,,,,2.348450826811381,,smi_estimate,SMI 2025
+species_composition_2025,6.,share_growing_stock,%,2025,other,managed,forest_land,pine,,,,,,,,,,,,,24.511497323324264,,smi_estimate,SMI 2025
+species_composition_2025,6.,share_growing_stock,%,2025,other,managed,forest_land,spruce,,,,,,,,,,,,,16.714532809237006,,smi_estimate,SMI 2025
+species_composition_2025,6.,share_growing_stock,%,2025,other,managed,forest_land,total,,,,,,,,,,,,,100.00000048283636,,smi_estimate,SMI 2025
+species_composition_2025,6.,share_growing_stock,%,2025,rmk,all,forest_land,aspen,,,,,,,,,,,,,6.786943205311391,,smi_estimate,SMI 2025
+species_composition_2025,6.,share_growing_stock,%,2025,rmk,all,forest_land,birch,,,,,,,,,,,,,22.91465777402196,,smi_estimate,SMI 2025
+species_composition_2025,6.,share_growing_stock,%,2025,rmk,all,forest_land,black_alder,,,,,,,,,,,,,4.038312779602514,,smi_estimate,SMI 2025
+species_composition_2025,6.,share_growing_stock,%,2025,rmk,all,forest_land,grey_alder,,,,,,,,,,,,,2.437332203273819,,smi_estimate,SMI 2025
+species_composition_2025,6.,share_growing_stock,%,2025,rmk,all,forest_land,other,,,,,,,,,,,,,0.5898518711072548,,smi_estimate,SMI 2025
+species_composition_2025,6.,share_growing_stock,%,2025,rmk,all,forest_land,pine,,,,,,,,,,,,,44.31569802982333,,smi_estimate,SMI 2025
+species_composition_2025,6.,share_growing_stock,%,2025,rmk,all,forest_land,spruce,,,,,,,,,,,,,18.917204551185424,,smi_estimate,SMI 2025
+species_composition_2025,6.,share_growing_stock,%,2025,rmk,all,forest_land,total,,,,,,,,,,,,,100.0000004143257,,smi_estimate,SMI 2025
+species_composition_2025,6.,share_growing_stock,%,2025,rmk,managed,forest_land,aspen,,,,,,,,,,,,,5.537703038001925,,smi_estimate,SMI 2025
+species_composition_2025,6.,share_growing_stock,%,2025,rmk,managed,forest_land,birch,,,,,,,,,,,,,24.53336550578984,,smi_estimate,SMI 2025
+species_composition_2025,6.,share_growing_stock,%,2025,rmk,managed,forest_land,black_alder,,,,,,,,,,,,,3.497339287179542,,smi_estimate,SMI 2025
+species_composition_2025,6.,share_growing_stock,%,2025,rmk,managed,forest_land,grey_alder,,,,,,,,,,,,,3.4223951213643273,,smi_estimate,SMI 2025
+species_composition_2025,6.,share_growing_stock,%,2025,rmk,managed,forest_land,other,,,,,,,,,,,,,0.4882095941487392,,smi_estimate,SMI 2025
+species_composition_2025,6.,share_growing_stock,%,2025,rmk,managed,forest_land,pine,,,,,,,,,,,,,40.96730370952156,,smi_estimate,SMI 2025
+species_composition_2025,6.,share_growing_stock,%,2025,rmk,managed,forest_land,spruce,,,,,,,,,,,,,21.553684502492207,,smi_estimate,SMI 2025
+species_composition_2025,6.,share_growing_stock,%,2025,rmk,managed,forest_land,total,,,,,,,,,,,,,100.00000075849813,,smi_estimate,SMI 2025
+species_composition_2025,6.,stock_per_ha,m3/ha,2025,all,all,forest_land,aspen,,,,,,,,,,,,,216.651,4.2829306350297,smi_estimate,SMI 2025
+species_composition_2025,6.,stock_per_ha,m3/ha,2025,all,all,forest_land,birch,,,,,,,,,,,,,176.26,1.67635665422206,smi_estimate,SMI 2025
+species_composition_2025,6.,stock_per_ha,m3/ha,2025,all,all,forest_land,black_alder,,,,,,,,,,,,,215.181,3.91560798935535,smi_estimate,SMI 2025
+species_composition_2025,6.,stock_per_ha,m3/ha,2025,all,all,forest_land,grey_alder,,,,,,,,,,,,,140.735,2.70678435185848,smi_estimate,SMI 2025
+species_composition_2025,6.,stock_per_ha,m3/ha,2025,all,all,forest_land,other,,,,,,,,,,,,,185.145,6.25178672703185,smi_estimate,SMI 2025
+species_composition_2025,6.,stock_per_ha,m3/ha,2025,all,all,forest_land,pine,,,,,,,,,,,,,235.183,1.59767603422739,smi_estimate,SMI 2025
+species_composition_2025,6.,stock_per_ha,m3/ha,2025,all,all,forest_land,spruce,,,,,,,,,,,,,191.419,2.07747679746305,smi_estimate,SMI 2025
+species_composition_2025,6.,stock_per_ha,m3/ha,2025,all,all,forest_land,total,,,,,,,,,,,,,197.543,1.02146488894613,smi_estimate,SMI 2025
+species_composition_2025,6.,stock_per_ha,m3/ha,2025,all,managed,forest_land,aspen,,,,,,,,,,,,,178.744,4.60879398103302,smi_estimate,SMI 2025
+species_composition_2025,6.,stock_per_ha,m3/ha,2025,all,managed,forest_land,birch,,,,,,,,,,,,,164.934,1.71772725774385,smi_estimate,SMI 2025
+species_composition_2025,6.,stock_per_ha,m3/ha,2025,all,managed,forest_land,black_alder,,,,,,,,,,,,,188.945,4.96280967951371,smi_estimate,SMI 2025
+species_composition_2025,6.,stock_per_ha,m3/ha,2025,all,managed,forest_land,grey_alder,,,,,,,,,,,,,138.123,2.7870748086667,smi_estimate,SMI 2025
+species_composition_2025,6.,stock_per_ha,m3/ha,2025,all,managed,forest_land,other,,,,,,,,,,,,,172.818,6.90709676416858,smi_estimate,SMI 2025
+species_composition_2025,6.,stock_per_ha,m3/ha,2025,all,managed,forest_land,pine,,,,,,,,,,,,,224.545,1.81647025091009,smi_estimate,SMI 2025
+species_composition_2025,6.,stock_per_ha,m3/ha,2025,all,managed,forest_land,spruce,,,,,,,,,,,,,170.908,2.29391738491732,smi_estimate,SMI 2025
+species_composition_2025,6.,stock_per_ha,m3/ha,2025,all,managed,forest_land,total,,,,,,,,,,,,,179.905,1.01550741822509,smi_estimate,SMI 2025
+species_composition_2025,6.,stock_per_ha,m3/ha,2025,other,all,forest_land,aspen,,,,,,,,,,,,,171.143,5.39163782999372,smi_estimate,SMI 2025
+species_composition_2025,6.,stock_per_ha,m3/ha,2025,other,all,forest_land,birch,,,,,,,,,,,,,161.847,2.13424084396504,smi_estimate,SMI 2025
+species_composition_2025,6.,stock_per_ha,m3/ha,2025,other,all,forest_land,black_alder,,,,,,,,,,,,,190.985,5.49311881901733,smi_estimate,SMI 2025
+species_composition_2025,6.,stock_per_ha,m3/ha,2025,other,all,forest_land,grey_alder,,,,,,,,,,,,,134.303,3.06996632125656,smi_estimate,SMI 2025
+species_composition_2025,6.,stock_per_ha,m3/ha,2025,other,all,forest_land,other,,,,,,,,,,,,,178.945,7.04592703558779,smi_estimate,SMI 2025
+species_composition_2025,6.,stock_per_ha,m3/ha,2025,other,all,forest_land,pine,,,,,,,,,,,,,230.621,2.41788712428974,smi_estimate,SMI 2025
+species_composition_2025,6.,stock_per_ha,m3/ha,2025,other,all,forest_land,spruce,,,,,,,,,,,,,181.82,3.12646584072369,smi_estimate,SMI 2025
+species_composition_2025,6.,stock_per_ha,m3/ha,2025,other,all,forest_land,total,,,,,,,,,,,,,176.784,1.32215246391967,smi_estimate,SMI 2025
+species_composition_2025,6.,stock_per_ha,m3/ha,2025,other,managed,forest_land,aspen,,,,,,,,,,,,,163.22,5.65390474059743,smi_estimate,SMI 2025
+species_composition_2025,6.,stock_per_ha,m3/ha,2025,other,managed,forest_land,birch,,,,,,,,,,,,,160.972,2.20139263471351,smi_estimate,SMI 2025
+species_composition_2025,6.,stock_per_ha,m3/ha,2025,other,managed,forest_land,black_alder,,,,,,,,,,,,,181.387,5.97640475248009,smi_estimate,SMI 2025
+species_composition_2025,6.,stock_per_ha,m3/ha,2025,other,managed,forest_land,grey_alder,,,,,,,,,,,,,133.204,3.08460699612561,smi_estimate,SMI 2025
+species_composition_2025,6.,stock_per_ha,m3/ha,2025,other,managed,forest_land,other,,,,,,,,,,,,,168.817,7.30496589733259,smi_estimate,SMI 2025
+species_composition_2025,6.,stock_per_ha,m3/ha,2025,other,managed,forest_land,pine,,,,,,,,,,,,,227.445,2.47673297617144,smi_estimate,SMI 2025
+species_composition_2025,6.,stock_per_ha,m3/ha,2025,other,managed,forest_land,spruce,,,,,,,,,,,,,174.914,3.2451140143477,smi_estimate,SMI 2025
+species_composition_2025,6.,stock_per_ha,m3/ha,2025,other,managed,forest_land,total,,,,,,,,,,,,,172.58,1.32612754779077,smi_estimate,SMI 2025
+species_composition_2025,6.,stock_per_ha,m3/ha,2025,rmk,all,forest_land,aspen,,,,,,,,,,,,,309.885,6.10169683855739,smi_estimate,SMI 2025
+species_composition_2025,6.,stock_per_ha,m3/ha,2025,rmk,all,forest_land,birch,,,,,,,,,,,,,198.342,2.64428018892144,smi_estimate,SMI 2025
+species_composition_2025,6.,stock_per_ha,m3/ha,2025,rmk,all,forest_land,black_alder,,,,,,,,,,,,,251.866,5.69501014481895,smi_estimate,SMI 2025
+species_composition_2025,6.,stock_per_ha,m3/ha,2025,rmk,all,forest_land,grey_alder,,,,,,,,,,,,,178.126,6.17099061947972,smi_estimate,SMI 2025
+species_composition_2025,6.,stock_per_ha,m3/ha,2025,rmk,all,forest_land,other,,,,,,,,,,,,,214.115,14.1503119467543,smi_estimate,SMI 2025
+species_composition_2025,6.,stock_per_ha,m3/ha,2025,rmk,all,forest_land,pine,,,,,,,,,,,,,237.667,2.09073134611886,smi_estimate,SMI 2025
+species_composition_2025,6.,stock_per_ha,m3/ha,2025,rmk,all,forest_land,spruce,,,,,,,,,,,,,200.254,2.81781449262001,smi_estimate,SMI 2025
+species_composition_2025,6.,stock_per_ha,m3/ha,2025,rmk,all,forest_land,total,,,,,,,,,,,,,221.812,1.4660030302626,smi_estimate,SMI 2025
+species_composition_2025,6.,stock_per_ha,m3/ha,2025,rmk,managed,forest_land,aspen,,,,,,,,,,,,,228.137,8.01830699329126,smi_estimate,SMI 2025
+species_composition_2025,6.,stock_per_ha,m3/ha,2025,rmk,managed,forest_land,birch,,,,,,,,,,,,,173.612,2.92175792357896,smi_estimate,SMI 2025
+species_composition_2025,6.,stock_per_ha,m3/ha,2025,rmk,managed,forest_land,black_alder,,,,,,,,,,,,,206.908,8.8900929397716,smi_estimate,SMI 2025
+species_composition_2025,6.,stock_per_ha,m3/ha,2025,rmk,managed,forest_land,grey_alder,,,,,,,,,,,,,173.562,7.25563863502628,smi_estimate,SMI 2025
+species_composition_2025,6.,stock_per_ha,m3/ha,2025,rmk,managed,forest_land,other,,,,,,,,,,,,,210.531,24.8977991820445,smi_estimate,SMI 2025
+species_composition_2025,6.,stock_per_ha,m3/ha,2025,rmk,managed,forest_land,pine,,,,,,,,,,,,,221.886,2.56772234662314,smi_estimate,SMI 2025
+species_composition_2025,6.,stock_per_ha,m3/ha,2025,rmk,managed,forest_land,spruce,,,,,,,,,,,,,166.268,3.4119429102507,smi_estimate,SMI 2025
+species_composition_2025,6.,stock_per_ha,m3/ha,2025,rmk,managed,forest_land,total,,,,,,,,,,,,,192.756,1.6065086510477,smi_estimate,SMI 2025
