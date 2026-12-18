@@ -37,7 +37,99 @@ ise koostab; kasutab saiti ülevaate, kontrolli ja enda sõnumite toetamiseks.
 | O7 | **Rahvusvaheline sobivus:** inglise keel, FAWS/FNAWS jt terminid, viited aruandlusele. | Partnerid ja EL-i suhtlus. |
 | O8 | **Haldus:** kes vastutab, mis versioon, kuidas veast teatada, kuidas uuendatakse järgmisel aastal. | Leht peab elama üle ühe projekti. |
 
-## 2. Hinnang: kas sait vastab ootustele
+## 2. Motivatsioon ja vajadused
+
+**Motivatsioon (miks ta selle lehe poole pöördub).**
+- *Vastutus:* vastutab SMI tulemuste kvaliteedi ja avaliku kasutuse eest; iga
+  väärtõlgendus langeb osakonnale tagasi.
+- *Usaldusväärsus:* tahab, et KAUR oleks metsandusvaidlustes see, kelle numbrit
+  usaldatakse, mitte see, kelle numbrit vaidlustatakse.
+- *Aja surve:* küsimused tulevad ootamatult ja vastus on vaja kiiresti.
+- *Muutuste selgitamine:* 2025. a metoodikaupdate tähendab, et ta peab selgitama,
+  miks numbrid erinevad varasemast.
+- *Organisatsiooni nähtavus:* soovib näidata, mida SMI annab ja kuhu see piirdub, et
+  suunata ootused ja vähendada ülelubamist.
+
+**Vajadused (Jobs-to-be-done kujul).**
+
+| ID | Kui ... | tahan ... | et ... |
+| --- | --- | --- | --- |
+| N1 | mind küsitakse numbri kohta | leida see ühe klikiga koos allika, aasta ja veaga | seda kaitsta |
+| N2 | arutatakse raiet | näha raiet kõrvuti juurdekasvu ja tagavaraga | hinnata survet ressursile |
+| N3 | väidetakse „tagavara langeb/kasvab“ | teada, kas muutus on statistiliselt tõeline | mitte öelda rohkem, kui andmed lubavad |
+| N4 | keegi ütleb „teie number oli eelmine aasta teine“ | näha vana ja uut aegrida kõrvuti ja põhjust | selgitada rahulikult |
+| N5 | valmistan ette teksti ministeeriumile | saada joonis/tabel, mida saab otse kasutada | säästa aega ja vältida ümbertippimist |
+| N6 | küsitakse struktuuri kohta | omandi, puuliigi, vanuse, majanduskategooria ja maakonna lõikeid | toetada planeerimist ja vestlust RMK, eraomanike ja ministeeriumiga |
+| N7 | küsitakse elurikkuse või kliima kohta | teada, mida SMI sel teemal ütleb ja mida mitte | jääda oma pädevuse piiresse |
+| N8 | partner EL-ist või ENFIN-ist küsib | inglisekeelset, rahvusvaheliselt mõistetavat materjali | tegutseda rahvusvaheliselt |
+| N9 | tuleb uus aasta | uuendada leht ilma märkamatute vigadeta | leht püsib kasulik |
+
+## 3. Uurimisküsimused, mida persoona soovib lehelt vastata
+
+Iga küsimus on tuletatud ühest või mitmest vajadusest. Veerus „Vastus saidil“ on seis
+`main` harus (avaldatud leht), „PR“ tähendab, et vastus on olemas avatud PR-is, kuid
+mitte avaldatud lehel. Andmete kättesaadavus põhineb andmestike nimekirjal
+(`datapackage.json`), mitte tabelite sisu kontrollil.
+
+### A. Seisund ja trend
+
+| RQ | Küsimus | Vajadus | Vastus saidil | Mis puudub |
+| --- | --- | --- | --- | --- |
+| RQ1 | Kui suur on metsamaa pindala ja kuidas see on muutunud? | N1 | ✔ Pealeht: KPI ja joonis (tabel 25, 1999–2025) | — |
+| RQ2 | Kui suur on tagavara ja kas see on stabiliseerunud? | N1, N3 | ◐ Pealeht: joonis, päis ütleb „stabiliseerunud“ | Päis väidab stabiliseerumist, kuid ei näita, et muutus pole eristatav nullist; vea definitsioon puudub (RQ14) |
+| RQ3 | Kui suur on raiemaht ja kuidas see on muutunud? | N1, N2 | ✔ Pealeht: raie KPI ja rühmad (aegrida 1999–2024) | Raie lõpeb 2024, tagavara 2025: on sildistatud, kuid võrdlus nõuab lugejalt tähelepanu |
+| **RQ4** | **Kui palju mets aastas juurde kasvab ja kui suur on raie sellest?** | **N2** | **✘ `main`; PR #4: ainult 2025. a juurdekasv (andmestik `increment_2025`), mudelipõhine ilma TÜ täienduseta** | **Juurdekasvu aegrida ja raie/juurdekasvu suhe puuduvad; workbook ei sisalda juurdekasvu aegrida (kontrollida)** |
+| RQ5 | Kas tagavara või pindala muutus on statistiliselt tõeline? | N3 | ✘ | Vea definitsioon teadmata; kattuvad viieaastased aknad; ühtegi testi ega usaldusriba aegreal |
+
+### B. Struktuur
+
+| RQ | Küsimus | Vajadus | Vastus saidil | Mis puudub |
+| --- | --- | --- | --- | --- |
+| RQ6 | Kuidas muutub puuliikide koosseis (okaspuu osakaal)? | N6 | ◐ Pealeht: pindala puuliigiti 1999–2025 | Okas-/lehtpuu koondosakaal ja tagavara puuliigiti aegrida puuduvad; PR #4 lisab 2025. a lõike |
+| RQ7 | Kui palju on noori, küpseid ja vanu puistuid? | N6 | ◐ Pealeht: vanuseklassid 2003 vs 2025 | Vanus × puuliik × kasvukoht PR #4-s. Raieküpsus (puuliigiti seaduslik või soovituslik vanus) on SMI-st väljas ja vajab välisallikat |
+| RQ8 | Kui suur osa metsast on majandatav ja kuhu liigub tagavara/juurdekasv/raie? | N2, N6 | ◐ Pealeht: pindala; majandatava/mittemajandatava aegread olemas | Tagavara ja juurdekasv majandatavas metsas PR #4-s; raie majandatavusega ei seostu |
+| RQ9 | Kuidas jagunevad pind, tagavara ja raie omanikuti (RMK / muu riik / eraisik / juriidiline isik)? | N6 | ◐ Pindala omanikuti andmetes, raie omanikuti andmetes | Pealehel nähtav ei ole; tagavara ja juurdekasv omanikuti PR #4-s |
+| RQ10 | Millised on maakondlikud erinevused? | N6 | ◐ Hektaritagavara maakonniti | Kaart puudub; raie/juurdekasv maakonniti pole workbookis (kontrollida) |
+
+### C. Kvaliteet, riskid, elurikkus
+
+| RQ | Küsimus | Vajadus | Vastus saidil | Mis puudub |
+| --- | --- | --- | --- | --- |
+| RQ11 | Kui palju on surnud puitu ja kahjustatud metsa? | N7 | PR #2 (lugu), PR #4 (tabelid) | Avaldatud lehel puudub; kahjustuse definitsioon ja läbi summeerimine on avatud |
+| RQ12 | Mida SMI elurikkuse kohta ütleb ja mida mitte? | N7 | PR #2 lugu „Elurikkuse tingimused“ | Avaldatud lehel puudub |
+| RQ13 | Millised on kasvukohatüübid ja boniteet (tootlikkus)? | N6 | PR #4 | Leht pooleli |
+
+### D. Usaldus ja metoodika
+
+| RQ | Küsimus | Vajadus | Vastus saidil | Mis puudub |
+| --- | --- | --- | --- | --- |
+| RQ14 | Kui täpne on number ja kuidas viga lugeda? | N1, N3 | ◐ Metoodika 5, vea sildid | Definitsioon (standardviga või CI, nivoo) puudub |
+| RQ15 | Miks erinevad numbrid varem avaldatust? | N4 | ◐ Metoodika 4: muutuste tabel | Vana vs uus aegrida kõrvuti puudub (ettekandes olemas) |
+| RQ16 | Kas see on ametlik ja kuidas viidata? | N1, N5 | ◐ Allikaviide ja soovituslik viide andmelehel | Staatuse lause, vastutaja, versioon ja püsilink numbrile puuduvad |
+| RQ17 | Mida SMI ei saa öelda? | N7 | ✔ Metoodika 7 | — |
+| RQ18 | Kuidas SMI seostub rahvusvahelise aruandlusega (FRA, Forest Europe, LULUCF)? | N8 | ◐ Metoodika 6, 7 (FAWS/FNAWS, loetelu) | Tabeli ja aruande vastavus, LULUCF maakasutuse muutuse maatriks (2023–24 aruandes) saidil puudub; inglise keel PR #3-s |
+| RQ19 | Millal tuleb uus aasta ja mis siis muutub? | N9 | ✘ | Uuendusplaan ja ajastus puuduvad |
+
+**Kokkuvõte.** 19 küsimusest vastab `main` täielikult 3-le (RQ1, RQ3, RQ17), osaliselt
+10-le, ei vasta 3-le (RQ4, RQ5, RQ19) ja 3 on ainult avatud PR-ides (RQ11–RQ13).
+Loendus on analüütiku hinnang; väärtus on selles, et **kõige olulisem küsimus
+(RQ4) on täiesti vastamata**, ja et RQ2 pealkiri väidab rohkem, kui lehel näidatud
+tõendid lubavad.
+
+### Leitud probleemid (uurimisküsimuste põhjal)
+
+| ID | Probleem | Seos |
+| --- | --- | --- |
+| P1 | Raie ja juurdekasvu vastandamist ei ole; kõige tundlikum küsimus jääb vastamata ja inimesed võrdlevad ise numbreid väljastpoolt. | RQ4, G1 |
+| P2 | Päis „tagavara on stabiliseerunud“ on tõlgendus, mitte mõõdetud fakt: viga on defineerimata ja aastad kattuvad. Eristamata trend võib osutuda ka „vähenemiseks“ või „kasvuks“. | RQ2, RQ5, G3 |
+| P3 | Juurdekasvu ainult 2025. a lõige, mudelipõhine; selle võrdlemine uue meetodiga arvutatud tagavara aegreaga võib tekitada ebakõla. | RQ4, G2 |
+| P4 | Metoodikamuutuse mõju on selgitatud, aga mitte näidatud. | RQ15, G6 |
+| P5 | Leht ei ütle, kelle hääl see on, ega mis staatus on tal ametliku avaldusega võrreldes. | RQ16, G4, G5 |
+| P6 | Tähtsad struktuurküsimused (omand, kasvukoht, kahjustused, surnud puit) on PR-ides, mitte avaldatud. | RQ9, RQ11–13, G7 |
+| P7 | Raie ja tagavara aastad ei lange kokku (2024 vs 2025). | RQ3, G16 |
+| P8 | Ühtegi küsimust ei toeta „mida peaksin selle põhjal tegema“ või „kus vaadata edasi“; leht on tulemuste, mitte otsuse tugi. Soovitus: iga osa lõppu 1–2 lauset „mida see tähendab / ei tähenda“. | N2, N3 |
+
+## 4. Hinnang: kas sait vastab ootustele
 
 Skaala: ✔ täidetud, ◐ osaliselt, ✘ puudub. „PR“ tähendab: olemas avatud PR-is, aga
 avaldatud lehel (`main`) veel mitte. Hinnang põhineb koodi ja lehetekstide lugemisel;
@@ -59,7 +151,7 @@ juhataja jaoks **kitsas sisu poolest** (puudub juurdekasv ja raie/juurdekasvu su
 kõige tundlikum poliitiline küsimus) ja **kolmandas isikus kirjutatud** (ei ole
 selge, kelle hääl see on).
 
-## 3. Lüüsianalüüs
+## 5. Lünkade analüüs
 
 Prioriteet: **P1** enne avalikku kasutuselevõttu; **P2** esimeses kvartalis;
 **P3** soovitav.
@@ -89,7 +181,7 @@ Prioriteet: **P1** enne avalikku kasutuselevõttu; **P2** esimeses kvartalis;
 **Märkus G6 kohta.** Ettekande joonist ei tohi „jooniselt maha lugeda“ ega seda tabelina
 esitada: see oleks sisuliselt väljamõeldud mõõtmine. Kasuta ainult KAURilt saadud numbreid.
 
-## 4. Tegevuste järjekord
+## 6. Tegevuste järjekord
 
 1. **Sisemised otsused/vastused (ei vaja koodi):** vea definitsioon (G3), juurdekasvu
    TÜ-versioon (G2), staatuse lause ja vastutaja (G4), vana aegrida (G6), litsents (G14).
@@ -103,14 +195,14 @@ esitada: see oleks sisuliselt väljamõeldud mõõtmine. Kasuta ainult KAURilt s
 7. **Omand ja maakonnakaart** (G12, G13).
 8. **Kvaliteet:** brauser/mobiil/WCAG (G19), uuendusprotsessi juhend (G15).
 
-## 5. Kuidas see kinnitada
+## 7. Kuidas see kinnitada
 
 Pooletunnine intervjuu päris metsaosakonna juhatajaga (või tema asetäitjaga) kolme
 küsimusega: (1) millal viimati vajasid SMI numbrit ja kust võtsid; (2) milline number
 tekitab kõige rohkem küsimusi; (3) mida sa ei julge sellelt lehelt otse edasi anda
-ja miks. Kui vastused llähevad tabelist erinevaks, uuenda seda dokumenti.
+ja miks. Kui vastused lähevad tabelist erinevaks, uuenda seda dokumenti.
 
-## 6. Kirjandus ja allikad
+## 8. Kirjandus ja allikad
 
 Kontrollitud 2026-12-18 (olemasolu veebist; sisu ei ole siin kokku võetud):
 
