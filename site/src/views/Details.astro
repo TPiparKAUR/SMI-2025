@@ -1,0 +1,433 @@
+---
+/**
+ * "Details" page: figures and diagrams that show how certain a number is and what can be concluded.
+ * All figures are server-rendered SVG with an accessible table. Error values exist in the results only
+ * for 2025 points, so time series carry no uncertainty bands (see docs/personas/coverage.md).
+ */
+import Base from "../layouts/Base.astro";
+import DetailFigure from "../components/DetailFigure.astro";
+import { path, type Lang } from "../i18n/routes";
+import { details } from "../i18n/pages/details";
+import { codelists, label, load } from "../lib/data";
+import { fmt as fmtLang } from "../lib/format";
+import { linear, pathOf, ticks } from "../lib/svg";
+import type { Row } from "../lib/types";
+
+interface Props {
+  lang: Lang;
+}
+const { lang } = Astro.props;
+const t = details(lang);
+const fmt = (v: number, d = 1) => fmtLang(v, d, lang);
+const signed = (v: number, d = 1) => `${v > 0 ? "+" : v < 0 ? "−" : ""}${fmt(Math.abs(v), d)}`;
+const lists = codelists();
+const owner = (code: string) => label(lists, "owner", code, lang);
+
+const ACCENT = "var(--accent)";
+const WARN = "#E69F00";
+const find = (rows: Row[], f: Partial<Row>) => rows.find((r) => Object.entries(f).every(([k, v]) => r[k as keyof Row] === v));
+const need = <T,>(v: T | undefined, what: string): T => {
+  if (v === undefined) throw new Error(`Details page: missing data for ${what}`);
+  return v;
+};
+
+// ---------- Data ----------
+const fl = load("forest_land_series");
+const series = (ind: string) => fl.filter((r) => r.indicator === ind && r.species === "total").sort((a, b) => a.year - b.year);
+const stock = series("growing_stock").map((r) => ({ year: r.year, v: r.value / 1000 }));
+const area = series("area");
+const counties = load("counties_2025");
+const stockErr = need(find(counties, { indicator: "growing_stock", county: "total", mgmt_category: "all" }), "stock error");
+const areaErr = need(find(counties, { indicator: "area", county: "total", mgmt_category: "all", land_category: "forest_land" }), "area error");
+const lastYear = stock.at(-1)!.year;
+const stockLast = stock.at(-1)!;
+const peak = stock.reduce((a, b) => (b.v > a.v ? b : a));
+const stockErrAbs = (stockLast.v * need(stockErr.rel_error_pct, "stock rel error")) / 100;
+
+// ---------- V1: stock series with the 2025 error ----------
+const W = 720;
+const H1 = 320;
+const m1 = { l: 56, r: 24, t: 28, b: 36 };
+const xs1 = linear([stock[0]!.year, lastYear], [m1.l, W - m1.r]);
+const yLo = Math.floor((Math.min(...stock.map((s) => s.v)) - 10) / 10) * 10;
+const yHi = Math.ceil((peak.v + 10) / 10) * 10;
+const ys1 = linear([yLo, yHi], [H1 - m1.b, m1.t]);
+const yt1 = ticks(yLo, yHi, 5);
+const xt1 = stock.map((s) => s.year).filter((y) => y % 5 === 0 || y === lastYear);
+const v1Path = pathOf(stock.map((s) => [xs1(s.year), ys1(s.v)]));
+
+// ---------- V2: change relative to last year's value, against the single-year error ----------
+const firstArea = area[0]!;
+const lastArea = area.at(-1)!;
+const changes = [
+  { label: t.v2RowArea(firstArea.year, lastArea.year), pct: ((lastArea.value - firstArea.value) / lastArea.value) * 100, err: need(areaErr.rel_error_pct, "area error") },
+  { label: t.v2RowStock(peak.year, lastYear), pct: ((stockLast.v - peak.v) / stockLast.v) * 100, err: need(stockErr.rel_error_pct, "stock error") },
+];
+const pctMax = Math.ceil(Math.max(...changes.map((c) => Math.max(Math.abs(c.pct), c.err))) / 2) * 2 + 2;
+const xs2 = linear([-pctMax, pctMax], [210, W - 24]);
+const H2 = 60 + changes.length * 90;
+
+// ---------- V3: harvest vs increment ----------
+const harvestRows = load("harvest_volume_series")
+  .filter((r) => r.owner === "all" && r.harvest_type === "total")
+  .sort((a, b) => a.year - b.year);
+const harvest = harvestRows.map((r) => ({ year: r.year, v: r.value / 1000 }));
+const hLast = harvest.at(-1)!;
+const incRows = load("increment_2025");
+const inc = need(find(incRows, { indicator: "increment", owner: "all", mgmt_category: "all", species: "total" }), "increment");
+const incV = inc.value / 1000;
+const incErr = (incV * need(inc.rel_error_pct, "increment error")) / 100;
+const ratio = (hLast.v / incV) * 100;
+const m3 = { l: 56, r: 24, t: 28, b: 36 };
+const xs3 = linear([harvest[0]!.year, 2025], [m3.l, W - m3.r]);
+const yMax3 = Math.ceil(Math.max(incV + incErr, ...harvest.map((h) => h.v)) / 2) * 2 + 2;
+const ys3 = linear([0, yMax3], [320 - m3.b, m3.t]);
+const yt3 = ticks(0, yMax3, 5);
+const xt3 = [1999, 2005, 2010, 2015, 2020, 2025];
+const v3Path = pathOf(harvest.map((h) => [xs3(h.year), ys3(h.v)]));
+
+// ---------- V4: new series with placeholder for the old one ----------
+const stock2000 = stock.filter((s) => s.year >= 2000);
+const xs4 = linear([2000, lastYear], [m1.l, W - m1.r]);
+const ys4 = linear([yLo, yHi], [H1 - m1.b, m1.t]);
+const v4Path = pathOf(stock2000.map((s) => [xs4(s.year), ys4(s.v)]));
+
+// ---------- V5: ownership ----------
+const byOwner = load("land_cover_by_owner_2025").filter((r) => r.indicator === "area" && r.land_category === "forest_land");
+const OWNERS = ["rmk", "other_state", "private_individuals", "legal_entities", "undetermined"];
+const ownerArea = OWNERS.map((o) => ({ o, v: need(find(byOwner, { owner: o }), `area ${o}`).value }));
+const areaTotal = ownerArea.reduce((s, r) => s + r.v, 0);
+const harvestAll = load("harvest_volume_series");
+const hv = (o: string) => need(find(harvestAll, { owner: o, harvest_type: "total", year: hLast.year }), `harvest ${o}`).value;
+const harvestRmk = hv("rmk");
+const harvestOther = hv("other");
+const harvestTotal = harvestRmk + harvestOther;
+const rmkAreaPct = (ownerArea[0]!.v / areaTotal) * 100;
+const rmkHarvestPct = (harvestRmk / harvestTotal) * 100;
+const bars5 = [
+  { label: t.v5Area, parts: [rmkAreaPct, 100 - rmkAreaPct] },
+  { label: t.v5Harvest, parts: [rmkHarvestPct, 100 - rmkHarvestPct] },
+];
+const xs5 = linear([0, 100], [170, W - 24]);
+
+// ---------- V8: error by indicator ----------
+const incErrPct = inc.rel_error_pct!;
+const items: { key: string; value: string; err: number }[] = [
+  { key: "forestArea", value: `${fmt(areaErr.value, 1)} ${lang === "en" ? "thousand ha" : "tuhat ha"}`, err: areaErr.rel_error_pct! },
+  { key: "stock", value: `${fmt(stockErr.value / 1000, 1)} ${lang === "en" ? "million m³" : "mln m³"}`, err: stockErr.rel_error_pct! },
+  { key: "stockHa", value: `${fmt(need(find(counties, { indicator: "stock_per_ha", county: "total" }), "stock/ha").value, 1)} m³/ha`, err: need(find(counties, { indicator: "stock_per_ha", county: "total" }), "stock/ha").rel_error_pct! },
+  { key: "increment", value: `${fmt(incV, 1)} ${lang === "en" ? "million m³/a" : "mln m³/a"}`, err: incErrPct },
+  ...(["non_managed", "restricted"] as const).map((m) => {
+    const r = need(find(counties, { indicator: "area", county: "total", mgmt_category: m }), m);
+    return { key: m === "non_managed" ? "nonManaged" : "restricted", value: `${fmt(r.value, 1)} ${lang === "en" ? "thousand ha" : "tuhat ha"}`, err: r.rel_error_pct! };
+  }),
+  ...OWNERS.map((o) => {
+    const r = need(find(byOwner, { owner: o }), o);
+    return { key: o, value: `${fmt(r.value, 1)} ${lang === "en" ? "thousand ha" : "tuhat ha"}`, err: need(r.rel_error_pct, `${o} error`) };
+  }),
+].sort((a, b) => a.err - b.err);
+const errMax = Math.ceil(Math.max(...items.map((i) => i.err)) / 5) * 5;
+const xs6 = linear([0, errMax], [290, W - 40]);
+const H6 = items.length * 28 + 50;
+
+// ---------- V6 crosswalk (0 none, 1 asked, 2 other source, 3 SMI lacks) ----------
+const CROSS: number[][] = [
+  [1, 1, 0, 0], // area
+  [1, 1, 1, 0], // stock
+  [1, 0, 0, 0], // managed
+  [0, 1, 0, 0], // species, age
+  [0, 1, 0, 0], // deadwood
+  [0, 0, 1, 0], // increment
+  [0, 0, 1, 2], // harvest
+  [0, 0, 3, 0], // land-use change
+];
+---
+
+<Base title={t.title} description={t.description} lang={lang}>
+  <div class="wrap">
+    <h1>{t.h1}</h1>
+    <p class="lead">{t.lead}</p>
+    <p class="note" set:html={t.honestHtml} />
+    <nav class="toc" aria-label={t.toc}>
+      <strong>{t.toc}:</strong>
+      <ul>{t.tocItems.map(([id, text]) => <li><a href={`#${id}`}>{text}</a></li>)}</ul>
+    </nav>
+
+    <h2 id="stock">{t.tocItems[0]![1]}</h2>
+    <DetailFigure
+      lang={lang}
+      id="v-stock"
+      title={t.v1Title(peak.year, fmt(peak.v), fmt(stockLast.v), lastYear)}
+      subtitle={t.v1Sub}
+      summary={t.v1Summary(fmt(stock[0]!.v), peak.year, fmt(peak.v), fmt(stockLast.v), fmt(stockErrAbs))}
+      badges={[{ text: t.badgeRecomputed, tone: "recomputed" }]}
+      source={t.v1Source}
+      note={t.v1Note(fmt(stockErr.rel_error_pct!, 2), fmt(stockErrAbs))}
+      table={{ columns: t.v1Cols, rows: stock.map((s) => [s.year, fmt(s.v)]) }}
+    >
+      <svg viewBox={`0 0 ${W} ${H1}`} font-size="13" aria-hidden="true">
+        <rect x={xs1(lastYear - 4)} y={m1.t} width={xs1(lastYear) - xs1(lastYear - 4)} height={H1 - m1.b - m1.t} fill={ACCENT} fill-opacity="0.08" />
+        <text x={xs1(lastYear) - 4} y={m1.t + 12} text-anchor="end" font-size="12" fill="currentColor" opacity="0.8">{t.v1Window}</text>
+        {yt1.map((v) => (
+          <g>
+            <line x1={m1.l} x2={W - m1.r} y1={ys1(v)} y2={ys1(v)} stroke="currentColor" stroke-opacity="0.12" />
+            <text x={m1.l - 8} y={ys1(v) + 4} text-anchor="end" fill="currentColor">{fmt(v, 0)}</text>
+          </g>
+        ))}
+        <text x={m1.l - 40} y={m1.t - 6} text-anchor="start" font-size="12" fill="currentColor" opacity="0.8">{t.v1Axis}</text>
+        {xt1.map((y) => <text x={xs1(y)} y={H1 - 12} text-anchor="middle" fill="currentColor">{y}</text>)}
+        <path d={v1Path} fill="none" stroke={ACCENT} stroke-width="2.5" />
+        <circle cx={xs1(peak.year)} cy={ys1(peak.v)} r="4.5" fill={ACCENT} />
+        <text x={xs1(peak.year)} y={ys1(peak.v) - 10} text-anchor="middle" fill="currentColor">{t.v1Peak(peak.year)}</text>
+        <line x1={xs1(lastYear)} x2={xs1(lastYear)} y1={ys1(stockLast.v + stockErrAbs)} y2={ys1(stockLast.v - stockErrAbs)} stroke="currentColor" stroke-width="2" />
+        {[1, -1].map((s) => <line x1={xs1(lastYear) - 5} x2={xs1(lastYear) + 5} y1={ys1(stockLast.v + s * stockErrAbs)} y2={ys1(stockLast.v + s * stockErrAbs)} stroke="currentColor" stroke-width="2" />)}
+        <circle cx={xs1(lastYear)} cy={ys1(stockLast.v)} r="4.5" fill={ACCENT} />
+        <text x={xs1(lastYear) - 10} y={ys1(stockLast.v - stockErrAbs) + 16} text-anchor="end" fill="currentColor">{t.v1ErrLabel}: ±{fmt(stockErrAbs)}</text>
+      </svg>
+    </DetailFigure>
+
+    <h2 id="change">{t.tocItems[1]![1]}</h2>
+    <DetailFigure
+      lang={lang}
+      id="v-change"
+      title={t.v2Title}
+      subtitle={t.v2Sub}
+      summary={t.v2Summary(signed(changes[0]!.pct), signed(changes[1]!.pct), fmt(changes[0]!.err, 2), fmt(changes[1]!.err, 2))}
+      badges={[{ text: t.badgeDerived, tone: "provisional" }]}
+      source={t.v2Source}
+      note={t.v2Note}
+      table={{ columns: t.v2Cols, rows: changes.map((c) => [c.label, signed(c.pct), `±${fmt(c.err, 2)}`]) }}
+    >
+      <svg viewBox={`0 0 ${W} ${H2}`} font-size="13" aria-hidden="true">
+        {ticks(-pctMax, pctMax, 6).map((v) => (
+          <g>
+            <line x1={xs2(v)} x2={xs2(v)} y1="24" y2={H2 - 34} stroke="currentColor" stroke-opacity={v === 0 ? 0.6 : 0.12} />
+            <text x={xs2(v)} y={H2 - 14} text-anchor="middle" fill="currentColor">{signed(v, 0)}</text>
+          </g>
+        ))}
+        <text x={W - 24} y="14" text-anchor="end" font-size="12" fill="currentColor" opacity="0.8">{t.v2Axis}</text>
+        {changes.map((c, i) => {
+          const y = 40 + i * 90;
+          return (
+            <g>
+              <text x="10" y={y + 22} fill="currentColor" font-weight="600">{c.label}</text>
+              <rect x={xs2(-c.err)} y={y} width={xs2(c.err) - xs2(-c.err)} height="56" fill="currentColor" fill-opacity="0.1" />
+              <rect x={Math.min(xs2(0), xs2(c.pct))} y={y + 8} width={Math.abs(xs2(c.pct) - xs2(0))} height="18" fill={ACCENT} />
+              <text x={xs2(c.pct) + (c.pct < 0 ? -6 : 6)} y={y + 22} text-anchor={c.pct < 0 ? "end" : "start"} fill="currentColor">{signed(c.pct)} %</text>
+              <text x={xs2(c.err) + 6} y={y + 46} fill="currentColor" opacity="0.85" font-size="12">±{fmt(c.err, 2)} %</text>
+            </g>
+          );
+        })}
+      </svg>
+      <p class="legend"><span class="sw acc"></span>{t.v2Change} <span class="sw grey"></span>{t.v2Err}</p>
+    </DetailFigure>
+
+    <h2 id="flows">{t.tocItems[2]![1]}</h2>
+    <DetailFigure
+      lang={lang}
+      id="v-flows"
+      title={t.v3Title(fmt(hLast.v), hLast.year, fmt(incV))}
+      subtitle={t.v3Sub}
+      summary={t.v3Summary(fmt(hLast.v), fmt(incV))}
+      badges={[{ text: t.badgeEstimate }, { text: t.badgeModel, tone: "provisional" }, { text: t.badgeDerived, tone: "provisional" }]}
+      source={t.v3Source}
+      table={{
+        columns: t.v3Cols,
+        rows: [...harvest.map((h) => [h.year, fmt(h.v), "–"]), [2025, "–", `${fmt(incV)} (±${fmt(incErr)})`]],
+      }}
+    >
+      <svg viewBox={`0 0 ${W} 320`} font-size="13" aria-hidden="true">
+        {yt3.map((v) => (
+          <g>
+            <line x1={m3.l} x2={W - m3.r} y1={ys3(v)} y2={ys3(v)} stroke="currentColor" stroke-opacity="0.12" />
+            <text x={m3.l - 8} y={ys3(v) + 4} text-anchor="end" fill="currentColor">{fmt(v, 0)}</text>
+          </g>
+        ))}
+        <text x={m3.l - 40} y={m3.t - 6} text-anchor="start" font-size="12" fill="currentColor" opacity="0.8">{t.v3Axis}</text>
+        {xt3.map((y) => <text x={xs3(y)} y={320 - 12} text-anchor="middle" fill="currentColor">{y}</text>)}
+        <path d={v3Path} fill="none" stroke={ACCENT} stroke-width="2.5" />
+        <circle cx={xs3(hLast.year)} cy={ys3(hLast.v)} r="4.5" fill={ACCENT} />
+        <line x1={xs3(2025)} x2={xs3(2025)} y1={ys3(incV + incErr)} y2={ys3(incV - incErr)} stroke={WARN} stroke-width="2" />
+        <circle cx={xs3(2025)} cy={ys3(incV)} r="6" fill="var(--bg)" stroke={WARN} stroke-width="3" />
+        <text x={xs3(2025) - 12} y={ys3(incV) - 12} text-anchor="end" fill="currentColor">{t.v3Increment}</text>
+        <text x={xs3(2024) - 6} y={ys3(4)} text-anchor="end" fill="currentColor">{t.v3Harvest}</text>
+      </svg>
+      <p class="legend"><span class="sw acc"></span>{t.v3Harvest} <span class="sw warn"></span>{t.v3Increment}; {t.v3Err}</p>
+      <p class="note-line" set:html={t.v3Note(fmt(ratio, 0), hLast.year)} />
+    </DetailFigure>
+
+    <h2 id="method">{t.tocItems[3]![1]}</h2>
+    <DetailFigure
+      lang={lang}
+      id="v-method"
+      title={t.v4Title}
+      subtitle={t.v4Sub}
+      summary={t.v4Summary}
+      badges={[{ text: t.badgeRecomputed, tone: "recomputed" }, { text: t.badgePlaceholder, tone: "unverified" }]}
+      source={t.v4Source}
+      note={t.v4Note}
+      table={{ columns: t.v1Cols, rows: stock2000.map((s) => [s.year, fmt(s.v)]) }}
+    >
+      <svg viewBox={`0 0 ${W} ${H1}`} font-size="13" aria-hidden="true">
+        {yt1.map((v) => (
+          <g>
+            <line x1={m1.l} x2={W - m1.r} y1={ys4(v)} y2={ys4(v)} stroke="currentColor" stroke-opacity="0.12" />
+            <text x={m1.l - 8} y={ys4(v) + 4} text-anchor="end" fill="currentColor">{fmt(v, 0)}</text>
+          </g>
+        ))}
+        <text x={m1.l - 40} y={m1.t - 6} text-anchor="start" font-size="12" fill="currentColor" opacity="0.8">{t.v1Axis}</text>
+        {xt1.filter((y) => y >= 2000).map((y) => <text x={xs4(y)} y={H1 - 12} text-anchor="middle" fill="currentColor">{y}</text>)}
+        <path d={v4Path} fill="none" stroke={ACCENT} stroke-width="2.5" />
+        <rect x={xs4(2006)} y={ys4(447)} width={xs4(2025) - xs4(2006)} height={ys4(423) - ys4(447)} rx="8" fill="none" stroke="currentColor" stroke-dasharray="6 5" stroke-opacity="0.6" />
+        <text x={(xs4(2006) + xs4(2025)) / 2} y={ys4(447) + 26} text-anchor="middle" fill="currentColor" font-weight="600">{t.v4Placeholder}</text>
+        <text x={(xs4(2006) + xs4(2025)) / 2} y={ys4(447) + 46} text-anchor="middle" font-size="12" fill="currentColor" opacity="0.85">{t.v4Old}</text>
+      </svg>
+      <p class="legend"><span class="sw acc"></span>{t.v4New} <span class="sw dash"></span>{t.v4Old}</p>
+      <h4>{t.v4TableTitle}</h4>
+      <div class="table-scroll">
+        <table class="data left">
+          <thead><tr>{t.v4TableCols.map((c) => <th scope="col">{c}</th>)}</tr></thead>
+          <tbody>{t.v4Rows.map((r) => <tr><th scope="row">{r[0]}</th><td>{r[1]}</td><td>{r[2]}</td><td>{r[3]}</td></tr>)}</tbody>
+        </table>
+      </div>
+    </DetailFigure>
+
+    <h2 id="owner">{t.tocItems[4]![1]}</h2>
+    <DetailFigure
+      lang={lang}
+      id="v-owner"
+      title={t.v5Title(fmt(rmkAreaPct, 0), fmt(rmkHarvestPct, 0))}
+      subtitle={t.v5Sub(hLast.year)}
+      summary={t.v5Summary(fmt(rmkAreaPct, 0), fmt(rmkHarvestPct, 0))}
+      badges={[{ text: t.badgeEstimate }, { text: t.badgeDerived, tone: "provisional" }]}
+      source={t.v5Source}
+      note={t.v5Note}
+      table={{
+        columns: t.v5Cols,
+        rows: ownerArea.map((r) => [owner(r.o), fmt(r.v, 1), fmt((r.v / areaTotal) * 100, 1)]),
+      }}
+    >
+      <svg viewBox={`0 0 ${W} 150`} font-size="13" aria-hidden="true">
+        {bars5.map((b, i) => {
+          const y = 20 + i * 56;
+          return (
+            <g>
+              <text x="10" y={y + 24} fill="currentColor" font-weight="600">{b.label}</text>
+              <rect x={xs5(0)} y={y} width={xs5(b.parts[0]!) - xs5(0)} height="36" fill={ACCENT} />
+              <rect x={xs5(b.parts[0]!)} y={y} width={xs5(100) - xs5(b.parts[0]!)} height="36" fill="currentColor" fill-opacity="0.18" />
+              <text x={xs5(0) + 8} y={y + 24} fill="#fff" font-weight="600">{t.v5Rmk} {fmt(b.parts[0]!, 0)} %</text>
+              <text x={xs5(100) - 8} y={y + 24} text-anchor="end" fill="currentColor">{t.v5Other} {fmt(b.parts[1]!, 0)} %</text>
+            </g>
+          );
+        })}
+      </svg>
+    </DetailFigure>
+
+    <h2 id="error">{t.tocItems[5]![1]}</h2>
+    <DetailFigure
+      lang={lang}
+      id="v-error"
+      title={t.v6Title}
+      subtitle={t.v6Sub}
+      summary={t.v6Summary(fmt(items[0]!.err, 1), fmt(items.at(-1)!.err, 0))}
+      badges={[{ text: t.badgeEstimate }, { text: t.badgeModel, tone: "provisional" }]}
+      source={t.v6Source}
+      note={t.v6Note}
+      table={{ columns: t.v6Cols, rows: items.map((i) => [t.v6Items[i.key] ?? i.key, i.value, fmt(i.err, 2)]) }}
+    >
+      <svg viewBox={`0 0 ${W} ${H6}`} font-size="13" aria-hidden="true">
+        {ticks(0, errMax, 5).map((v) => (
+          <g>
+            <line x1={xs6(v)} x2={xs6(v)} y1="8" y2={H6 - 28} stroke="currentColor" stroke-opacity="0.12" />
+            <text x={xs6(v)} y={H6 - 10} text-anchor="middle" fill="currentColor">{fmt(v, 0)}</text>
+          </g>
+        ))}
+        <text x={W - 40} y="10" text-anchor="end" font-size="12" fill="currentColor" opacity="0.8">{t.v6Axis}</text>
+        {items.map((it, i) => {
+          const y = 12 + i * 28;
+          return (
+            <g>
+              <text x="280" y={y + 14} text-anchor="end" fill="currentColor">{t.v6Items[it.key] ?? it.key}</text>
+              <rect x={xs6(0)} y={y + 2} width={xs6(it.err) - xs6(0)} height="16" fill={it.key === "increment" ? WARN : ACCENT} />
+              <text x={xs6(it.err) + 6} y={y + 15} fill="currentColor">{fmt(it.err, 1)}</text>
+            </g>
+          );
+        })}
+      </svg>
+    </DetailFigure>
+
+    <h2 id="report">{t.tocItems[6]![1]}</h2>
+    <DetailFigure
+      lang={lang}
+      id="v-report"
+      title={t.v7Title}
+      subtitle={t.v7Sub}
+      summary={t.v7Summary}
+      badges={[{ text: t.badgeUnverified, tone: "unverified" }]}
+      source={t.v7Source}
+      note={t.v7Note}
+      table={{
+        columns: ["", ...t.v7Cols],
+        rows: t.v7Rows.map((r, i) => [r, ...CROSS[i]!.map((c) => (c === 0 ? "–" : t.v7Legend[c - 1]!))]),
+      }}
+    >
+      <svg viewBox={`0 0 ${W} ${60 + t.v7Rows.length * 34}`} font-size="13" aria-hidden="true">
+        {t.v7Cols.map((c, j) => <text x={380 + j * 82} y="28" text-anchor="middle" font-weight="600" fill="currentColor">{c}</text>)}
+        {t.v7Rows.map((r, i) => {
+          const y = 44 + i * 34;
+          return (
+            <g>
+              <line x1="10" x2={W - 20} y1={y + 17} y2={y + 17} stroke="currentColor" stroke-opacity="0.1" />
+              <text x="10" y={y + 8} fill="currentColor">{r}</text>
+              {CROSS[i]!.map((c, j) => {
+                const cx = 380 + j * 82;
+                const cy = y + 4;
+                return c === 1 ? (
+                  <circle cx={cx} cy={cy} r="8" fill={ACCENT} />
+                ) : c === 2 ? (
+                  <circle cx={cx} cy={cy} r="7" fill="none" stroke={WARN} stroke-width="3" />
+                ) : c === 3 ? (
+                  <g stroke="currentColor" stroke-width="2.5"><line x1={cx - 6} x2={cx + 6} y1={cy - 6} y2={cy + 6} /><line x1={cx - 6} x2={cx + 6} y1={cy + 6} y2={cy - 6} /></g>
+                ) : null;
+              })}
+            </g>
+          );
+        })}
+      </svg>
+      <ul class="legend-list">
+        <li><svg width="16" height="16" aria-hidden="true"><circle cx="8" cy="8" r="7" fill={ACCENT} /></svg> {t.v7Legend[0]}</li>
+        <li><svg width="16" height="16" aria-hidden="true"><circle cx="8" cy="8" r="6" fill="none" stroke={WARN} stroke-width="3" /></svg> {t.v7Legend[1]}</li>
+        <li><svg width="16" height="16" aria-hidden="true"><g stroke="currentColor" stroke-width="2.5"><line x1="3" x2="13" y1="3" y2="13" /><line x1="3" x2="13" y1="13" y2="3" /></g></svg> {t.v7Legend[2]}</li>
+      </ul>
+    </DetailFigure>
+
+    <h2 id="landuse">{t.tocItems[7]![1]}</h2>
+    <div class="placeholder">
+      <h3>{t.v8Title}</h3>
+      <span class="badge unverified">{t.badgePlaceholder}</span>
+      <p set:html={t.v8Html} />
+    </div>
+    <p class="back"><a href={path("home", lang)}>{t.back}</a></p>
+  </div>
+</Base>
+
+<style>
+  .lead { max-width: var(--measure); font-size: 1.1rem; color: var(--ink-soft); }
+  .toc { display: flex; flex-wrap: wrap; gap: 8px 16px; align-items: baseline; margin: 24px 0; }
+  .toc ul { display: flex; flex-wrap: wrap; gap: 6px 14px; list-style: none; margin: 0; padding: 0; }
+  h2 { margin-top: 40px; }
+  h4 { margin: 20px 0 8px; }
+  .legend { display: flex; flex-wrap: wrap; gap: 4px 14px; align-items: center; font-size: 0.88rem; margin: 8px 0 0; }
+  .sw { display: inline-block; width: 14px; height: 14px; border-radius: 3px; margin-right: 4px; vertical-align: -2px; }
+  .sw.acc { background: var(--accent); }
+  .sw.grey { background: var(--ink-soft); opacity: 0.4; }
+  .sw.warn { background: #e69f00; }
+  .sw.dash { border: 2px dashed var(--ink-soft); }
+  .legend-list { list-style: none; padding: 0; margin: 8px 0 0; font-size: 0.88rem; display: grid; gap: 4px; }
+  .legend-list svg { vertical-align: -3px; margin-right: 6px; }
+  .placeholder { border: 2px dashed var(--rule); border-radius: var(--radius); padding: 20px; max-width: var(--measure); }
+  .placeholder h3 { margin: 0 0 8px; }
+  .back { margin-top: 32px; }
+  :global(.badge.unverified) { background: var(--warn-soft); }
+  :global(.data.left td), :global(.data.left th) { text-align: left; vertical-align: top; }
+</style>
