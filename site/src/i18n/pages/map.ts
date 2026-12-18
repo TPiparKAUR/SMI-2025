@@ -13,11 +13,11 @@ const et = {
   classes: "Klassid (viis võrdse suurusega rühma)",
   noError: "Selle näitaja suhtelist viga maakonna tasemel tabelis ei ole.",
   errorNote:
-    "Hinnangud on valimipõhised. Kui kahe maakonna väärtuste vahe on väiksem kui nende vigade summa, ei saa neid kindlalt eristada.",
+    "Hinnangud on valimipõhised. Võrdle maakondade väärtuste vahet nende veaga: suhteline viga (%) tuleb enne võrdlust teisendada absoluutarvuks (väärtus × viga / 100). Vea usaldusnivoo ei ole avaldatud, seega ei saa vahet ühe lävendiga „oluliseks“ või „ebaoluliseks“ kuulutada.",
   colCounty: "Maakond",
   colValue: "Väärtus",
   colError: "Suhteline viga, %",
-  source: "SMI 2025, tabel 24 (maakonnatabel). Piirid: Maa- ja Ruumiamet, haldus- ja asustusjaotus (EHAK), seisuga 01.11.2026 (andmefaili ekspordikuupäev). CRS: EPSG:3301 (L-EST97), lihtsustatud.",
+  source: "SMI 2025, tabel 24 (maakonnatabel). Piirid: Maa- ja Ruumiamet, haldus- ja asustusjaotus (EHAK), andmefail eksporditud 01.11.2026. CRS: EPSG:3301 (L-EST97), lihtsustatud.",
   selected: "Valitud maakond",
   none: "Vali kaardil maakond.",
 };
@@ -36,12 +36,12 @@ const en: typeof et = {
   classes: "Classes (five equal-count groups)",
   noError: "The county table has no relative error for this indicator.",
   errorNote:
-    "Estimates are sample-based. If the difference between two counties is smaller than the sum of their errors, they cannot be told apart with confidence.",
+    "Estimates are sample-based. Compare the difference between county values with their errors: the relative error (%) must first be converted to an absolute value (value × error / 100). The confidence level of the error is not published, so no single threshold can declare a difference significant or not.",
   colCounty: "County",
   colValue: "Value",
   colError: "Relative error, %",
   source:
-    "NFI 2025, table 24 (county table). Boundaries: Estonian Land and Spatial Development Board, administrative and settlement division (EHAK), file exported 2026-11-01. CRS: EPSG:3301 (L-EST97), simplified.",
+    "NFI 2025, table 24 (county table). Boundaries: Estonian Land and Spatial Development Board, administrative and settlement division (EHAK), data file exported 2026-11-01. CRS: EPSG:3301 (L-EST97), simplified.",
   selected: "Selected county",
   none: "Select a county on the map.",
 };
