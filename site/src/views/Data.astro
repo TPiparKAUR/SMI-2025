@@ -1,0 +1,93 @@
+---
+import fs from "node:fs";
+import path from "node:path";
+import Base from "../layouts/Base.astro";
+import { fmt as fmtLang } from "../lib/format";
+import { type Lang } from "../i18n/routes";
+import { dataPage } from "../i18n/pages/data";
+
+interface Resource {
+  name: string;
+  title: string;
+  title_et: string;
+  description: string;
+  source_sheet: string;
+  rows: number;
+  indicators: string[];
+}
+const pkg = JSON.parse(
+  fs.readFileSync(path.join(process.cwd(), "public", "data", "datapackage.json"), "utf-8"),
+) as { resources: Resource[]; sources: { path: string; sha256: string }[] };
+const base = import.meta.env.BASE_URL.replace(/\/$/, "");
+interface Props {
+  lang: Lang;
+}
+const { lang } = Astro.props;
+const t = dataPage[lang];
+const fmt = (v: number, d = 1) => fmtLang(v, d, lang);
+const repo = "https://github.com/TPiparKAUR/SMI-2025";
+---
+
+<Base lang={lang} title={t.title} description={t.description}>
+  <div class="wrap">
+    <h1>{t.h1}</h1>
+    <p class="lead">{t.lead}</p>
+
+    <h2>{t.h2Sets}</h2>
+    <div class="table-scroll">
+      <table class="data list">
+        <thead>
+          <tr>{t.cols.map((c) => <th scope="col">{c}</th>)}</tr>
+        </thead>
+        <tbody>
+          {pkg.resources.map((r) => (
+            <tr>
+              <th scope="row">
+                <strong>{lang === "en" ? r.title : r.title_et}</strong>
+                <span class="muted desc">{r.description}</span>
+              </th>
+              <td>{r.source_sheet.replace(".", "")}</td>
+              <td class="num">{fmt(r.rows, 0)}</td>
+              <td class="files">
+                <a href={`${base}/data/csv/${r.name}.csv`} download>CSV</a>
+                <a href={`${base}/data/${r.name}.json`}>JSON</a>
+                <a href={`${repo}/blob/main/data/processed/${r.name}.parquet`}>Parquet</a>
+              </td>
+            </tr>
+          ))}
+        </tbody>
+      </table>
+    </div>
+
+    <h2>{t.h2Columns}</h2>
+    <div class="prose">
+      <p>{t.columnsIntro}</p>
+      <Fragment set:html={t.columnsHtml(`${base}/data/codelists.json`)} />
+      <p>{t.fullDescription}: <a href={`${base}/data/datapackage.json`}>datapackage.json</a>.</p>
+    </div>
+
+    <h2>{t.h2Source}</h2>
+    <div class="prose">
+      <p>
+        {t.sourceLine}: <a href={pkg.sources[0]?.path}>{t.sourceFile}</a>, {t.sourceOrg}{" "}
+        <code class="hash">{pkg.sources[0]?.sha256}</code>
+      </p>
+      <p>{t.licenseHtml}</p>
+      <blockquote>{t.citation}</blockquote>
+      <p class="muted">
+        {t.codeLine}: <a href={repo}>GitHub</a>
+        (<a href={`${repo}/blob/main/docs/data-notes.md`}>{t.notes}</a>).
+      </p>
+    </div>
+  </div>
+</Base>
+
+<style>
+  .list th[scope="row"] { text-align: left; font-weight: 400; }
+  .desc { display: block; font-size: 0.85rem; margin-top: 2px; max-width: 70ch; }
+  .files a { margin-right: 10px; white-space: nowrap; }
+  .table-scroll { overflow-x: auto; }
+  .hash { word-break: break-all; font-size: 0.8rem; }
+  blockquote { margin: 0; padding: 12px 16px; background: var(--bg-soft); border-radius: var(--radius); }
+  code { font-size: 0.9em; }
+</style>

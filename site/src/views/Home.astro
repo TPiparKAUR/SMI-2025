@@ -1,0 +1,285 @@
+---
+import Base from "../layouts/Base.astro";
+import Kpi from "../components/Kpi.astro";
+import Figure from "../components/Figure.astro";
+import { path, type Lang } from "../i18n/routes";
+import { useUi } from "../i18n/ui";
+import { home } from "../i18n/pages/home";
+import { codelists, label, load, one } from "../lib/data";
+import { fmt as fmtLang } from "../lib/format";
+import { HARVEST_GROUP_COLORS, MGMT_COLORS, SPECIES_COLORS, SPECIES_ORDER } from "../lib/palette";
+import type { Row } from "../lib/types";
+
+interface Props {
+  lang: Lang;
+}
+const { lang } = Astro.props;
+const t = home[lang];
+const fmt = (v: number, d = 1) => fmtLang(v, d, lang);
+const ui = useUi(lang);
+const lists = codelists();
+const lab = (list: string, code: string) => label(lists, list, code, lang);
+
+// --- Headline figures (SMI 2025 tables 1, 4, 24 and series 34) ---
+const landCover = load("land_cover_2025");
+const forestLand = one(landCover, { indicator: "area", land_category: "forest_land", owner: "all" });
+const forestShare = one(landCover, { indicator: "share", land_category: "forest_land", owner: "all" });
+const mgmt = load("mgmt_categories_2025");
+const nonManagedArea = one(mgmt, { indicator: "area", mgmt_category: "non_managed", owner: "all" });
+const nonManagedShare = one(mgmt, { indicator: "share", mgmt_category: "non_managed", owner: "all" });
+const counties = load("counties_2025");
+const stockTotal = one(counties, { indicator: "growing_stock", county: "total" });
+const harvest = load("harvest_volume_series");
+const lastHarvestYear = Math.max(...harvest.map((r) => r.year));
+const harvestLast = one(harvest, { owner: "all", harvest_type: "total", year: lastHarvestYear });
+
+// --- Series ---
+const fl = load("forest_land_series");
+const total = (ind: string) =>
+  fl.filter((r) => r.indicator === ind && r.species === "total").sort((a, b) => a.year - b.year);
+const area = total("area");
+const stock = total("growing_stock");
+const first = area[0]!;
+const last = area.at(-1)!;
+const stockPeak = stock.reduce((a, b) => (b.value > a.value ? b : a));
+const stockLast = stock.at(-1)!;
+
+const speciesArea = fl.filter((r) => r.indicator === "area" && r.species !== "total");
+const species2025 = speciesArea.filter((r) => r.year === last.year).sort((a, b) => b.value - a.value);
+const topSpecies = species2025[0]!;
+const secondSpecies = species2025[1]!;
+
+const managed = load("forest_land_managed_series").filter((r) => r.indicator === "area" && r.species === "total");
+const nonManaged = load("forest_land_non_managed_series").filter((r) => r.indicator === "area" && r.species === "total");
+const nm1999 = nonManaged.find((r) => r.year === first.year)!;
+
+const ages = load("age_classes_series").filter((r) => r.species === "total");
+const AGE_ORDER = Object.keys(lists.age_class ?? {});
+const compareYear = 2003; // the presentation compares with 2003
+const ageRows = ages
+  .filter((r) => r.year === compareYear || r.year === last.year)
+  .sort((a, b) => AGE_ORDER.indexOf(a.age_class!) - AGE_ORDER.indexOf(b.age_class!));
+const ageLabel = (code: string) => lab("age_class", code);
+const oldClasses = ["101-110", "111-120", "121-130", "131-140", "141+"];
+const sumOld = (y: number) =>
+  ages.filter((r) => r.year === y && oldClasses.includes(r.age_class!)).reduce((s, r) => s + r.value, 0);
+
+const harvestGroups = harvest.filter((r) => r.owner === "all" && r.harvest_type === "subtotal");
+const recent = harvest
+  .filter((r) => r.owner === "all" && r.harvest_type === "total" && r.year > lastHarvestYear - 5)
+  .map((r) => r.value / 1000);
+
+const perHa = counties.filter((r) => r.indicator === "stock_per_ha" && r.county !== "total");
+const perHaTop = perHa.reduce((a, b) => (b.value > a.value ? b : a));
+const perHaLow = perHa.reduce((a, b) => (b.value < a.value ? b : a));
+
+const yearTable = (rows: Row[], digits = 1, scale = 1) =>
+  rows.map((r) => [r.year, fmt(r.value / scale, digits)]);
+const speciesLabels = Object.fromEntries(SPECIES_ORDER.map((s) => [s, lab("species", s)]));
+
+// Estonian names take the "-maa" ending ("Harjumaa"), so the suffix is dropped there; English keeps "County".
+// Estonian species names are common nouns (lower-case mid-sentence); English ones start with a proper noun ("Norway spruce").
+const speciesInSentence = (code: string) => (lang === "et" ? lab("species", code).toLowerCase() : lab("species", code));
+const countyName = (code: string) => t.countyShort(lab("county", code));
+---
+
+<Base lang={lang} title={t.title} description={t.description}>
+  <section class="hero">
+    <div class="wrap">
+      <p class="badge">{t.badge(last.year)}</p>
+      <h1>{t.h1}</h1>
+      <p class="lead">{t.lead}</p>
+      <div class="grid grid-kpi">
+        <Kpi lang={lang} label={t.kpiForestLand} value={forestLand.value} unit={ui.thousandHa} relError={forestLand.rel_error_pct}
+          note={t.kpiShare(fmt(forestShare.value, 1))} />
+        <Kpi lang={lang} label={t.kpiStock} value={stockTotal.value / 1000} unit={ui.millionM3} relError={stockTotal.rel_error_pct}
+          note={t.kpiStockNote} />
+        <Kpi lang={lang} label={t.kpiNonManaged} value={nonManagedShare.value} unit="%" relError={nonManagedArea.rel_error_pct}
+          note={t.kpiNonManagedNote(fmt(nonManagedArea.value, 1))} />
+        <Kpi lang={lang} label={t.kpiHarvest(lastHarvestYear)} value={harvestLast.value / 1000} unit={ui.millionM3}
+          note={t.kpiHarvestNote} />
+      </div>
+      <p class="muted small">
+        {t.errExplain}{" "}
+        <a href={path("methodology", lang, "#viga")}>{t.errLink}</a>
+      </p>
+    </div>
+  </section>
+
+  <div class="wrap">
+    <h2>{t.h2Land}</h2>
+    <div class="grid grid-2">
+      <Figure
+        lang={lang}
+        id="forest-area"
+        title={t.areaTitle(fmt(first.value, 0), fmt(last.value, 0))}
+        subtitle={t.areaSub(first.year, last.year)}
+        spec={{ kind: "line", data: area.map((r) => ({ x: r.year, y: r.value })), yLabel: ui.thousandHa, digits: 1 }}
+        table={{ columns: [t.yearCol, t.colThousandHa], rows: yearTable(area) }}
+        provenance="smi_estimate"
+        source={t.src25}
+        summary={t.areaSummary(first.year, fmt(first.value, 1), last.year, fmt(last.value, 1))}
+      />
+      <Figure
+        lang={lang}
+        id="growing-stock"
+        title={t.stockTitle(stockPeak.year, last.year, fmt(stockLast.value / 1000, 0))}
+        subtitle={t.stockSub(first.year, last.year)}
+        spec={{ kind: "line", data: stock.map((r) => ({ x: r.year, y: r.value / 1000 })), yLabel: ui.millionM3, digits: 1 }}
+        table={{ columns: [t.yearCol, t.colMillionM3], rows: yearTable(stock, 1, 1000) }}
+        provenance="smi_recomputed"
+        source={t.src25}
+        summary={t.stockSummary(stockPeak.year, fmt(stockPeak.value / 1000, 1), last.year, fmt(stockLast.value / 1000, 1))}
+      />
+    </div>
+    <p class="note">
+      {t.fiveYearNote} <a href={path("methodology", lang, "#viis-aastat")}>{t.readMore}</a>.
+    </p>
+
+    <h2>{t.h2Species}</h2>
+    <Figure
+      lang={lang}
+      id="species-area"
+      title={t.speciesTitle(last.year, speciesInSentence(topSpecies.species!), fmt(topSpecies.value, 0), speciesInSentence(secondSpecies.species!), fmt(secondSpecies.value, 0))}
+      subtitle={t.speciesSub(first.year, last.year)}
+      spec={{
+        kind: "facets",
+        data: speciesArea.map((r) => ({ x: r.year, y: r.value, series: r.species })),
+        order: [...SPECIES_ORDER],
+        colors: SPECIES_COLORS,
+        labels: speciesLabels,
+        yLabel: t.speciesUnit,
+        digits: 1,
+      }}
+      table={{
+        columns: [t.speciesCol, t.colYearHa(first.year), t.colYearHa(last.year)],
+        rows: SPECIES_ORDER.map((s) => [
+          speciesLabels[s]!,
+          fmt(speciesArea.find((r) => r.species === s && r.year === first.year)!.value, 1),
+          fmt(speciesArea.find((r) => r.species === s && r.year === last.year)!.value, 1),
+        ]),
+      }}
+      provenance="smi_estimate"
+      source={t.src25}
+      summary={species2025.map((r) => `${lab("species", r.species!)} ${fmt(r.value, 0)} ${t.speciesUnit}`).join(", ")}
+    />
+
+    <h2>{t.h2Mgmt}</h2>
+    <div class="grid grid-2">
+      <Figure
+        lang={lang}
+        id="mgmt-area"
+        title={t.mgmtTitle(fmt(nm1999.value, 0), fmt(nonManagedArea.value, 0))}
+        subtitle={t.mgmtSub(first.year, last.year)}
+        spec={{
+          kind: "area-stack",
+          data: [
+            ...nonManaged.map((r) => ({ x: r.year, y: r.value, series: "non_managed" })),
+            ...managed.map((r) => ({ x: r.year, y: r.value, series: "managed" })),
+          ],
+          order: ["non_managed", "managed"],
+          colors: MGMT_COLORS,
+          labels: { non_managed: t.nonManaged, managed: t.managed },
+          yLabel: ui.thousandHa,
+          digits: 1,
+        }}
+        table={{
+          columns: t.mgmtCols,
+          rows: nonManaged.map((r) => [r.year, fmt(r.value, 1), fmt(managed.find((m) => m.year === r.year)!.value, 1)]),
+        }}
+        provenance="smi_estimate"
+        source={t.mgmtSrc}
+        summary={t.mgmtSummary(last.year, fmt(nonManagedShare.value, 1))}
+      />
+      <Figure
+        lang={lang}
+        id="age-classes"
+        title={t.ageTitle(compareYear, sumOld(last.year) > sumOld(compareYear), fmt(sumOld(compareYear), 0), fmt(sumOld(last.year), 0))}
+        subtitle={t.ageSub(compareYear, last.year)}
+        spec={{
+          kind: "grouped-bar",
+          data: ageRows.map((r) => ({ x: ageLabel(r.age_class!).replace(" years", ""), y: r.value, series: String(r.year) })),
+          order: [String(compareYear), String(last.year)],
+          colors: { [String(compareYear)]: "#A8B5AD", [String(last.year)]: "#0B6E4F" },
+          yLabel: ui.thousandHa,
+          xLabel: t.ageX,
+          digits: 1,
+        }}
+        table={{
+          columns: t.ageCols(compareYear, last.year),
+          rows: AGE_ORDER.map((a) => [
+            ageLabel(a),
+            fmt(ageRows.find((r) => r.age_class === a && r.year === compareYear)!.value, 1),
+            fmt(ageRows.find((r) => r.age_class === a && r.year === last.year)!.value, 1),
+          ]),
+        }}
+        provenance="smi_estimate"
+        source={t.ageSrc}
+        summary={t.ageSummary}
+      />
+    </div>
+
+    <h2>{t.h2Harvest}</h2>
+    <Figure
+      lang={lang}
+      id="harvest"
+      title={t.harvestTitle(fmt(Math.min(...recent), 1), fmt(Math.max(...recent), 1))}
+      subtitle={t.harvestSub(first.year, lastHarvestYear)}
+      spec={{
+        kind: "bar-stack",
+        data: harvestGroups.map((r) => ({ x: r.year, y: r.value / 1000, series: r.harvest_group })),
+        order: ["regeneration", "tending", "other"],
+        colors: HARVEST_GROUP_COLORS,
+        labels: t.harvestLabels,
+        yLabel: ui.millionM3,
+        digits: 2,
+      }}
+      table={{
+        columns: [t.yearCol, t.harvestLabels.regeneration, t.harvestLabels.tending, t.harvestLabels.other],
+        rows: [...new Set(harvestGroups.map((r) => r.year))].map((y) => [
+          y,
+          ...["regeneration", "tending", "other"].map((g) =>
+            fmt((harvestGroups.find((r) => r.year === y && r.harvest_group === g)?.value ?? 0) / 1000, 2),
+          ),
+        ]),
+      }}
+      provenance="smi_estimate"
+      source={t.harvestSrc}
+      summary={t.harvestSummary(lastHarvestYear, fmt(harvestLast.value / 1000, 2))}
+    />
+
+    <h2>{t.h2Counties}</h2>
+    <Figure
+      lang={lang}
+      id="county-stock"
+      title={t.countyTitle(countyName(perHaTop.county!), countyName(perHaLow.county!))}
+      subtitle={t.countySub}
+      spec={{
+        kind: "hbar-error",
+        data: perHa.map((r) => ({
+          x: countyName(r.county!),
+          y: r.value,
+          err: r.rel_error_pct === undefined ? undefined : (r.value * r.rel_error_pct) / 100,
+        })),
+        xLabel: "m³/ha",
+        digits: 1,
+      }}
+      table={{
+        columns: t.countyCols,
+        rows: [...perHa]
+          .sort((a, b) => b.value - a.value)
+          .map((r) => [lab("county", r.county!), fmt(r.value, 1), fmt(r.rel_error_pct ?? NaN, 1)]),
+      }}
+      provenance="smi_recomputed"
+      source={t.countySrc}
+      summary={t.countySummary(lab("county", perHaTop.county!), fmt(perHaTop.value, 0), lab("county", perHaLow.county!), fmt(perHaLow.value, 0))}
+    />
+  </div>
+</Base>
+
+<style>
+  .hero { background: var(--bg-soft); padding: 48px 0 32px; border-bottom: 1px solid var(--rule); }
+  .hero .grid { margin-top: 28px; }
+  .small { font-size: 0.88rem; margin-top: 14px; }
+  .note { margin-top: 20px; }
+</style>

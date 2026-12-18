@@ -1,0 +1,139 @@
+---
+import Base from "../layouts/Base.astro";
+import { type Lang } from "../i18n/routes";
+import { methodology } from "../i18n/pages/methodology";
+
+interface Props {
+  lang: Lang;
+}
+const { lang } = Astro.props;
+const t = methodology[lang];
+---
+
+<Base lang={lang} title={t.title} description={t.description}>
+  <div class="wrap">
+    <h1>{t.h1}</h1>
+    <p class="lead">{t.lead}</p>
+
+    <h2 id="valim">{t.h2Sample}</h2>
+    <div class="two">
+      <div class="prose">
+        <Fragment set:html={t.sampleHtml} />
+        <p class="muted">{t.schematic}</p>
+      </div>
+      <figure class="diagram">
+        <svg viewBox="0 0 360 360" role="img" aria-label={t.tractAria}>
+          <rect x="60" y="60" width="240" height="240" fill="none" stroke="currentColor" stroke-opacity="0.5" stroke-width="2" />
+          <!-- plots every 200 m: tagavara at 400 and 800 m, kasvukoha at 200 and 600 m -->
+          {[0, 1, 2, 3].map((side) =>
+            [1, 2, 3, 4].map((k) => {
+              const t = (k * 240) / 4;
+              const [x, y] = side === 0 ? [60 + t, 60] : side === 1 ? [300, 60 + t] : side === 2 ? [300 - t, 300] : [60, 300 - t];
+              const stock = k % 2 === 0;
+              return stock ? (
+                <g><circle cx={x} cy={y} r="13" fill="#0B6E4F" fill-opacity="0.15" stroke="#0B6E4F" /><circle cx={x} cy={y} r="5" fill="#0B6E4F" /></g>
+              ) : (
+                <circle cx={x} cy={y} r="13" fill="#E69F00" fill-opacity="0.2" stroke="#E69F00" />
+              );
+            }),
+          )}
+          <text x="180" y="40" text-anchor="middle" font-size="13" fill="currentColor">800 m</text>
+          <text x="40" y="180" text-anchor="middle" font-size="13" fill="currentColor" transform="rotate(-90 40 180)">800 m</text>
+          <text x="180" y="185" text-anchor="middle" font-size="13" fill="currentColor" opacity="0.7">{t.tract}</text>
+        </svg>
+        <figcaption>
+          <span><svg width="14" height="14" aria-hidden="true"><circle cx="7" cy="7" r="5" fill="#0B6E4F" /></svg> {t.legendStock}</span>
+          <span><svg width="14" height="14" aria-hidden="true"><circle cx="7" cy="7" r="6" fill="#E69F00" fill-opacity="0.4" stroke="#E69F00" /></svg> {t.legendSite}</span>
+        </figcaption>
+      </figure>
+    </div>
+
+    <h2 id="voog">{t.h2Flow}</h2>
+    <ol class="flow">
+      {t.steps.map((s) => (
+        <li class:list={["step", { changed: s.changed }]}>
+          <span class="n">{s.n}</span>
+          <strong>{s.name}</strong>
+          <ul>{s.lines.map((l) => <li>{l}</li>)}</ul>
+          {s.changed && <span class="badge recomputed">{t.changedBadge}</span>}
+        </li>
+      ))}
+    </ol>
+    <p class="prose">{t.flowNote}</p>
+
+    <h2 id="viis-aastat">{t.h2Five}</h2>
+    <div class="prose"><Fragment set:html={t.fiveHtml} /></div>
+    <figure class="diagram wide">
+      <svg viewBox="0 0 720 150" role="img" aria-label={t.fiveAria}>
+        {[2020, 2021, 2022, 2023, 2024, 2025].map((y, i) => (
+          <text x={150 + i * 95 + 42} y="22" text-anchor="middle" font-size="13" fill="currentColor">{y}</text>
+        ))}
+        <text x="10" y="64" font-size="14" font-weight="600" fill="currentColor">{t.smi24}</text>
+        {[0, 1, 2, 3, 4].map((i) => (
+          <rect x={150 + i * 95} y="44" width="85" height="30" rx="6" fill="#A8B5AD" fill-opacity="0.6" />
+        ))}
+        <text x="10" y="114" font-size="14" font-weight="600" fill="currentColor">{t.smi25}</text>
+        {[1, 2, 3, 4, 5].map((i) => (
+          <rect x={150 + i * 95} y="94" width="85" height="30" rx="6" fill="#0B6E4F" fill-opacity={i === 5 ? 1 : 0.6} />
+        ))}
+      </svg>
+      <figcaption class="muted">{t.fiveCaption}</figcaption>
+    </figure>
+
+    <h2 id="muutused-2025">{t.h2Changes}</h2>
+    <p class="prose" set:html={t.changesIntroHtml} />
+    <div class="table-scroll">
+      <table class="data changes">
+        <thead><tr>{t.changesCols.map((c) => <th scope="col">{c}</th>)}</tr></thead>
+        <tbody>
+          {t.changes.map((c) => (
+            <tr><th scope="row">{c.what}</th><td>{c.before}</td><td>{c.after}</td><td>{c.effect}</td></tr>
+          ))}
+        </tbody>
+      </table>
+    </div>
+    <p class="muted small">{t.changesSources}</p>
+
+    <h2 id="viga">{t.h2Error}</h2>
+    <div class="prose">
+      <Fragment set:html={t.errorHtml} />
+      <p class="note">{t.errorCaveat}</p>
+      <p class="muted small" set:html={t.errorSourceHtml} />
+    </div>
+
+    <h2 id="majanduskategooriad">{t.h2Mgmt}</h2>
+    <div class="cats">
+      {t.cats.map((c) => <div class="cat"><strong>{c.name}</strong><p>{c.text}</p></div>)}
+    </div>
+    <div class="prose"><Fragment set:html={t.mgmtHtml} /></div>
+
+    <h2 id="kasutus">{t.h2Use}</h2>
+    <div class="grid grid-2">
+      <div class="note"><strong>{t.suitsTitle}</strong><ul>{t.suits.map((x) => <li>{x}</li>)}</ul></div>
+      <div class="note warn"><strong>{t.unsuitTitle}</strong><ul>{t.unsuits.map((x) => <li>{x}</li>)}</ul></div>
+    </div>
+  </div>
+</Base>
+
+<style>
+  .two { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 360px); gap: 32px; align-items: start; }
+  @media (max-width: 800px) { .two { grid-template-columns: 1fr; } }
+  .diagram { margin: 0; }
+  .diagram > svg { width: 100%; height: auto; color: var(--ink); }
+  .diagram figcaption { display: flex; flex-direction: column; gap: 6px; font-size: 0.9rem; margin-top: 8px; }
+  .diagram.wide { max-width: 760px; margin-top: 12px; }
+  .flow { list-style: none; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 16px; counter-reset: step; }
+  .step { position: relative; border: 1px solid var(--rule); border-radius: var(--radius); padding: 16px 16px 16px 56px; }
+  .step.changed { border: 2px solid var(--accent); background: var(--accent-soft); }
+  .step .n { position: absolute; left: 16px; top: 14px; width: 28px; height: 28px; border-radius: 50%; background: var(--accent); color: #fff; display: grid; place-items: center; font-weight: 700; }
+  .step ul { margin: 6px 0 0; padding-left: 18px; color: var(--ink-soft); font-size: 0.93rem; }
+  .step .badge { margin-top: 8px; }
+  .changes td, .changes th { text-align: left !important; vertical-align: top; }
+  .table-scroll { overflow-x: auto; }
+  .small { font-size: 0.88rem; }
+  .cats { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 16px; margin-bottom: 16px; }
+  .cat { border: 1px solid var(--rule); border-radius: var(--radius); padding: 16px; }
+  .cat p { margin: 6px 0 0; color: var(--ink-soft); }
+  .note ul { margin: 8px 0 0; padding-left: 18px; }
+  .note.warn { border-left-color: #E69F00; }
+</style>

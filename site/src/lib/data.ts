@@ -25,6 +25,7 @@ export function one(rows: Row[], filters: Partial<Row>): Row {
   return hits[0]!;
 }
 
-export function label(lists: Codelists, list: string, code: string): string {
-  return lists[list]?.[code]?.et ?? code;
+/** Codelist label in a language (Estonian by default); falls back to the code. */
+export function label(lists: Codelists, list: string, code: string, lang: "et" | "en" = "et"): string {
+  return lists[list]?.[code]?.[lang] ?? code;
 }
