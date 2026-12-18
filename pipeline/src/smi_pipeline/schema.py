@@ -55,6 +55,7 @@ UNITS: Final[dict[str, str]] = {
     "harvest_volume_dead": "1000 m3",
     "share_growing_stock": "%",
     "share_deadwood": "%",
+    "deadwood_share_of_stock": "%",
     "share_increment": "%",
     "share_volume": "%",
     "stand_age": "a",

@@ -48,6 +48,7 @@ export const INDICATORS: Record<string, IndicatorDef> = {
   increment_per_ha: { label: "Hektari juurdekasv", unit: "m³/ha/a", digits: 2 },
   deadwood_stock: { label: "Surnud puidu tagavara", unit: "tuhat m³", digits: 0 },
   share_deadwood: { label: "Surnud puidu osakaal", unit: "%", digits: 1 },
+  deadwood_share_of_stock: { label: "Surnud puidu osakaal kogutagavarast (elusad + surnud)", unit: "%", digits: 1 },
   deadwood_per_ha: { label: "Surnud puit hektari kohta", unit: "m³/ha", digits: 1 },
   harvest_area: { label: "Raiutud pind", unit: "tuhat ha", digits: 1 },
   harvest_volume: { label: "Raiemaht", unit: "tuhat m³", digits: 0 },
