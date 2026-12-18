@@ -89,3 +89,6 @@ table.data thead th { font-weight: 600; color: var(--ink-soft); }
 }
 .anchor-link { margin-left: 8px; font-size: 0.8em; opacity: 0; text-decoration: none; }
 h2:hover > .anchor-link, h3:hover > .anchor-link, .anchor-link:focus { opacity: 1; }
+
+/* Observable Plot colour legends default to 10 px; keep them readable. */
+.chart [class*="-swatches"] { font-size: 0.85rem; }
