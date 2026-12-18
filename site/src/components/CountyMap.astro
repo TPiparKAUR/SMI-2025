@@ -92,7 +92,7 @@ const maps = DEFS.map((def) => {
   // Equal (at displayed precision) values must share a class, so classing uses the first rank of each value.
   const shown = (v: number) => v.toFixed(def.digits);
   const cls = new Map(
-    data.map((d, i) => {
+    data.map((d) => {
       const first = data.findIndex((x) => shown(x.value) === shown(d.value));
       return [d.code, Math.floor((first * 5) / data.length)] as const;
     }),
@@ -107,7 +107,7 @@ const maps = DEFS.map((def) => {
 const name = (code: string) => label(lists, "county", code, lang);
 ---
 
-<section class="map-section" data-county-map>
+<section class="map-section" data-county-map data-basemap-fail={t.basemapFail}>
   <h2>{t.h2}</h2>
   <p class="lead">{t.lead}</p>
   <p class="control">
@@ -120,6 +120,7 @@ const name = (code: string) => label(lists, "county", code, lang);
     <label><input type="checkbox" id="map-basemap" checked /> {t.basemapToggle}</label>
   </p>
   <p class="muted small">{t.basemapPrivacy}</p>
+  <p class="muted small" role="status" data-basemap-status></p>
   <p class="muted">{t.hint}</p>
 
   {maps.map((m, i) => (
@@ -154,7 +155,7 @@ const name = (code: string) => label(lists, "county", code, lang);
             ))}
           </ul>
           <p class="note">{m.hasError ? t.errorNote : t.noError}</p>
-          <div class="table-scroll">
+          <div class="table-scroll" tabindex="0" role="region" aria-label={`${t.indicators[m.def.key]}, ${t.colValue}`}>
             <table class="data">
               <thead>
                 <tr><th scope="col">{t.colCounty}</th><th scope="col">{t.colValue} ({m.def.unit})</th>{m.hasError && <th scope="col">{t.colError}</th>}</tr>
@@ -176,7 +177,7 @@ const name = (code: string) => label(lists, "county", code, lang);
 
 <style>
   .control { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
-  .control select { font: inherit; padding: 6px 8px; }
+  .control select { font: inherit; padding: 6px 8px; max-width: 100%; min-width: 0; }
   .map-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 340px), 1fr)); gap: 24px; align-items: start; }
   .map-svg { width: 100%; max-height: 520px; display: block; }
   .county { stroke: var(--bg); stroke-width: 1.2; cursor: pointer; fill-opacity: 0.78; }
@@ -202,10 +203,26 @@ const name = (code: string) => label(lists, "county", code, lang);
   const toggle = root.querySelector<HTMLInputElement>("#map-basemap")!;
   const images = [...root.querySelectorAll<SVGImageElement>(".basemap")];
   let near = false;
+  const status = root.querySelector<HTMLElement>("[data-basemap-status]")!;
+  const failText = root.dataset.basemapFail ?? "";
   const load = () => {
     if (!near || !toggle.checked) return;
-    for (const img of images) if (!img.getAttribute("href")) img.setAttribute("href", img.dataset.src ?? "");
+    for (const img of images) {
+      if (img.getAttribute("href")) continue;
+      img.setAttribute("referrerpolicy", "no-referrer"); // do not send the page address to the Land Board
+      img.setAttribute("href", img.dataset.src ?? "");
+    }
   };
+  // Fallback: if the Land Board server does not answer, drop the image; the county map stays usable.
+  for (const img of images) {
+    img.addEventListener("error", () => {
+      img.style.display = "none";
+      status.textContent = failText;
+    });
+    img.addEventListener("load", () => {
+      status.textContent = "";
+    });
+  }
   toggle.addEventListener("change", () => {
     root.dataset.basemap = toggle.checked ? "on" : "off";
     load();

@@ -13,12 +13,13 @@ const et = {
   classes: "Klassid (viis võrdse suurusega rühma)",
   noError: "Selle näitaja suhtelist viga maakonna tasemel tabelis ei ole.",
   errorNote:
-    "Hinnangud on valimipõhised. Kui kahe maakonna väärtuste vahe on väiksem kui nende vigade summa, ei saa neid kindlalt eristada.",
+    "Hinnangud on valimipõhised. Võrdle maakondade väärtuste vahet nende veaga: suhteline viga (%) tuleb enne võrdlust teisendada absoluutarvuks (väärtus × viga / 100). Vea usaldusnivoo ei ole avaldatud, seega ei saa vahet ühe lävendiga „oluliseks“ või „ebaoluliseks“ kuulutada.",
   colCounty: "Maakond",
   colValue: "Väärtus",
   colError: "Suhteline viga, %",
-  source: "SMI 2025, tabel 24 (maakonnatabel). Piirid: Maa- ja Ruumiamet, haldus- ja asustusjaotus (EHAK), seisuga 01.11.2026 (andmefaili ekspordikuupäev). CRS: EPSG:3301 (L-EST97), lihtsustatud.",
+  source: "SMI 2025, tabel 24 (maakonnatabel). Piirid: Maa- ja Ruumiamet, haldus- ja asustusjaotus (EHAK), andmefail eksporditud 01.11.2026. CRS: EPSG:3301 (L-EST97), lihtsustatud.",
   basemapToggle: "Näita hallikat taustakaarti",
+  basemapFail: "Taustakaarti ei õnnestunud Maa- ja Ruumiameti serverist laadida. Maakonnakaart ja tabel töötavad ilma selleta.",
   basemapPrivacy:
     "Taustakaart laetakse Maa- ja Ruumiameti serverist (kaart.maaamet.ee), mistõttu jõuab sinu IP-aadress ja brauseri andmed sellele serverile. Kaart laetakse alles siis, kui jõuad selle jaotuseni; taustakaardi saad välja lülitada.",
   basemapCredit: "Taustakaart: Maa- ja Ruumiamet (Republic of Estonia Land and Spatial Development Board), hallkaart, WMS, päring tehakse kaardi nägemisel.",
@@ -40,13 +41,14 @@ const en: typeof et = {
   classes: "Classes (five equal-count groups)",
   noError: "The county table has no relative error for this indicator.",
   errorNote:
-    "Estimates are sample-based. If the difference between two counties is smaller than the sum of their errors, they cannot be told apart with confidence.",
+    "Estimates are sample-based. Compare the difference between county values with their errors: the relative error (%) must first be converted to an absolute value (value × error / 100). The confidence level of the error is not published, so no single threshold can declare a difference significant or not.",
   colCounty: "County",
   colValue: "Value",
   colError: "Relative error, %",
   source:
-    "NFI 2025, table 24 (county table). Boundaries: Estonian Land and Spatial Development Board, administrative and settlement division (EHAK), file exported 2026-11-01. CRS: EPSG:3301 (L-EST97), simplified.",
+    "NFI 2025, table 24 (county table). Boundaries: Estonian Land and Spatial Development Board, administrative and settlement division (EHAK), data file exported 2026-11-01. CRS: EPSG:3301 (L-EST97), simplified.",
   basemapToggle: "Show grey basemap",
+  basemapFail: "The basemap could not be loaded from the Land and Spatial Development Board server. The county map and table work without it.",
   basemapPrivacy:
     "The basemap is loaded from the Estonian Land and Spatial Development Board server (kaart.maaamet.ee), so your IP address and browser details reach that server. It loads only when you scroll to this section, and you can switch it off.",
   basemapCredit: "Base map: Republic of Estonia Land and Spatial Development Board, grayscale map (WMS), requested when the map is in view.",

@@ -9,6 +9,7 @@ const et = {
   skip: "Liigu sisu juurde",
   navLabel: "Peamenüü",
   langSwitch: "Language",
+  otherLangName: "English",
   nav: { tables: "2025. aasta tabelid", stories: "Lood", details: "Detailid", home: "Ülevaade", explorer: "Andmete uurija", methodology: "Metoodika", data: "Andmed" },
   footerLinks: { collected: "Mida SMI kogub", glossary: "Sõnastik ja KKK", resources: "Allikad ja metaandmed" },
   footerSource:
@@ -16,7 +17,7 @@ const et = {
   footerEstimates: "SMI tulemused on statistilised hinnangud. Kõik numbrid on koos veaga leitavad",
   footerDataPage: "andmete lehelt",
   footerCode: "Kood MIT litsentsiga",
-  footerNoTracking: "Leht ei kasuta küpsiseid ega jälgimist. Ainus kolmanda osapoole päring on maakonnakaardi valikuline taustakaart Maa- ja Ruumiameti serverist.",
+  footerNoTracking: "Leht ei kasuta küpsiseid ega jälgimist. Kui maakonnakaardi taustakaart on sisse lülitatud, laeb sinu brauser selle otse Maa- ja Ruumiameti serverist (kaart.maaamet.ee) ja sinu IP-aadress jõuab sellele serverile; see on lehe ainus kolmanda osapoole päring.",
   footerVersion: "leht v",
   footerBuilt: "ehitatud",
   footerStatus: "staatus ja vastutus",
@@ -38,6 +39,7 @@ const en: Strings = {
   skip: "Skip to content",
   navLabel: "Main menu",
   langSwitch: "Keel",
+  otherLangName: "eesti keel",
   nav: { tables: "2025 tables", stories: "Stories", details: "Details", home: "Overview", explorer: "Data explorer", methodology: "Methodology", data: "Data" },
   footerLinks: { collected: "What the NFI collects", glossary: "Glossary and FAQ", resources: "Sources and metadata" },
   footerSource:
@@ -45,7 +47,7 @@ const en: Strings = {
   footerEstimates: "NFI results are statistical estimates. Every number is available with its error on the",
   footerDataPage: "data page",
   footerCode: "Code under the MIT licence",
-  footerNoTracking: "This site uses no cookies or tracking. The only third-party request is the optional basemap of the county map, loaded from the Estonian Land and Spatial Development Board.",
+  footerNoTracking: "This site uses no cookies or tracking. When the county map basemap is switched on, your browser loads it directly from the Estonian Land and Spatial Development Board server (kaart.maaamet.ee), so your IP address reaches that server; this is the only third-party request.",
   footerVersion: "site v",
   footerBuilt: "built",
   footerStatus: "status and responsibility",

@@ -55,7 +55,7 @@ const otherLang: Lang = lang === "et" ? "en" : "et";
             ))}
             {route && (
               <li class="lang">
-                <a href={path(route, otherLang)} hreflang={otherLang} lang={otherLang} aria-label={ui.langSwitch}>
+                <a href={path(route, otherLang)} hreflang={otherLang} lang={otherLang} aria-label={`${otherLang.toUpperCase()}: ${ui.otherLangName}`}>
                   {otherLang.toUpperCase()}
                 </a>
               </li>
@@ -90,15 +90,35 @@ const otherLang: Lang = lang === "et" ? "en" : "et";
       // Keritavad alad peavad olema klaviatuuriga fokuseeritavad ja nimega (WCAG 2.1.1, 4.1.2).
       (function () {
         var en = document.documentElement.lang === "en";
+        var suffix = en ? " (scrollable)" : " (keritav)";
+        var regions = [];
         document.querySelectorAll(".table-scroll").forEach(function (el) {
           if (el.hasAttribute("tabindex")) return;
           var scope = el.closest("figure, section, article") || document.querySelector("main");
           var h = scope && scope.querySelector("h2, h3");
-          var name = (h && h.textContent.trim()) || document.title;
           el.setAttribute("tabindex", "0");
           el.setAttribute("role", "region");
-          el.setAttribute("aria-label", name + (en ? " (scrollable)" : " (keritav)"));
+          regions.push({ el: el, name: ((h && h.textContent.trim()) || document.title) });
         });
+        // Landmark-like regions need distinct names: number repeated ones.
+        var seen = {};
+        regions.forEach(function (r) { seen[r.name] = (seen[r.name] || 0) + 1; });
+        var idx = {};
+        regions.forEach(function (r) {
+          idx[r.name] = (idx[r.name] || 0) + 1;
+          var n = seen[r.name] > 1 ? " " + idx[r.name] + "/" + seen[r.name] : "";
+          r.el.setAttribute("aria-label", r.name + n + suffix);
+        });
+        // Chart canvases keep role="img"; they only join the tab order when they really scroll.
+        var canvases = document.querySelectorAll(".canvas");
+        function sync() {
+          canvases.forEach(function (c) {
+            if (c.scrollWidth > c.clientWidth + 1) c.setAttribute("tabindex", "0");
+            else c.removeAttribute("tabindex");
+          });
+        }
+        sync();
+        window.addEventListener("resize", sync);
       })();
       // Püsilingid: lisa ankruga pealkirjadele nähtav link.
       document.querySelectorAll("h2[id], h3[id]").forEach(function (h) {
@@ -115,6 +135,8 @@ const otherLang: Lang = lang === "et" ? "en" : "et";
 
 <style>
   .site-header { border-bottom: 1px solid var(--rule); position: sticky; top: 0; background: var(--bg); z-index: 10; }
+  /* On phones the wrapped menu takes about a fifth of the screen: do not pin it (WCAG 2.4.11, reflow). */
+  @media (max-width: 700px) { .site-header { position: static; } }
   .bar { display: flex; align-items: center; justify-content: space-between; gap: 16px; min-height: 60px; flex-wrap: wrap; }
   .brand { font-weight: 700; text-decoration: none; color: var(--ink); letter-spacing: 0.02em; }
   nav ul { list-style: none; display: flex; gap: 4px; margin: 0; padding: 0; flex-wrap: wrap; }
