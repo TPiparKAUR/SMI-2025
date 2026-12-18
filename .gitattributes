@@ -1,0 +1,2 @@
+# CHANGELOG is append-only: concurrent PRs add lines at the same spot; keep both sides.
+CHANGELOG.md merge=union

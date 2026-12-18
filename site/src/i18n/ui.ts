@@ -9,6 +9,7 @@ const et = {
   skip: "Liigu sisu juurde",
   navLabel: "Peamenüü",
   langSwitch: "Language",
+  otherLangName: "English",
   nav: { tables: "2025. aasta tabelid", stories: "Lood", details: "Detailid", home: "Ülevaade", explorer: "Andmete uurija", methodology: "Metoodika", data: "Andmed" },
   footerLinks: { collected: "Mida SMI kogub", glossary: "Sõnastik ja KKK", resources: "Allikad ja metaandmed" },
   footerSource:
@@ -38,6 +39,7 @@ const en: Strings = {
   skip: "Skip to content",
   navLabel: "Main menu",
   langSwitch: "Keel",
+  otherLangName: "eesti keel",
   nav: { tables: "2025 tables", stories: "Stories", details: "Details", home: "Overview", explorer: "Data explorer", methodology: "Methodology", data: "Data" },
   footerLinks: { collected: "What the NFI collects", glossary: "Glossary and FAQ", resources: "Sources and metadata" },
   footerSource:

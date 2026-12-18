@@ -26,6 +26,9 @@
   (tabelid 4, 5, 21, 31) kerimisjutustusena; `smi-pipeline stories` loeb lehed 5, 20 ja 21.
   Surnud puidu hektarikohane maht on tuletatud näitaja (viga arvutamata). Kirjandusviited
   on avatud ja kontrollitud 2026-12-18.
+- Brauserikontroll `npm run check:site` (Playwright + axe-core WCAG 2.2 AA, ET/EN lehepaarid, sisemised lingid, ankrud), CI-s;
+  keelelüliti ligipääsetav nimi sisaldab nähtavat teksti („EN: English“); Allikate lehe video nupp kasutab `.btn` stiili
+  (tumeda režiimi kontrast); Dependabot (kord kuus: Actions, npm, uv); `CHANGELOG.md merge=union`.
 
 ## 0.1.0 – 2026-12-17
 
