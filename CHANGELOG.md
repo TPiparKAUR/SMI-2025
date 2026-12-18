@@ -2,6 +2,12 @@
 
 ## Avaldamata
 
+- Sisuparandused (audit 2026-12): metoodika §3 ei nimeta enam mõõtmisakna aastaid (D10), skeem kasutab suhtelisi aastaid;
+  meetodimuutuse mõjunumbrid seotud allika sõnastusega (uus vs praegune mudel, 12–15% aruande sõnastuses);
+  avalehe tagavara märge ja pealkiri ilma allikata väideteta; maakonnakaardi vea märkus (suhteline viga → absoluutne);
+  sisemine sõnastus („kui KAUR kinnitab“) lugejasõbralikuks; `CITATION.cff` litsents ainult koodile;
+  `datapackage.json` litsents viitab `LICENSE-DATA.md`-le; Põldveer jt autorite loend täielik.
+
 - Maakondade kaart avalehel (metsasus, hektaritagavara, mittemajandatava metsa osakaal; kvintiilid, tabel ja
   klaviatuuriga loetav). Piirid: Maa- ja Ruumiamet (EHAK), vt `docs/county-boundaries.md`.
 - Diagrammid: legend seeriate filtrina, aastavahemiku valik, klaviatuuriga liigutatav kursor koos

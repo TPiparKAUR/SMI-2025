@@ -13,8 +13,8 @@
   ],
   "licenses": [
     {
-      "name": "unconfirmed",
-      "title": "See LICENSE-DATA.md: licence not stated by the publisher"
+      "path": "../../LICENSE-DATA.md",
+      "title": "Data licence unconfirmed, see LICENSE-DATA.md"
     }
   ],
   "resources": [

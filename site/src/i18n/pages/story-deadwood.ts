@@ -61,7 +61,7 @@ const et = {
 <p>Meie ${c.total} m³/ha jääb samasse suurusjärku, aga <strong>võrdlust ei tohi teha</strong>: SMI mõõdab alampiiriga (vt eelmist sammu) ja läved on mõeldud kogu surnud puidule.</p>
 <p>Kontekstiks: ICP Forests 1. taseme andmestikus oli riikide keskmine surnud puit 5,6–33,1 m³/ha ja kõigi riikide keskmine 15,8 m³/ha (mõõdetud 2006–2008) [<a href="#v-puletti2019">3</a>]. Läänetaiga elupaigatüübi *9010 100 Natura-prooviala uuringus Ida-Eestis oli lamapuitu umbes 41–44 m³/ha [<a href="#v-poldveer2025">4</a>]. Lahemaa rahvuspargi läänetaiga hindamisel ei olnud umbes 32%-l vanametsa klassist olulist hulka jämedat surnud puitu (lävi üle 5 m³/ha) [<a href="#v-lahemaa2018">5</a>]. Kõik need on teise meetodi ja valimiga tulemused, mitte SMI.</p>` },
     s6: { heading: "Mida see leht veel ei näita", html: () => `<p>Tabelis 20 on ainult 2025. aasta läbilõige. <strong>Suundumust ei saa sellest välja lugeda.</strong> Samuti puudub jaotus kasvukohatüübi, vanuseklassi või kaitsekategooria järgi. Need lisanduvad, kui vastavad SMI tabelid on lehel olemas.</p>
-<p>Hinnangu vea saab täpsemalt anda, kui KAUR kinnitab, kuidas surnud puidu mahtude viga on arvutatud.</p>` },
+<p>Surnud puidu mahtude vea arvutuskäiku kasutatud allikad ei kirjelda, seetõttu ei tõlgenda leht tabelis esitatud viga täpsemalt.</p>` },
   },
 };
 
@@ -119,7 +119,7 @@ const en: S = {
 <p>Our ${c.total} m³/ha is of the same order of magnitude, but <strong>the comparison must not be made</strong>: the NFI measures with a lower limit (see the previous step) and the thresholds refer to all dead wood.</p>
 <p>For context: in the ICP Forests level I dataset the national mean of dead wood was 5.6–33.1 m³/ha and the mean over all countries 15.8 m³/ha (measured 2006–2008) [<a href="#v-puletti2019">3</a>]. In a study of 100 Natura 2000 plots of the Western Taiga habitat type *9010 in eastern Estonia, lying dead wood was about 41–44 m³/ha [<a href="#v-poldveer2025">4</a>]. In an assessment of Western taiga in Lahemaa National Park, about 32% of the old-forest class had no significant amount of coarse dead wood (threshold above 5 m³/ha) [<a href="#v-lahemaa2018">5</a>]. All of these are results from a different method and sample, not from the NFI.</p>` },
     s6: { heading: "What this page does not show yet", html: () => `<p>Table 20 contains only a 2025 cross-section. <strong>No trend can be read from it.</strong> There is also no breakdown by site type, age class or protection category. These will be added when the corresponding NFI tables are on the site.</p>
-<p>The error of the estimate can be stated more precisely once the Estonian Environment Agency (KAUR) confirms how the error of the dead wood volumes was calculated.</p>` },
+<p>The sources used do not describe how the error of the dead wood volumes was calculated, so the page does not interpret the error given in the table any further.</p>` },
   },
 };
 
