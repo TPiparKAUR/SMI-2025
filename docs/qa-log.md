@@ -9,7 +9,7 @@ Puhas: konsoolivead 0, 4xx 0, katkised sisemised lingid 0, horisontaalne ülevoo
 | # | Raskus | Leid | Koht |
 |---|--------|------|------|
 | Q1 | kriitiline (axe select-name) | `#tbl-indicator` select'il puudub ligipääsetav nimi (label puudub; `#tbl-select` on labeliga) | `site/src/pages/tabelid.astro:38` |
-| Q2 | tõsine (scrollable-region-focusable) | Kerimise konteinerid (`.table-scroll` details'i sees, `#v-stock > .canvas[role=img]` jt) ei ole klaviatuuriga fokuseeritavad; 375 px laiusel kuni 7 sssõlme lehe kohta | lood/*, metoodika, detailid (ET+EN) |
+| Q2 | tõsine (scrollable-region-focusable) | Kerimise konteinerid (`.table-scroll` details'i sees, `#v-stock > .canvas[role=img]` jt) ei ole klaviatuuriga fokuseeritavad; 375 px laiusel kuni 7 sõlme lehe kohta | lood/*, metoodika, detailid (ET+EN) |
 | Q3 | keskmine | `/tabelid/`'il puudub ingliskeelne vaste ja keelevahetuse hreflang (8 EN lehte vs 9 ET) | `site/src/pages/tabelid.astro` |
 | Q4 | madal | `/en/data/` sisaldab eestikeelseid termineid (kõdupuit, täius, Võrtsjärv); kontrollida, kas on tahtlik (originaalterminid) | `/en/data/` |
 
