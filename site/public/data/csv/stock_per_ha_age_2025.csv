@@ -12,6 +12,7 @@ stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,all,all,stands,aspen,,,,61-70,
 stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,all,all,stands,aspen,,,,71-80,,,,,,,,,447.886,7.59966409129212,smi_estimate,SMI 2025
 stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,all,all,stands,aspen,,,,81-90,,,,,,,,,509.975,12.675992315008,smi_estimate,SMI 2025
 stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,all,all,stands,aspen,,,,91-100,,,,,,,,,589.548,15.4893478680679,smi_estimate,SMI 2025
+stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,all,all,stands,aspen,,,,total,,,,,,,,,236.756,4.24092733024782,smi_estimate,SMI 2025
 stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,all,all,stands,birch,,,,0-10,,,,,,,,,18.504,12.1215068082545,smi_estimate,SMI 2025
 stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,all,all,stands,birch,,,,101-110,,,,,,,,,289.638,9.24581003402336,smi_estimate,SMI 2025
 stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,all,all,stands,birch,,,,11-20,,,,,,,,,55.56,4.90115519214568,smi_estimate,SMI 2025
@@ -26,6 +27,7 @@ stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,all,all,stands,birch,,,,61-70,
 stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,all,all,stands,birch,,,,71-80,,,,,,,,,300.53,3.479095892406,smi_estimate,SMI 2025
 stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,all,all,stands,birch,,,,81-90,,,,,,,,,326.193,5.32553736159263,smi_estimate,SMI 2025
 stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,all,all,stands,birch,,,,91-100,,,,,,,,,309.986,6.89311274340184,smi_estimate,SMI 2025
+stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,all,all,stands,birch,,,,total,,,,,,,,,189.43,1.59877439321492,smi_estimate,SMI 2025
 stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,all,all,stands,black_alder,,,,0-10,,,,,,,,,23.554,19.3720113421653,smi_estimate,SMI 2025
 stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,all,all,stands,black_alder,,,,101-110,,,,,,,,,375.103,20.848668956414,smi_estimate,SMI 2025
 stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,all,all,stands,black_alder,,,,11-20,,,,,,,,,78.704,11.3077718193727,smi_estimate,SMI 2025
@@ -41,6 +43,7 @@ stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,all,all,stands,black_alder,,,,
 stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,all,all,stands,black_alder,,,,71-80,,,,,,,,,382.195,8.11087751787005,smi_estimate,SMI 2025
 stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,all,all,stands,black_alder,,,,81-90,,,,,,,,,390.747,7.56531919707869,smi_estimate,SMI 2025
 stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,all,all,stands,black_alder,,,,91-100,,,,,,,,,342.286,10.6584265341897,smi_estimate,SMI 2025
+stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,all,all,stands,black_alder,,,,total,,,,,,,,,233.495,3.67067808164956,smi_estimate,SMI 2025
 stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,all,all,stands,grey_alder,,,,0-10,,,,,,,,,32.515,9.97203048205997,smi_estimate,SMI 2025
 stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,all,all,stands,grey_alder,,,,11-20,,,,,,,,,94.658,5.12177135417765,smi_estimate,SMI 2025
 stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,all,all,stands,grey_alder,,,,21-30,,,,,,,,,178.919,3.86916548567371,smi_estimate,SMI 2025
@@ -50,6 +53,7 @@ stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,all,all,stands,grey_alder,,,,5
 stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,all,all,stands,grey_alder,,,,61-70,,,,,,,,,313.687,7.62917676868869,smi_estimate,SMI 2025
 stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,all,all,stands,grey_alder,,,,71-80,,,,,,,,,284.961,40.2341744189402,smi_estimate,SMI 2025
 stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,all,all,stands,grey_alder,,,,81-90,,,,,,,,,628.106,,smi_estimate,SMI 2025
+stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,all,all,stands,grey_alder,,,,total,,,,,,,,,147.618,2.64788930271212,smi_estimate,SMI 2025
 stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,all,all,stands,other,,,,0-10,,,,,,,,,36.921,30.732187682023,smi_estimate,SMI 2025
 stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,all,all,stands,other,,,,101-110,,,,,,,,,345.517,18.1075195682926,smi_estimate,SMI 2025
 stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,all,all,stands,other,,,,11-20,,,,,,,,,76.872,21.4656166224463,smi_estimate,SMI 2025
@@ -64,6 +68,7 @@ stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,all,all,stands,other,,,,61-70,
 stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,all,all,stands,other,,,,71-80,,,,,,,,,263.54,18.1292810851656,smi_estimate,SMI 2025
 stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,all,all,stands,other,,,,81-90,,,,,,,,,228.799,26.1244427889052,smi_estimate,SMI 2025
 stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,all,all,stands,other,,,,91-100,,,,,,,,,255.382,21.5188678683376,smi_estimate,SMI 2025
+stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,all,all,stands,other,,,,total,,,,,,,,,194.371,6.15039684856853,smi_estimate,SMI 2025
 stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,all,all,stands,pine,,,,0-10,,,,,,,,,21.571,26.8983893772224,smi_estimate,SMI 2025
 stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,all,all,stands,pine,,,,101-110,,,,,,,,,314.487,4.35848225037356,smi_estimate,SMI 2025
 stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,all,all,stands,pine,,,,11-20,,,,,,,,,45.088,10.0220663228902,smi_estimate,SMI 2025
@@ -79,6 +84,7 @@ stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,all,all,stands,pine,,,,61-70,,
 stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,all,all,stands,pine,,,,71-80,,,,,,,,,285.773,3.17297281292098,smi_estimate,SMI 2025
 stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,all,all,stands,pine,,,,81-90,,,,,,,,,321.484,2.95226398290379,smi_estimate,SMI 2025
 stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,all,all,stands,pine,,,,91-100,,,,,,,,,321.455,2.93057159896751,smi_estimate,SMI 2025
+stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,all,all,stands,pine,,,,total,,,,,,,,,249.892,1.58497996136173,smi_estimate,SMI 2025
 stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,all,all,stands,spruce,,,,0-10,,,,,,,,,18.356,19.1739608231726,smi_estimate,SMI 2025
 stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,all,all,stands,spruce,,,,101-110,,,,,,,,,345.548,6.59764183565072,smi_estimate,SMI 2025
 stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,all,all,stands,spruce,,,,11-20,,,,,,,,,56.237,7.09170752992313,smi_estimate,SMI 2025
@@ -94,6 +100,7 @@ stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,all,all,stands,spruce,,,,61-70
 stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,all,all,stands,spruce,,,,71-80,,,,,,,,,340.605,4.15630798505321,smi_estimate,SMI 2025
 stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,all,all,stands,spruce,,,,81-90,,,,,,,,,329.116,5.26170132464553,smi_estimate,SMI 2025
 stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,all,all,stands,spruce,,,,91-100,,,,,,,,,350.912,7.02780028244844,smi_estimate,SMI 2025
+stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,all,all,stands,spruce,,,,total,,,,,,,,,225.797,1.90650752612067,smi_estimate,SMI 2025
 stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,all,all,stands,total,,,,0-10,,,,,,,,,25.066,6.37133844703541,smi_estimate,SMI 2025
 stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,all,all,stands,total,,,,101-110,,,,,,,,,321.452,3.08243433305071,smi_estimate,SMI 2025
 stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,all,all,stands,total,,,,11-20,,,,,,,,,68.578,2.93774438978676,smi_estimate,SMI 2025
@@ -109,6 +116,7 @@ stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,all,all,stands,total,,,,61-70,
 stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,all,all,stands,total,,,,71-80,,,,,,,,,311.118,2.01140932774277,smi_estimate,SMI 2025
 stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,all,all,stands,total,,,,81-90,,,,,,,,,335.933,2.35837074636812,smi_estimate,SMI 2025
 stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,all,all,stands,total,,,,91-100,,,,,,,,,331.547,2.89822186167167,smi_estimate,SMI 2025
+stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,all,all,stands,total,,,,total,,,,,,,,,214.875,0.981282420970476,smi_estimate,SMI 2025
 stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,all,managed,stands,aspen,,,,0-10,,,,,,,,,32.345,16.439727905417,smi_estimate,SMI 2025
 stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,all,managed,stands,aspen,,,,101-110,,,,,,,,,357.23,37.3906828472576,smi_estimate,SMI 2025
 stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,all,managed,stands,aspen,,,,11-20,,,,,,,,,90.908,9.39397777540735,smi_estimate,SMI 2025
@@ -121,6 +129,7 @@ stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,all,managed,stands,aspen,,,,61
 stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,all,managed,stands,aspen,,,,71-80,,,,,,,,,429.063,10.0513162589286,smi_estimate,SMI 2025
 stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,all,managed,stands,aspen,,,,81-90,,,,,,,,,402.58,18.5070458012439,smi_estimate,SMI 2025
 stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,all,managed,stands,aspen,,,,91-100,,,,,,,,,518.839,24.6735315833683,smi_estimate,SMI 2025
+stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,all,managed,stands,aspen,,,,total,,,,,,,,,197.051,4.66720003510655,smi_estimate,SMI 2025
 stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,all,managed,stands,birch,,,,0-10,,,,,,,,,17.966,12.3071019491724,smi_estimate,SMI 2025
 stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,all,managed,stands,birch,,,,101-110,,,,,,,,,228.524,13.3454394391091,smi_estimate,SMI 2025
 stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,all,managed,stands,birch,,,,11-20,,,,,,,,,56.276,5.10265838231051,smi_estimate,SMI 2025
@@ -135,6 +144,7 @@ stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,all,managed,stands,birch,,,,61
 stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,all,managed,stands,birch,,,,71-80,,,,,,,,,300.462,4.07946419041423,smi_estimate,SMI 2025
 stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,all,managed,stands,birch,,,,81-90,,,,,,,,,310.321,7.53586433204146,smi_estimate,SMI 2025
 stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,all,managed,stands,birch,,,,91-100,,,,,,,,,284.581,8.56130155261592,smi_estimate,SMI 2025
+stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,all,managed,stands,birch,,,,total,,,,,,,,,178.87,1.63777936492458,smi_estimate,SMI 2025
 stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,all,managed,stands,black_alder,,,,0-10,,,,,,,,,23.486,19.5196086709398,smi_estimate,SMI 2025
 stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,all,managed,stands,black_alder,,,,101-110,,,,,,,,,416.515,26.0013299635907,smi_estimate,SMI 2025
 stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,all,managed,stands,black_alder,,,,11-20,,,,,,,,,76.436,12.581632941306,smi_estimate,SMI 2025
@@ -149,6 +159,7 @@ stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,all,managed,stands,black_alder
 stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,all,managed,stands,black_alder,,,,71-80,,,,,,,,,337.138,10.6035872008261,smi_estimate,SMI 2025
 stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,all,managed,stands,black_alder,,,,81-90,,,,,,,,,391.982,9.34141281612788,smi_estimate,SMI 2025
 stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,all,managed,stands,black_alder,,,,91-100,,,,,,,,,333.01,16.231585831954,smi_estimate,SMI 2025
+stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,all,managed,stands,black_alder,,,,total,,,,,,,,,207.942,4.727515678949,smi_estimate,SMI 2025
 stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,all,managed,stands,grey_alder,,,,0-10,,,,,,,,,32.759,10.0749841149876,smi_estimate,SMI 2025
 stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,all,managed,stands,grey_alder,,,,11-20,,,,,,,,,94.86,5.11441782298071,smi_estimate,SMI 2025
 stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,all,managed,stands,grey_alder,,,,21-30,,,,,,,,,179.924,3.92298907521682,smi_estimate,SMI 2025
@@ -158,6 +169,7 @@ stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,all,managed,stands,grey_alder,
 stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,all,managed,stands,grey_alder,,,,61-70,,,,,,,,,320.267,8.44028902219092,smi_estimate,SMI 2025
 stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,all,managed,stands,grey_alder,,,,71-80,,,,,,,,,332.494,46.4603185262729,smi_estimate,SMI 2025
 stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,all,managed,stands,grey_alder,,,,81-90,,,,,,,,,628.106,,smi_estimate,SMI 2025
+stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,all,managed,stands,grey_alder,,,,total,,,,,,,,,145.043,2.7210445296578,smi_estimate,SMI 2025
 stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,all,managed,stands,other,,,,0-10,,,,,,,,,38.586,30.8207168324477,smi_estimate,SMI 2025
 stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,all,managed,stands,other,,,,101-110,,,,,,,,,332.498,24.3061306349772,smi_estimate,SMI 2025
 stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,all,managed,stands,other,,,,11-20,,,,,,,,,75.388,22.4913704771461,smi_estimate,SMI 2025
@@ -172,6 +184,7 @@ stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,all,managed,stands,other,,,,61
 stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,all,managed,stands,other,,,,71-80,,,,,,,,,252.414,26.4112968514747,smi_estimate,SMI 2025
 stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,all,managed,stands,other,,,,81-90,,,,,,,,,234.635,31.7482634256655,smi_estimate,SMI 2025
 stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,all,managed,stands,other,,,,91-100,,,,,,,,,203.442,29.1482863994796,smi_estimate,SMI 2025
+stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,all,managed,stands,other,,,,total,,,,,,,,,183.008,6.79840680752406,smi_estimate,SMI 2025
 stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,all,managed,stands,pine,,,,0-10,,,,,,,,,21.154,28.6540860716493,smi_estimate,SMI 2025
 stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,all,managed,stands,pine,,,,101-110,,,,,,,,,325.452,5.53049517207403,smi_estimate,SMI 2025
 stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,all,managed,stands,pine,,,,11-20,,,,,,,,,45.048,10.8415678437823,smi_estimate,SMI 2025
@@ -187,6 +200,7 @@ stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,all,managed,stands,pine,,,,61-
 stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,all,managed,stands,pine,,,,71-80,,,,,,,,,297.589,3.46119192441154,smi_estimate,SMI 2025
 stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,all,managed,stands,pine,,,,81-90,,,,,,,,,334.476,3.56684673879866,smi_estimate,SMI 2025
 stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,all,managed,stands,pine,,,,91-100,,,,,,,,,328.167,3.50635339590712,smi_estimate,SMI 2025
+stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,all,managed,stands,pine,,,,total,,,,,,,,,243.854,1.79005702324087,smi_estimate,SMI 2025
 stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,all,managed,stands,spruce,,,,0-10,,,,,,,,,18.299,19.9051766481998,smi_estimate,SMI 2025
 stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,all,managed,stands,spruce,,,,101-110,,,,,,,,,308.268,8.47997693100944,smi_estimate,SMI 2025
 stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,all,managed,stands,spruce,,,,11-20,,,,,,,,,53.983,7.4928832692802,smi_estimate,SMI 2025
@@ -202,6 +216,7 @@ stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,all,managed,stands,spruce,,,,6
 stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,all,managed,stands,spruce,,,,71-80,,,,,,,,,327.119,5.32596406313487,smi_estimate,SMI 2025
 stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,all,managed,stands,spruce,,,,81-90,,,,,,,,,327.898,6.49555119319453,smi_estimate,SMI 2025
 stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,all,managed,stands,spruce,,,,91-100,,,,,,,,,367.812,8.30401117803781,smi_estimate,SMI 2025
+stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,all,managed,stands,spruce,,,,total,,,,,,,,,207.116,2.10520040763105,smi_estimate,SMI 2025
 stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,all,managed,stands,total,,,,0-10,,,,,,,,,24.734,6.56153876847099,smi_estimate,SMI 2025
 stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,all,managed,stands,total,,,,101-110,,,,,,,,,313.186,4.24299784251061,smi_estimate,SMI 2025
 stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,all,managed,stands,total,,,,11-20,,,,,,,,,69.011,3.13531021123536,smi_estimate,SMI 2025
@@ -217,6 +232,7 @@ stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,all,managed,stands,total,,,,61
 stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,all,managed,stands,total,,,,71-80,,,,,,,,,311.09,2.2000456065157,smi_estimate,SMI 2025
 stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,all,managed,stands,total,,,,81-90,,,,,,,,,332.158,2.76883340126817,smi_estimate,SMI 2025
 stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,all,managed,stands,total,,,,91-100,,,,,,,,,330.023,3.15956323119825,smi_estimate,SMI 2025
+stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,all,managed,stands,total,,,,total,,,,,,,,,198.808,0.978697070414179,smi_estimate,SMI 2025
 stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,other,all,stands,aspen,,,,0-10,,,,,,,,,32.467,18.0856353153684,smi_estimate,SMI 2025
 stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,other,all,stands,aspen,,,,101-110,,,,,,,,,275.365,45.333838184497,smi_estimate,SMI 2025
 stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,other,all,stands,aspen,,,,11-20,,,,,,,,,85.913,9.88666050297446,smi_estimate,SMI 2025
@@ -229,6 +245,7 @@ stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,other,all,stands,aspen,,,,61-7
 stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,other,all,stands,aspen,,,,71-80,,,,,,,,,407.705,11.2396318522654,smi_estimate,SMI 2025
 stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,other,all,stands,aspen,,,,81-90,,,,,,,,,439.528,22.5072016300774,smi_estimate,SMI 2025
 stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,other,all,stands,aspen,,,,91-100,,,,,,,,,526.58,25.6438934889704,smi_estimate,SMI 2025
+stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,other,all,stands,aspen,,,,total,,,,,,,,,187.884,5.38887984772456,smi_estimate,SMI 2025
 stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,other,all,stands,birch,,,,0-10,,,,,,,,,17.743,14.1433613157057,smi_estimate,SMI 2025
 stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,other,all,stands,birch,,,,101-110,,,,,,,,,244.27,14.4894369094817,smi_estimate,SMI 2025
 stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,other,all,stands,birch,,,,11-20,,,,,,,,,55.551,5.94966802016222,smi_estimate,SMI 2025
@@ -242,6 +259,7 @@ stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,other,all,stands,birch,,,,61-7
 stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,other,all,stands,birch,,,,71-80,,,,,,,,,300.664,4.99814953958359,smi_estimate,SMI 2025
 stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,other,all,stands,birch,,,,81-90,,,,,,,,,279.828,8.4962363411514,smi_estimate,SMI 2025
 stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,other,all,stands,birch,,,,91-100,,,,,,,,,276.303,9.56989889765664,smi_estimate,SMI 2025
+stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,other,all,stands,birch,,,,total,,,,,,,,,175.705,2.07520619351542,smi_estimate,SMI 2025
 stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,other,all,stands,black_alder,,,,0-10,,,,,,,,,23.24,21.2908296876209,smi_estimate,SMI 2025
 stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,other,all,stands,black_alder,,,,11-20,,,,,,,,,81.278,12.4936091980228,smi_estimate,SMI 2025
 stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,other,all,stands,black_alder,,,,111-120,,,,,,,,,1002.304,,smi_estimate,SMI 2025
@@ -254,6 +272,7 @@ stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,other,all,stands,black_alder,,
 stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,other,all,stands,black_alder,,,,71-80,,,,,,,,,349.268,11.8853177394981,smi_estimate,SMI 2025
 stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,other,all,stands,black_alder,,,,81-90,,,,,,,,,388.931,9.73950874824989,smi_estimate,SMI 2025
 stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,other,all,stands,black_alder,,,,91-100,,,,,,,,,334.439,16.5693243981495,smi_estimate,SMI 2025
+stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,other,all,stands,black_alder,,,,total,,,,,,,,,208.722,5.14483586520768,smi_estimate,SMI 2025
 stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,other,all,stands,grey_alder,,,,0-10,,,,,,,,,33.426,10.7008607637388,smi_estimate,SMI 2025
 stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,other,all,stands,grey_alder,,,,11-20,,,,,,,,,95.053,5.16853509083571,smi_estimate,SMI 2025
 stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,other,all,stands,grey_alder,,,,21-30,,,,,,,,,179.259,4.17091699045549,smi_estimate,SMI 2025
@@ -263,6 +282,7 @@ stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,other,all,stands,grey_alder,,,
 stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,other,all,stands,grey_alder,,,,61-70,,,,,,,,,330.674,8.86256294725763,smi_estimate,SMI 2025
 stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,other,all,stands,grey_alder,,,,71-80,,,,,,,,,332.494,46.4603185262729,smi_estimate,SMI 2025
 stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,other,all,stands,grey_alder,,,,81-90,,,,,,,,,628.106,,smi_estimate,SMI 2025
+stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,other,all,stands,grey_alder,,,,total,,,,,,,,,141.505,2.99906466547828,smi_estimate,SMI 2025
 stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,other,all,stands,other,,,,0-10,,,,,,,,,38.366,32.7165558872846,smi_estimate,SMI 2025
 stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,other,all,stands,other,,,,101-110,,,,,,,,,278.799,18.8139166840762,smi_estimate,SMI 2025
 stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,other,all,stands,other,,,,11-20,,,,,,,,,76.009,25.195191873752,smi_estimate,SMI 2025
@@ -277,6 +297,7 @@ stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,other,all,stands,other,,,,61-7
 stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,other,all,stands,other,,,,71-80,,,,,,,,,274.1,21.6657829638852,smi_estimate,SMI 2025
 stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,other,all,stands,other,,,,81-90,,,,,,,,,214.65,41.908355893109,smi_estimate,SMI 2025
 stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,other,all,stands,other,,,,91-100,,,,,,,,,233.339,24.3106155462917,smi_estimate,SMI 2025
+stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,other,all,stands,other,,,,total,,,,,,,,,189.848,6.90845548554532,smi_estimate,SMI 2025
 stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,other,all,stands,pine,,,,0-10,,,,,,,,,14.622,50.6037487182069,smi_estimate,SMI 2025
 stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,other,all,stands,pine,,,,101-110,,,,,,,,,329.768,8.0601857037773,smi_estimate,SMI 2025
 stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,other,all,stands,pine,,,,11-20,,,,,,,,,40.606,15.127756971504,smi_estimate,SMI 2025
@@ -292,6 +313,7 @@ stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,other,all,stands,pine,,,,61-70
 stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,other,all,stands,pine,,,,71-80,,,,,,,,,298.118,4.29620660690248,smi_estimate,SMI 2025
 stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,other,all,stands,pine,,,,81-90,,,,,,,,,330.91,4.93261580126416,smi_estimate,SMI 2025
 stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,other,all,stands,pine,,,,91-100,,,,,,,,,315.727,5.13746683550822,smi_estimate,SMI 2025
+stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,other,all,stands,pine,,,,total,,,,,,,,,250.308,2.2919868202039,smi_estimate,SMI 2025
 stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,other,all,stands,spruce,,,,0-10,,,,,,,,,17.34,23.0040078507439,smi_estimate,SMI 2025
 stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,other,all,stands,spruce,,,,101-110,,,,,,,,,308.21,9.50263063522448,smi_estimate,SMI 2025
 stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,other,all,stands,spruce,,,,11-20,,,,,,,,,58.638,9.78745301614865,smi_estimate,SMI 2025
@@ -307,6 +329,7 @@ stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,other,all,stands,spruce,,,,61-
 stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,other,all,stands,spruce,,,,71-80,,,,,,,,,334.619,5.88880738212738,smi_estimate,SMI 2025
 stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,other,all,stands,spruce,,,,81-90,,,,,,,,,317.092,7.64088847866685,smi_estimate,SMI 2025
 stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,other,all,stands,spruce,,,,91-100,,,,,,,,,369.937,9.89442338626049,smi_estimate,SMI 2025
+stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,other,all,stands,spruce,,,,total,,,,,,,,,223.323,2.7386950448398,smi_estimate,SMI 2025
 stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,other,all,stands,total,,,,0-10,,,,,,,,,25.308,7.34433114963484,smi_estimate,SMI 2025
 stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,other,all,stands,total,,,,101-110,,,,,,,,,306.661,5.21794643698364,smi_estimate,SMI 2025
 stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,other,all,stands,total,,,,11-20,,,,,,,,,72.475,3.43088730181965,smi_estimate,SMI 2025
@@ -322,6 +345,7 @@ stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,other,all,stands,total,,,,61-7
 stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,other,all,stands,total,,,,71-80,,,,,,,,,313.212,2.71434592986359,smi_estimate,SMI 2025
 stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,other,all,stands,total,,,,81-90,,,,,,,,,324.079,3.83741470940717,smi_estimate,SMI 2025
 stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,other,all,stands,total,,,,91-100,,,,,,,,,322.548,4.45678162351292,smi_estimate,SMI 2025
+stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,other,all,stands,total,,,,total,,,,,,,,,194.912,1.25843987457629,smi_estimate,SMI 2025
 stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,other,managed,stands,aspen,,,,0-10,,,,,,,,,32.321,18.2822244188692,smi_estimate,SMI 2025
 stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,other,managed,stands,aspen,,,,101-110,,,,,,,,,292.24,54.3380152354488,smi_estimate,SMI 2025
 stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,other,managed,stands,aspen,,,,11-20,,,,,,,,,86.392,10.0315900724376,smi_estimate,SMI 2025
@@ -334,6 +358,7 @@ stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,other,managed,stands,aspen,,,,
 stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,other,managed,stands,aspen,,,,71-80,,,,,,,,,404.552,12.0209418082281,smi_estimate,SMI 2025
 stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,other,managed,stands,aspen,,,,81-90,,,,,,,,,408.311,27.6539719957619,smi_estimate,SMI 2025
 stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,other,managed,stands,aspen,,,,91-100,,,,,,,,,545.773,29.3459745388007,smi_estimate,SMI 2025
+stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,other,managed,stands,aspen,,,,total,,,,,,,,,179.054,5.69206613902817,smi_estimate,SMI 2025
 stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,other,managed,stands,birch,,,,0-10,,,,,,,,,17.443,14.1681047079648,smi_estimate,SMI 2025
 stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,other,managed,stands,birch,,,,101-110,,,,,,,,,240.452,16.463393885835,smi_estimate,SMI 2025
 stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,other,managed,stands,birch,,,,11-20,,,,,,,,,56.009,5.98011697284853,smi_estimate,SMI 2025
@@ -347,6 +372,7 @@ stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,other,managed,stands,birch,,,,
 stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,other,managed,stands,birch,,,,71-80,,,,,,,,,304.097,5.18144974201083,smi_estimate,SMI 2025
 stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,other,managed,stands,birch,,,,81-90,,,,,,,,,280.405,9.38807266310209,smi_estimate,SMI 2025
 stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,other,managed,stands,birch,,,,91-100,,,,,,,,,271.864,9.55371819186209,smi_estimate,SMI 2025
+stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,other,managed,stands,birch,,,,total,,,,,,,,,175.153,2.14289216794424,smi_estimate,SMI 2025
 stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,other,managed,stands,black_alder,,,,0-10,,,,,,,,,23.24,21.2908296876209,smi_estimate,SMI 2025
 stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,other,managed,stands,black_alder,,,,11-20,,,,,,,,,79.805,13.5319321651859,smi_estimate,SMI 2025
 stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,other,managed,stands,black_alder,,,,111-120,,,,,,,,,1002.304,,smi_estimate,SMI 2025
@@ -359,6 +385,7 @@ stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,other,managed,stands,black_ald
 stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,other,managed,stands,black_alder,,,,71-80,,,,,,,,,342.972,13.4156508798562,smi_estimate,SMI 2025
 stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,other,managed,stands,black_alder,,,,81-90,,,,,,,,,375.933,10.0196082763991,smi_estimate,SMI 2025
 stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,other,managed,stands,black_alder,,,,91-100,,,,,,,,,351.216,19.1478430705307,smi_estimate,SMI 2025
+stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,other,managed,stands,black_alder,,,,total,,,,,,,,,199.322,5.64190337317802,smi_estimate,SMI 2025
 stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,other,managed,stands,grey_alder,,,,0-10,,,,,,,,,33.545,10.7446203015098,smi_estimate,SMI 2025
 stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,other,managed,stands,grey_alder,,,,11-20,,,,,,,,,94.976,5.19489374022063,smi_estimate,SMI 2025
 stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,other,managed,stands,grey_alder,,,,21-30,,,,,,,,,180.4,4.23839088244119,smi_estimate,SMI 2025
@@ -368,6 +395,7 @@ stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,other,managed,stands,grey_alde
 stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,other,managed,stands,grey_alder,,,,61-70,,,,,,,,,328.012,9.67399668157666,smi_estimate,SMI 2025
 stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,other,managed,stands,grey_alder,,,,71-80,,,,,,,,,332.494,46.4603185262729,smi_estimate,SMI 2025
 stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,other,managed,stands,grey_alder,,,,81-90,,,,,,,,,628.106,,smi_estimate,SMI 2025
+stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,other,managed,stands,grey_alder,,,,total,,,,,,,,,140.4,3.00580507939501,smi_estimate,SMI 2025
 stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,other,managed,stands,other,,,,0-10,,,,,,,,,38.366,32.7165558872846,smi_estimate,SMI 2025
 stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,other,managed,stands,other,,,,101-110,,,,,,,,,244.438,19.9057771662182,smi_estimate,SMI 2025
 stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,other,managed,stands,other,,,,11-20,,,,,,,,,76.009,25.195191873752,smi_estimate,SMI 2025
@@ -382,6 +410,7 @@ stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,other,managed,stands,other,,,,
 stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,other,managed,stands,other,,,,71-80,,,,,,,,,252.414,26.4112968514747,smi_estimate,SMI 2025
 stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,other,managed,stands,other,,,,81-90,,,,,,,,,214.65,41.908355893109,smi_estimate,SMI 2025
 stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,other,managed,stands,other,,,,91-100,,,,,,,,,203.442,29.1482863994796,smi_estimate,SMI 2025
+stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,other,managed,stands,other,,,,total,,,,,,,,,179.865,7.18055308741549,smi_estimate,SMI 2025
 stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,other,managed,stands,pine,,,,0-10,,,,,,,,,14.622,50.6037487182069,smi_estimate,SMI 2025
 stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,other,managed,stands,pine,,,,101-110,,,,,,,,,323.888,8.22916770583648,smi_estimate,SMI 2025
 stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,other,managed,stands,pine,,,,11-20,,,,,,,,,40.68,14.8653870360675,smi_estimate,SMI 2025
@@ -397,6 +426,7 @@ stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,other,managed,stands,pine,,,,6
 stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,other,managed,stands,pine,,,,71-80,,,,,,,,,302.204,4.49836324266078,smi_estimate,SMI 2025
 stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,other,managed,stands,pine,,,,81-90,,,,,,,,,334.347,4.92372037781445,smi_estimate,SMI 2025
 stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,other,managed,stands,pine,,,,91-100,,,,,,,,,312.676,5.7715381355488,smi_estimate,SMI 2025
+stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,other,managed,stands,pine,,,,total,,,,,,,,,248.393,2.33164065134673,smi_estimate,SMI 2025
 stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,other,managed,stands,spruce,,,,0-10,,,,,,,,,17.34,23.0040078507439,smi_estimate,SMI 2025
 stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,other,managed,stands,spruce,,,,101-110,,,,,,,,,305.215,11.1134374243782,smi_estimate,SMI 2025
 stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,other,managed,stands,spruce,,,,11-20,,,,,,,,,57.638,9.88041439291264,smi_estimate,SMI 2025
@@ -412,6 +442,7 @@ stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,other,managed,stands,spruce,,,
 stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,other,managed,stands,spruce,,,,71-80,,,,,,,,,328.799,6.48146938044875,smi_estimate,SMI 2025
 stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,other,managed,stands,spruce,,,,81-90,,,,,,,,,309.79,8.48587670322575,smi_estimate,SMI 2025
 stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,other,managed,stands,spruce,,,,91-100,,,,,,,,,383.311,10.0425041195845,smi_estimate,SMI 2025
+stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,other,managed,stands,spruce,,,,total,,,,,,,,,216.955,2.88542407048326,smi_estimate,SMI 2025
 stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,other,managed,stands,total,,,,0-10,,,,,,,,,25.287,7.42761107048918,smi_estimate,SMI 2025
 stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,other,managed,stands,total,,,,101-110,,,,,,,,,299.457,5.64554553705957,smi_estimate,SMI 2025
 stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,other,managed,stands,total,,,,11-20,,,,,,,,,72.519,3.49661107359339,smi_estimate,SMI 2025
@@ -427,6 +458,7 @@ stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,other,managed,stands,total,,,,
 stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,other,managed,stands,total,,,,71-80,,,,,,,,,314.008,2.80125617863863,smi_estimate,SMI 2025
 stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,other,managed,stands,total,,,,81-90,,,,,,,,,321.02,4.06142744414245,smi_estimate,SMI 2025
 stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,other,managed,stands,total,,,,91-100,,,,,,,,,321.003,4.83714526174911,smi_estimate,SMI 2025
+stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,other,managed,stands,total,,,,total,,,,,,,,,190.961,1.27229308233677,smi_estimate,SMI 2025
 stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,rmk,all,stands,aspen,,,,0-10,,,,,,,,,41.705,39.1757270286299,smi_estimate,SMI 2025
 stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,rmk,all,stands,aspen,,,,101-110,,,,,,,,,493.973,25.0542235998199,smi_estimate,SMI 2025
 stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,rmk,all,stands,aspen,,,,11-20,,,,,,,,,105.119,19.2197822334894,smi_estimate,SMI 2025
@@ -439,6 +471,7 @@ stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,rmk,all,stands,aspen,,,,61-70,
 stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,rmk,all,stands,aspen,,,,71-80,,,,,,,,,480.532,9.34207779111399,smi_estimate,SMI 2025
 stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,rmk,all,stands,aspen,,,,81-90,,,,,,,,,548.769,14.2494611275007,smi_estimate,SMI 2025
 stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,rmk,all,stands,aspen,,,,91-100,,,,,,,,,631.841,18.3442843429181,smi_estimate,SMI 2025
+stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,rmk,all,stands,aspen,,,,total,,,,,,,,,334.938,5.9200223523408,smi_estimate,SMI 2025
 stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,rmk,all,stands,birch,,,,0-10,,,,,,,,,21.004,22.6440058040947,smi_estimate,SMI 2025
 stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,rmk,all,stands,birch,,,,101-110,,,,,,,,,320.923,11.3596507056416,smi_estimate,SMI 2025
 stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,rmk,all,stands,birch,,,,11-20,,,,,,,,,55.586,9.08067559933336,smi_estimate,SMI 2025
@@ -453,6 +486,7 @@ stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,rmk,all,stands,birch,,,,61-70,
 stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,rmk,all,stands,birch,,,,71-80,,,,,,,,,300.391,4.95704601262923,smi_estimate,SMI 2025
 stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,rmk,all,stands,birch,,,,81-90,,,,,,,,,360.359,6.83007241520506,smi_estimate,SMI 2025
 stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,rmk,all,stands,birch,,,,91-100,,,,,,,,,331.718,9.39591846919417,smi_estimate,SMI 2025
+stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,rmk,all,stands,birch,,,,total,,,,,,,,,209.781,2.49849090317044,smi_estimate,SMI 2025
 stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,rmk,all,stands,black_alder,,,,0-10,,,,,,,,,24.324,43.7652565237853,smi_estimate,SMI 2025
 stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,rmk,all,stands,black_alder,,,,101-110,,,,,,,,,375.103,20.848668956414,smi_estimate,SMI 2025
 stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,rmk,all,stands,black_alder,,,,11-20,,,,,,,,,69.653,24.10726029228,smi_estimate,SMI 2025
@@ -467,6 +501,7 @@ stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,rmk,all,stands,black_alder,,,,
 stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,rmk,all,stands,black_alder,,,,71-80,,,,,,,,,422.045,11.3946888998519,smi_estimate,SMI 2025
 stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,rmk,all,stands,black_alder,,,,81-90,,,,,,,,,392.287,11.3739418875814,smi_estimate,SMI 2025
 stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,rmk,all,stands,black_alder,,,,91-100,,,,,,,,,347.517,14.0190351327336,smi_estimate,SMI 2025
+stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,rmk,all,stands,black_alder,,,,total,,,,,,,,,270.554,5.37835343453447,smi_estimate,SMI 2025
 stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,rmk,all,stands,grey_alder,,,,0-10,,,,,,,,,25.593,29.949944406008,smi_estimate,SMI 2025
 stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,rmk,all,stands,grey_alder,,,,11-20,,,,,,,,,89.73,21.1269137057508,smi_estimate,SMI 2025
 stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,rmk,all,stands,grey_alder,,,,21-30,,,,,,,,,176.648,9.65070164320049,smi_estimate,SMI 2025
@@ -475,6 +510,7 @@ stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,rmk,all,stands,grey_alder,,,,4
 stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,rmk,all,stands,grey_alder,,,,51-60,,,,,,,,,321.623,9.70061858549172,smi_estimate,SMI 2025
 stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,rmk,all,stands,grey_alder,,,,61-70,,,,,,,,,267.708,15.1365006387027,smi_estimate,SMI 2025
 stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,rmk,all,stands,grey_alder,,,,71-80,,,,,,,,,189.895,,smi_estimate,SMI 2025
+stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,rmk,all,stands,grey_alder,,,,total,,,,,,,,,181.727,6.07201030107916,smi_estimate,SMI 2025
 stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,rmk,all,stands,other,,,,0-10,,,,,,,,,31.344,70.2671990141863,smi_estimate,SMI 2025
 stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,rmk,all,stands,other,,,,101-110,,,,,,,,,554.348,28.1735558156535,smi_estimate,SMI 2025
 stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,rmk,all,stands,other,,,,11-20,,,,,,,,,81.932,34.1622802243187,smi_estimate,SMI 2025
@@ -487,6 +523,7 @@ stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,rmk,all,stands,other,,,,61-70,
 stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,rmk,all,stands,other,,,,71-80,,,,,,,,,230.472,25.4743918159836,smi_estimate,SMI 2025
 stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,rmk,all,stands,other,,,,81-90,,,,,,,,,238.232,29.8876000147052,smi_estimate,SMI 2025
 stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,rmk,all,stands,other,,,,91-100,,,,,,,,,321.511,35.6242458938877,smi_estimate,SMI 2025
+stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,rmk,all,stands,other,,,,total,,,,,,,,,214.115,14.1503119467543,smi_estimate,SMI 2025
 stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,rmk,all,stands,pine,,,,0-10,,,,,,,,,25.409,31.0499354903042,smi_estimate,SMI 2025
 stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,rmk,all,stands,pine,,,,101-110,,,,,,,,,308.437,5.12118777066862,smi_estimate,SMI 2025
 stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,rmk,all,stands,pine,,,,11-20,,,,,,,,,48.385,13.207771863642,smi_estimate,SMI 2025
@@ -502,6 +539,7 @@ stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,rmk,all,stands,pine,,,,61-70,,
 stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,rmk,all,stands,pine,,,,71-80,,,,,,,,,277.885,4.10513986296964,smi_estimate,SMI 2025
 stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,rmk,all,stands,pine,,,,81-90,,,,,,,,,316.308,3.89836453909894,smi_estimate,SMI 2025
 stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,rmk,all,stands,pine,,,,91-100,,,,,,,,,324.267,3.67882617089927,smi_estimate,SMI 2025
+stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,rmk,all,stands,pine,,,,total,,,,,,,,,249.673,2.08176841798407,smi_estimate,SMI 2025
 stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,rmk,all,stands,spruce,,,,0-10,,,,,,,,,19.447,31.8359756649903,smi_estimate,SMI 2025
 stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,rmk,all,stands,spruce,,,,101-110,,,,,,,,,380.768,8.89945183529282,smi_estimate,SMI 2025
 stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,rmk,all,stands,spruce,,,,11-20,,,,,,,,,54.301,9.80828429427986,smi_estimate,SMI 2025
@@ -517,6 +555,7 @@ stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,rmk,all,stands,spruce,,,,61-70
 stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,rmk,all,stands,spruce,,,,71-80,,,,,,,,,347.444,6.52163294597331,smi_estimate,SMI 2025
 stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,rmk,all,stands,spruce,,,,81-90,,,,,,,,,346.457,7.38365171262825,smi_estimate,SMI 2025
 stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,rmk,all,stands,spruce,,,,91-100,,,,,,,,,338.944,9.29548477253467,smi_estimate,SMI 2025
+stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,rmk,all,stands,spruce,,,,total,,,,,,,,,227.889,2.6160751177178,smi_estimate,SMI 2025
 stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,rmk,all,stands,total,,,,0-10,,,,,,,,,24.404,13.5951913576845,smi_estimate,SMI 2025
 stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,rmk,all,stands,total,,,,101-110,,,,,,,,,329.639,3.9269776540663,smi_estimate,SMI 2025
 stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,rmk,all,stands,total,,,,11-20,,,,,,,,,59.573,5.63089606514735,smi_estimate,SMI 2025
@@ -532,6 +571,7 @@ stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,rmk,all,stands,total,,,,61-70,
 stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,rmk,all,stands,total,,,,71-80,,,,,,,,,309.324,2.89053224932766,smi_estimate,SMI 2025
 stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,rmk,all,stands,total,,,,81-90,,,,,,,,,344.151,3.28239141270201,smi_estimate,SMI 2025
 stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,rmk,all,stands,total,,,,91-100,,,,,,,,,336.492,3.95365345887445,smi_estimate,SMI 2025
+stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,rmk,all,stands,total,,,,total,,,,,,,,,237.42,1.41153054287069,smi_estimate,SMI 2025
 stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,rmk,managed,stands,aspen,,,,0-10,,,,,,,,,32.494,47.5391116590231,smi_estimate,SMI 2025
 stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,rmk,managed,stands,aspen,,,,101-110,,,,,,,,,552.203,,smi_estimate,SMI 2025
 stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,rmk,managed,stands,aspen,,,,11-20,,,,,,,,,114.119,20.7504629531809,smi_estimate,SMI 2025
@@ -543,6 +583,7 @@ stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,rmk,managed,stands,aspen,,,,61
 stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,rmk,managed,stands,aspen,,,,71-80,,,,,,,,,468.704,16.6019767117649,smi_estimate,SMI 2025
 stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,rmk,managed,stands,aspen,,,,81-90,,,,,,,,,392.443,14.8599884924641,smi_estimate,SMI 2025
 stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,rmk,managed,stands,aspen,,,,91-100,,,,,,,,,434.88,48.7983192659481,smi_estimate,SMI 2025
+stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,rmk,managed,stands,aspen,,,,total,,,,,,,,,256.271,7.77669222677663,smi_estimate,SMI 2025
 stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,rmk,managed,stands,birch,,,,0-10,,,,,,,,,19.871,25.8506415563248,smi_estimate,SMI 2025
 stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,rmk,managed,stands,birch,,,,101-110,,,,,,,,,203.922,20.0663025214894,smi_estimate,SMI 2025
 stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,rmk,managed,stands,birch,,,,11-20,,,,,,,,,57.177,10.0093231390372,smi_estimate,SMI 2025
@@ -555,6 +596,7 @@ stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,rmk,managed,stands,birch,,,,61
 stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,rmk,managed,stands,birch,,,,71-80,,,,,,,,,293.582,6.11245384582225,smi_estimate,SMI 2025
 stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,rmk,managed,stands,birch,,,,81-90,,,,,,,,,372.684,11.4506217778028,smi_estimate,SMI 2025
 stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,rmk,managed,stands,birch,,,,91-100,,,,,,,,,309.001,15.4329351959251,smi_estimate,SMI 2025
+stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,rmk,managed,stands,birch,,,,total,,,,,,,,,186.884,2.74091822757821,smi_estimate,SMI 2025
 stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,rmk,managed,stands,black_alder,,,,0-10,,,,,,,,,24.211,48.5512714469134,smi_estimate,SMI 2025
 stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,rmk,managed,stands,black_alder,,,,101-110,,,,,,,,,416.515,26.0013299635907,smi_estimate,SMI 2025
 stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,rmk,managed,stands,black_alder,,,,11-20,,,,,,,,,63.412,29.5192039155058,smi_estimate,SMI 2025
@@ -567,6 +609,7 @@ stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,rmk,managed,stands,black_alder
 stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,rmk,managed,stands,black_alder,,,,71-80,,,,,,,,,322.462,16.185908341283,smi_estimate,SMI 2025
 stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,rmk,managed,stands,black_alder,,,,81-90,,,,,,,,,427.655,15.8429647037177,smi_estimate,SMI 2025
 stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,rmk,managed,stands,black_alder,,,,91-100,,,,,,,,,296.597,22.8778370061462,smi_estimate,SMI 2025
+stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,rmk,managed,stands,black_alder,,,,total,,,,,,,,,228.941,8.58851160478974,smi_estimate,SMI 2025
 stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,rmk,managed,stands,grey_alder,,,,0-10,,,,,,,,,26.39,30.4986497193795,smi_estimate,SMI 2025
 stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,rmk,managed,stands,grey_alder,,,,11-20,,,,,,,,,93.01,22.1316717925461,smi_estimate,SMI 2025
 stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,rmk,managed,stands,grey_alder,,,,21-30,,,,,,,,,176.305,10.1703095322111,smi_estimate,SMI 2025
@@ -574,6 +617,7 @@ stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,rmk,managed,stands,grey_alder,
 stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,rmk,managed,stands,grey_alder,,,,41-50,,,,,,,,,277.775,10.117241398557,smi_estimate,SMI 2025
 stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,rmk,managed,stands,grey_alder,,,,51-60,,,,,,,,,330.515,10.8709080458243,smi_estimate,SMI 2025
 stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,rmk,managed,stands,grey_alder,,,,61-70,,,,,,,,,278.79,19.5321291428153,smi_estimate,SMI 2025
+stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,rmk,managed,stands,grey_alder,,,,total,,,,,,,,,177.121,7.08718812722905,smi_estimate,SMI 2025
 stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,rmk,managed,stands,other,,,,0-10,,,,,,,,,39.753,72.60968890252,smi_estimate,SMI 2025
 stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,rmk,managed,stands,other,,,,101-110,,,,,,,,,689.546,30.9397361502714,smi_estimate,SMI 2025
 stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,rmk,managed,stands,other,,,,11-20,,,,,,,,,70.849,46.7272909160864,smi_estimate,SMI 2025
@@ -582,6 +626,7 @@ stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,rmk,managed,stands,other,,,,31
 stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,rmk,managed,stands,other,,,,41-50,,,,,,,,,241.211,22.9239203643921,smi_estimate,SMI 2025
 stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,rmk,managed,stands,other,,,,51-60,,,,,,,,,222.715,,smi_estimate,SMI 2025
 stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,rmk,managed,stands,other,,,,81-90,,,,,,,,,274.605,36.0131794150007,smi_estimate,SMI 2025
+stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,rmk,managed,stands,other,,,,total,,,,,,,,,210.531,24.8977991820445,smi_estimate,SMI 2025
 stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,rmk,managed,stands,pine,,,,0-10,,,,,,,,,25.023,33.645017262181,smi_estimate,SMI 2025
 stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,rmk,managed,stands,pine,,,,101-110,,,,,,,,,326.706,7.52078531978358,smi_estimate,SMI 2025
 stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,rmk,managed,stands,pine,,,,11-20,,,,,,,,,49.355,15.1900719797526,smi_estimate,SMI 2025
@@ -597,6 +642,7 @@ stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,rmk,managed,stands,pine,,,,61-
 stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,rmk,managed,stands,pine,,,,71-80,,,,,,,,,293.067,4.72995843219591,smi_estimate,SMI 2025
 stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,rmk,managed,stands,pine,,,,81-90,,,,,,,,,334.607,5.09517430307137,smi_estimate,SMI 2025
 stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,rmk,managed,stands,pine,,,,91-100,,,,,,,,,341.862,4.86170863898443,smi_estimate,SMI 2025
+stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,rmk,managed,stands,pine,,,,total,,,,,,,,,239.729,2.56713088939884,smi_estimate,SMI 2025
 stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,rmk,managed,stands,spruce,,,,0-10,,,,,,,,,19.401,33.7487767081293,smi_estimate,SMI 2025
 stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,rmk,managed,stands,spruce,,,,101-110,,,,,,,,,313.491,13.1533008334644,smi_estimate,SMI 2025
 stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,rmk,managed,stands,spruce,,,,11-20,,,,,,,,,50.582,11.1105938074202,smi_estimate,SMI 2025
@@ -611,6 +657,7 @@ stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,rmk,managed,stands,spruce,,,,6
 stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,rmk,managed,stands,spruce,,,,71-80,,,,,,,,,324.254,9.47998894398733,smi_estimate,SMI 2025
 stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,rmk,managed,stands,spruce,,,,81-90,,,,,,,,,371.397,10.9174203491547,smi_estimate,SMI 2025
 stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,rmk,managed,stands,spruce,,,,91-100,,,,,,,,,348.543,14.0546469277865,smi_estimate,SMI 2025
+stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,rmk,managed,stands,spruce,,,,total,,,,,,,,,196.339,3.16502124032462,smi_estimate,SMI 2025
 stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,rmk,managed,stands,total,,,,0-10,,,,,,,,,23.063,14.600522127961,smi_estimate,SMI 2025
 stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,rmk,managed,stands,total,,,,101-110,,,,,,,,,328.754,6.51038943949641,smi_estimate,SMI 2025
 stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,rmk,managed,stands,total,,,,11-20,,,,,,,,,59.247,6.31535299985167,smi_estimate,SMI 2025
@@ -626,3 +673,4 @@ stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,rmk,managed,stands,total,,,,61
 stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,rmk,managed,stands,total,,,,71-80,,,,,,,,,306.979,3.44983353172052,smi_estimate,SMI 2025
 stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,rmk,managed,stands,total,,,,81-90,,,,,,,,,347.617,3.92096873001922,smi_estimate,SMI 2025
 stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,rmk,managed,stands,total,,,,91-100,,,,,,,,,339.949,4.76641241615756,smi_estimate,SMI 2025
+stock_per_ha_age_2025,15.,stock_per_ha,m3/ha,2025,rmk,managed,stands,total,,,,total,,,,,,,,,212.503,1.54619721721848,smi_estimate,SMI 2025

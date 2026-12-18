@@ -155,6 +155,7 @@ age_class:
   "121-130": {et: "121…130", en: "121–130 years"}
   "131-140": {et: "131…140", en: "131–140 years"}
   "141+": {et: "141…", en: "≥141 years"}
+  total: {et: "Kokku", en: "Total"}
 
 naturalness:
   primary: {et: "Primaarne", en: "Primary forest"}

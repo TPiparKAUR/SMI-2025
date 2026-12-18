@@ -14,6 +14,7 @@ age_species_2025,13.,area,1000 ha,2025,all,all,stands,aspen,,,,61-70,,,,,,,,,17.
 age_species_2025,13.,area,1000 ha,2025,all,all,stands,aspen,,,,71-80,,,,,,,,,12.813,12.920863319223,smi_estimate,SMI 2025
 age_species_2025,13.,area,1000 ha,2025,all,all,stands,aspen,,,,81-90,,,,,,,,,7.721,17.332191870687,smi_estimate,SMI 2025
 age_species_2025,13.,area,1000 ha,2025,all,all,stands,aspen,,,,91-100,,,,,,,,,3.125,31.5670916742204,smi_estimate,SMI 2025
+age_species_2025,13.,area,1000 ha,2025,all,all,stands,aspen,,,,total,,,,,,,,,144.975,4.18081415328003,smi_estimate,SMI 2025
 age_species_2025,13.,area,1000 ha,2025,all,all,stands,birch,,,,0-10,,,,,,,,,74.177,5.37177169452636,smi_estimate,SMI 2025
 age_species_2025,13.,area,1000 ha,2025,all,all,stands,birch,,,,101-110,,,,,,,,,6.548,17.3942028700424,smi_estimate,SMI 2025
 age_species_2025,13.,area,1000 ha,2025,all,all,stands,birch,,,,11-20,,,,,,,,,59.176,5.93565015697895,smi_estimate,SMI 2025
@@ -29,6 +30,7 @@ age_species_2025,13.,area,1000 ha,2025,all,all,stands,birch,,,,61-70,,,,,,,,,88.
 age_species_2025,13.,area,1000 ha,2025,all,all,stands,birch,,,,71-80,,,,,,,,,65.159,5.89642628121673,smi_estimate,SMI 2025
 age_species_2025,13.,area,1000 ha,2025,all,all,stands,birch,,,,81-90,,,,,,,,,27.282,8.19971142080242,smi_estimate,SMI 2025
 age_species_2025,13.,area,1000 ha,2025,all,all,stands,birch,,,,91-100,,,,,,,,,14.337,11.6985802899868,smi_estimate,SMI 2025
+age_species_2025,13.,area,1000 ha,2025,all,all,stands,birch,,,,total,,,,,,,,,652.09,2.18849985559426,smi_estimate,SMI 2025
 age_species_2025,13.,area,1000 ha,2025,all,all,stands,black_alder,,,,0-10,,,,,,,,,16.901,10.3762965135627,smi_estimate,SMI 2025
 age_species_2025,13.,area,1000 ha,2025,all,all,stands,black_alder,,,,101-110,,,,,,,,,0.781,44.7056340465607,smi_estimate,SMI 2025
 age_species_2025,13.,area,1000 ha,2025,all,all,stands,black_alder,,,,11-20,,,,,,,,,9.54,13.8622680296123,smi_estimate,SMI 2025
@@ -44,6 +46,7 @@ age_species_2025,13.,area,1000 ha,2025,all,all,stands,black_alder,,,,61-70,,,,,,
 age_species_2025,13.,area,1000 ha,2025,all,all,stands,black_alder,,,,71-80,,,,,,,,,7.952,13.7875708567486,smi_estimate,SMI 2025
 age_species_2025,13.,area,1000 ha,2025,all,all,stands,black_alder,,,,81-90,,,,,,,,,5.483,17.6539806923155,smi_estimate,SMI 2025
 age_species_2025,13.,area,1000 ha,2025,all,all,stands,black_alder,,,,91-100,,,,,,,,,2.342,27.4650486963494,smi_estimate,SMI 2025
+age_species_2025,13.,area,1000 ha,2025,all,all,stands,black_alder,,,,total,,,,,,,,,88.561,5.74421245013958,smi_estimate,SMI 2025
 age_species_2025,13.,area,1000 ha,2025,all,all,stands,grey_alder,,,,0-10,,,,,,,,,56.579,6.34843297392396,smi_estimate,SMI 2025
 age_species_2025,13.,area,1000 ha,2025,all,all,stands,grey_alder,,,,101-110,,,,,,,,,0.0,,smi_estimate,SMI 2025
 age_species_2025,13.,area,1000 ha,2025,all,all,stands,grey_alder,,,,11-20,,,,,,,,,47.522,6.66611448055188,smi_estimate,SMI 2025
@@ -59,6 +62,7 @@ age_species_2025,13.,area,1000 ha,2025,all,all,stands,grey_alder,,,,61-70,,,,,,,
 age_species_2025,13.,area,1000 ha,2025,all,all,stands,grey_alder,,,,71-80,,,,,,,,,0.468,57.7368491022441,smi_estimate,SMI 2025
 age_species_2025,13.,area,1000 ha,2025,all,all,stands,grey_alder,,,,81-90,,,,,,,,,0.026,99.9839853326294,smi_estimate,SMI 2025
 age_species_2025,13.,area,1000 ha,2025,all,all,stands,grey_alder,,,,91-100,,,,,,,,,0.0,,smi_estimate,SMI 2025
+age_species_2025,13.,area,1000 ha,2025,all,all,stands,grey_alder,,,,total,,,,,,,,,212.69,3.63025371101342,smi_estimate,SMI 2025
 age_species_2025,13.,area,1000 ha,2025,all,all,stands,other,,,,0-10,,,,,,,,,3.297,24.3482577169514,smi_estimate,SMI 2025
 age_species_2025,13.,area,1000 ha,2025,all,all,stands,other,,,,101-110,,,,,,,,,2.867,24.978480551519,smi_estimate,SMI 2025
 age_species_2025,13.,area,1000 ha,2025,all,all,stands,other,,,,11-20,,,,,,,,,4.478,18.736959679145,smi_estimate,SMI 2025
@@ -74,6 +78,7 @@ age_species_2025,13.,area,1000 ha,2025,all,all,stands,other,,,,61-70,,,,,,,,,1.8
 age_species_2025,13.,area,1000 ha,2025,all,all,stands,other,,,,71-80,,,,,,,,,2.581,25.7658704084262,smi_estimate,SMI 2025
 age_species_2025,13.,area,1000 ha,2025,all,all,stands,other,,,,81-90,,,,,,,,,1.562,31.6042280189817,smi_estimate,SMI 2025
 age_species_2025,13.,area,1000 ha,2025,all,all,stands,other,,,,91-100,,,,,,,,,1.249,35.3284548020727,smi_estimate,SMI 2025
+age_species_2025,13.,area,1000 ha,2025,all,all,stands,other,,,,total,,,,,,,,,35.671,7.53912246156803,smi_estimate,SMI 2025
 age_species_2025,13.,area,1000 ha,2025,all,all,stands,pine,,,,0-10,,,,,,,,,19.161,9.73444927183914,smi_estimate,SMI 2025
 age_species_2025,13.,area,1000 ha,2025,all,all,stands,pine,,,,101-110,,,,,,,,,36.491,7.41772206235615,smi_estimate,SMI 2025
 age_species_2025,13.,area,1000 ha,2025,all,all,stands,pine,,,,11-20,,,,,,,,,23.465,9.68933344921624,smi_estimate,SMI 2025
@@ -89,6 +94,7 @@ age_species_2025,13.,area,1000 ha,2025,all,all,stands,pine,,,,61-70,,,,,,,,,76.3
 age_species_2025,13.,area,1000 ha,2025,all,all,stands,pine,,,,71-80,,,,,,,,,93.081,5.12609426226934,smi_estimate,SMI 2025
 age_species_2025,13.,area,1000 ha,2025,all,all,stands,pine,,,,81-90,,,,,,,,,74.385,5.78118776054825,smi_estimate,SMI 2025
 age_species_2025,13.,area,1000 ha,2025,all,all,stands,pine,,,,91-100,,,,,,,,,65.814,6.26338048819266,smi_estimate,SMI 2025
+age_species_2025,13.,area,1000 ha,2025,all,all,stands,pine,,,,total,,,,,,,,,651.444,2.6847188181784,smi_estimate,SMI 2025
 age_species_2025,13.,area,1000 ha,2025,all,all,stands,spruce,,,,0-10,,,,,,,,,34.534,7.54422295900629,smi_estimate,SMI 2025
 age_species_2025,13.,area,1000 ha,2025,all,all,stands,spruce,,,,101-110,,,,,,,,,10.196,12.2371430047683,smi_estimate,SMI 2025
 age_species_2025,13.,area,1000 ha,2025,all,all,stands,spruce,,,,11-20,,,,,,,,,43.371,6.86765520368261,smi_estimate,SMI 2025
@@ -104,6 +110,7 @@ age_species_2025,13.,area,1000 ha,2025,all,all,stands,spruce,,,,61-70,,,,,,,,,27
 age_species_2025,13.,area,1000 ha,2025,all,all,stands,spruce,,,,71-80,,,,,,,,,29.382,7.34220028798548,smi_estimate,SMI 2025
 age_species_2025,13.,area,1000 ha,2025,all,all,stands,spruce,,,,81-90,,,,,,,,,21.14,8.87885837477643,smi_estimate,SMI 2025
 age_species_2025,13.,area,1000 ha,2025,all,all,stands,spruce,,,,91-100,,,,,,,,,12.248,13.1991249081578,smi_estimate,SMI 2025
+age_species_2025,13.,area,1000 ha,2025,all,all,stands,spruce,,,,total,,,,,,,,,365.768,3.0166990854009,smi_estimate,SMI 2025
 age_species_2025,13.,area,1000 ha,2025,all,all,stands,total,,,,0-10,,,,,,,,,243.586,3.07647070909641,smi_estimate,SMI 2025
 age_species_2025,13.,area,1000 ha,2025,all,all,stands,total,,,,101-110,,,,,,,,,58.288,5.80692009793276,smi_estimate,SMI 2025
 age_species_2025,13.,area,1000 ha,2025,all,all,stands,total,,,,11-20,,,,,,,,,210.657,3.34171257374197,smi_estimate,SMI 2025
@@ -119,6 +126,7 @@ age_species_2025,13.,area,1000 ha,2025,all,all,stands,total,,,,61-70,,,,,,,,,228
 age_species_2025,13.,area,1000 ha,2025,all,all,stands,total,,,,71-80,,,,,,,,,211.436,3.35530627013396,smi_estimate,SMI 2025
 age_species_2025,13.,area,1000 ha,2025,all,all,stands,total,,,,81-90,,,,,,,,,137.599,4.15738438023795,smi_estimate,SMI 2025
 age_species_2025,13.,area,1000 ha,2025,all,all,stands,total,,,,91-100,,,,,,,,,99.115,5.28324141922137,smi_estimate,SMI 2025
+age_species_2025,13.,area,1000 ha,2025,all,all,stands,total,,,,total,,,,,,,,,2151.2,1.25089808870933,smi_estimate,SMI 2025
 age_species_2025,13.,area,1000 ha,2025,all,managed,stands,aspen,,,,0-10,,,,,,,,,37.022,7.07121257260593,smi_estimate,SMI 2025
 age_species_2025,13.,area,1000 ha,2025,all,managed,stands,aspen,,,,101-110,,,,,,,,,0.625,50.0092886781455,smi_estimate,SMI 2025
 age_species_2025,13.,area,1000 ha,2025,all,managed,stands,aspen,,,,11-20,,,,,,,,,22.032,9.37699426377078,smi_estimate,SMI 2025
@@ -134,6 +142,7 @@ age_species_2025,13.,area,1000 ha,2025,all,managed,stands,aspen,,,,61-70,,,,,,,,
 age_species_2025,13.,area,1000 ha,2025,all,managed,stands,aspen,,,,71-80,,,,,,,,,8.284,15.4337026046395,smi_estimate,SMI 2025
 age_species_2025,13.,area,1000 ha,2025,all,managed,stands,aspen,,,,81-90,,,,,,,,,2.825,21.7789371437276,smi_estimate,SMI 2025
 age_species_2025,13.,area,1000 ha,2025,all,managed,stands,aspen,,,,91-100,,,,,,,,,1.286,42.1602831255455,smi_estimate,SMI 2025
+age_species_2025,13.,area,1000 ha,2025,all,managed,stands,aspen,,,,total,,,,,,,,,118.57,4.28585781440974,smi_estimate,SMI 2025
 age_species_2025,13.,area,1000 ha,2025,all,managed,stands,birch,,,,0-10,,,,,,,,,69.293,5.54525067831072,smi_estimate,SMI 2025
 age_species_2025,13.,area,1000 ha,2025,all,managed,stands,birch,,,,101-110,,,,,,,,,3.504,22.1140137775907,smi_estimate,SMI 2025
 age_species_2025,13.,area,1000 ha,2025,all,managed,stands,birch,,,,11-20,,,,,,,,,55.28,6.15314270698389,smi_estimate,SMI 2025
@@ -149,6 +158,7 @@ age_species_2025,13.,area,1000 ha,2025,all,managed,stands,birch,,,,61-70,,,,,,,,
 age_species_2025,13.,area,1000 ha,2025,all,managed,stands,birch,,,,71-80,,,,,,,,,46.492,6.68055457135714,smi_estimate,SMI 2025
 age_species_2025,13.,area,1000 ha,2025,all,managed,stands,birch,,,,81-90,,,,,,,,,14.222,11.0692390225922,smi_estimate,SMI 2025
 age_species_2025,13.,area,1000 ha,2025,all,managed,stands,birch,,,,91-100,,,,,,,,,7.838,15.017414409252,smi_estimate,SMI 2025
+age_species_2025,13.,area,1000 ha,2025,all,managed,stands,birch,,,,total,,,,,,,,,543.239,2.47038425123454,smi_estimate,SMI 2025
 age_species_2025,13.,area,1000 ha,2025,all,managed,stands,black_alder,,,,0-10,,,,,,,,,16.088,10.6364278204977,smi_estimate,SMI 2025
 age_species_2025,13.,area,1000 ha,2025,all,managed,stands,black_alder,,,,101-110,,,,,,,,,0.312,70.7013685041899,smi_estimate,SMI 2025
 age_species_2025,13.,area,1000 ha,2025,all,managed,stands,black_alder,,,,11-20,,,,,,,,,8.759,14.7248105225592,smi_estimate,SMI 2025
@@ -164,6 +174,7 @@ age_species_2025,13.,area,1000 ha,2025,all,managed,stands,black_alder,,,,61-70,,
 age_species_2025,13.,area,1000 ha,2025,all,managed,stands,black_alder,,,,71-80,,,,,,,,,4.776,18.2616437326154,smi_estimate,SMI 2025
 age_species_2025,13.,area,1000 ha,2025,all,managed,stands,black_alder,,,,81-90,,,,,,,,,2.516,24.5184832286815,smi_estimate,SMI 2025
 age_species_2025,13.,area,1000 ha,2025,all,managed,stands,black_alder,,,,91-100,,,,,,,,,0.937,47.1369676358819,smi_estimate,SMI 2025
+age_species_2025,13.,area,1000 ha,2025,all,managed,stands,black_alder,,,,total,,,,,,,,,67.13,6.29181711036893,smi_estimate,SMI 2025
 age_species_2025,13.,area,1000 ha,2025,all,managed,stands,grey_alder,,,,0-10,,,,,,,,,55.461,6.41205688762773,smi_estimate,SMI 2025
 age_species_2025,13.,area,1000 ha,2025,all,managed,stands,grey_alder,,,,101-110,,,,,,,,,0.0,,smi_estimate,SMI 2025
 age_species_2025,13.,area,1000 ha,2025,all,managed,stands,grey_alder,,,,11-20,,,,,,,,,46.429,6.77767342717312,smi_estimate,SMI 2025
@@ -179,6 +190,7 @@ age_species_2025,13.,area,1000 ha,2025,all,managed,stands,grey_alder,,,,61-70,,,
 age_species_2025,13.,area,1000 ha,2025,all,managed,stands,grey_alder,,,,71-80,,,,,,,,,0.312,70.7121659328999,smi_estimate,SMI 2025
 age_species_2025,13.,area,1000 ha,2025,all,managed,stands,grey_alder,,,,81-90,,,,,,,,,0.026,99.9839853326294,smi_estimate,SMI 2025
 age_species_2025,13.,area,1000 ha,2025,all,managed,stands,grey_alder,,,,91-100,,,,,,,,,0.0,,smi_estimate,SMI 2025
+age_species_2025,13.,area,1000 ha,2025,all,managed,stands,grey_alder,,,,total,,,,,,,,,201.308,3.73138812623411,smi_estimate,SMI 2025
 age_species_2025,13.,area,1000 ha,2025,all,managed,stands,other,,,,0-10,,,,,,,,,3.114,25.0218982671864,smi_estimate,SMI 2025
 age_species_2025,13.,area,1000 ha,2025,all,managed,stands,other,,,,101-110,,,,,,,,,1.93,28.6384627024967,smi_estimate,SMI 2025
 age_species_2025,13.,area,1000 ha,2025,all,managed,stands,other,,,,11-20,,,,,,,,,4.349,18.9227677438104,smi_estimate,SMI 2025
@@ -194,6 +206,7 @@ age_species_2025,13.,area,1000 ha,2025,all,managed,stands,other,,,,61-70,,,,,,,,
 age_species_2025,13.,area,1000 ha,2025,all,managed,stands,other,,,,71-80,,,,,,,,,1.488,31.7300933328454,smi_estimate,SMI 2025
 age_species_2025,13.,area,1000 ha,2025,all,managed,stands,other,,,,81-90,,,,,,,,,0.937,40.8050340720394,smi_estimate,SMI 2025
 age_species_2025,13.,area,1000 ha,2025,all,managed,stands,other,,,,91-100,,,,,,,,,0.781,44.6859409405326,smi_estimate,SMI 2025
+age_species_2025,13.,area,1000 ha,2025,all,managed,stands,other,,,,total,,,,,,,,,29.827,7.89642374904928,smi_estimate,SMI 2025
 age_species_2025,13.,area,1000 ha,2025,all,managed,stands,pine,,,,0-10,,,,,,,,,18.327,10.1022535239723,smi_estimate,SMI 2025
 age_species_2025,13.,area,1000 ha,2025,all,managed,stands,pine,,,,101-110,,,,,,,,,18.826,10.3197260077201,smi_estimate,SMI 2025
 age_species_2025,13.,area,1000 ha,2025,all,managed,stands,pine,,,,11-20,,,,,,,,,19.718,10.1084547902798,smi_estimate,SMI 2025
@@ -209,6 +222,7 @@ age_species_2025,13.,area,1000 ha,2025,all,managed,stands,pine,,,,61-70,,,,,,,,,
 age_species_2025,13.,area,1000 ha,2025,all,managed,stands,pine,,,,71-80,,,,,,,,,65.3,5.82033370110291,smi_estimate,SMI 2025
 age_species_2025,13.,area,1000 ha,2025,all,managed,stands,pine,,,,81-90,,,,,,,,,47.597,6.62731215623008,smi_estimate,SMI 2025
 age_species_2025,13.,area,1000 ha,2025,all,managed,stands,pine,,,,91-100,,,,,,,,,37.982,7.16265309030608,smi_estimate,SMI 2025
+age_species_2025,13.,area,1000 ha,2025,all,managed,stands,pine,,,,total,,,,,,,,,427.073,3.04695600348477,smi_estimate,SMI 2025
 age_species_2025,13.,area,1000 ha,2025,all,managed,stands,spruce,,,,0-10,,,,,,,,,33.464,7.72150416751109,smi_estimate,SMI 2025
 age_species_2025,13.,area,1000 ha,2025,all,managed,stands,spruce,,,,101-110,,,,,,,,,6.358,15.4598653901037,smi_estimate,SMI 2025
 age_species_2025,13.,area,1000 ha,2025,all,managed,stands,spruce,,,,11-20,,,,,,,,,39.848,7.12111097528091,smi_estimate,SMI 2025
@@ -224,6 +238,7 @@ age_species_2025,13.,area,1000 ha,2025,all,managed,stands,spruce,,,,61-70,,,,,,,
 age_species_2025,13.,area,1000 ha,2025,all,managed,stands,spruce,,,,71-80,,,,,,,,,22.128,8.55807023684854,smi_estimate,SMI 2025
 age_species_2025,13.,area,1000 ha,2025,all,managed,stands,spruce,,,,81-90,,,,,,,,,15.407,10.3779474099152,smi_estimate,SMI 2025
 age_species_2025,13.,area,1000 ha,2025,all,managed,stands,spruce,,,,91-100,,,,,,,,,7.407,15.4098448530271,smi_estimate,SMI 2025
+age_species_2025,13.,area,1000 ha,2025,all,managed,stands,spruce,,,,total,,,,,,,,,298.95,3.35650750881515,smi_estimate,SMI 2025
 age_species_2025,13.,area,1000 ha,2025,all,managed,stands,total,,,,0-10,,,,,,,,,232.768,3.1901170723161,smi_estimate,SMI 2025
 age_species_2025,13.,area,1000 ha,2025,all,managed,stands,total,,,,101-110,,,,,,,,,31.555,7.72586509831767,smi_estimate,SMI 2025
 age_species_2025,13.,area,1000 ha,2025,all,managed,stands,total,,,,11-20,,,,,,,,,196.414,3.50560604308099,smi_estimate,SMI 2025
@@ -239,6 +254,7 @@ age_species_2025,13.,area,1000 ha,2025,all,managed,stands,total,,,,61-70,,,,,,,,
 age_species_2025,13.,area,1000 ha,2025,all,managed,stands,total,,,,71-80,,,,,,,,,148.78,3.88712490271679,smi_estimate,SMI 2025
 age_species_2025,13.,area,1000 ha,2025,all,managed,stands,total,,,,81-90,,,,,,,,,83.531,4.99497480551335,smi_estimate,SMI 2025
 age_species_2025,13.,area,1000 ha,2025,all,managed,stands,total,,,,91-100,,,,,,,,,56.231,6.17503176331123,smi_estimate,SMI 2025
+age_species_2025,13.,area,1000 ha,2025,all,managed,stands,total,,,,total,,,,,,,,,1686.097,1.53078401827936,smi_estimate,SMI 2025
 age_species_2025,13.,area,1000 ha,2025,other,all,stands,aspen,,,,0-10,,,,,,,,,32.185,7.4402660488938,smi_estimate,SMI 2025
 age_species_2025,13.,area,1000 ha,2025,other,all,stands,aspen,,,,101-110,,,,,,,,,0.625,50.009288588346,smi_estimate,SMI 2025
 age_species_2025,13.,area,1000 ha,2025,other,all,stands,aspen,,,,11-20,,,,,,,,,18.775,9.96745644621759,smi_estimate,SMI 2025
@@ -254,6 +270,7 @@ age_species_2025,13.,area,1000 ha,2025,other,all,stands,aspen,,,,61-70,,,,,,,,,1
 age_species_2025,13.,area,1000 ha,2025,other,all,stands,aspen,,,,71-80,,,,,,,,,5.744,17.8778165300104,smi_estimate,SMI 2025
 age_species_2025,13.,area,1000 ha,2025,other,all,stands,aspen,,,,81-90,,,,,,,,,2.742,24.9830590255404,smi_estimate,SMI 2025
 age_species_2025,13.,area,1000 ha,2025,other,all,stands,aspen,,,,91-100,,,,,,,,,1.255,48.0321836583024,smi_estimate,SMI 2025
+age_species_2025,13.,area,1000 ha,2025,other,all,stands,aspen,,,,total,,,,,,,,,96.794,4.73694621909869,smi_estimate,SMI 2025
 age_species_2025,13.,area,1000 ha,2025,other,all,stands,birch,,,,0-10,,,,,,,,,56.866,6.24706400354013,smi_estimate,SMI 2025
 age_species_2025,13.,area,1000 ha,2025,other,all,stands,birch,,,,101-110,,,,,,,,,2.672,25.0765777747451,smi_estimate,SMI 2025
 age_species_2025,13.,area,1000 ha,2025,other,all,stands,birch,,,,11-20,,,,,,,,,43.698,7.09241968325728,smi_estimate,SMI 2025
@@ -269,6 +286,7 @@ age_species_2025,13.,area,1000 ha,2025,other,all,stands,birch,,,,61-70,,,,,,,,,5
 age_species_2025,13.,area,1000 ha,2025,other,all,stands,birch,,,,71-80,,,,,,,,,33.23,7.5265515392562,smi_estimate,SMI 2025
 age_species_2025,13.,area,1000 ha,2025,other,all,stands,birch,,,,81-90,,,,,,,,,11.574,12.0051366338785,smi_estimate,SMI 2025
 age_species_2025,13.,area,1000 ha,2025,other,all,stands,birch,,,,91-100,,,,,,,,,5.623,17.8617881925409,smi_estimate,SMI 2025
+age_species_2025,13.,area,1000 ha,2025,other,all,stands,birch,,,,total,,,,,,,,,389.435,2.87364254343565,smi_estimate,SMI 2025
 age_species_2025,13.,area,1000 ha,2025,other,all,stands,black_alder,,,,0-10,,,,,,,,,12.011,12.6108310936823,smi_estimate,SMI 2025
 age_species_2025,13.,area,1000 ha,2025,other,all,stands,black_alder,,,,101-110,,,,,,,,,0.0,,smi_estimate,SMI 2025
 age_species_2025,13.,area,1000 ha,2025,other,all,stands,black_alder,,,,11-20,,,,,,,,,7.427,15.6608297984922,smi_estimate,SMI 2025
@@ -284,6 +302,7 @@ age_species_2025,13.,area,1000 ha,2025,other,all,stands,black_alder,,,,61-70,,,,
 age_species_2025,13.,area,1000 ha,2025,other,all,stands,black_alder,,,,71-80,,,,,,,,,4.354,19.0894572863156,smi_estimate,SMI 2025
 age_species_2025,13.,area,1000 ha,2025,other,all,stands,black_alder,,,,81-90,,,,,,,,,2.516,24.0065825877754,smi_estimate,SMI 2025
 age_species_2025,13.,area,1000 ha,2025,other,all,stands,black_alder,,,,91-100,,,,,,,,,0.937,40.7797134949926,smi_estimate,SMI 2025
+age_species_2025,13.,area,1000 ha,2025,other,all,stands,black_alder,,,,total,,,,,,,,,53.079,7.18163606390522,smi_estimate,SMI 2025
 age_species_2025,13.,area,1000 ha,2025,other,all,stands,grey_alder,,,,0-10,,,,,,,,,49.997,6.83114709399619,smi_estimate,SMI 2025
 age_species_2025,13.,area,1000 ha,2025,other,all,stands,grey_alder,,,,101-110,,,,,,,,,0.0,,smi_estimate,SMI 2025
 age_species_2025,13.,area,1000 ha,2025,other,all,stands,grey_alder,,,,11-20,,,,,,,,,43.991,6.96569338142769,smi_estimate,SMI 2025
@@ -299,6 +318,7 @@ age_species_2025,13.,area,1000 ha,2025,other,all,stands,grey_alder,,,,61-70,,,,,
 age_species_2025,13.,area,1000 ha,2025,other,all,stands,grey_alder,,,,71-80,,,,,,,,,0.312,70.7121659328999,smi_estimate,SMI 2025
 age_species_2025,13.,area,1000 ha,2025,other,all,stands,grey_alder,,,,81-90,,,,,,,,,0.026,99.9839853326294,smi_estimate,SMI 2025
 age_species_2025,13.,area,1000 ha,2025,other,all,stands,grey_alder,,,,91-100,,,,,,,,,0.0,,smi_estimate,SMI 2025
+age_species_2025,13.,area,1000 ha,2025,other,all,stands,grey_alder,,,,total,,,,,,,,,180.366,3.93436725206329,smi_estimate,SMI 2025
 age_species_2025,13.,area,1000 ha,2025,other,all,stands,other,,,,0-10,,,,,,,,,2.619,27.0576925467744,smi_estimate,SMI 2025
 age_species_2025,13.,area,1000 ha,2025,other,all,stands,other,,,,101-110,,,,,,,,,2.172,27.2044676236894,smi_estimate,SMI 2025
 age_species_2025,13.,area,1000 ha,2025,other,all,stands,other,,,,11-20,,,,,,,,,3.825,20.6573023471491,smi_estimate,SMI 2025
@@ -314,6 +334,7 @@ age_species_2025,13.,area,1000 ha,2025,other,all,stands,other,,,,61-70,,,,,,,,,1
 age_species_2025,13.,area,1000 ha,2025,other,all,stands,other,,,,71-80,,,,,,,,,1.956,27.8050699452677,smi_estimate,SMI 2025
 age_species_2025,13.,area,1000 ha,2025,other,all,stands,other,,,,81-90,,,,,,,,,0.625,49.9962657812415,smi_estimate,SMI 2025
 age_species_2025,13.,area,1000 ha,2025,other,all,stands,other,,,,91-100,,,,,,,,,0.937,40.7929261917213,smi_estimate,SMI 2025
+age_species_2025,13.,area,1000 ha,2025,other,all,stands,other,,,,total,,,,,,,,,29.022,7.98863813813602,smi_estimate,SMI 2025
 age_species_2025,13.,area,1000 ha,2025,other,all,stands,pine,,,,0-10,,,,,,,,,6.818,16.016849864928,smi_estimate,SMI 2025
 age_species_2025,13.,area,1000 ha,2025,other,all,stands,pine,,,,101-110,,,,,,,,,10.35,13.7831297363183,smi_estimate,SMI 2025
 age_species_2025,13.,area,1000 ha,2025,other,all,stands,pine,,,,11-20,,,,,,,,,9.944,14.0795055149872,smi_estimate,SMI 2025
@@ -329,6 +350,7 @@ age_species_2025,13.,area,1000 ha,2025,other,all,stands,pine,,,,61-70,,,,,,,,,28
 age_species_2025,13.,area,1000 ha,2025,other,all,stands,pine,,,,71-80,,,,,,,,,36.288,7.60228997988972,smi_estimate,SMI 2025
 age_species_2025,13.,area,1000 ha,2025,other,all,stands,pine,,,,81-90,,,,,,,,,26.369,9.12956440266852,smi_estimate,SMI 2025
 age_species_2025,13.,area,1000 ha,2025,other,all,stands,pine,,,,91-100,,,,,,,,,21.672,9.48275791955266,smi_estimate,SMI 2025
+age_species_2025,13.,area,1000 ha,2025,other,all,stands,pine,,,,total,,,,,,,,,224.67,3.93456606078991,smi_estimate,SMI 2025
 age_species_2025,13.,area,1000 ha,2025,other,all,stands,spruce,,,,0-10,,,,,,,,,17.883,10.8173382944056,smi_estimate,SMI 2025
 age_species_2025,13.,area,1000 ha,2025,other,all,stands,spruce,,,,101-110,,,,,,,,,4.949,16.5942091636403,smi_estimate,SMI 2025
 age_species_2025,13.,area,1000 ha,2025,other,all,stands,spruce,,,,11-20,,,,,,,,,19.363,9.20900266230326,smi_estimate,SMI 2025
@@ -344,6 +366,7 @@ age_species_2025,13.,area,1000 ha,2025,other,all,stands,spruce,,,,61-70,,,,,,,,,
 age_species_2025,13.,area,1000 ha,2025,other,all,stands,spruce,,,,71-80,,,,,,,,,15.669,10.209263979392,smi_estimate,SMI 2025
 age_species_2025,13.,area,1000 ha,2025,other,all,stands,spruce,,,,81-90,,,,,,,,,12.484,11.966219578242,smi_estimate,SMI 2025
 age_species_2025,13.,area,1000 ha,2025,other,all,stands,spruce,,,,91-100,,,,,,,,,4.73,17.7875199716935,smi_estimate,SMI 2025
+age_species_2025,13.,area,1000 ha,2025,other,all,stands,spruce,,,,total,,,,,,,,,167.594,3.91707641502125,smi_estimate,SMI 2025
 age_species_2025,13.,area,1000 ha,2025,other,all,stands,total,,,,0-10,,,,,,,,,178.378,3.63389658477309,smi_estimate,SMI 2025
 age_species_2025,13.,area,1000 ha,2025,other,all,stands,total,,,,101-110,,,,,,,,,20.768,9.13944726472268,smi_estimate,SMI 2025
 age_species_2025,13.,area,1000 ha,2025,other,all,stands,total,,,,11-20,,,,,,,,,147.024,4.10322657397419,smi_estimate,SMI 2025
@@ -359,6 +382,7 @@ age_species_2025,13.,area,1000 ha,2025,other,all,stands,total,,,,61-70,,,,,,,,,1
 age_species_2025,13.,area,1000 ha,2025,other,all,stands,total,,,,71-80,,,,,,,,,97.553,4.61648308568397,smi_estimate,SMI 2025
 age_species_2025,13.,area,1000 ha,2025,other,all,stands,total,,,,81-90,,,,,,,,,56.336,6.06766151984704,smi_estimate,SMI 2025
 age_species_2025,13.,area,1000 ha,2025,other,all,stands,total,,,,91-100,,,,,,,,,35.153,7.47617990910784,smi_estimate,SMI 2025
+age_species_2025,13.,area,1000 ha,2025,other,all,stands,total,,,,total,,,,,,,,,1140.961,1.8464330494371,smi_estimate,SMI 2025
 age_species_2025,13.,area,1000 ha,2025,other,managed,stands,aspen,,,,0-10,,,,,,,,,31.831,7.49821948968336,smi_estimate,SMI 2025
 age_species_2025,13.,area,1000 ha,2025,other,managed,stands,aspen,,,,101-110,,,,,,,,,0.468,57.7451451625385,smi_estimate,SMI 2025
 age_species_2025,13.,area,1000 ha,2025,other,managed,stands,aspen,,,,11-20,,,,,,,,,18.443,10.136936557154,smi_estimate,SMI 2025
@@ -374,6 +398,7 @@ age_species_2025,13.,area,1000 ha,2025,other,managed,stands,aspen,,,,61-70,,,,,,
 age_species_2025,13.,area,1000 ha,2025,other,managed,stands,aspen,,,,71-80,,,,,,,,,5.119,18.8681001159011,smi_estimate,SMI 2025
 age_species_2025,13.,area,1000 ha,2025,other,managed,stands,aspen,,,,81-90,,,,,,,,,1.805,28.9960430092892,smi_estimate,SMI 2025
 age_species_2025,13.,area,1000 ha,2025,other,managed,stands,aspen,,,,91-100,,,,,,,,,0.974,50.8600428025171,smi_estimate,SMI 2025
+age_species_2025,13.,area,1000 ha,2025,other,managed,stands,aspen,,,,total,,,,,,,,,90.935,4.85983020863507,smi_estimate,SMI 2025
 age_species_2025,13.,area,1000 ha,2025,other,managed,stands,birch,,,,0-10,,,,,,,,,54.368,6.29879478699275,smi_estimate,SMI 2025
 age_species_2025,13.,area,1000 ha,2025,other,managed,stands,birch,,,,101-110,,,,,,,,,2.36,26.8158348992993,smi_estimate,SMI 2025
 age_species_2025,13.,area,1000 ha,2025,other,managed,stands,birch,,,,11-20,,,,,,,,,42.605,7.20985733041262,smi_estimate,SMI 2025
@@ -389,6 +414,7 @@ age_species_2025,13.,area,1000 ha,2025,other,managed,stands,birch,,,,61-70,,,,,,
 age_species_2025,13.,area,1000 ha,2025,other,managed,stands,birch,,,,71-80,,,,,,,,,30.419,7.8721076027258,smi_estimate,SMI 2025
 age_species_2025,13.,area,1000 ha,2025,other,managed,stands,birch,,,,81-90,,,,,,,,,9.611,13.0987662681564,smi_estimate,SMI 2025
 age_species_2025,13.,area,1000 ha,2025,other,managed,stands,birch,,,,91-100,,,,,,,,,5.154,18.6491987875342,smi_estimate,SMI 2025
+age_species_2025,13.,area,1000 ha,2025,other,managed,stands,birch,,,,total,,,,,,,,,371.119,2.91403893101971,smi_estimate,SMI 2025
 age_species_2025,13.,area,1000 ha,2025,other,managed,stands,black_alder,,,,0-10,,,,,,,,,12.011,12.6108310936823,smi_estimate,SMI 2025
 age_species_2025,13.,area,1000 ha,2025,other,managed,stands,black_alder,,,,101-110,,,,,,,,,0.0,,smi_estimate,SMI 2025
 age_species_2025,13.,area,1000 ha,2025,other,managed,stands,black_alder,,,,11-20,,,,,,,,,6.959,16.5611934132248,smi_estimate,SMI 2025
@@ -404,6 +430,7 @@ age_species_2025,13.,area,1000 ha,2025,other,managed,stands,black_alder,,,,61-70
 age_species_2025,13.,area,1000 ha,2025,other,managed,stands,black_alder,,,,71-80,,,,,,,,,3.417,23.011059648999,smi_estimate,SMI 2025
 age_species_2025,13.,area,1000 ha,2025,other,managed,stands,black_alder,,,,81-90,,,,,,,,,1.736,29.3240991023559,smi_estimate,SMI 2025
 age_species_2025,13.,area,1000 ha,2025,other,managed,stands,black_alder,,,,91-100,,,,,,,,,0.625,49.9877318754327,smi_estimate,SMI 2025
+age_species_2025,13.,area,1000 ha,2025,other,managed,stands,black_alder,,,,total,,,,,,,,,47.593,7.47702457640392,smi_estimate,SMI 2025
 age_species_2025,13.,area,1000 ha,2025,other,managed,stands,grey_alder,,,,0-10,,,,,,,,,49.372,6.8731834490453,smi_estimate,SMI 2025
 age_species_2025,13.,area,1000 ha,2025,other,managed,stands,grey_alder,,,,101-110,,,,,,,,,0.0,,smi_estimate,SMI 2025
 age_species_2025,13.,area,1000 ha,2025,other,managed,stands,grey_alder,,,,11-20,,,,,,,,,43.679,6.98045946976244,smi_estimate,SMI 2025
@@ -419,6 +446,7 @@ age_species_2025,13.,area,1000 ha,2025,other,managed,stands,grey_alder,,,,61-70,
 age_species_2025,13.,area,1000 ha,2025,other,managed,stands,grey_alder,,,,71-80,,,,,,,,,0.312,70.7121659328999,smi_estimate,SMI 2025
 age_species_2025,13.,area,1000 ha,2025,other,managed,stands,grey_alder,,,,81-90,,,,,,,,,0.026,99.9839853326294,smi_estimate,SMI 2025
 age_species_2025,13.,area,1000 ha,2025,other,managed,stands,grey_alder,,,,91-100,,,,,,,,,0.0,,smi_estimate,SMI 2025
+age_species_2025,13.,area,1000 ha,2025,other,managed,stands,grey_alder,,,,total,,,,,,,,,175.856,3.9811108594148,smi_estimate,SMI 2025
 age_species_2025,13.,area,1000 ha,2025,other,managed,stands,other,,,,0-10,,,,,,,,,2.619,27.0576925467744,smi_estimate,SMI 2025
 age_species_2025,13.,area,1000 ha,2025,other,managed,stands,other,,,,101-110,,,,,,,,,1.548,32.4182714025131,smi_estimate,SMI 2025
 age_species_2025,13.,area,1000 ha,2025,other,managed,stands,other,,,,11-20,,,,,,,,,3.825,20.6573023471491,smi_estimate,SMI 2025
@@ -434,6 +462,7 @@ age_species_2025,13.,area,1000 ha,2025,other,managed,stands,other,,,,61-70,,,,,,
 age_species_2025,13.,area,1000 ha,2025,other,managed,stands,other,,,,71-80,,,,,,,,,1.488,31.7300933328454,smi_estimate,SMI 2025
 age_species_2025,13.,area,1000 ha,2025,other,managed,stands,other,,,,81-90,,,,,,,,,0.625,49.9962657812415,smi_estimate,SMI 2025
 age_species_2025,13.,area,1000 ha,2025,other,managed,stands,other,,,,91-100,,,,,,,,,0.781,44.6859409405326,smi_estimate,SMI 2025
+age_species_2025,13.,area,1000 ha,2025,other,managed,stands,other,,,,total,,,,,,,,,26.769,8.18374929882814,smi_estimate,SMI 2025
 age_species_2025,13.,area,1000 ha,2025,other,managed,stands,pine,,,,0-10,,,,,,,,,6.818,16.016849864928,smi_estimate,SMI 2025
 age_species_2025,13.,area,1000 ha,2025,other,managed,stands,pine,,,,101-110,,,,,,,,,8.379,15.0159876098901,smi_estimate,SMI 2025
 age_species_2025,13.,area,1000 ha,2025,other,managed,stands,pine,,,,11-20,,,,,,,,,9.788,14.2149978478443,smi_estimate,SMI 2025
@@ -449,6 +478,7 @@ age_species_2025,13.,area,1000 ha,2025,other,managed,stands,pine,,,,61-70,,,,,,,
 age_species_2025,13.,area,1000 ha,2025,other,managed,stands,pine,,,,71-80,,,,,,,,,32.315,7.85236191696046,smi_estimate,SMI 2025
 age_species_2025,13.,area,1000 ha,2025,other,managed,stands,pine,,,,81-90,,,,,,,,,23.87,9.10387086142589,smi_estimate,SMI 2025
 age_species_2025,13.,area,1000 ha,2025,other,managed,stands,pine,,,,91-100,,,,,,,,,17.822,10.570478046272,smi_estimate,SMI 2025
+age_species_2025,13.,area,1000 ha,2025,other,managed,stands,pine,,,,total,,,,,,,,,203.325,3.98146424931133,smi_estimate,SMI 2025
 age_species_2025,13.,area,1000 ha,2025,other,managed,stands,spruce,,,,0-10,,,,,,,,,17.883,10.8173382944056,smi_estimate,SMI 2025
 age_species_2025,13.,area,1000 ha,2025,other,managed,stands,spruce,,,,101-110,,,,,,,,,4.012,18.7958304568438,smi_estimate,SMI 2025
 age_species_2025,13.,area,1000 ha,2025,other,managed,stands,spruce,,,,11-20,,,,,,,,,19.207,9.25365244039132,smi_estimate,SMI 2025
@@ -464,6 +494,7 @@ age_species_2025,13.,area,1000 ha,2025,other,managed,stands,spruce,,,,61-70,,,,,
 age_species_2025,13.,area,1000 ha,2025,other,managed,stands,spruce,,,,71-80,,,,,,,,,13.951,10.8491278158501,smi_estimate,SMI 2025
 age_species_2025,13.,area,1000 ha,2025,other,managed,stands,spruce,,,,81-90,,,,,,,,,10.879,12.7090798503448,smi_estimate,SMI 2025
 age_species_2025,13.,area,1000 ha,2025,other,managed,stands,spruce,,,,91-100,,,,,,,,,4.105,19.7730568064526,smi_estimate,SMI 2025
+age_species_2025,13.,area,1000 ha,2025,other,managed,stands,spruce,,,,total,,,,,,,,,156.278,4.03344190041408,smi_estimate,SMI 2025
 age_species_2025,13.,area,1000 ha,2025,other,managed,stands,total,,,,0-10,,,,,,,,,174.902,3.66766597059932,smi_estimate,SMI 2025
 age_species_2025,13.,area,1000 ha,2025,other,managed,stands,total,,,,101-110,,,,,,,,,16.767,10.2577075536381,smi_estimate,SMI 2025
 age_species_2025,13.,area,1000 ha,2025,other,managed,stands,total,,,,11-20,,,,,,,,,144.507,4.17116810254513,smi_estimate,SMI 2025
@@ -479,6 +510,7 @@ age_species_2025,13.,area,1000 ha,2025,other,managed,stands,total,,,,61-70,,,,,,
 age_species_2025,13.,area,1000 ha,2025,other,managed,stands,total,,,,71-80,,,,,,,,,87.022,4.76308156869176,smi_estimate,SMI 2025
 age_species_2025,13.,area,1000 ha,2025,other,managed,stands,total,,,,81-90,,,,,,,,,48.551,6.36303241932429,smi_estimate,SMI 2025
 age_species_2025,13.,area,1000 ha,2025,other,managed,stands,total,,,,91-100,,,,,,,,,29.46,8.36921983343254,smi_estimate,SMI 2025
+age_species_2025,13.,area,1000 ha,2025,other,managed,stands,total,,,,total,,,,,,,,,1071.876,1.89196742321934,smi_estimate,SMI 2025
 age_species_2025,13.,area,1000 ha,2025,rmk,all,stands,aspen,,,,0-10,,,,,,,,,6.752,16.529588607723,smi_estimate,SMI 2025
 age_species_2025,13.,area,1000 ha,2025,rmk,all,stands,aspen,,,,101-110,,,,,,,,,0.781,44.715678328832,smi_estimate,SMI 2025
 age_species_2025,13.,area,1000 ha,2025,rmk,all,stands,aspen,,,,11-20,,,,,,,,,4.33,20.4639541962728,smi_estimate,SMI 2025
@@ -494,6 +526,7 @@ age_species_2025,13.,area,1000 ha,2025,rmk,all,stands,aspen,,,,61-70,,,,,,,,,7.5
 age_species_2025,13.,area,1000 ha,2025,rmk,all,stands,aspen,,,,71-80,,,,,,,,,7.069,17.3846063029402,smi_estimate,SMI 2025
 age_species_2025,13.,area,1000 ha,2025,rmk,all,stands,aspen,,,,81-90,,,,,,,,,4.979,21.9086451346706,smi_estimate,SMI 2025
 age_species_2025,13.,area,1000 ha,2025,rmk,all,stands,aspen,,,,91-100,,,,,,,,,1.869,41.7649897808064,smi_estimate,SMI 2025
+age_species_2025,13.,area,1000 ha,2025,rmk,all,stands,aspen,,,,total,,,,,,,,,48.181,8.02972310644787,smi_estimate,SMI 2025
 age_species_2025,13.,area,1000 ha,2025,rmk,all,stands,birch,,,,0-10,,,,,,,,,17.311,9.80304810206235,smi_estimate,SMI 2025
 age_species_2025,13.,area,1000 ha,2025,rmk,all,stands,birch,,,,101-110,,,,,,,,,3.875,24.0039404049747,smi_estimate,SMI 2025
 age_species_2025,13.,area,1000 ha,2025,rmk,all,stands,birch,,,,11-20,,,,,,,,,15.478,11.608872462319,smi_estimate,SMI 2025
@@ -509,6 +542,7 @@ age_species_2025,13.,area,1000 ha,2025,rmk,all,stands,birch,,,,61-70,,,,,,,,,33.
 age_species_2025,13.,area,1000 ha,2025,rmk,all,stands,birch,,,,71-80,,,,,,,,,31.929,9.10154153415459,smi_estimate,SMI 2025
 age_species_2025,13.,area,1000 ha,2025,rmk,all,stands,birch,,,,81-90,,,,,,,,,15.707,11.159242252666,smi_estimate,SMI 2025
 age_species_2025,13.,area,1000 ha,2025,rmk,all,stands,birch,,,,91-100,,,,,,,,,8.714,14.9011313397016,smi_estimate,SMI 2025
+age_species_2025,13.,area,1000 ha,2025,rmk,all,stands,birch,,,,total,,,,,,,,,262.655,3.86744608343791,smi_estimate,SMI 2025
 age_species_2025,13.,area,1000 ha,2025,rmk,all,stands,black_alder,,,,0-10,,,,,,,,,4.89,18.6679021157258,smi_estimate,SMI 2025
 age_species_2025,13.,area,1000 ha,2025,rmk,all,stands,black_alder,,,,101-110,,,,,,,,,0.781,44.7056340465607,smi_estimate,SMI 2025
 age_species_2025,13.,area,1000 ha,2025,rmk,all,stands,black_alder,,,,11-20,,,,,,,,,2.113,29.8634457886467,smi_estimate,SMI 2025
@@ -524,6 +558,7 @@ age_species_2025,13.,area,1000 ha,2025,rmk,all,stands,black_alder,,,,61-70,,,,,,
 age_species_2025,13.,area,1000 ha,2025,rmk,all,stands,black_alder,,,,71-80,,,,,,,,,3.598,19.6831855300266,smi_estimate,SMI 2025
 age_species_2025,13.,area,1000 ha,2025,rmk,all,stands,black_alder,,,,81-90,,,,,,,,,2.967,27.090667405989,smi_estimate,SMI 2025
 age_species_2025,13.,area,1000 ha,2025,rmk,all,stands,black_alder,,,,91-100,,,,,,,,,1.405,33.3394827138721,smi_estimate,SMI 2025
+age_species_2025,13.,area,1000 ha,2025,rmk,all,stands,black_alder,,,,total,,,,,,,,,35.482,8.99459704270437,smi_estimate,SMI 2025
 age_species_2025,13.,area,1000 ha,2025,rmk,all,stands,grey_alder,,,,0-10,,,,,,,,,6.582,16.9349048481361,smi_estimate,SMI 2025
 age_species_2025,13.,area,1000 ha,2025,rmk,all,stands,grey_alder,,,,101-110,,,,,,,,,0.0,,smi_estimate,SMI 2025
 age_species_2025,13.,area,1000 ha,2025,rmk,all,stands,grey_alder,,,,11-20,,,,,,,,,3.531,20.9261040733916,smi_estimate,SMI 2025
@@ -539,6 +574,7 @@ age_species_2025,13.,area,1000 ha,2025,rmk,all,stands,grey_alder,,,,61-70,,,,,,,
 age_species_2025,13.,area,1000 ha,2025,rmk,all,stands,grey_alder,,,,71-80,,,,,,,,,0.156,,smi_estimate,SMI 2025
 age_species_2025,13.,area,1000 ha,2025,rmk,all,stands,grey_alder,,,,81-90,,,,,,,,,0.0,,smi_estimate,SMI 2025
 age_species_2025,13.,area,1000 ha,2025,rmk,all,stands,grey_alder,,,,91-100,,,,,,,,,0.0,,smi_estimate,SMI 2025
+age_species_2025,13.,area,1000 ha,2025,rmk,all,stands,grey_alder,,,,total,,,,,,,,,32.324,8.69324219979189,smi_estimate,SMI 2025
 age_species_2025,13.,area,1000 ha,2025,rmk,all,stands,other,,,,0-10,,,,,,,,,0.678,53.1780090828387,smi_estimate,SMI 2025
 age_species_2025,13.,area,1000 ha,2025,rmk,all,stands,other,,,,101-110,,,,,,,,,0.694,46.1035831322895,smi_estimate,SMI 2025
 age_species_2025,13.,area,1000 ha,2025,rmk,all,stands,other,,,,11-20,,,,,,,,,0.652,46.7360602109582,smi_estimate,SMI 2025
@@ -554,6 +590,7 @@ age_species_2025,13.,area,1000 ha,2025,rmk,all,stands,other,,,,61-70,,,,,,,,,0.4
 age_species_2025,13.,area,1000 ha,2025,rmk,all,stands,other,,,,71-80,,,,,,,,,0.625,61.2444613128163,smi_estimate,SMI 2025
 age_species_2025,13.,area,1000 ha,2025,rmk,all,stands,other,,,,81-90,,,,,,,,,0.937,40.8039334674239,smi_estimate,SMI 2025
 age_species_2025,13.,area,1000 ha,2025,rmk,all,stands,other,,,,91-100,,,,,,,,,0.312,70.7121658058833,smi_estimate,SMI 2025
+age_species_2025,13.,area,1000 ha,2025,rmk,all,stands,other,,,,total,,,,,,,,,6.649,17.5567904762907,smi_estimate,SMI 2025
 age_species_2025,13.,area,1000 ha,2025,rmk,all,stands,pine,,,,0-10,,,,,,,,,12.343,12.0311378328047,smi_estimate,SMI 2025
 age_species_2025,13.,area,1000 ha,2025,rmk,all,stands,pine,,,,101-110,,,,,,,,,26.142,8.93403360093274,smi_estimate,SMI 2025
 age_species_2025,13.,area,1000 ha,2025,rmk,all,stands,pine,,,,11-20,,,,,,,,,13.521,12.4633019965611,smi_estimate,SMI 2025
@@ -569,6 +606,7 @@ age_species_2025,13.,area,1000 ha,2025,rmk,all,stands,pine,,,,61-70,,,,,,,,,48.0
 age_species_2025,13.,area,1000 ha,2025,rmk,all,stands,pine,,,,71-80,,,,,,,,,56.793,6.77129480601586,smi_estimate,SMI 2025
 age_species_2025,13.,area,1000 ha,2025,rmk,all,stands,pine,,,,81-90,,,,,,,,,48.017,7.13288868061425,smi_estimate,SMI 2025
 age_species_2025,13.,area,1000 ha,2025,rmk,all,stands,pine,,,,91-100,,,,,,,,,44.143,7.92735577497357,smi_estimate,SMI 2025
+age_species_2025,13.,area,1000 ha,2025,rmk,all,stands,pine,,,,total,,,,,,,,,426.774,3.66662393026983,smi_estimate,SMI 2025
 age_species_2025,13.,area,1000 ha,2025,rmk,all,stands,spruce,,,,0-10,,,,,,,,,16.651,10.7747833192782,smi_estimate,SMI 2025
 age_species_2025,13.,area,1000 ha,2025,rmk,all,stands,spruce,,,,101-110,,,,,,,,,5.247,17.4147708680629,smi_estimate,SMI 2025
 age_species_2025,13.,area,1000 ha,2025,rmk,all,stands,spruce,,,,11-20,,,,,,,,,24.008,9.62138080938227,smi_estimate,SMI 2025
@@ -584,6 +622,7 @@ age_species_2025,13.,area,1000 ha,2025,rmk,all,stands,spruce,,,,61-70,,,,,,,,,13
 age_species_2025,13.,area,1000 ha,2025,rmk,all,stands,spruce,,,,71-80,,,,,,,,,13.713,10.604725601416,smi_estimate,SMI 2025
 age_species_2025,13.,area,1000 ha,2025,rmk,all,stands,spruce,,,,81-90,,,,,,,,,8.656,13.0244054113935,smi_estimate,SMI 2025
 age_species_2025,13.,area,1000 ha,2025,rmk,all,stands,spruce,,,,91-100,,,,,,,,,7.518,18.6762279411293,smi_estimate,SMI 2025
+age_species_2025,13.,area,1000 ha,2025,rmk,all,stands,spruce,,,,total,,,,,,,,,198.174,4.45182876735029,smi_estimate,SMI 2025
 age_species_2025,13.,area,1000 ha,2025,rmk,all,stands,total,,,,0-10,,,,,,,,,65.207,5.96497706245565,smi_estimate,SMI 2025
 age_species_2025,13.,area,1000 ha,2025,rmk,all,stands,total,,,,101-110,,,,,,,,,37.52,7.39236684176397,smi_estimate,SMI 2025
 age_species_2025,13.,area,1000 ha,2025,rmk,all,stands,total,,,,11-20,,,,,,,,,63.633,5.95243347506573,smi_estimate,SMI 2025
@@ -599,6 +638,7 @@ age_species_2025,13.,area,1000 ha,2025,rmk,all,stands,total,,,,61-70,,,,,,,,,109
 age_species_2025,13.,area,1000 ha,2025,rmk,all,stands,total,,,,71-80,,,,,,,,,113.883,4.90164187473267,smi_estimate,SMI 2025
 age_species_2025,13.,area,1000 ha,2025,rmk,all,stands,total,,,,81-90,,,,,,,,,81.263,5.60241364659403,smi_estimate,SMI 2025
 age_species_2025,13.,area,1000 ha,2025,rmk,all,stands,total,,,,91-100,,,,,,,,,63.962,7.07301065106763,smi_estimate,SMI 2025
+age_species_2025,13.,area,1000 ha,2025,rmk,all,stands,total,,,,total,,,,,,,,,1010.24,2.51464556316647,smi_estimate,SMI 2025
 age_species_2025,13.,area,1000 ha,2025,rmk,managed,stands,aspen,,,,0-10,,,,,,,,,5.191,19.2840686850971,smi_estimate,SMI 2025
 age_species_2025,13.,area,1000 ha,2025,rmk,managed,stands,aspen,,,,101-110,,,,,,,,,0.156,,smi_estimate,SMI 2025
 age_species_2025,13.,area,1000 ha,2025,rmk,managed,stands,aspen,,,,11-20,,,,,,,,,3.588,21.6066684900168,smi_estimate,SMI 2025
@@ -614,6 +654,7 @@ age_species_2025,13.,area,1000 ha,2025,rmk,managed,stands,aspen,,,,61-70,,,,,,,,
 age_species_2025,13.,area,1000 ha,2025,rmk,managed,stands,aspen,,,,71-80,,,,,,,,,3.165,24.2517463216284,smi_estimate,SMI 2025
 age_species_2025,13.,area,1000 ha,2025,rmk,managed,stands,aspen,,,,81-90,,,,,,,,,1.02,38.3770146746967,smi_estimate,SMI 2025
 age_species_2025,13.,area,1000 ha,2025,rmk,managed,stands,aspen,,,,91-100,,,,,,,,,0.312,70.7032743365592,smi_estimate,SMI 2025
+age_species_2025,13.,area,1000 ha,2025,rmk,managed,stands,aspen,,,,total,,,,,,,,,27.635,9.33475131829678,smi_estimate,SMI 2025
 age_species_2025,13.,area,1000 ha,2025,rmk,managed,stands,birch,,,,0-10,,,,,,,,,14.925,10.6376101100037,smi_estimate,SMI 2025
 age_species_2025,13.,area,1000 ha,2025,rmk,managed,stands,birch,,,,101-110,,,,,,,,,1.144,40.674892791015,smi_estimate,SMI 2025
 age_species_2025,13.,area,1000 ha,2025,rmk,managed,stands,birch,,,,11-20,,,,,,,,,12.674,12.8566571048962,smi_estimate,SMI 2025
@@ -629,6 +670,7 @@ age_species_2025,13.,area,1000 ha,2025,rmk,managed,stands,birch,,,,61-70,,,,,,,,
 age_species_2025,13.,area,1000 ha,2025,rmk,managed,stands,birch,,,,71-80,,,,,,,,,16.072,11.5116305021103,smi_estimate,SMI 2025
 age_species_2025,13.,area,1000 ha,2025,rmk,managed,stands,birch,,,,81-90,,,,,,,,,4.611,19.7519830411742,smi_estimate,SMI 2025
 age_species_2025,13.,area,1000 ha,2025,rmk,managed,stands,birch,,,,91-100,,,,,,,,,2.684,24.0184909223305,smi_estimate,SMI 2025
+age_species_2025,13.,area,1000 ha,2025,rmk,managed,stands,birch,,,,total,,,,,,,,,172.12,4.81193384460312,smi_estimate,SMI 2025
 age_species_2025,13.,area,1000 ha,2025,rmk,managed,stands,black_alder,,,,0-10,,,,,,,,,4.077,20.2827742171532,smi_estimate,SMI 2025
 age_species_2025,13.,area,1000 ha,2025,rmk,managed,stands,black_alder,,,,101-110,,,,,,,,,0.312,70.7013685041899,smi_estimate,SMI 2025
 age_species_2025,13.,area,1000 ha,2025,rmk,managed,stands,black_alder,,,,11-20,,,,,,,,,1.8,32.8322203383175,smi_estimate,SMI 2025
@@ -644,6 +686,7 @@ age_species_2025,13.,area,1000 ha,2025,rmk,managed,stands,black_alder,,,,61-70,,
 age_species_2025,13.,area,1000 ha,2025,rmk,managed,stands,black_alder,,,,71-80,,,,,,,,,1.358,32.1883292692034,smi_estimate,SMI 2025
 age_species_2025,13.,area,1000 ha,2025,rmk,managed,stands,black_alder,,,,81-90,,,,,,,,,0.781,52.910224732298,smi_estimate,SMI 2025
 age_species_2025,13.,area,1000 ha,2025,rmk,managed,stands,black_alder,,,,91-100,,,,,,,,,0.312,70.7210563478202,smi_estimate,SMI 2025
+age_species_2025,13.,area,1000 ha,2025,rmk,managed,stands,black_alder,,,,total,,,,,,,,,19.537,11.0066587872738,smi_estimate,SMI 2025
 age_species_2025,13.,area,1000 ha,2025,rmk,managed,stands,grey_alder,,,,0-10,,,,,,,,,6.089,17.3775320757469,smi_estimate,SMI 2025
 age_species_2025,13.,area,1000 ha,2025,rmk,managed,stands,grey_alder,,,,101-110,,,,,,,,,0.0,,smi_estimate,SMI 2025
 age_species_2025,13.,area,1000 ha,2025,rmk,managed,stands,grey_alder,,,,11-20,,,,,,,,,2.75,24.9973833566514,smi_estimate,SMI 2025
@@ -659,6 +702,7 @@ age_species_2025,13.,area,1000 ha,2025,rmk,managed,stands,grey_alder,,,,61-70,,,
 age_species_2025,13.,area,1000 ha,2025,rmk,managed,stands,grey_alder,,,,71-80,,,,,,,,,0.0,,smi_estimate,SMI 2025
 age_species_2025,13.,area,1000 ha,2025,rmk,managed,stands,grey_alder,,,,81-90,,,,,,,,,0.0,,smi_estimate,SMI 2025
 age_species_2025,13.,area,1000 ha,2025,rmk,managed,stands,grey_alder,,,,91-100,,,,,,,,,0.0,,smi_estimate,SMI 2025
+age_species_2025,13.,area,1000 ha,2025,rmk,managed,stands,grey_alder,,,,total,,,,,,,,,25.452,9.83725786126064,smi_estimate,SMI 2025
 age_species_2025,13.,area,1000 ha,2025,rmk,managed,stands,other,,,,0-10,,,,,,,,,0.495,65.4294358201863,smi_estimate,SMI 2025
 age_species_2025,13.,area,1000 ha,2025,rmk,managed,stands,other,,,,101-110,,,,,,,,,0.382,60.6455970491005,smi_estimate,SMI 2025
 age_species_2025,13.,area,1000 ha,2025,rmk,managed,stands,other,,,,11-20,,,,,,,,,0.523,49.1700846043062,smi_estimate,SMI 2025
@@ -674,6 +718,7 @@ age_species_2025,13.,area,1000 ha,2025,rmk,managed,stands,other,,,,61-70,,,,,,,,
 age_species_2025,13.,area,1000 ha,2025,rmk,managed,stands,other,,,,71-80,,,,,,,,,0.0,,smi_estimate,SMI 2025
 age_species_2025,13.,area,1000 ha,2025,rmk,managed,stands,other,,,,81-90,,,,,,,,,0.312,70.6816753672677,smi_estimate,SMI 2025
 age_species_2025,13.,area,1000 ha,2025,rmk,managed,stands,other,,,,91-100,,,,,,,,,0.0,,smi_estimate,SMI 2025
+age_species_2025,13.,area,1000 ha,2025,rmk,managed,stands,other,,,,total,,,,,,,,,3.057,25.2358744377767,smi_estimate,SMI 2025
 age_species_2025,13.,area,1000 ha,2025,rmk,managed,stands,pine,,,,0-10,,,,,,,,,11.509,12.6060650791858,smi_estimate,SMI 2025
 age_species_2025,13.,area,1000 ha,2025,rmk,managed,stands,pine,,,,101-110,,,,,,,,,10.448,13.8879889032679,smi_estimate,SMI 2025
 age_species_2025,13.,area,1000 ha,2025,rmk,managed,stands,pine,,,,11-20,,,,,,,,,9.929,13.7683597662235,smi_estimate,SMI 2025
@@ -689,6 +734,7 @@ age_species_2025,13.,area,1000 ha,2025,rmk,managed,stands,pine,,,,61-70,,,,,,,,,
 age_species_2025,13.,area,1000 ha,2025,rmk,managed,stands,pine,,,,71-80,,,,,,,,,32.985,8.55212641659617,smi_estimate,SMI 2025
 age_species_2025,13.,area,1000 ha,2025,rmk,managed,stands,pine,,,,81-90,,,,,,,,,23.727,9.46631619771335,smi_estimate,SMI 2025
 age_species_2025,13.,area,1000 ha,2025,rmk,managed,stands,pine,,,,91-100,,,,,,,,,20.16,9.6534881444828,smi_estimate,SMI 2025
+age_species_2025,13.,area,1000 ha,2025,rmk,managed,stands,pine,,,,total,,,,,,,,,223.748,4.69755979301819,smi_estimate,SMI 2025
 age_species_2025,13.,area,1000 ha,2025,rmk,managed,stands,spruce,,,,0-10,,,,,,,,,15.581,11.2092464720843,smi_estimate,SMI 2025
 age_species_2025,13.,area,1000 ha,2025,rmk,managed,stands,spruce,,,,101-110,,,,,,,,,2.345,25.2383779970823,smi_estimate,SMI 2025
 age_species_2025,13.,area,1000 ha,2025,rmk,managed,stands,spruce,,,,11-20,,,,,,,,,20.641,10.2169174371631,smi_estimate,SMI 2025
@@ -704,6 +750,7 @@ age_species_2025,13.,area,1000 ha,2025,rmk,managed,stands,spruce,,,,61-70,,,,,,,
 age_species_2025,13.,area,1000 ha,2025,rmk,managed,stands,spruce,,,,71-80,,,,,,,,,8.177,14.0772254440922,smi_estimate,SMI 2025
 age_species_2025,13.,area,1000 ha,2025,rmk,managed,stands,spruce,,,,81-90,,,,,,,,,4.529,17.5792972135366,smi_estimate,SMI 2025
 age_species_2025,13.,area,1000 ha,2025,rmk,managed,stands,spruce,,,,91-100,,,,,,,,,3.302,24.3427106051525,smi_estimate,SMI 2025
+age_species_2025,13.,area,1000 ha,2025,rmk,managed,stands,spruce,,,,total,,,,,,,,,142.672,5.42368606055318,smi_estimate,SMI 2025
 age_species_2025,13.,area,1000 ha,2025,rmk,managed,stands,total,,,,0-10,,,,,,,,,57.866,6.39195517793131,smi_estimate,SMI 2025
 age_species_2025,13.,area,1000 ha,2025,rmk,managed,stands,total,,,,101-110,,,,,,,,,14.787,11.4751329252055,smi_estimate,SMI 2025
 age_species_2025,13.,area,1000 ha,2025,rmk,managed,stands,total,,,,11-20,,,,,,,,,51.907,6.60682856576532,smi_estimate,SMI 2025
@@ -719,6 +766,7 @@ age_species_2025,13.,area,1000 ha,2025,rmk,managed,stands,total,,,,61-70,,,,,,,,
 age_species_2025,13.,area,1000 ha,2025,rmk,managed,stands,total,,,,71-80,,,,,,,,,61.758,6.37232915841143,smi_estimate,SMI 2025
 age_species_2025,13.,area,1000 ha,2025,rmk,managed,stands,total,,,,81-90,,,,,,,,,34.98,7.96380017580026,smi_estimate,SMI 2025
 age_species_2025,13.,area,1000 ha,2025,rmk,managed,stands,total,,,,91-100,,,,,,,,,26.771,8.79571254622864,smi_estimate,SMI 2025
+age_species_2025,13.,area,1000 ha,2025,rmk,managed,stands,total,,,,total,,,,,,,,,614.221,3.28158175180567,smi_estimate,SMI 2025
 age_species_2025,13.,share,%,2025,all,all,stands,aspen,,,,0-10,,,,,,,,,26.85773409208484,,smi_estimate,SMI 2025
 age_species_2025,13.,share,%,2025,all,all,stands,aspen,,,,101-110,,,,,,,,,0.9691326090705294,,smi_estimate,SMI 2025
 age_species_2025,13.,share,%,2025,all,all,stands,aspen,,,,11-20,,,,,,,,,15.937230556992585,,smi_estimate,SMI 2025
@@ -734,6 +782,7 @@ age_species_2025,13.,share,%,2025,all,all,stands,aspen,,,,61-70,,,,,,,,,12.36489
 age_species_2025,13.,share,%,2025,all,all,stands,aspen,,,,71-80,,,,,,,,,8.83807553026384,,smi_estimate,SMI 2025
 age_species_2025,13.,share,%,2025,all,all,stands,aspen,,,,81-90,,,,,,,,,5.325745818244525,,smi_estimate,SMI 2025
 age_species_2025,13.,share,%,2025,all,all,stands,aspen,,,,91-100,,,,,,,,,2.155544059320573,,smi_estimate,SMI 2025
+age_species_2025,13.,share,%,2025,all,all,stands,aspen,,,,total,,,,,,,,,100.00068977409897,,smi_estimate,SMI 2025
 age_species_2025,13.,share,%,2025,all,all,stands,birch,,,,0-10,,,,,,,,,11.375270284776642,,smi_estimate,SMI 2025
 age_species_2025,13.,share,%,2025,all,all,stands,birch,,,,101-110,,,,,,,,,1.0041558680550229,,smi_estimate,SMI 2025
 age_species_2025,13.,share,%,2025,all,all,stands,birch,,,,11-20,,,,,,,,,9.07482096029689,,smi_estimate,SMI 2025
@@ -749,6 +798,7 @@ age_species_2025,13.,share,%,2025,all,all,stands,birch,,,,61-70,,,,,,,,,13.59198
 age_species_2025,13.,share,%,2025,all,all,stands,birch,,,,71-80,,,,,,,,,9.99233234676195,,smi_estimate,SMI 2025
 age_species_2025,13.,share,%,2025,all,all,stands,birch,,,,81-90,,,,,,,,,4.183778312809581,,smi_estimate,SMI 2025
 age_species_2025,13.,share,%,2025,all,all,stands,birch,,,,91-100,,,,,,,,,2.1986228894784463,,smi_estimate,SMI 2025
+age_species_2025,13.,share,%,2025,all,all,stands,birch,,,,total,,,,,,,,,100.00015335306475,,smi_estimate,SMI 2025
 age_species_2025,13.,share,%,2025,all,all,stands,black_alder,,,,0-10,,,,,,,,,19.084021183139306,,smi_estimate,SMI 2025
 age_species_2025,13.,share,%,2025,all,all,stands,black_alder,,,,101-110,,,,,,,,,0.8818780275742143,,smi_estimate,SMI 2025
 age_species_2025,13.,share,%,2025,all,all,stands,black_alder,,,,11-20,,,,,,,,,10.77223608586172,,smi_estimate,SMI 2025
@@ -764,6 +814,7 @@ age_species_2025,13.,share,%,2025,all,all,stands,black_alder,,,,61-70,,,,,,,,,11
 age_species_2025,13.,share,%,2025,all,all,stands,black_alder,,,,71-80,,,,,,,,,8.97912173530109,,smi_estimate,SMI 2025
 age_species_2025,13.,share,%,2025,all,all,stands,black_alder,,,,81-90,,,,,,,,,6.191212836350086,,smi_estimate,SMI 2025
 age_species_2025,13.,share,%,2025,all,all,stands,black_alder,,,,91-100,,,,,,,,,2.6445049175144812,,smi_estimate,SMI 2025
+age_species_2025,13.,share,%,2025,all,all,stands,black_alder,,,,total,,,,,,,,,100.0,,smi_estimate,SMI 2025
 age_species_2025,13.,share,%,2025,all,all,stands,grey_alder,,,,0-10,,,,,,,,,26.601626780760736,,smi_estimate,SMI 2025
 age_species_2025,13.,share,%,2025,all,all,stands,grey_alder,,,,101-110,,,,,,,,,0.0,,smi_estimate,SMI 2025
 age_species_2025,13.,share,%,2025,all,all,stands,grey_alder,,,,11-20,,,,,,,,,22.343316564013353,,smi_estimate,SMI 2025
@@ -779,6 +830,7 @@ age_species_2025,13.,share,%,2025,all,all,stands,grey_alder,,,,61-70,,,,,,,,,2.9
 age_species_2025,13.,share,%,2025,all,all,stands,grey_alder,,,,71-80,,,,,,,,,0.22003855376369366,,smi_estimate,SMI 2025
 age_species_2025,13.,share,%,2025,all,all,stands,grey_alder,,,,81-90,,,,,,,,,0.01222436409798298,,smi_estimate,SMI 2025
 age_species_2025,13.,share,%,2025,all,all,stands,grey_alder,,,,91-100,,,,,,,,,0.0,,smi_estimate,SMI 2025
+age_species_2025,13.,share,%,2025,all,all,stands,grey_alder,,,,total,,,,,,,,,100.00000000000001,,smi_estimate,SMI 2025
 age_species_2025,13.,share,%,2025,all,all,stands,other,,,,0-10,,,,,,,,,9.242802276358947,,smi_estimate,SMI 2025
 age_species_2025,13.,share,%,2025,all,all,stands,other,,,,101-110,,,,,,,,,8.037341257604217,,smi_estimate,SMI 2025
 age_species_2025,13.,share,%,2025,all,all,stands,other,,,,11-20,,,,,,,,,12.553614981357406,,smi_estimate,SMI 2025
@@ -794,6 +846,7 @@ age_species_2025,13.,share,%,2025,all,all,stands,other,,,,61-70,,,,,,,,,5.253567
 age_species_2025,13.,share,%,2025,all,all,stands,other,,,,71-80,,,,,,,,,7.235569510246418,,smi_estimate,SMI 2025
 age_species_2025,13.,share,%,2025,all,all,stands,other,,,,81-90,,,,,,,,,4.3789072355695104,,smi_estimate,SMI 2025
 age_species_2025,13.,share,%,2025,all,all,stands,other,,,,91-100,,,,,,,,,3.501443749824788,,smi_estimate,SMI 2025
+age_species_2025,13.,share,%,2025,all,all,stands,other,,,,total,,,,,,,,,100.00280339771803,,smi_estimate,SMI 2025
 age_species_2025,13.,share,%,2025,all,all,stands,pine,,,,0-10,,,,,,,,,2.9413119162967196,,smi_estimate,SMI 2025
 age_species_2025,13.,share,%,2025,all,all,stands,pine,,,,101-110,,,,,,,,,5.601555928061353,,smi_estimate,SMI 2025
 age_species_2025,13.,share,%,2025,all,all,stands,pine,,,,11-20,,,,,,,,,3.601998022853845,,smi_estimate,SMI 2025
@@ -809,6 +862,7 @@ age_species_2025,13.,share,%,2025,all,all,stands,pine,,,,61-70,,,,,,,,,11.714590
 age_species_2025,13.,share,%,2025,all,all,stands,pine,,,,71-80,,,,,,,,,14.288411590251812,,smi_estimate,SMI 2025
 age_species_2025,13.,share,%,2025,all,all,stands,pine,,,,81-90,,,,,,,,,11.418479562326157,,smi_estimate,SMI 2025
 age_species_2025,13.,share,%,2025,all,all,stands,pine,,,,91-100,,,,,,,,,10.102787039254332,,smi_estimate,SMI 2025
+age_species_2025,13.,share,%,2025,all,all,stands,pine,,,,total,,,,,,,,,99.99984649486373,,smi_estimate,SMI 2025
 age_species_2025,13.,share,%,2025,all,all,stands,spruce,,,,0-10,,,,,,,,,9.441503904114084,,smi_estimate,SMI 2025
 age_species_2025,13.,share,%,2025,all,all,stands,spruce,,,,101-110,,,,,,,,,2.787559327223814,,smi_estimate,SMI 2025
 age_species_2025,13.,share,%,2025,all,all,stands,spruce,,,,11-20,,,,,,,,,11.857516239802282,,smi_estimate,SMI 2025
@@ -824,6 +878,7 @@ age_species_2025,13.,share,%,2025,all,all,stands,spruce,,,,61-70,,,,,,,,,7.51842
 age_species_2025,13.,share,%,2025,all,all,stands,spruce,,,,71-80,,,,,,,,,8.032960783884867,,smi_estimate,SMI 2025
 age_species_2025,13.,share,%,2025,all,all,stands,spruce,,,,81-90,,,,,,,,,5.77961986833184,,smi_estimate,SMI 2025
 age_species_2025,13.,share,%,2025,all,all,stands,spruce,,,,91-100,,,,,,,,,3.3485706786815688,,smi_estimate,SMI 2025
+age_species_2025,13.,share,%,2025,all,all,stands,spruce,,,,total,,,,,,,,,100.0002733973448,,smi_estimate,SMI 2025
 age_species_2025,13.,share,%,2025,all,all,stands,total,,,,0-10,,,,,,,,,11.323261435477875,,smi_estimate,SMI 2025
 age_species_2025,13.,share,%,2025,all,all,stands,total,,,,101-110,,,,,,,,,2.7095574563034583,,smi_estimate,SMI 2025
 age_species_2025,13.,share,%,2025,all,all,stands,total,,,,11-20,,,,,,,,,9.792534399404984,,smi_estimate,SMI 2025
@@ -839,6 +894,7 @@ age_species_2025,13.,share,%,2025,all,all,stands,total,,,,61-70,,,,,,,,,10.62230
 age_species_2025,13.,share,%,2025,all,all,stands,total,,,,71-80,,,,,,,,,9.828746746002233,,smi_estimate,SMI 2025
 age_species_2025,13.,share,%,2025,all,all,stands,total,,,,81-90,,,,,,,,,6.396383413908516,,smi_estimate,SMI 2025
 age_species_2025,13.,share,%,2025,all,all,stands,total,,,,91-100,,,,,,,,,4.607428412049089,,smi_estimate,SMI 2025
+age_species_2025,13.,share,%,2025,all,all,stands,total,,,,total,,,,,,,,,100.0,,smi_estimate,SMI 2025
 age_species_2025,13.,share,%,2025,all,managed,stands,aspen,,,,0-10,,,,,,,,,31.22374968373113,,smi_estimate,SMI 2025
 age_species_2025,13.,share,%,2025,all,managed,stands,aspen,,,,101-110,,,,,,,,,0.5271147845154761,,smi_estimate,SMI 2025
 age_species_2025,13.,share,%,2025,all,managed,stands,aspen,,,,11-20,,,,,,,,,18.581428691911952,,smi_estimate,SMI 2025
@@ -854,6 +910,7 @@ age_species_2025,13.,share,%,2025,all,managed,stands,aspen,,,,61-70,,,,,,,,,10.5
 age_species_2025,13.,share,%,2025,all,managed,stands,aspen,,,,71-80,,,,,,,,,6.9865901998819275,,smi_estimate,SMI 2025
 age_species_2025,13.,share,%,2025,all,managed,stands,aspen,,,,81-90,,,,,,,,,2.3825588260099524,,smi_estimate,SMI 2025
 age_species_2025,13.,share,%,2025,all,managed,stands,aspen,,,,91-100,,,,,,,,,1.0845913806190437,,smi_estimate,SMI 2025
+age_species_2025,13.,share,%,2025,all,managed,stands,aspen,,,,total,,,,,,,,,100.0,,smi_estimate,SMI 2025
 age_species_2025,13.,share,%,2025,all,managed,stands,birch,,,,0-10,,,,,,,,,12.755527493423704,,smi_estimate,SMI 2025
 age_species_2025,13.,share,%,2025,all,managed,stands,birch,,,,101-110,,,,,,,,,0.6450199635887703,,smi_estimate,SMI 2025
 age_species_2025,13.,share,%,2025,all,managed,stands,birch,,,,11-20,,,,,,,,,10.175999882188135,,smi_estimate,SMI 2025
@@ -869,6 +926,7 @@ age_species_2025,13.,share,%,2025,all,managed,stands,birch,,,,61-70,,,,,,,,,13.1
 age_species_2025,13.,share,%,2025,all,managed,stands,birch,,,,71-80,,,,,,,,,8.558295704100773,,smi_estimate,SMI 2025
 age_species_2025,13.,share,%,2025,all,managed,stands,birch,,,,81-90,,,,,,,,,2.6180005485614983,,smi_estimate,SMI 2025
 age_species_2025,13.,share,%,2025,all,managed,stands,birch,,,,91-100,,,,,,,,,1.4428271902422323,,smi_estimate,SMI 2025
+age_species_2025,13.,share,%,2025,all,managed,stands,birch,,,,total,,,,,,,,,100.00036816207967,,smi_estimate,SMI 2025
 age_species_2025,13.,share,%,2025,all,managed,stands,black_alder,,,,0-10,,,,,,,,,23.965440190674812,,smi_estimate,SMI 2025
 age_species_2025,13.,share,%,2025,all,managed,stands,black_alder,,,,101-110,,,,,,,,,0.4647698495456577,,smi_estimate,SMI 2025
 age_species_2025,13.,share,%,2025,all,managed,stands,black_alder,,,,11-20,,,,,,,,,13.047817667212872,,smi_estimate,SMI 2025
@@ -884,6 +942,7 @@ age_species_2025,13.,share,%,2025,all,managed,stands,black_alder,,,,61-70,,,,,,,
 age_species_2025,13.,share,%,2025,all,managed,stands,black_alder,,,,71-80,,,,,,,,,7.114553850737375,,smi_estimate,SMI 2025
 age_species_2025,13.,share,%,2025,all,managed,stands,black_alder,,,,81-90,,,,,,,,,3.747951735438701,,smi_estimate,SMI 2025
 age_species_2025,13.,share,%,2025,all,managed,stands,black_alder,,,,91-100,,,,,,,,,1.3957991955906452,,smi_estimate,SMI 2025
+age_species_2025,13.,share,%,2025,all,managed,stands,black_alder,,,,total,,,,,,,,,99.99851035304634,,smi_estimate,SMI 2025
 age_species_2025,13.,share,%,2025,all,managed,stands,grey_alder,,,,0-10,,,,,,,,,27.550320901305465,,smi_estimate,SMI 2025
 age_species_2025,13.,share,%,2025,all,managed,stands,grey_alder,,,,101-110,,,,,,,,,0.0,,smi_estimate,SMI 2025
 age_species_2025,13.,share,%,2025,all,managed,stands,grey_alder,,,,11-20,,,,,,,,,23.063663639795738,,smi_estimate,SMI 2025
@@ -899,6 +958,7 @@ age_species_2025,13.,share,%,2025,all,managed,stands,grey_alder,,,,61-70,,,,,,,,
 age_species_2025,13.,share,%,2025,all,managed,stands,grey_alder,,,,71-80,,,,,,,,,0.15498638901583645,,smi_estimate,SMI 2025
 age_species_2025,13.,share,%,2025,all,managed,stands,grey_alder,,,,81-90,,,,,,,,,0.01291553241798637,,smi_estimate,SMI 2025
 age_species_2025,13.,share,%,2025,all,managed,stands,grey_alder,,,,91-100,,,,,,,,,0.0,,smi_estimate,SMI 2025
+age_species_2025,13.,share,%,2025,all,managed,stands,grey_alder,,,,total,,,,,,,,,100.0,,smi_estimate,SMI 2025
 age_species_2025,13.,share,%,2025,all,managed,stands,other,,,,0-10,,,,,,,,,10.440205183223252,,smi_estimate,SMI 2025
 age_species_2025,13.,share,%,2025,all,managed,stands,other,,,,101-110,,,,,,,,,6.470647400006705,,smi_estimate,SMI 2025
 age_species_2025,13.,share,%,2025,all,managed,stands,other,,,,11-20,,,,,,,,,14.580748985818218,,smi_estimate,SMI 2025
@@ -914,6 +974,7 @@ age_species_2025,13.,share,%,2025,all,managed,stands,other,,,,61-70,,,,,,,,,3.66
 age_species_2025,13.,share,%,2025,all,managed,stands,other,,,,71-80,,,,,,,,,4.98876856539377,,smi_estimate,SMI 2025
 age_species_2025,13.,share,%,2025,all,managed,stands,other,,,,81-90,,,,,,,,,3.141449022697556,,smi_estimate,SMI 2025
 age_species_2025,13.,share,%,2025,all,managed,stands,other,,,,91-100,,,,,,,,,2.618432963422402,,smi_estimate,SMI 2025
+age_species_2025,13.,share,%,2025,all,managed,stands,other,,,,total,,,,,,,,,100.00335266704666,,smi_estimate,SMI 2025
 age_species_2025,13.,share,%,2025,all,managed,stands,pine,,,,0-10,,,,,,,,,4.291303828619464,,smi_estimate,SMI 2025
 age_species_2025,13.,share,%,2025,all,managed,stands,pine,,,,101-110,,,,,,,,,4.4081456800125505,,smi_estimate,SMI 2025
 age_species_2025,13.,share,%,2025,all,managed,stands,pine,,,,11-20,,,,,,,,,4.61700927007795,,smi_estimate,SMI 2025
@@ -929,6 +990,7 @@ age_species_2025,13.,share,%,2025,all,managed,stands,pine,,,,61-70,,,,,,,,,12.45
 age_species_2025,13.,share,%,2025,all,managed,stands,pine,,,,71-80,,,,,,,,,15.290126044025259,,smi_estimate,SMI 2025
 age_species_2025,13.,share,%,2025,all,managed,stands,pine,,,,81-90,,,,,,,,,11.144933067648857,,smi_estimate,SMI 2025
 age_species_2025,13.,share,%,2025,all,managed,stands,pine,,,,91-100,,,,,,,,,8.893561522269026,,smi_estimate,SMI 2025
+age_species_2025,13.,share,%,2025,all,managed,stands,pine,,,,total,,,,,,,,,99.99976584799322,,smi_estimate,SMI 2025
 age_species_2025,13.,share,%,2025,all,managed,stands,spruce,,,,0-10,,,,,,,,,11.193845124602776,,smi_estimate,SMI 2025
 age_species_2025,13.,share,%,2025,all,managed,stands,spruce,,,,101-110,,,,,,,,,2.1267770530188996,,smi_estimate,SMI 2025
 age_species_2025,13.,share,%,2025,all,managed,stands,spruce,,,,11-20,,,,,,,,,13.329319284161231,,smi_estimate,SMI 2025
@@ -944,6 +1006,7 @@ age_species_2025,13.,share,%,2025,all,managed,stands,spruce,,,,61-70,,,,,,,,,7.1
 age_species_2025,13.,share,%,2025,all,managed,stands,spruce,,,,71-80,,,,,,,,,7.401906673356749,,smi_estimate,SMI 2025
 age_species_2025,13.,share,%,2025,all,managed,stands,spruce,,,,81-90,,,,,,,,,5.1537046328817535,,smi_estimate,SMI 2025
 age_species_2025,13.,share,%,2025,all,managed,stands,spruce,,,,91-100,,,,,,,,,2.477671851480181,,smi_estimate,SMI 2025
+age_species_2025,13.,share,%,2025,all,managed,stands,spruce,,,,total,,,,,,,,,99.99933099180465,,smi_estimate,SMI 2025
 age_species_2025,13.,share,%,2025,all,managed,stands,total,,,,0-10,,,,,,,,,13.805136952381744,,smi_estimate,SMI 2025
 age_species_2025,13.,share,%,2025,all,managed,stands,total,,,,101-110,,,,,,,,,1.8714818898319612,,smi_estimate,SMI 2025
 age_species_2025,13.,share,%,2025,all,managed,stands,total,,,,11-20,,,,,,,,,11.649033240673578,,smi_estimate,SMI 2025
@@ -959,6 +1022,7 @@ age_species_2025,13.,share,%,2025,all,managed,stands,total,,,,61-70,,,,,,,,,10.1
 age_species_2025,13.,share,%,2025,all,managed,stands,total,,,,71-80,,,,,,,,,8.82392887241956,,smi_estimate,SMI 2025
 age_species_2025,13.,share,%,2025,all,managed,stands,total,,,,81-90,,,,,,,,,4.954104064001063,,smi_estimate,SMI 2025
 age_species_2025,13.,share,%,2025,all,managed,stands,total,,,,91-100,,,,,,,,,3.334980134594866,,smi_estimate,SMI 2025
+age_species_2025,13.,share,%,2025,all,managed,stands,total,,,,total,,,,,,,,,100.00005930856884,,smi_estimate,SMI 2025
 age_species_2025,13.,share,%,2025,other,all,stands,aspen,,,,0-10,,,,,,,,,33.251027956278286,,smi_estimate,SMI 2025
 age_species_2025,13.,share,%,2025,other,all,stands,aspen,,,,101-110,,,,,,,,,0.6457011798251958,,smi_estimate,SMI 2025
 age_species_2025,13.,share,%,2025,other,all,stands,aspen,,,,11-20,,,,,,,,,19.39686344194888,,smi_estimate,SMI 2025
@@ -974,6 +1038,7 @@ age_species_2025,13.,share,%,2025,other,all,stands,aspen,,,,61-70,,,,,,,,,10.677
 age_species_2025,13.,share,%,2025,other,all,stands,aspen,,,,71-80,,,,,,,,,5.934252123065479,,smi_estimate,SMI 2025
 age_species_2025,13.,share,%,2025,other,all,stands,aspen,,,,81-90,,,,,,,,,2.832820216129099,,smi_estimate,SMI 2025
 age_species_2025,13.,share,%,2025,other,all,stands,aspen,,,,91-100,,,,,,,,,1.296567969088993,,smi_estimate,SMI 2025
+age_species_2025,13.,share,%,2025,other,all,stands,aspen,,,,total,,,,,,,,,100.00206624377545,,smi_estimate,SMI 2025
 age_species_2025,13.,share,%,2025,other,all,stands,birch,,,,0-10,,,,,,,,,14.602180081399977,,smi_estimate,SMI 2025
 age_species_2025,13.,share,%,2025,other,all,stands,birch,,,,101-110,,,,,,,,,0.686122202678239,,smi_estimate,SMI 2025
 age_species_2025,13.,share,%,2025,other,all,stands,birch,,,,11-20,,,,,,,,,11.220871262213207,,smi_estimate,SMI 2025
@@ -989,6 +1054,7 @@ age_species_2025,13.,share,%,2025,other,all,stands,birch,,,,61-70,,,,,,,,,14.230
 age_species_2025,13.,share,%,2025,other,all,stands,birch,,,,71-80,,,,,,,,,8.532874549026152,,smi_estimate,SMI 2025
 age_species_2025,13.,share,%,2025,other,all,stands,birch,,,,81-90,,,,,,,,,2.971997894385456,,smi_estimate,SMI 2025
 age_species_2025,13.,share,%,2025,other,all,stands,birch,,,,91-100,,,,,,,,,1.443886656309782,,smi_estimate,SMI 2025
+age_species_2025,13.,share,%,2025,other,all,stands,birch,,,,total,,,,,,,,,99.99974321773853,,smi_estimate,SMI 2025
 age_species_2025,13.,share,%,2025,other,all,stands,black_alder,,,,0-10,,,,,,,,,22.628534825448856,,smi_estimate,SMI 2025
 age_species_2025,13.,share,%,2025,other,all,stands,black_alder,,,,101-110,,,,,,,,,0.0,,smi_estimate,SMI 2025
 age_species_2025,13.,share,%,2025,other,all,stands,black_alder,,,,11-20,,,,,,,,,13.99235102394544,,smi_estimate,SMI 2025
@@ -1004,6 +1070,7 @@ age_species_2025,13.,share,%,2025,other,all,stands,black_alder,,,,61-70,,,,,,,,,
 age_species_2025,13.,share,%,2025,other,all,stands,black_alder,,,,71-80,,,,,,,,,8.202867424028335,,smi_estimate,SMI 2025
 age_species_2025,13.,share,%,2025,other,all,stands,black_alder,,,,81-90,,,,,,,,,4.740104372727444,,smi_estimate,SMI 2025
 age_species_2025,13.,share,%,2025,other,all,stands,black_alder,,,,91-100,,,,,,,,,1.7652932421484957,,smi_estimate,SMI 2025
+age_species_2025,13.,share,%,2025,other,all,stands,black_alder,,,,total,,,,,,,,,99.99811601575013,,smi_estimate,SMI 2025
 age_species_2025,13.,share,%,2025,other,all,stands,grey_alder,,,,0-10,,,,,,,,,27.719747624275083,,smi_estimate,SMI 2025
 age_species_2025,13.,share,%,2025,other,all,stands,grey_alder,,,,101-110,,,,,,,,,0.0,,smi_estimate,SMI 2025
 age_species_2025,13.,share,%,2025,other,all,stands,grey_alder,,,,11-20,,,,,,,,,24.389851745894457,,smi_estimate,SMI 2025
@@ -1019,6 +1086,7 @@ age_species_2025,13.,share,%,2025,other,all,stands,grey_alder,,,,61-70,,,,,,,,,2
 age_species_2025,13.,share,%,2025,other,all,stands,grey_alder,,,,71-80,,,,,,,,,0.1729816040717208,,smi_estimate,SMI 2025
 age_species_2025,13.,share,%,2025,other,all,stands,grey_alder,,,,81-90,,,,,,,,,0.014415133672643401,,smi_estimate,SMI 2025
 age_species_2025,13.,share,%,2025,other,all,stands,grey_alder,,,,91-100,,,,,,,,,0.0,,smi_estimate,SMI 2025
+age_species_2025,13.,share,%,2025,other,all,stands,grey_alder,,,,total,,,,,,,,,99.99944557178182,,smi_estimate,SMI 2025
 age_species_2025,13.,share,%,2025,other,all,stands,other,,,,0-10,,,,,,,,,9.024188546619808,,smi_estimate,SMI 2025
 age_species_2025,13.,share,%,2025,other,all,stands,other,,,,101-110,,,,,,,,,7.483977672110813,,smi_estimate,SMI 2025
 age_species_2025,13.,share,%,2025,other,all,stands,other,,,,11-20,,,,,,,,,13.1796568120736,,smi_estimate,SMI 2025
@@ -1034,6 +1102,7 @@ age_species_2025,13.,share,%,2025,other,all,stands,other,,,,61-70,,,,,,,,,4.8411
 age_species_2025,13.,share,%,2025,other,all,stands,other,,,,71-80,,,,,,,,,6.739714699193715,,smi_estimate,SMI 2025
 age_species_2025,13.,share,%,2025,other,all,stands,other,,,,81-90,,,,,,,,,2.153538694783268,,smi_estimate,SMI 2025
 age_species_2025,13.,share,%,2025,other,all,stands,other,,,,91-100,,,,,,,,,3.2285852112190754,,smi_estimate,SMI 2025
+age_species_2025,13.,share,%,2025,other,all,stands,other,,,,total,,,,,,,,,99.99655433808834,,smi_estimate,SMI 2025
 age_species_2025,13.,share,%,2025,other,all,stands,pine,,,,0-10,,,,,,,,,3.0346730760671203,,smi_estimate,SMI 2025
 age_species_2025,13.,share,%,2025,other,all,stands,pine,,,,101-110,,,,,,,,,4.606756576311924,,smi_estimate,SMI 2025
 age_species_2025,13.,share,%,2025,other,all,stands,pine,,,,11-20,,,,,,,,,4.426047091289447,,smi_estimate,SMI 2025
@@ -1049,6 +1118,7 @@ age_species_2025,13.,share,%,2025,other,all,stands,pine,,,,61-70,,,,,,,,,12.5717
 age_species_2025,13.,share,%,2025,other,all,stands,pine,,,,71-80,,,,,,,,,16.15168914407798,,smi_estimate,SMI 2025
 age_species_2025,13.,share,%,2025,other,all,stands,pine,,,,81-90,,,,,,,,,11.736769484132283,,smi_estimate,SMI 2025
 age_species_2025,13.,share,%,2025,other,all,stands,pine,,,,91-100,,,,,,,,,9.646147683268795,,smi_estimate,SMI 2025
+age_species_2025,13.,share,%,2025,other,all,stands,pine,,,,total,,,,,,,,,100.00044509725375,,smi_estimate,SMI 2025
 age_species_2025,13.,share,%,2025,other,all,stands,spruce,,,,0-10,,,,,,,,,10.67042972898791,,smi_estimate,SMI 2025
 age_species_2025,13.,share,%,2025,other,all,stands,spruce,,,,101-110,,,,,,,,,2.952969676718737,,smi_estimate,SMI 2025
 age_species_2025,13.,share,%,2025,other,all,stands,spruce,,,,11-20,,,,,,,,,11.55351623566476,,smi_estimate,SMI 2025
@@ -1064,6 +1134,7 @@ age_species_2025,13.,share,%,2025,other,all,stands,spruce,,,,61-70,,,,,,,,,8.145
 age_species_2025,13.,share,%,2025,other,all,stands,spruce,,,,71-80,,,,,,,,,9.349380049405111,,smi_estimate,SMI 2025
 age_species_2025,13.,share,%,2025,other,all,stands,spruce,,,,81-90,,,,,,,,,7.448954019833646,,smi_estimate,SMI 2025
 age_species_2025,13.,share,%,2025,other,all,stands,spruce,,,,91-100,,,,,,,,,2.8222967409334467,,smi_estimate,SMI 2025
+age_species_2025,13.,share,%,2025,other,all,stands,spruce,,,,total,,,,,,,,,100.0,,smi_estimate,SMI 2025
 age_species_2025,13.,share,%,2025,other,all,stands,total,,,,0-10,,,,,,,,,15.634013783117915,,smi_estimate,SMI 2025
 age_species_2025,13.,share,%,2025,other,all,stands,total,,,,101-110,,,,,,,,,1.8202199724618107,,smi_estimate,SMI 2025
 age_species_2025,13.,share,%,2025,other,all,stands,total,,,,11-20,,,,,,,,,12.885979450656071,,smi_estimate,SMI 2025
@@ -1079,6 +1150,7 @@ age_species_2025,13.,share,%,2025,other,all,stands,total,,,,61-70,,,,,,,,,10.461
 age_species_2025,13.,share,%,2025,other,all,stands,total,,,,71-80,,,,,,,,,8.550073140098565,,smi_estimate,SMI 2025
 age_species_2025,13.,share,%,2025,other,all,stands,total,,,,81-90,,,,,,,,,4.9375920824638175,,smi_estimate,SMI 2025
 age_species_2025,13.,share,%,2025,other,all,stands,total,,,,91-100,,,,,,,,,3.080999262902062,,smi_estimate,SMI 2025
+age_species_2025,13.,share,%,2025,other,all,stands,total,,,,total,,,,,,,,,99.99982470917062,,smi_estimate,SMI 2025
 age_species_2025,13.,share,%,2025,other,managed,stands,aspen,,,,0-10,,,,,,,,,35.00412382470996,,smi_estimate,SMI 2025
 age_species_2025,13.,share,%,2025,other,managed,stands,aspen,,,,101-110,,,,,,,,,0.5146533238027162,,smi_estimate,SMI 2025
 age_species_2025,13.,share,%,2025,other,managed,stands,aspen,,,,11-20,,,,,,,,,20.28151976686644,,smi_estimate,SMI 2025
@@ -1094,6 +1166,7 @@ age_species_2025,13.,share,%,2025,other,managed,stands,aspen,,,,61-70,,,,,,,,,9.
 age_species_2025,13.,share,%,2025,other,managed,stands,aspen,,,,71-80,,,,,,,,,5.629295650739539,,smi_estimate,SMI 2025
 age_species_2025,13.,share,%,2025,other,managed,stands,aspen,,,,81-90,,,,,,,,,1.9849342937262877,,smi_estimate,SMI 2025
 age_species_2025,13.,share,%,2025,other,managed,stands,aspen,,,,91-100,,,,,,,,,1.07109473799967,,smi_estimate,SMI 2025
+age_species_2025,13.,share,%,2025,other,managed,stands,aspen,,,,total,,,,,,,,,99.99890031341067,,smi_estimate,SMI 2025
 age_species_2025,13.,share,%,2025,other,managed,stands,birch,,,,0-10,,,,,,,,,14.649748463430868,,smi_estimate,SMI 2025
 age_species_2025,13.,share,%,2025,other,managed,stands,birch,,,,101-110,,,,,,,,,0.6359146257669372,,smi_estimate,SMI 2025
 age_species_2025,13.,share,%,2025,other,managed,stands,birch,,,,11-20,,,,,,,,,11.480145182542525,,smi_estimate,SMI 2025
@@ -1109,6 +1182,7 @@ age_species_2025,13.,share,%,2025,other,managed,stands,birch,,,,61-70,,,,,,,,,14
 age_species_2025,13.,share,%,2025,other,managed,stands,birch,,,,71-80,,,,,,,,,8.196562288645959,,smi_estimate,SMI 2025
 age_species_2025,13.,share,%,2025,other,managed,stands,birch,,,,81-90,,,,,,,,,2.589735367900862,,smi_estimate,SMI 2025
 age_species_2025,13.,share,%,2025,other,managed,stands,birch,,,,91-100,,,,,,,,,1.3887728733910147,,smi_estimate,SMI 2025
+age_species_2025,13.,share,%,2025,other,managed,stands,birch,,,,total,,,,,,,,,100.00026945534991,,smi_estimate,SMI 2025
 age_species_2025,13.,share,%,2025,other,managed,stands,black_alder,,,,0-10,,,,,,,,,25.236904586808983,,smi_estimate,SMI 2025
 age_species_2025,13.,share,%,2025,other,managed,stands,black_alder,,,,101-110,,,,,,,,,0.0,,smi_estimate,SMI 2025
 age_species_2025,13.,share,%,2025,other,managed,stands,black_alder,,,,11-20,,,,,,,,,14.62189817830353,,smi_estimate,SMI 2025
@@ -1124,6 +1198,7 @@ age_species_2025,13.,share,%,2025,other,managed,stands,black_alder,,,,61-70,,,,,
 age_species_2025,13.,share,%,2025,other,managed,stands,black_alder,,,,71-80,,,,,,,,,7.17962725610909,,smi_estimate,SMI 2025
 age_species_2025,13.,share,%,2025,other,managed,stands,black_alder,,,,81-90,,,,,,,,,3.6475952345933225,,smi_estimate,SMI 2025
 age_species_2025,13.,share,%,2025,other,managed,stands,black_alder,,,,91-100,,,,,,,,,1.3132183304267433,,smi_estimate,SMI 2025
+age_species_2025,13.,share,%,2025,other,managed,stands,black_alder,,,,total,,,,,,,,,99.99999999999999,,smi_estimate,SMI 2025
 age_species_2025,13.,share,%,2025,other,managed,stands,grey_alder,,,,0-10,,,,,,,,,28.075243380948052,,smi_estimate,SMI 2025
 age_species_2025,13.,share,%,2025,other,managed,stands,grey_alder,,,,101-110,,,,,,,,,0.0,,smi_estimate,SMI 2025
 age_species_2025,13.,share,%,2025,other,managed,stands,grey_alder,,,,11-20,,,,,,,,,24.83793558365936,,smi_estimate,SMI 2025
@@ -1139,6 +1214,7 @@ age_species_2025,13.,share,%,2025,other,managed,stands,grey_alder,,,,61-70,,,,,,
 age_species_2025,13.,share,%,2025,other,managed,stands,grey_alder,,,,71-80,,,,,,,,,0.17741788736238742,,smi_estimate,SMI 2025
 age_species_2025,13.,share,%,2025,other,managed,stands,grey_alder,,,,81-90,,,,,,,,,0.014784823946865618,,smi_estimate,SMI 2025
 age_species_2025,13.,share,%,2025,other,managed,stands,grey_alder,,,,91-100,,,,,,,,,0.0,,smi_estimate,SMI 2025
+age_species_2025,13.,share,%,2025,other,managed,stands,grey_alder,,,,total,,,,,,,,,99.99943135292513,,smi_estimate,SMI 2025
 age_species_2025,13.,share,%,2025,other,managed,stands,other,,,,0-10,,,,,,,,,9.783705031939933,,smi_estimate,SMI 2025
 age_species_2025,13.,share,%,2025,other,managed,stands,other,,,,101-110,,,,,,,,,5.782808472486832,,smi_estimate,SMI 2025
 age_species_2025,13.,share,%,2025,other,managed,stands,other,,,,11-20,,,,,,,,,14.288916283761068,,smi_estimate,SMI 2025
@@ -1154,6 +1230,7 @@ age_species_2025,13.,share,%,2025,other,managed,stands,other,,,,61-70,,,,,,,,,4.
 age_species_2025,13.,share,%,2025,other,managed,stands,other,,,,71-80,,,,,,,,,5.558668609212149,,smi_estimate,SMI 2025
 age_species_2025,13.,share,%,2025,other,managed,stands,other,,,,81-90,,,,,,,,,2.334790242444619,,smi_estimate,SMI 2025
 age_species_2025,13.,share,%,2025,other,managed,stands,other,,,,91-100,,,,,,,,,2.917553886958796,,smi_estimate,SMI 2025
+age_species_2025,13.,share,%,2025,other,managed,stands,other,,,,total,,,,,,,,,100.00373566438795,,smi_estimate,SMI 2025
 age_species_2025,13.,share,%,2025,other,managed,stands,pine,,,,0-10,,,,,,,,,3.3532521824664943,,smi_estimate,SMI 2025
 age_species_2025,13.,share,%,2025,other,managed,stands,pine,,,,101-110,,,,,,,,,4.120988565105127,,smi_estimate,SMI 2025
 age_species_2025,13.,share,%,2025,other,managed,stands,pine,,,,11-20,,,,,,,,,4.813967785564983,,smi_estimate,SMI 2025
@@ -1169,6 +1246,7 @@ age_species_2025,13.,share,%,2025,other,managed,stands,pine,,,,61-70,,,,,,,,,13.
 age_species_2025,13.,share,%,2025,other,managed,stands,pine,,,,71-80,,,,,,,,,15.893274314521086,,smi_estimate,SMI 2025
 age_species_2025,13.,share,%,2025,other,managed,stands,pine,,,,81-90,,,,,,,,,11.739825402680438,,smi_estimate,SMI 2025
 age_species_2025,13.,share,%,2025,other,managed,stands,pine,,,,91-100,,,,,,,,,8.765277265461698,,smi_estimate,SMI 2025
+age_species_2025,13.,share,%,2025,other,managed,stands,pine,,,,total,,,,,,,,,99.99999999999999,,smi_estimate,SMI 2025
 age_species_2025,13.,share,%,2025,other,managed,stands,spruce,,,,0-10,,,,,,,,,11.443069401963168,,smi_estimate,SMI 2025
 age_species_2025,13.,share,%,2025,other,managed,stands,spruce,,,,101-110,,,,,,,,,2.56721995418421,,smi_estimate,SMI 2025
 age_species_2025,13.,share,%,2025,other,managed,stands,spruce,,,,11-20,,,,,,,,,12.29027758225726,,smi_estimate,SMI 2025
@@ -1184,6 +1262,7 @@ age_species_2025,13.,share,%,2025,other,managed,stands,spruce,,,,61-70,,,,,,,,,8
 age_species_2025,13.,share,%,2025,other,managed,stands,spruce,,,,71-80,,,,,,,,,8.927040274382831,,smi_estimate,SMI 2025
 age_species_2025,13.,share,%,2025,other,managed,stands,spruce,,,,81-90,,,,,,,,,6.961312532794123,,smi_estimate,SMI 2025
 age_species_2025,13.,share,%,2025,other,managed,stands,spruce,,,,91-100,,,,,,,,,2.6267292901112125,,smi_estimate,SMI 2025
+age_species_2025,13.,share,%,2025,other,managed,stands,spruce,,,,total,,,,,,,,,99.99936011466745,,smi_estimate,SMI 2025
 age_species_2025,13.,share,%,2025,other,managed,stands,total,,,,0-10,,,,,,,,,16.317372531897345,,smi_estimate,SMI 2025
 age_species_2025,13.,share,%,2025,other,managed,stands,total,,,,101-110,,,,,,,,,1.5642667622001054,,smi_estimate,SMI 2025
 age_species_2025,13.,share,%,2025,other,managed,stands,total,,,,11-20,,,,,,,,,13.481690046236691,,smi_estimate,SMI 2025
@@ -1199,6 +1278,7 @@ age_species_2025,13.,share,%,2025,other,managed,stands,total,,,,61-70,,,,,,,,,10
 age_species_2025,13.,share,%,2025,other,managed,stands,total,,,,71-80,,,,,,,,,8.118662979673022,,smi_estimate,SMI 2025
 age_species_2025,13.,share,%,2025,other,managed,stands,total,,,,81-90,,,,,,,,,4.529535132795211,,smi_estimate,SMI 2025
 age_species_2025,13.,share,%,2025,other,managed,stands,total,,,,91-100,,,,,,,,,2.7484522463419276,,smi_estimate,SMI 2025
+age_species_2025,13.,share,%,2025,other,managed,stands,total,,,,total,,,,,,,,,100.0,,smi_estimate,SMI 2025
 age_species_2025,13.,share,%,2025,rmk,all,stands,aspen,,,,0-10,,,,,,,,,14.013822876237523,,smi_estimate,SMI 2025
 age_species_2025,13.,share,%,2025,rmk,all,stands,aspen,,,,101-110,,,,,,,,,1.6209709221477346,,smi_estimate,SMI 2025
 age_species_2025,13.,share,%,2025,rmk,all,stands,aspen,,,,11-20,,,,,,,,,8.98694506133123,,smi_estimate,SMI 2025
@@ -1214,6 +1294,7 @@ age_species_2025,13.,share,%,2025,rmk,all,stands,aspen,,,,61-70,,,,,,,,,15.75517
 age_species_2025,13.,share,%,2025,rmk,all,stands,aspen,,,,71-80,,,,,,,,,14.67175857703244,,smi_estimate,SMI 2025
 age_species_2025,13.,share,%,2025,rmk,all,stands,aspen,,,,81-90,,,,,,,,,10.333949067059631,,smi_estimate,SMI 2025
 age_species_2025,13.,share,%,2025,rmk,all,stands,aspen,,,,91-100,,,,,,,,,3.8791224756646816,,smi_estimate,SMI 2025
+age_species_2025,13.,share,%,2025,rmk,all,stands,aspen,,,,total,,,,,,,,,99.99792449305744,,smi_estimate,SMI 2025
 age_species_2025,13.,share,%,2025,rmk,all,stands,birch,,,,0-10,,,,,,,,,6.590774970969523,,smi_estimate,SMI 2025
 age_species_2025,13.,share,%,2025,rmk,all,stands,birch,,,,101-110,,,,,,,,,1.4753193352496623,,smi_estimate,SMI 2025
 age_species_2025,13.,share,%,2025,rmk,all,stands,birch,,,,11-20,,,,,,,,,5.892901334450134,,smi_estimate,SMI 2025
@@ -1229,6 +1310,7 @@ age_species_2025,13.,share,%,2025,rmk,all,stands,birch,,,,61-70,,,,,,,,,12.64472
 age_species_2025,13.,share,%,2025,rmk,all,stands,birch,,,,71-80,,,,,,,,,12.15625059488683,,smi_estimate,SMI 2025
 age_species_2025,13.,share,%,2025,rmk,all,stands,birch,,,,81-90,,,,,,,,,5.9800879480687605,,smi_estimate,SMI 2025
 age_species_2025,13.,share,%,2025,rmk,all,stands,birch,,,,91-100,,,,,,,,,3.317660048352402,,smi_estimate,SMI 2025
+age_species_2025,13.,share,%,2025,rmk,all,stands,birch,,,,total,,,,,,,,,99.99923854485924,,smi_estimate,SMI 2025
 age_species_2025,13.,share,%,2025,rmk,all,stands,black_alder,,,,0-10,,,,,,,,,13.781635758976382,,smi_estimate,SMI 2025
 age_species_2025,13.,share,%,2025,rmk,all,stands,black_alder,,,,101-110,,,,,,,,,2.2011160588467393,,smi_estimate,SMI 2025
 age_species_2025,13.,share,%,2025,rmk,all,stands,black_alder,,,,11-20,,,,,,,,,5.955132179696747,,smi_estimate,SMI 2025
@@ -1244,6 +1326,7 @@ age_species_2025,13.,share,%,2025,rmk,all,stands,black_alder,,,,61-70,,,,,,,,,11
 age_species_2025,13.,share,%,2025,rmk,all,stands,black_alder,,,,71-80,,,,,,,,,10.140352854968716,,smi_estimate,SMI 2025
 age_species_2025,13.,share,%,2025,rmk,all,stands,black_alder,,,,81-90,,,,,,,,,8.361986359280763,,smi_estimate,SMI 2025
 age_species_2025,13.,share,%,2025,rmk,all,stands,black_alder,,,,91-100,,,,,,,,,3.9597542415872837,,smi_estimate,SMI 2025
+age_species_2025,13.,share,%,2025,rmk,all,stands,black_alder,,,,total,,,,,,,,,99.99999999999999,,smi_estimate,SMI 2025
 age_species_2025,13.,share,%,2025,rmk,all,stands,grey_alder,,,,0-10,,,,,,,,,20.362578888751393,,smi_estimate,SMI 2025
 age_species_2025,13.,share,%,2025,rmk,all,stands,grey_alder,,,,101-110,,,,,,,,,0.0,,smi_estimate,SMI 2025
 age_species_2025,13.,share,%,2025,rmk,all,stands,grey_alder,,,,11-20,,,,,,,,,10.923771810419504,,smi_estimate,SMI 2025
@@ -1259,6 +1342,7 @@ age_species_2025,13.,share,%,2025,rmk,all,stands,grey_alder,,,,61-70,,,,,,,,,5.3
 age_species_2025,13.,share,%,2025,rmk,all,stands,grey_alder,,,,71-80,,,,,,,,,0.4826135379284742,,smi_estimate,SMI 2025
 age_species_2025,13.,share,%,2025,rmk,all,stands,grey_alder,,,,81-90,,,,,,,,,0.0,,smi_estimate,SMI 2025
 age_species_2025,13.,share,%,2025,rmk,all,stands,grey_alder,,,,91-100,,,,,,,,,0.0,,smi_estimate,SMI 2025
+age_species_2025,13.,share,%,2025,rmk,all,stands,grey_alder,,,,total,,,,,,,,,100.0,,smi_estimate,SMI 2025
 age_species_2025,13.,share,%,2025,rmk,all,stands,other,,,,0-10,,,,,,,,,10.197022108587758,,smi_estimate,SMI 2025
 age_species_2025,13.,share,%,2025,rmk,all,stands,other,,,,101-110,,,,,,,,,10.437659798465933,,smi_estimate,SMI 2025
 age_species_2025,13.,share,%,2025,rmk,all,stands,other,,,,11-20,,,,,,,,,9.805985862535719,,smi_estimate,SMI 2025
@@ -1274,6 +1358,7 @@ age_species_2025,13.,share,%,2025,rmk,all,stands,other,,,,61-70,,,,,,,,,7.038652
 age_species_2025,13.,share,%,2025,rmk,all,stands,other,,,,71-80,,,,,,,,,9.399909760866295,,smi_estimate,SMI 2025
 age_species_2025,13.,share,%,2025,rmk,all,stands,other,,,,81-90,,,,,,,,,14.092344713490752,,smi_estimate,SMI 2025
 age_species_2025,13.,share,%,2025,rmk,all,stands,other,,,,91-100,,,,,,,,,4.692434952624454,,smi_estimate,SMI 2025
+age_species_2025,13.,share,%,2025,rmk,all,stands,other,,,,total,,,,,,,,,99.98496014438261,,smi_estimate,SMI 2025
 age_species_2025,13.,share,%,2025,rmk,all,stands,pine,,,,0-10,,,,,,,,,2.892163065228903,,smi_estimate,SMI 2025
 age_species_2025,13.,share,%,2025,rmk,all,stands,pine,,,,101-110,,,,,,,,,6.12549030634481,,smi_estimate,SMI 2025
 age_species_2025,13.,share,%,2025,rmk,all,stands,pine,,,,11-20,,,,,,,,,3.1681873778627563,,smi_estimate,SMI 2025
@@ -1289,6 +1374,7 @@ age_species_2025,13.,share,%,2025,rmk,all,stands,pine,,,,61-70,,,,,,,,,11.263338
 age_species_2025,13.,share,%,2025,rmk,all,stands,pine,,,,71-80,,,,,,,,,13.307511704086942,,smi_estimate,SMI 2025
 age_species_2025,13.,share,%,2025,rmk,all,stands,pine,,,,81-90,,,,,,,,,11.251154006570223,,smi_estimate,SMI 2025
 age_species_2025,13.,share,%,2025,rmk,all,stands,pine,,,,91-100,,,,,,,,,10.343413610013732,,smi_estimate,SMI 2025
+age_species_2025,13.,share,%,2025,rmk,all,stands,pine,,,,total,,,,,,,,,100.00046863210972,,smi_estimate,SMI 2025
 age_species_2025,13.,share,%,2025,rmk,all,stands,spruce,,,,0-10,,,,,,,,,8.402212197361914,,smi_estimate,SMI 2025
 age_species_2025,13.,share,%,2025,rmk,all,stands,spruce,,,,101-110,,,,,,,,,2.6476732568349024,,smi_estimate,SMI 2025
 age_species_2025,13.,share,%,2025,rmk,all,stands,spruce,,,,11-20,,,,,,,,,12.114606356030558,,smi_estimate,SMI 2025
@@ -1304,6 +1390,7 @@ age_species_2025,13.,share,%,2025,rmk,all,stands,spruce,,,,61-70,,,,,,,,,6.98729
 age_species_2025,13.,share,%,2025,rmk,all,stands,spruce,,,,71-80,,,,,,,,,6.919676647794362,,smi_estimate,SMI 2025
 age_species_2025,13.,share,%,2025,rmk,all,stands,spruce,,,,81-90,,,,,,,,,4.367878732830745,,smi_estimate,SMI 2025
 age_species_2025,13.,share,%,2025,rmk,all,stands,spruce,,,,91-100,,,,,,,,,3.7936358957279968,,smi_estimate,SMI 2025
+age_species_2025,13.,share,%,2025,rmk,all,stands,spruce,,,,total,,,,,,,,,100.0,,smi_estimate,SMI 2025
 age_species_2025,13.,share,%,2025,rmk,all,stands,total,,,,0-10,,,,,,,,,6.4546048463731385,,smi_estimate,SMI 2025
 age_species_2025,13.,share,%,2025,rmk,all,stands,total,,,,101-110,,,,,,,,,3.713968957871397,,smi_estimate,SMI 2025
 age_species_2025,13.,share,%,2025,rmk,all,stands,total,,,,11-20,,,,,,,,,6.298800285080773,,smi_estimate,SMI 2025
@@ -1319,6 +1406,7 @@ age_species_2025,13.,share,%,2025,rmk,all,stands,total,,,,61-70,,,,,,,,,10.80406
 age_species_2025,13.,share,%,2025,rmk,all,stands,total,,,,71-80,,,,,,,,,11.272865853658535,,smi_estimate,SMI 2025
 age_species_2025,13.,share,%,2025,rmk,all,stands,total,,,,81-90,,,,,,,,,8.043930155210644,,smi_estimate,SMI 2025
 age_species_2025,13.,share,%,2025,rmk,all,stands,total,,,,91-100,,,,,,,,,6.3313668039277795,,smi_estimate,SMI 2025
+age_species_2025,13.,share,%,2025,rmk,all,stands,total,,,,total,,,,,,,,,99.99990101362052,,smi_estimate,SMI 2025
 age_species_2025,13.,share,%,2025,rmk,managed,stands,aspen,,,,0-10,,,,,,,,,18.78415053374344,,smi_estimate,SMI 2025
 age_species_2025,13.,share,%,2025,rmk,managed,stands,aspen,,,,101-110,,,,,,,,,0.5645015379048308,,smi_estimate,SMI 2025
 age_species_2025,13.,share,%,2025,rmk,managed,stands,aspen,,,,11-20,,,,,,,,,12.983535371811108,,smi_estimate,SMI 2025
@@ -1334,6 +1422,7 @@ age_species_2025,13.,share,%,2025,rmk,managed,stands,aspen,,,,61-70,,,,,,,,,12.9
 age_species_2025,13.,share,%,2025,rmk,managed,stands,aspen,,,,71-80,,,,,,,,,11.452867740184548,,smi_estimate,SMI 2025
 age_species_2025,13.,share,%,2025,rmk,managed,stands,aspen,,,,81-90,,,,,,,,,3.6909715939931247,,smi_estimate,SMI 2025
 age_species_2025,13.,share,%,2025,rmk,managed,stands,aspen,,,,91-100,,,,,,,,,1.1290030758096616,,smi_estimate,SMI 2025
+age_species_2025,13.,share,%,2025,rmk,managed,stands,aspen,,,,total,,,,,,,,,100.0,,smi_estimate,SMI 2025
 age_species_2025,13.,share,%,2025,rmk,managed,stands,birch,,,,0-10,,,,,,,,,8.67127585405531,,smi_estimate,SMI 2025
 age_species_2025,13.,share,%,2025,rmk,managed,stands,birch,,,,101-110,,,,,,,,,0.6646525679758307,,smi_estimate,SMI 2025
 age_species_2025,13.,share,%,2025,rmk,managed,stands,birch,,,,11-20,,,,,,,,,7.363467348361608,,smi_estimate,SMI 2025
@@ -1349,6 +1438,7 @@ age_species_2025,13.,share,%,2025,rmk,managed,stands,birch,,,,61-70,,,,,,,,,10.9
 age_species_2025,13.,share,%,2025,rmk,managed,stands,birch,,,,71-80,,,,,,,,,9.337671392052057,,smi_estimate,SMI 2025
 age_species_2025,13.,share,%,2025,rmk,managed,stands,birch,,,,81-90,,,,,,,,,2.678944922147339,,smi_estimate,SMI 2025
 age_species_2025,13.,share,%,2025,rmk,managed,stands,birch,,,,91-100,,,,,,,,,1.5593771787125261,,smi_estimate,SMI 2025
+age_species_2025,13.,share,%,2025,rmk,managed,stands,birch,,,,total,,,,,,,,,99.99941900999305,,smi_estimate,SMI 2025
 age_species_2025,13.,share,%,2025,rmk,managed,stands,black_alder,,,,0-10,,,,,,,,,20.868096432410297,,smi_estimate,SMI 2025
 age_species_2025,13.,share,%,2025,rmk,managed,stands,black_alder,,,,101-110,,,,,,,,,1.596969852075549,,smi_estimate,SMI 2025
 age_species_2025,13.,share,%,2025,rmk,managed,stands,black_alder,,,,11-20,,,,,,,,,9.213287608128168,,smi_estimate,SMI 2025
@@ -1364,6 +1454,7 @@ age_species_2025,13.,share,%,2025,rmk,managed,stands,black_alder,,,,61-70,,,,,,,
 age_species_2025,13.,share,%,2025,rmk,managed,stands,black_alder,,,,71-80,,,,,,,,,6.95091365102114,,smi_estimate,SMI 2025
 age_species_2025,13.,share,%,2025,rmk,managed,stands,black_alder,,,,81-90,,,,,,,,,3.9975431233044993,,smi_estimate,SMI 2025
 age_species_2025,13.,share,%,2025,rmk,managed,stands,black_alder,,,,91-100,,,,,,,,,1.596969852075549,,smi_estimate,SMI 2025
+age_species_2025,13.,share,%,2025,rmk,managed,stands,black_alder,,,,total,,,,,,,,,99.99488150688437,,smi_estimate,SMI 2025
 age_species_2025,13.,share,%,2025,rmk,managed,stands,grey_alder,,,,0-10,,,,,,,,,23.92346377494892,,smi_estimate,SMI 2025
 age_species_2025,13.,share,%,2025,rmk,managed,stands,grey_alder,,,,101-110,,,,,,,,,0.0,,smi_estimate,SMI 2025
 age_species_2025,13.,share,%,2025,rmk,managed,stands,grey_alder,,,,11-20,,,,,,,,,10.804651893760804,,smi_estimate,SMI 2025
@@ -1379,6 +1470,7 @@ age_species_2025,13.,share,%,2025,rmk,managed,stands,grey_alder,,,,61-70,,,,,,,,
 age_species_2025,13.,share,%,2025,rmk,managed,stands,grey_alder,,,,71-80,,,,,,,,,0.0,,smi_estimate,SMI 2025
 age_species_2025,13.,share,%,2025,rmk,managed,stands,grey_alder,,,,81-90,,,,,,,,,0.0,,smi_estimate,SMI 2025
 age_species_2025,13.,share,%,2025,rmk,managed,stands,grey_alder,,,,91-100,,,,,,,,,0.0,,smi_estimate,SMI 2025
+age_species_2025,13.,share,%,2025,rmk,managed,stands,grey_alder,,,,total,,,,,,,,,100.00392896432501,,smi_estimate,SMI 2025
 age_species_2025,13.,share,%,2025,rmk,managed,stands,other,,,,0-10,,,,,,,,,16.19234543670265,,smi_estimate,SMI 2025
 age_species_2025,13.,share,%,2025,rmk,managed,stands,other,,,,101-110,,,,,,,,,12.49591102387962,,smi_estimate,SMI 2025
 age_species_2025,13.,share,%,2025,rmk,managed,stands,other,,,,11-20,,,,,,,,,17.108276087667647,,smi_estimate,SMI 2025
@@ -1394,6 +1486,7 @@ age_species_2025,13.,share,%,2025,rmk,managed,stands,other,,,,61-70,,,,,,,,,0.0,
 age_species_2025,13.,share,%,2025,rmk,managed,stands,other,,,,71-80,,,,,,,,,0.0,,smi_estimate,SMI 2025
 age_species_2025,13.,share,%,2025,rmk,managed,stands,other,,,,81-90,,,,,,,,,10.206084396467125,,smi_estimate,SMI 2025
 age_species_2025,13.,share,%,2025,rmk,managed,stands,other,,,,91-100,,,,,,,,,0.0,,smi_estimate,SMI 2025
+age_species_2025,13.,share,%,2025,rmk,managed,stands,other,,,,total,,,,,,,,,99.96728819103696,,smi_estimate,SMI 2025
 age_species_2025,13.,share,%,2025,rmk,managed,stands,pine,,,,0-10,,,,,,,,,5.143733128340813,,smi_estimate,SMI 2025
 age_species_2025,13.,share,%,2025,rmk,managed,stands,pine,,,,101-110,,,,,,,,,4.669538945599514,,smi_estimate,SMI 2025
 age_species_2025,13.,share,%,2025,rmk,managed,stands,pine,,,,11-20,,,,,,,,,4.437581564974883,,smi_estimate,SMI 2025
@@ -1409,6 +1502,7 @@ age_species_2025,13.,share,%,2025,rmk,managed,stands,pine,,,,61-70,,,,,,,,,11.66
 age_species_2025,13.,share,%,2025,rmk,managed,stands,pine,,,,71-80,,,,,,,,,14.742031213686827,,smi_estimate,SMI 2025
 age_species_2025,13.,share,%,2025,rmk,managed,stands,pine,,,,81-90,,,,,,,,,10.604340597457854,,smi_estimate,SMI 2025
 age_species_2025,13.,share,%,2025,rmk,managed,stands,pine,,,,91-100,,,,,,,,,9.010136403453886,,smi_estimate,SMI 2025
+age_species_2025,13.,share,%,2025,rmk,managed,stands,pine,,,,total,,,,,,,,,99.99955306863077,,smi_estimate,SMI 2025
 age_species_2025,13.,share,%,2025,rmk,managed,stands,spruce,,,,0-10,,,,,,,,,10.920853426040148,,smi_estimate,SMI 2025
 age_species_2025,13.,share,%,2025,rmk,managed,stands,spruce,,,,101-110,,,,,,,,,1.6436301446674892,,smi_estimate,SMI 2025
 age_species_2025,13.,share,%,2025,rmk,managed,stands,spruce,,,,11-20,,,,,,,,,14.467449814960187,,smi_estimate,SMI 2025
@@ -1424,6 +1518,7 @@ age_species_2025,13.,share,%,2025,rmk,managed,stands,spruce,,,,61-70,,,,,,,,,6.1
 age_species_2025,13.,share,%,2025,rmk,managed,stands,spruce,,,,71-80,,,,,,,,,5.731327800829876,,smi_estimate,SMI 2025
 age_species_2025,13.,share,%,2025,rmk,managed,stands,spruce,,,,81-90,,,,,,,,,3.1744140405966133,,smi_estimate,SMI 2025
 age_species_2025,13.,share,%,2025,rmk,managed,stands,spruce,,,,91-100,,,,,,,,,2.3143994617023664,,smi_estimate,SMI 2025
+age_species_2025,13.,share,%,2025,rmk,managed,stands,spruce,,,,total,,,,,,,,,99.99859818324548,,smi_estimate,SMI 2025
 age_species_2025,13.,share,%,2025,rmk,managed,stands,total,,,,0-10,,,,,,,,,9.421039007132611,,smi_estimate,SMI 2025
 age_species_2025,13.,share,%,2025,rmk,managed,stands,total,,,,101-110,,,,,,,,,2.407439667481249,,smi_estimate,SMI 2025
 age_species_2025,13.,share,%,2025,rmk,managed,stands,total,,,,11-20,,,,,,,,,8.450867033201403,,smi_estimate,SMI 2025
@@ -1439,3 +1534,4 @@ age_species_2025,13.,share,%,2025,rmk,managed,stands,total,,,,61-70,,,,,,,,,9.83
 age_species_2025,13.,share,%,2025,rmk,managed,stands,total,,,,71-80,,,,,,,,,10.054687156577193,,smi_estimate,SMI 2025
 age_species_2025,13.,share,%,2025,rmk,managed,stands,total,,,,81-90,,,,,,,,,5.695018568235211,,smi_estimate,SMI 2025
 age_species_2025,13.,share,%,2025,rmk,managed,stands,total,,,,91-100,,,,,,,,,4.358528933396937,,smi_estimate,SMI 2025
+age_species_2025,13.,share,%,2025,rmk,managed,stands,total,,,,total,,,,,,,,,100.0,,smi_estimate,SMI 2025

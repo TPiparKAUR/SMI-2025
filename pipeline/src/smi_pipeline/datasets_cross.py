@@ -236,11 +236,11 @@ def _tree_species_stock(ws: Worksheet, ctx: Context) -> list[Record]:
         elif label.startswith("kokku(kasvavadpuud"):
             entry = ("growing_stock", "share_growing_stock", {"species": "total"})
         elif label.startswith("kuivanud"):
-            entry = ("deadwood_stock", "", {"deadwood_type": "dry_standing"})
+            entry = ("deadwood_stock", "deadwood_share_of_stock", {"deadwood_type": "dry_standing"})
         elif label.startswith("murdunud"):
-            entry = ("deadwood_stock", "", {"deadwood_type": "downed"})
+            entry = ("deadwood_stock", "deadwood_share_of_stock", {"deadwood_type": "downed"})
         elif label.startswith("kokku(surnudpui"):
-            entry = ("deadwood_stock", "", {"deadwood_type": "total"})
+            entry = ("deadwood_stock", "deadwood_share_of_stock", {"deadwood_type": "total"})
         if entry is not None:
             started = True
             indicator, share, dims = entry
@@ -554,7 +554,7 @@ CROSS_DATASETS: tuple[Dataset, ...] = (
         partial(
             class_by_species_table,
             class_dimension="age_class",
-            class_map=labels.AGE_CLASSES,
+            class_map=labels.AGE_CLASSES_WITH_TOTAL,
             tokens=("area", "share", "err"),
             panel_mgmt=("all", "managed"),
             header_anchor="Vanuse-klass",
@@ -591,7 +591,7 @@ CROSS_DATASETS: tuple[Dataset, ...] = (
         partial(
             class_by_species_table,
             class_dimension="age_class",
-            class_map=labels.AGE_CLASSES,
+            class_map=labels.AGE_CLASSES_WITH_TOTAL,
             tokens=("stock_per_ha", "err"),
             panel_mgmt=("all", "managed"),
             header_anchor="Vanuse-klass",
@@ -655,7 +655,9 @@ CROSS_DATASETS: tuple[Dataset, ...] = (
         "Puuliikide tagavara metsamaal 2025",
         "Growing stock by tree species and dead wood stock, 2025",
         "Growing stock of living trees (1000 m3) by tree species, and the stock of dead wood "
-        "(standing dry trees, broken and downed trees). Shares are of living growing stock. "
+        "(standing dry trees, broken and downed trees). Tree species shares are of living "
+        "growing stock; dead wood shares are of living plus dead stock "
+        "(16106 / (461709 + 38688) = 3.22 %). "
         "SMI 2025.",
         _tree_species_stock,
         forest_scope="forest_land",
