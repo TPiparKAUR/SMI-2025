@@ -38,7 +38,7 @@ const en: Strings = {
   skip: "Skip to content",
   navLabel: "Main menu",
   langSwitch: "Keel",
-  nav: { tables: "2025 tables (in Estonian)", stories: "Stories", details: "Details", home: "Overview", explorer: "Data explorer", methodology: "Methodology", data: "Data" },
+  nav: { tables: "2025 tables", stories: "Stories", details: "Details", home: "Overview", explorer: "Data explorer", methodology: "Methodology", data: "Data" },
   footerLinks: { collected: "What the NFI collects", glossary: "Glossary and FAQ", resources: "Sources and metadata" },
   footerSource:
     'Data: Estonian Environment Agency (Keskkonnaagentuur), <a href="https://keskkonnaportaal.ee/et/teemad/mets/metsastatistika-sh-smi">National Forest Inventory (NFI, Estonian SMI) 2025</a>. The source portal is in Estonian.',
