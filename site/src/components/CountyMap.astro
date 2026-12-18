@@ -182,7 +182,7 @@ const name = (code: string) => label(lists, "county", code, lang);
   .map-svg { width: 100%; max-height: 520px; display: block; }
   .county { stroke: var(--bg); stroke-width: 1.2; cursor: pointer; fill-opacity: 0.78; }
   .basemap { transition: opacity 0.2s; }
-  @media (prefers-color-scheme: dark) { .basemap { filter: brightness(0.6); } }
+  .basemap { filter: var(--basemap-filter); }
   [data-county-map][data-basemap="off"] .basemap { display: none; }
   .county:hover, .county:focus-visible { stroke: var(--ink); stroke-width: 3; outline: none; }
   .readout { min-height: 1.6em; font-weight: 600; margin: 8px 0 0; }

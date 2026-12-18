@@ -3,7 +3,10 @@
  * Pages, components and chart scripts read these as CSS custom properties (var(--…)).
  * Every text/background pair listed in docs/design-system.md is checked for WCAG 2.2 AA
  * by `npm run check:contrast` (site/scripts/check-contrast.mjs), which parses THIS file.
- * Keep the light block and the dark block in the same order.
+ * Keep the light block and the dark blocks in the same order.
+ * Theme: no data-theme attribute = follow the OS; data-theme="light"|"dark" = manual choice
+ * (set by the header toggle, see Base.astro). The two dark blocks MUST stay identical:
+ * check-contrast.mjs fails when they differ.
  */
 :root {
   /* Colour: surfaces */
@@ -61,17 +64,53 @@
   --radius-sm: 6px;
   --border: 1px solid var(--rule);
   --shadow-pop: 0 4px 16px rgb(0 0 0 / 0.25);
+  --basemap-filter: none;
   --measure: 68ch;
   --wide: 1120px;
   --tap: 44px;            /* minimum touch target */
   --z-header: 10;
   --z-pop: 30;
 
-  color-scheme: light dark;
+  color-scheme: light dark;   /* "system": follow the OS */
 }
 
+/* Manual dark */
+:root[data-theme="light"] { color-scheme: light; }
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --bg: #111613;
+  --bg-soft: #1a211d;
+  --surface: #161d19;
+  --surface-raised: #222b26;
+  --rule: #34403a;
+  --rule-strong: #86948c;
+
+  --ink: #e8eee9;
+  --ink-soft: #b4c0b8;
+  --on-accent: #08130e;
+
+  --accent: #5cc79d;
+  --accent-hover: #7fd8b4;
+  --accent-soft: #1f382d;
+  --warn: #f0b84a;
+  --warn-soft: #3d3216;
+  --danger: #ff9b92;
+  --danger-soft: #4a2220;
+  --info: #7bbdf2;
+  --info-soft: #1b3248;
+  --focus: #7bbdf2;
+
+  --chart-grid: #34403a;
+  --tooltip-bg: #f4f7f5;
+  --tooltip-ink: #111613;
+  --tooltip-rule: #f4f7f5;
+
+  --shadow-pop: 0 4px 16px rgb(0 0 0 / 0.6);
+}
+
+/* System dark (no manual choice) */
 @media (prefers-color-scheme: dark) {
-  :root {
+  :root:not([data-theme]) {
     --bg: #111613;
     --bg-soft: #1a211d;
     --surface: #161d19;
@@ -100,5 +139,6 @@
     --tooltip-rule: #f4f7f5;
 
     --shadow-pop: 0 4px 16px rgb(0 0 0 / 0.6);
+    --basemap-filter: brightness(0.6);
   }
 }

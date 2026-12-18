@@ -96,7 +96,7 @@ export function buildToolbar(state: ViewState, onChange: () => void): HTMLElemen
     for (const s of seriesOf(spec)) {
       const off = state.hidden.has(s);
       const swatch = el("span", { class: "swatch", "aria-hidden": "true" });
-      swatch.style.background = spec.colors?.[s] ?? "#0B6E4F";
+      swatch.style.background = spec.colors?.[s] ?? "var(--accent)";
       const label = spec.labels?.[s] ?? s;
       const btn = el(
         "button",
