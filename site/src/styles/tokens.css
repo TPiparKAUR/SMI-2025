@@ -1,0 +1,104 @@
+/*
+ * Design tokens: the single source of truth for colour, type, spacing, shape and layering.
+ * Pages, components and chart scripts read these as CSS custom properties (var(--…)).
+ * Every text/background pair listed in docs/design-system.md is checked for WCAG 2.2 AA
+ * by `npm run check:contrast` (site/scripts/check-contrast.mjs), which parses THIS file.
+ * Keep the light block and the dark block in the same order.
+ */
+:root {
+  /* Colour: surfaces */
+  --bg: #ffffff;
+  --bg-soft: #f2f5f3;
+  --surface: #ffffff;          /* cards, figures */
+  --surface-raised: #ffffff;   /* popovers, tooltips */
+  --rule: #c9d2cc;             /* decorative borders (not relied on for meaning) */
+  --rule-strong: #6f7d75;      /* borders of controls: >= 3:1 on --bg */
+
+  /* Colour: text */
+  --ink: #17211b;
+  --ink-soft: #46544b;
+  --on-accent: #ffffff;
+
+  /* Colour: brand and status. *-soft are tinted backgrounds that carry --ink text. */
+  --accent: #0b6e4f;
+  --accent-hover: #08543c;
+  --accent-soft: #dcefe6;
+  --warn: #8a5a00;
+  --warn-soft: #fff1cc;
+  --danger: #a3261e;
+  --danger-soft: #fde7e4;
+  --info: #0a5c9e;
+  --info-soft: #e1eefa;
+  --focus: #0a5c9e;
+
+  /* Colour: chart chrome and tooltip (read by charts.ts / Figure) */
+  --chart-grid: #d5dcd7;
+  --tooltip-bg: #17211b;
+  --tooltip-ink: #ffffff;
+  --tooltip-rule: #17211b;
+
+  /* Typography */
+  --font: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --font-mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  --text-xs: 0.8125rem;   /* 13px: chart axis, badges. Smallest size on the site. */
+  --text-sm: 0.9375rem;   /* 15px: captions, tables */
+  --text-base: 1.0625rem; /* 17px: body */
+  --text-lg: 1.25rem;     /* lead paragraph */
+  --text-h3: 1.2rem;
+  --text-h2: 1.65rem;
+  --text-h1: clamp(2rem, 4vw, 2.8rem);
+  --leading-tight: 1.2;
+  --leading-body: 1.6;
+  --weight-semibold: 600;
+  --weight-bold: 700;
+
+  /* Spacing: 4px base grid. Use --s-* for new code; --space (8px) kept for existing rules. */
+  --s-1: 4px; --s-2: 8px; --s-3: 12px; --s-4: 16px; --s-5: 24px; --s-6: 32px; --s-7: 48px; --s-8: 64px;
+  --space: 8px;
+
+  /* Shape, layout, layering */
+  --radius: 10px;
+  --radius-sm: 6px;
+  --border: 1px solid var(--rule);
+  --shadow-pop: 0 4px 16px rgb(0 0 0 / 0.25);
+  --measure: 68ch;
+  --wide: 1120px;
+  --tap: 44px;            /* minimum touch target */
+  --z-header: 10;
+  --z-pop: 30;
+
+  color-scheme: light dark;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #111613;
+    --bg-soft: #1a211d;
+    --surface: #161d19;
+    --surface-raised: #222b26;
+    --rule: #34403a;
+    --rule-strong: #86948c;
+
+    --ink: #e8eee9;
+    --ink-soft: #b4c0b8;
+    --on-accent: #08130e;
+
+    --accent: #5cc79d;
+    --accent-hover: #7fd8b4;
+    --accent-soft: #1f382d;
+    --warn: #f0b84a;
+    --warn-soft: #3d3216;
+    --danger: #ff9b92;
+    --danger-soft: #4a2220;
+    --info: #7bbdf2;
+    --info-soft: #1b3248;
+    --focus: #7bbdf2;
+
+    --chart-grid: #34403a;
+    --tooltip-bg: #f4f7f5;
+    --tooltip-ink: #111613;
+    --tooltip-rule: #f4f7f5;
+
+    --shadow-pop: 0 4px 16px rgb(0 0 0 / 0.6);
+  }
+}
