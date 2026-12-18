@@ -12,13 +12,18 @@ const { title, description } = Astro.props;
 const lang: Lang = Astro.props.lang ?? langOf(Astro.url.pathname);
 const ui = useUi(lang);
 const base = import.meta.env.BASE_URL.replace(/\/$/, "");
-const navKeys: RouteKey[] = ["home", "explorer", "methodology", "data"];
+const navKeys: (keyof typeof ui.nav & RouteKey)[] = ["home", "stories", "explorer", "methodology", "data"];
 const nav = navKeys.map((key) => ({ href: path(key, lang), label: ui.nav[key] }));
-// Stories exist in Estonian only for now; the link always targets the Estonian pages.
-nav.splice(1, 0, { href: `${base}/lood/`, label: ui.nav.stories });
+// Tables page exists in Estonian only for now.
 nav.splice(3, 0, { href: `${base}/tabelid/`, label: ui.nav.tables });
 const here = Astro.url.pathname.replace(/\/$/, "");
 import { status } from "../lib/status";
+const storiesRoot = path("stories", lang).replace(/\/$/, "");
+// The stories section has sub-pages, so its nav item is current for everything below it.
+const isCurrent = (href: string) => {
+  const h = href.replace(/\/$/, "");
+  return h === storiesRoot ? here === h || here.startsWith(`${h}/`) : here === h;
+};
 const route = routeOf(Astro.url.pathname);
 const site = Astro.site?.origin ?? "";
 const alternates = route ? LOCALES.map((l) => ({ lang: l, href: path(route, l) })) : [];
@@ -45,7 +50,7 @@ const otherLang: Lang = lang === "et" ? "en" : "et";
           <ul>
             {nav.map((item) => (
               <li>
-                <a href={item.href} aria-current={here === item.href.replace(/\/$/, "") || (item.href.endsWith("/lood/") && here.startsWith(`${base}/lood`)) ? "page" : undefined}>
+                <a href={item.href} aria-current={isCurrent(item.href) ? "page" : undefined}>
                   {item.label}
                 </a>
               </li>

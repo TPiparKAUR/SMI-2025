@@ -1,0 +1,179 @@
+---
+import Base from "../layouts/Base.astro";
+import Scrolly from "../components/Scrolly.astro";
+import Figure from "../components/Figure.astro";
+import { codelists, label, load, one } from "../lib/data";
+import { fmt as fmtLang } from "../lib/format";
+import { pick, stories } from "../lib/stories";
+import { REFS, refText } from "../lib/refs";
+import { MGMT_COLORS, SPECIES_ORDER } from "../lib/palette";
+import { path, type Lang } from "../i18n/routes";
+import { storyDeadwood } from "../i18n/pages/story-deadwood";
+
+interface Props {
+  lang: Lang;
+}
+const { lang } = Astro.props;
+const t = storyDeadwood[lang];
+const fmt = (v: number, d = 1) => fmtLang(v, d, lang);
+
+const lists = codelists();
+const mgmt = load("mgmt_categories_2025");
+const nmShare = (owner: string) => one(mgmt, { indicator: "share", mgmt_category: "non_managed", owner }).value;
+const forestLandArea = one(load("land_cover_2025"), { indicator: "area", land_category: "forest_land", owner: "all" }).value;
+const rows = stories().filter((r) => r.story === "deadwood");
+
+const KINDS = ["standing_dead", "broken_lying", "decayed"] as const;
+const KIND_LABEL = t.kinds;
+const perHa = (owner: "all" | "rmk" | "other", kind: string) =>
+  pick(rows, { owner, category: kind, species: "total", indicator: "volume_per_ha" });
+const vol = (owner: "all" | "rmk" | "other", kind: string, species = "total") =>
+  pick(rows, { owner, category: kind, species, indicator: "volume" });
+const share = (kind: string, species: string) =>
+  pick(rows, { owner: "all", category: kind, species, indicator: "share" }).value;
+
+const all = Object.fromEntries(KINDS.map((k) => [k, perHa("all", k).value]));
+const totalPerHa = KINDS.reduce((s, k) => s + all[k]!, 0);
+const rmkTotal = KINDS.reduce((s, k) => s + perHa("rmk", k).value, 0);
+const otherTotal = KINDS.reduce((s, k) => s + perHa("other", k).value, 0);
+
+// Species: build-time check of the sentence in step 4, so the text cannot drift from the data.
+const conifers = ["pine", "spruce"];
+const broadleaves = ["birch", "aspen", "black_alder", "grey_alder", "other"];
+for (const s of conifers) if (!(share("standing_dead", s) > share("broken_lying", s))) throw new Error(`${s}: standing share not larger`);
+for (const s of broadleaves) if (!(share("broken_lying", s) > share("standing_dead", s))) throw new Error(`${s}: lying share not larger`);
+
+const sp = (s: string) => label(lists, "species", s, lang);
+const speciesData = SPECIES_ORDER.flatMap((s) =>
+  (["standing_dead", "broken_lying"] as const).map((k) => ({
+    x: sp(s),
+    series: k,
+    y: vol("all", k, s).value / 1000,
+  })),
+);
+
+const ctx = {
+  broken: fmt(all.broken_lying!), standing: fmt(all.standing_dead!), decayed: fmt(all.decayed!), total: fmt(totalPerHa),
+  rmk: fmt(rmkTotal), other: fmt(otherTotal), nmRmk: fmt(nmShare("rmk"), 0), nmOther: fmt(nmShare("other"), 0),
+  spruceStanding: fmt(vol("all", "standing_dead", "spruce").value / 1000, 1),
+  spruceBroken: fmt(vol("all", "broken_lying", "spruce").value / 1000, 1),
+  pineStanding: fmt(share("standing_dead", "pine"), 0),
+  pineBroken: fmt(share("broken_lying", "pine"), 0),
+};
+const mln = lang === "en" ? "million m³" : "mln m³";
+
+const figures = [
+  {
+    lang,
+    id: "dw-categories",
+    title: t.f1.title(fmt(totalPerHa, 1)),
+    subtitle: t.f1.subtitle,
+    spec: {
+      kind: "hbar-error",
+      xLabel: "m³/ha",
+      digits: 1,
+      data: KINDS.map((k) => ({ x: KIND_LABEL[k], y: all[k]! })),
+    },
+    table: {
+      columns: t.f1.cols,
+      rows: KINDS.map((k) => [
+        KIND_LABEL[k]!,
+        fmt(all[k]!, 1),
+        fmt(vol("all", k).value, 0),
+        k === "decayed" ? t.f1.originDirect : t.f1.originDerived,
+      ]),
+    },
+    provenance: "derived",
+    source: t.f1.source(fmt(forestLandArea, 1)),
+    summary: t.f1.summary,
+  },
+  {
+    lang,
+    id: "dw-owners",
+    title: t.f2.title,
+    subtitle: t.f2.subtitle,
+    spec: {
+      kind: "grouped-bar",
+      yLabel: "m³/ha",
+      digits: 1,
+      order: ["rmk", "other"],
+      colors: { rmk: MGMT_COLORS.non_managed!, other: MGMT_COLORS.commercial! },
+      labels: { rmk: t.f2.rmk, other: t.f2.other },
+      data: KINDS.flatMap((k) =>
+        (["rmk", "other"] as const).map((o) => ({ x: KIND_LABEL[k]!, series: o, y: perHa(o, k).value })),
+      ),
+    },
+    table: {
+      columns: t.f2.cols,
+      rows: KINDS.map((k) => [KIND_LABEL[k]!, fmt(perHa("rmk", k).value, 1), fmt(perHa("other", k).value, 1)]),
+    },
+    provenance: "derived",
+    source: t.f2.source,
+    summary: t.f2.summary,
+  },
+  {
+    lang,
+    id: "dw-species",
+    title: t.f3.title,
+    subtitle: t.f3.subtitle,
+    spec: {
+      kind: "grouped-bar",
+      yLabel: mln,
+      digits: 2,
+      order: ["standing_dead", "broken_lying"],
+      colors: { standing_dead: "#0072B2", broken_lying: "#E69F00" },
+      labels: { standing_dead: t.f3.standing, broken_lying: t.f3.broken },
+      data: speciesData,
+    },
+    table: {
+      columns: t.f3.cols,
+      rows: SPECIES_ORDER.map((s) => [sp(s), fmt(vol("all", "standing_dead", s).value, 0), fmt(vol("all", "broken_lying", s).value, 0)]),
+    },
+    provenance: "smi_estimate",
+    source: t.f3.source,
+    summary: t.f3.summary,
+  },
+] as const;
+
+const steps = [
+  { fig: "dw-categories", heading: t.steps.s1.heading, html: t.steps.s1.html(ctx) },
+  { fig: "dw-categories", heading: t.steps.s2.heading, html: t.steps.s2.html() },
+  { fig: "dw-owners", heading: t.steps.s3.heading, html: t.steps.s3.html(ctx) },
+  { fig: "dw-species", heading: t.steps.s4.heading, html: t.steps.s4.html(ctx) },
+  { fig: "dw-categories", heading: t.steps.s5.heading, html: t.steps.s5.html(ctx) },
+  { fig: "dw-categories", heading: t.steps.s6.heading, html: t.steps.s6.html() },
+];
+const refKeys = ["stokland2012", "muller2010", "puletti2019", "poldveer2025", "lahemaa2018"];
+---
+
+<Base lang={lang} title={t.routeTitle} description={t.description}>
+  <section class="wrap hero-s">
+    <p><a href={path("stories", lang)}>{t.back}</a></p>
+    <p class="badge">{t.badge}</p>
+    <h1>{t.h1}</h1>
+    <p class="lead">{t.lead}</p>
+  </section>
+  <div class="wrap">
+    <Scrolly figures={figures as any} steps={steps} />
+
+    <section class="after">
+      <h2>{t.tablesH}</h2>
+      {figures.map((f) => <Figure {...(f as any)} id={`${f.id}-t`} tableOnly />)}
+    </section>
+
+    <section class="after">
+      <h2>{t.refsH}</h2>
+      <p class="muted">{t.refsNote}</p>
+      <ol class="refs">
+        {refKeys.map((k) => <li id={`v-${k}`}>{refText(REFS[k]!, lang)} <a href={REFS[k]!.url}>{REFS[k]!.url}</a></li>)}
+      </ol>
+    </section>
+  </div>
+</Base>
+
+<style>
+  .hero-s { padding-top: 32px; }
+  .after { max-width: var(--measure); margin-top: 48px; display: grid; gap: 24px; }
+  .after :global(.fig) { max-width: 100%; }
+  .refs li { margin-bottom: 8px; overflow-wrap: anywhere; }
+</style>

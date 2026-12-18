@@ -1,0 +1,233 @@
+---
+import Base from "../layouts/Base.astro";
+import Scrolly from "../components/Scrolly.astro";
+import Figure from "../components/Figure.astro";
+import { codelists, label, load, one } from "../lib/data";
+import { errorHalfWidth, fmt as fmtLang } from "../lib/format";
+import { pick, stories } from "../lib/stories";
+import { REFS, refText } from "../lib/refs";
+import { MGMT_COLORS } from "../lib/palette";
+import { path, type Lang } from "../i18n/routes";
+import { storyBiodiversity } from "../i18n/pages/story-biodiversity";
+
+interface Props {
+  lang: Lang;
+}
+const { lang } = Astro.props;
+const t = storyBiodiversity[lang];
+const fmt = (v: number, d = 1) => fmtLang(v, d, lang);
+
+const lists = codelists();
+const all = stories();
+const nat = all.filter((r) => r.story === "naturalness");
+const dmg = all.filter((r) => r.story === "damage");
+
+const NAT = ["primary", "modified_natural", "semi_natural", "plantation"] as const;
+const NAT_LABEL = t.nat;
+const n = (owner: "all" | "rmk" | "other", c: string, ind: string) => pick(nat, { owner, category: c, indicator: ind });
+
+// Management categories (sheet 4, already in the main pipeline).
+const mgmt = load("mgmt_categories_2025");
+const MG = ["non_managed", "restricted", "commercial"] as const;
+const MG_LABEL = Object.fromEntries(MG.map((m) => [m, label(lists, "mgmt_category", m, lang)]));
+const mg = (owner: string, m: string) => one(mgmt, { indicator: "share", mgmt_category: m, owner }).value;
+
+// Old stands (age >= 101 years), whole series.
+const OLD = ["101-110", "111-120", "121-130", "131-140", "141+"];
+const ages = load("age_classes_series").filter((r) => r.species === "total" && r.owner === "all");
+const years = [...new Set(ages.map((r) => r.year))].sort((a, b) => a - b);
+const oldSeries = years.map((y) => ({
+  year: y,
+  value: ages.filter((r) => r.year === y && OLD.includes(r.age_class!)).reduce((s, r) => s + r.value, 0),
+}));
+const oldFirst = oldSeries[0]!;
+const oldLast = oldSeries.at(-1)!;
+const oldProv = ages[0]!.provenance === "smi_recomputed" ? "smi_recomputed" : "smi_estimate";
+
+// Damage.
+const SP = ["pine", "spruce", "birch", "aspen", "black_alder", "grey_alder", "other"];
+const d = (s: string, ind: string) => pick(dmg, { owner: "all", species: s, indicator: ind });
+const dTotal = d("total", "area");
+const forestArea = n("all", "total", "area").value;
+const dTotalShare = (dTotal.value / forestArea) * 100;
+const sp = (s: string) => label(lists, "species", s, lang);
+
+const ctx = {
+  primArea: fmt(n("all", "primary", "area").value, 0), primShare: fmt(n("all", "primary", "share").value, 1),
+  primErr: fmt(n("all", "primary", "area").rel_error_pct ?? 0, 1), modShare: fmt(n("all", "modified_natural", "share").value, 1),
+  natArea: fmt(n("all", "natural_forest", "area").value, 1), natShare: fmt(n("all", "natural_forest", "share").value, 1),
+  natErr: fmt(n("all", "natural_forest", "area").rel_error_pct ?? 0, 1),
+  primRmk: fmt(n("rmk", "primary", "share").value, 1), primOther: fmt(n("other", "primary", "share").value, 1),
+  modOther: fmt(n("other", "modified_natural", "share").value, 1),
+  nmRmk: fmt(mg("rmk", "non_managed"), 1), nmOther: fmt(mg("other", "non_managed"), 1), nmAll: fmt(mg("all", "non_managed"), 1),
+  oldFirstYear: oldFirst.year, oldFirst: fmt(oldFirst.value, 0), oldLastYear: oldLast.year, oldLast: fmt(oldLast.value, 0),
+  dmgArea: fmt(dTotal.value, 0), dmgErr: fmt(dTotal.rel_error_pct ?? 0, 1), dmgShare: fmt(dTotalShare, 0),
+  storiesDeadwoodHref: path("storyDeadwood", lang),
+};
+
+const figures = [
+  {
+    lang,
+    id: "bio-nat",
+    title: t.f1.title(fmt(n("all", "primary", "share").value, 0)),
+    subtitle: t.f1.subtitle,
+    spec: {
+      kind: "hbar-error",
+      xLabel: t.f1.unit,
+      digits: 0,
+      data: [...NAT, "natural_forest"].map((c) => ({
+        x: NAT_LABEL[c]!,
+        y: n("all", c, "area").value,
+        err: errorHalfWidth(n("all", c, "area").value, n("all", c, "area").rel_error_pct ?? undefined),
+      })),
+    },
+    table: {
+      columns: t.f1.cols,
+      rows: [...NAT, "natural_forest"].map((c) => [
+        NAT_LABEL[c]!,
+        fmt(n("all", c, "area").value, 1),
+        fmt(n("all", c, "share").value, 1),
+        fmt(n("all", c, "area").rel_error_pct ?? NaN, 1),
+      ]),
+    },
+    provenance: "smi_estimate",
+    source: t.f1.source,
+    summary: t.f1.summary,
+  },
+  {
+    lang,
+    id: "bio-owner",
+    title: t.f2.title(fmt(n("rmk", "primary", "share").value / n("other", "primary", "share").value, 1)),
+    subtitle: t.f2.subtitle,
+    spec: {
+      kind: "grouped-bar",
+      yLabel: t.f2.yLabel,
+      digits: 1,
+      order: ["rmk", "other"],
+      colors: { rmk: MGMT_COLORS.non_managed!, other: MGMT_COLORS.commercial! },
+      labels: { rmk: t.rmk, other: t.other },
+      data: NAT.flatMap((c) =>
+        (["rmk", "other"] as const).map((o) => ({ x: NAT_LABEL[c]!, series: o, y: n(o, c, "share").value })),
+      ),
+    },
+    table: {
+      columns: t.f2.cols,
+      rows: NAT.map((c) => [NAT_LABEL[c]!, fmt(n("rmk", c, "share").value, 1), fmt(n("other", c, "share").value, 1)]),
+    },
+    provenance: "smi_estimate",
+    source: t.f2.source,
+    summary: t.f2.summary,
+  },
+  {
+    lang,
+    id: "bio-mgmt",
+    title: t.f3.title(fmt(mg("rmk", "non_managed"), 0), fmt(mg("other", "non_managed"), 0)),
+    subtitle: t.f3.subtitle,
+    spec: {
+      kind: "grouped-bar",
+      yLabel: t.f3.yLabel,
+      digits: 1,
+      order: ["rmk", "other"],
+      colors: { rmk: MGMT_COLORS.non_managed!, other: MGMT_COLORS.commercial! },
+      labels: { rmk: t.rmk, other: t.other },
+      data: MG.flatMap((m) =>
+        (["rmk", "other"] as const).map((o) => ({ x: MG_LABEL[m]!, series: o, y: mg(o, m) })),
+      ),
+    },
+    table: {
+      columns: t.f3.cols,
+      rows: MG.map((m) => [MG_LABEL[m]!, fmt(mg("rmk", m), 1), fmt(mg("other", m), 1)]),
+    },
+    provenance: "smi_estimate",
+    source: t.f3.source,
+    summary: t.f3.summary,
+  },
+  {
+    lang,
+    id: "bio-old",
+    title: t.f4.title(fmt(oldFirst.value, 0), fmt(oldLast.value, 0)),
+    subtitle: t.f4.subtitle(oldFirst.year, oldLast.year),
+    spec: {
+      kind: "line",
+      yLabel: t.f4.unit,
+      digits: 0,
+      yZero: true,
+      data: oldSeries.map((r) => ({ x: r.year, y: r.value })),
+    },
+    table: {
+      columns: t.f4.cols,
+      rows: oldSeries.map((r) => [r.year, fmt(r.value, 0)]),
+    },
+    provenance: oldProv,
+    source: t.f4.source,
+    summary: t.f4.summary,
+  },
+  {
+    lang,
+    id: "bio-dmg",
+    title: t.f5.title(fmt(dTotal.value, 0)),
+    subtitle: t.f5.subtitle,
+    spec: {
+      kind: "hbar-error",
+      xLabel: t.f5.unit,
+      digits: 0,
+      data: SP.map((s) => ({
+        x: sp(s),
+        y: d(s, "area").value,
+        err: errorHalfWidth(d(s, "area").value, d(s, "area").rel_error_pct ?? undefined),
+      })),
+    },
+    table: {
+      columns: t.f5.cols,
+      rows: [...SP, "total"].map((s) => [
+        sp(s),
+        fmt(d(s, "area").value, 1),
+        fmt(d(s, "share").value, 1),
+        fmt(d(s, "area").rel_error_pct ?? NaN, 1),
+      ]),
+    },
+    provenance: "smi_estimate",
+    source: t.f5.source,
+    summary: t.f5.summary,
+  },
+] as const;
+
+const steps = [
+  { fig: "bio-nat", ...t.steps.s1, html: t.steps.s1.html(ctx) },
+  { fig: "bio-nat", ...t.steps.s2, html: t.steps.s2.html(ctx) },
+  { fig: "bio-owner", ...t.steps.s3, html: t.steps.s3.html(ctx) },
+  { fig: "bio-mgmt", ...t.steps.s4, html: t.steps.s4.html(ctx) },
+  { fig: "bio-old", ...t.steps.s5, html: t.steps.s5.html(ctx) },
+  { fig: "bio-dmg", ...t.steps.s6, html: t.steps.s6.html(ctx) },
+  { fig: "bio-nat", ...t.steps.s7, html: t.steps.s7.html(ctx) },
+];
+const refKeys = ["stokland2012", "muller2010"];
+---
+
+<Base lang={lang} title={t.routeTitle} description={t.description}>
+  <section class="wrap hero-s">
+    <p><a href={path("stories", lang)}>{t.back}</a></p>
+    <p class="badge">{t.badge}</p>
+    <h1>{t.h1}</h1>
+    <p class="lead">{t.lead}</p>
+  </section>
+  <div class="wrap">
+    <Scrolly figures={figures as any} steps={steps} />
+    <section class="after">
+      <h2>{t.tablesH}</h2>
+      {figures.map((f) => <Figure {...(f as any)} id={`${f.id}-t`} tableOnly />)}
+    </section>
+    <section class="after">
+      <h2>{t.refsH}</h2>
+      <ol class="refs">
+        {refKeys.map((k) => <li id={`v-${k}`}>{refText(REFS[k]!, lang)} <a href={REFS[k]!.url}>{REFS[k]!.url}</a></li>)}
+      </ol>
+    </section>
+  </div>
+</Base>
+
+<style>
+  .hero-s { padding-top: 32px; }
+  .after { max-width: var(--measure); margin-top: 48px; display: grid; gap: 24px; }
+  .refs li { margin-bottom: 8px; overflow-wrap: anywhere; }
+</style>

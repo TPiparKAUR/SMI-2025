@@ -12,6 +12,9 @@ export const DEFAULT_LANG: Lang = "et";
 
 export const ROUTES = {
   home: { et: "", en: "" },
+  stories: { et: "lood", en: "stories" },
+  storyDeadwood: { et: "lood/surnud-puit", en: "stories/deadwood" },
+  storyBiodiversity: { et: "lood/elurikkus", en: "stories/biodiversity" },
   explorer: { et: "uurija", en: "explorer" },
   methodology: { et: "metoodika", en: "methodology" },
   data: { et: "andmed", en: "data" },
