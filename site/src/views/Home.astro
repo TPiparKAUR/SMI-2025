@@ -2,6 +2,7 @@
 import Base from "../layouts/Base.astro";
 import Kpi from "../components/Kpi.astro";
 import Figure from "../components/Figure.astro";
+import CountyMap from "../components/CountyMap.astro";
 import { path, type Lang } from "../i18n/routes";
 import { useUi } from "../i18n/ui";
 import { home } from "../i18n/pages/home";
@@ -300,6 +301,8 @@ const countyName = (code: string) => t.countyShort(lab("county", code));
       source={t.countySrc}
       summary={t.countySummary(lab("county", perHaTop.county!), fmt(perHaTop.value, 0), lab("county", perHaLow.county!), fmt(perHaLow.value, 0))}
     />
+
+    <CountyMap lang={lang} />
   </div>
 </Base>
 

@@ -2,6 +2,8 @@
 
 ## Avaldamata
 
+- Maakondade kaart avalehel (metsasus, hektaritagavara, mittemajandatava metsa osakaal; kvintiilid, tabel ja
+  klaviatuuriga loetav). Piirid: Maa- ja Ruumiamet (EHAK), vt `docs/county-boundaries.md`.
 - Diagrammid: legend seeriate filtrina, aastavahemiku valik, klaviatuuriga liigutatav kursor koos
   ekraanilugejale loetava väljundiga (`chart-controls.ts`).
 - Parandus (ülevaatuse leiud C-01, C-02): tabelite 13 ja 15 „Kokku“ rida (`age_class = total`, koos
