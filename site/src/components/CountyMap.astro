@@ -1,0 +1,195 @@
+---
+/**
+ * County choropleth of three relative SMI 2025 indicators (table 24), drawn as plain SVG in
+ * EPSG:3301 (L-EST97) coordinates: east/north metres, y flipped, no projection library.
+ * Values are classed into quintiles. The same numbers are in a table and every county is
+ * focusable, so the map is never the only way to read a value.
+ */
+import fs from "node:fs";
+import path from "node:path";
+import { codelists, label, load } from "../lib/data";
+import { fmt as fmtLang } from "../lib/format";
+import { mapText } from "../i18n/pages/map";
+import type { Lang } from "../i18n/routes";
+
+interface Props {
+  lang: Lang;
+}
+const { lang } = Astro.props;
+const t = mapText[lang];
+const fmt = (v: number, d = 1) => fmtLang(v, d, lang);
+const lists = codelists();
+
+interface Feature {
+  properties: { MNIMI: string };
+  geometry: { type: "Polygon" | "MultiPolygon"; coordinates: number[][][] | number[][][][] };
+}
+const geo = JSON.parse(
+  fs.readFileSync(path.join(process.cwd(), "public", "data", "counties_3301.geojson"), "utf-8"),
+) as { features: Feature[] };
+
+// county code from the code list, matched on the Estonian name used by the boundary file
+const codeByName = new Map(
+  Object.entries(lists.county ?? {}).map(([code, v]) => [v.et, code] as const),
+);
+
+const M_PER_UNIT = 400;
+let minE = Infinity;
+let maxN = -Infinity;
+let maxE = -Infinity;
+let minN = Infinity;
+const rings = (g: Feature["geometry"]): number[][][] =>
+  g.type === "Polygon" ? (g.coordinates as number[][][]) : (g.coordinates as number[][][][]).flat();
+for (const f of geo.features)
+  for (const ring of rings(f.geometry))
+    for (const [e, n] of ring as unknown as [number, number][]) {
+      minE = Math.min(minE, e!);
+      maxE = Math.max(maxE, e!);
+      minN = Math.min(minN, n!);
+      maxN = Math.max(maxN, n!);
+    }
+const W = Math.ceil((maxE - minE) / M_PER_UNIT);
+const H = Math.ceil((maxN - minN) / M_PER_UNIT);
+const toPath = (g: Feature["geometry"]) =>
+  rings(g)
+    .map(
+      (ring) =>
+        "M" +
+        (ring as unknown as [number, number][])
+          .map(([e, n]) => `${((e! - minE) / M_PER_UNIT).toFixed(1)},${((maxN - n!) / M_PER_UNIT).toFixed(1)}`)
+          .join("L") +
+        "Z",
+    )
+    .join("");
+const shapes = geo.features
+  .map((f) => ({ code: codeByName.get(f.properties.MNIMI), d: toPath(f.geometry) }))
+  .filter((s): s is { code: string; d: string } => s.code !== undefined);
+if (shapes.length !== 15) throw new Error(`County map: expected 15 counties, matched ${shapes.length}`);
+
+const rows = load("counties_2025").filter((r) => r.county !== undefined && r.county !== "total");
+const DEFS = [
+  { key: "forest_cover", digits: 1, unit: "%", pick: (r: (typeof rows)[number]) => r.indicator === "forest_cover" },
+  { key: "stock_per_ha", digits: 0, unit: "m³/ha", pick: (r: (typeof rows)[number]) => r.indicator === "stock_per_ha" && r.mgmt_category === "all" },
+  { key: "non_managed_share", digits: 1, unit: "%", pick: (r: (typeof rows)[number]) => r.indicator === "share" && r.mgmt_category === "non_managed" },
+] as const;
+// Sequential palette (ColorBrewer YlGn-like), light to dark. Dark mode keeps the order:
+// more is darker green in both schemes; borders use the page background.
+const FILLS = ["#edf8b1", "#addd8e", "#78c679", "#31a354", "#006837"];
+
+const maps = DEFS.map((def) => {
+  const data = rows
+    .filter(def.pick)
+    .map((r) => ({ code: r.county!, value: r.value, err: r.rel_error_pct }))
+    .sort((a, b) => a.value - b.value);
+  if (data.length !== 15) throw new Error(`County map ${def.key}: expected 15 values, got ${data.length}`);
+  // quintiles by rank: 3 counties per class
+  // Equal (at displayed precision) values must share a class, so classing uses the first rank of each value.
+  const shown = (v: number) => v.toFixed(def.digits);
+  const cls = new Map(
+    data.map((d, i) => {
+      const first = data.findIndex((x) => shown(x.value) === shown(d.value));
+      return [d.code, Math.floor((first * 5) / data.length)] as const;
+    }),
+  );
+  const limits = FILLS.map((_, c) => {
+    const inC = data.filter((d) => cls.get(d.code) === c);
+    return { fill: FILLS[c]!, lo: inC[0]?.value ?? NaN, hi: inC.at(-1)?.value ?? NaN, empty: inC.length === 0 };
+  });
+  const hasError = data.some((d) => d.err !== undefined);
+  return { def, data, cls, limits, hasError };
+});
+const name = (code: string) => label(lists, "county", code, lang);
+---
+
+<section class="map-section" data-county-map>
+  <h2>{t.h2}</h2>
+  <p class="lead">{t.lead}</p>
+  <p class="control">
+    <label for="map-indicator">{t.indicatorLabel}</label>
+    <select id="map-indicator">
+      {maps.map((m) => <option value={m.def.key}>{t.indicators[m.def.key]} ({m.def.unit})</option>)}
+    </select>
+  </p>
+  <p class="muted">{t.hint}</p>
+
+  {maps.map((m, i) => (
+    <div class="map-block" data-ind={m.def.key} hidden={i !== 0}>
+      <div class="map-grid">
+        <div>
+          <svg viewBox={`0 0 ${W} ${H}`} role="group" aria-label={t.mapLabel(t.indicators[m.def.key])} class="map-svg">
+            {shapes.map((s) => {
+              const d = m.data.find((x) => x.code === s.code)!;
+              const text = `${name(s.code)}: ${fmt(d.value, m.def.digits)} ${m.def.unit}${d.err !== undefined ? ` (± ${fmt(d.err, 1)} %)` : ""}`;
+              return (
+                <path
+                  d={s.d}
+                  fill={FILLS[m.cls.get(s.code)!]}
+                  class="county"
+                  tabindex="0"
+                  role="img"
+                  aria-label={text}
+                  data-text={text}
+                />
+              );
+            })}
+          </svg>
+          <p class="readout" aria-live="polite" data-readout>{t.none}</p>
+        </div>
+        <div>
+          <p class="muted"><strong>{t.classes}</strong></p>
+          <ul class="legend">
+            {m.limits.filter((l) => !l.empty).map((l) => (
+              <li><span class="sw" style={`background:${l.fill}`} aria-hidden="true"></span>{fmt(l.lo, m.def.digits)}–{fmt(l.hi, m.def.digits)} {m.def.unit}</li>
+            ))}
+          </ul>
+          <p class="note">{m.hasError ? t.errorNote : t.noError}</p>
+          <div class="table-scroll">
+            <table class="data">
+              <thead>
+                <tr><th scope="col">{t.colCounty}</th><th scope="col">{t.colValue} ({m.def.unit})</th>{m.hasError && <th scope="col">{t.colError}</th>}</tr>
+              </thead>
+              <tbody>
+                {[...m.data].reverse().map((d) => (
+                  <tr><th scope="row">{name(d.code)}</th><td>{fmt(d.value, m.def.digits)}</td>{m.hasError && <td>{d.err !== undefined ? fmt(d.err, 1) : ""}</td>}</tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </div>
+  ))}
+  <p class="muted small">{t.source}</p>
+</section>
+
+<style>
+  .control { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+  .control select { font: inherit; padding: 6px 8px; }
+  .map-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 340px), 1fr)); gap: 24px; align-items: start; }
+  .map-svg { width: 100%; max-height: 520px; display: block; }
+  .county { stroke: var(--bg); stroke-width: 1.2; cursor: pointer; }
+  .county:hover, .county:focus-visible { stroke: var(--ink); stroke-width: 3; outline: none; }
+  .readout { min-height: 1.6em; font-weight: 600; margin: 8px 0 0; }
+  .legend { list-style: none; margin: 0 0 12px; padding: 0; display: grid; gap: 4px; }
+  .legend li { display: flex; align-items: center; gap: 8px; }
+  .sw { width: 22px; height: 14px; border: 1px solid var(--rule); display: inline-block; }
+  .small { font-size: 0.85rem; }
+</style>
+
+<script>
+  const root = document.querySelector<HTMLElement>("[data-county-map]")!;
+  const select = root.querySelector<HTMLSelectElement>("#map-indicator")!;
+  const blocks = [...root.querySelectorAll<HTMLElement>(".map-block")];
+  select.addEventListener("change", () => {
+    blocks.forEach((b) => (b.hidden = b.dataset.ind !== select.value));
+  });
+  for (const block of blocks) {
+    const out = block.querySelector<HTMLElement>("[data-readout]")!;
+    for (const p of block.querySelectorAll<SVGPathElement>(".county")) {
+      const show = () => (out.textContent = p.dataset.text ?? "");
+      p.addEventListener("mouseenter", show);
+      p.addEventListener("focus", show);
+      p.addEventListener("click", show);
+    }
+  }
+</script>

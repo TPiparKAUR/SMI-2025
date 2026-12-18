@@ -2,6 +2,9 @@
 
 ## Avaldamata
 
+- Maakondade kaart avalehel (metsasus, hektaritagavara, mittemajandatava metsa osakaal; kvintiilid, tabel ja
+  klaviatuuriga loetav). Piirid: Maa- ja Ruumiamet (EHAK), vt `docs/county-boundaries.md`.
+
 - Leht „Detailid“ (`/detailid/`, `/en/details/`): tagavara ja 2025. a viga, muutus vs vea suurusjärk, raie/tagavara/juurdekasv (ajutine), meetodimuutuse kohatäitja, omand, viga näitajati, aruandluse maatriks; katvusmaatriks `docs/personas/coverage.md`.
 - KKK ja aruandluse vastavustabel (metoodika §8–9), raie ja tagavara tabel avalehel, prindivaade ja pealkirjade püsilingid.
 
