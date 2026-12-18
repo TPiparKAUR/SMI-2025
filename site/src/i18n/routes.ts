@@ -22,6 +22,7 @@ export const ROUTES = {
   glossary: { et: "sonastik", en: "glossary" },
   collected: { et: "mida-kogutakse", en: "what-is-collected" },
   data: { et: "andmed", en: "data" },
+  tables: { et: "tabelid", en: "tables" },
 } as const satisfies Record<string, Record<Lang, string>>;
 
 export type RouteKey = keyof typeof ROUTES;

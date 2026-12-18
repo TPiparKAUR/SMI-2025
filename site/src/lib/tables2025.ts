@@ -10,6 +10,8 @@ export type Dim = Exclude<
   "source_sheet" | "indicator" | "unit" | "year" | "value" | "provenance" | "rel_error_pct"
 >;
 
+export type Lang = "et" | "en";
+
 export interface TableDef {
   name: string;
   sheet: string;
@@ -129,3 +131,97 @@ export const SERIES_COLORS: Record<string, Record<string, string>> = {
   deadwood_type: { dry_standing: "#D55E00", downed: "#0072B2", decayed: "#8C8C8C", total: "#17211B" },
   land_category: { total_estonia: "#0072B2", total_excl_large_lakes: "#56B4E9" },
 };
+
+/** English texts. Estonian remains the source language of this file. */
+export const TITLES_EN: Record<string, string> = {
+  forest_cover_2025: "Forest cover of Estonia",
+  naturalness_2025: "Forest land by naturalness",
+  species_composition_2025: "Forest land area and growing stock by dominant tree species",
+  stand_age_2025: "Mean stand age",
+  site_index_2025: "Mean site index (boniteet)",
+  stocking_basal_area_2025: "Mean relative stocking and basal area",
+  stock_per_ha_2025: "Mean growing stock per hectare of stands",
+  increment_2025: "Growing stock increment of forest land",
+  stands_increment_2025: "Stand area, growing stock and increment",
+  age_species_2025: "Stand area by age class and dominant tree species",
+  stock_per_ha_age_2025: "Stock per hectare by age class",
+  site_class_species_2025: "Stand area by site class",
+  development_class_2025: "Forest land area by development class",
+  stock_per_ha_development_2025: "Stock per hectare by development class",
+  forest_types_2025: "Forest land by forest site type",
+  tree_species_stock_2025: "Growing stock by tree species and dead wood",
+  deadwood_species_2025: "Dead wood by tree species",
+  damaged_forest_2025: "Damaged forest land",
+  harvest_2024: "Fellings in 2024",
+  harvest_5y_mean: "Fellings, five-year mean",
+};
+
+export const NOTES_EN: Record<string, string> = {
+  naturalness_2025: "“Of which natural forest” is part of primary forest.",
+  site_index_2025: "A lower site class number means a more fertile site.",
+  increment_2025:
+    "Increment is model-based, without the supplement by the University of Tartu mathematicians (table footnote). Do not compare it with the growing stock time series.",
+  stands_increment_2025:
+    "Increment is model-based, without the supplement by the University of Tartu mathematicians.",
+  forest_types_2025: "Choose a forest site type (KKT) to see one type; “Total” is the sum of the forest type group.",
+  tree_species_stock_2025:
+    "Shares are of living growing stock. Dead wood shares are not shown here; they can be computed from the stock.",
+  harvest_5y_mean:
+    "The table does not name the years; the five-year range needs confirmation from the Environment Agency (KAUR).",
+};
+
+export const GROUPS_EN: Record<string, string> = {
+  "Üldandmed": "General",
+  "Puistute omadused": "Stand characteristics",
+  "Vanus, boniteet ja arengujärk": "Age, site index and development class",
+  "Kasvukohatüübid ja puuliigid": "Site types and tree species",
+  "Surnud puit ja kahjustused": "Dead wood and damage",
+  "Raied": "Fellings",
+};
+
+export const INDICATORS_EN: Record<string, { label: string; unit: string }> = {
+  area: { label: "Area", unit: "1000 ha" },
+  share: { label: "Share of area", unit: "%" },
+  forest_cover: { label: "Forest cover", unit: "%" },
+  growing_stock: { label: "Growing stock", unit: "1000 m³" },
+  share_growing_stock: { label: "Share of growing stock", unit: "%" },
+  stock_per_ha: { label: "Stock per hectare", unit: "m³/ha" },
+  stand_age: { label: "Mean age", unit: "years" },
+  site_index: { label: "Mean site index", unit: "class" },
+  relative_stocking: { label: "Mean relative stocking", unit: "%" },
+  basal_area: { label: "Basal area", unit: "m²/ha" },
+  increment: { label: "Increment", unit: "1000 m³/yr" },
+  share_increment: { label: "Share of increment", unit: "%" },
+  increment_per_ha: { label: "Increment per hectare", unit: "m³/ha/yr" },
+  deadwood_stock: { label: "Dead wood stock", unit: "1000 m³" },
+  share_deadwood: { label: "Share of dead wood", unit: "%" },
+  deadwood_per_ha: { label: "Dead wood per hectare", unit: "m³/ha" },
+  deadwood_share_of_stock: { label: "Dead wood share of living + dead stock", unit: "%" },
+  harvest_area: { label: "Felled area", unit: "1000 ha" },
+  harvest_volume: { label: "Felled volume", unit: "1000 m³" },
+  harvest_volume_dead: { label: "of which dead wood", unit: "1000 m³" },
+  share_volume: { label: "Share of volume", unit: "%" },
+  harvest_removal_per_ha: { label: "Removal per hectare", unit: "m³/ha" },
+};
+
+export const DIM_TITLES_EN: Record<string, string> = {
+  owner: "Owner",
+  mgmt_category: "Management status",
+  forest_scope: "Scope",
+  land_category: "Land category / basis",
+  species: "Tree species",
+  naturalness: "Naturalness",
+  forest_type: "Forest type",
+  site_type: "Site type",
+  age_class: "Age class",
+  site_class: "Site class",
+  dev_class: "Development class",
+  deadwood_type: "Dead wood type",
+  harvest_group: "Felling group",
+  harvest_type: "Felling type",
+  period: "Period",
+};
+
+export const tableTitle = (t: TableDef, lang: Lang) => (lang === "en" ? (TITLES_EN[t.name] ?? t.title) : t.title);
+export const tableNote = (t: TableDef, lang: Lang) =>
+  lang === "en" ? (NOTES_EN[t.name] ?? t.note) : t.note;
