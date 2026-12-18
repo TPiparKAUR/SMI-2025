@@ -2,6 +2,8 @@
 
 ## Avaldamata
 
+- Detailide lehe joonised mobiilis: iga joonis joonistatakse lisaks kitsa vaatekasti (340) variandina, mille tekst on 390 px ekraanil ≥12 px (varem ~6 px); lülitus konteineripäringuga (≤560 px). Töölaua joonised muutumatud.
+
 - Maakonnakaardi hall taustakaart (Maa- ja Ruumiameti WMS `hallkaart`, EPSG:3301). Laetakse otse
   külastaja brauserisse alles kaardi nähtavale tulekul ja on välja lülitatav; jaluse märkus täpsustatud
   (üks kolmanda osapoole päring).
