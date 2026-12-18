@@ -231,3 +231,52 @@ def test_age_classes_cover_open_ends(frames: dict[str, pl.DataFrame]) -> None:
 def test_harvest_periods(frames: dict[str, pl.DataFrame]) -> None:
     assert frames["harvest_2024"]["period"].unique().to_list() == ["2024"]
     assert frames["harvest_5y_mean"]["period"].unique().to_list() == ["mean_5y"]
+
+
+def test_age_class_total_rows_are_kept(frames: dict[str, pl.DataFrame]) -> None:
+    """Workbook sheets 13 and 15 have a 'Kokku' row (review finding C-01)."""
+    row = _one(
+        frames["age_species_2025"],
+        indicator="area",
+        age_class="total",
+        species="pine",
+        owner="all",
+        mgmt_category="all",
+    )
+    assert row["value"][0] == pytest.approx(651.444, abs=0.001)
+    assert row["rel_error_pct"][0] == pytest.approx(2.6847, abs=0.001)
+    assert "total" in set(frames["stock_per_ha_age_2025"]["age_class"].drop_nulls().unique())
+
+
+def test_age_classes_add_up_to_total_row(frames: dict[str, pl.DataFrame]) -> None:
+    frame = frames["age_species_2025"].filter(
+        (pl.col("indicator") == "area") & (pl.col("mgmt_category") == "all")
+    )
+    keys = ["species", "owner"]
+    parts = (
+        frame.filter(pl.col("age_class") != "total")
+        .group_by(keys)
+        .agg(pl.col("value").sum().alias("parts"))
+    )
+    totals = frame.filter(pl.col("age_class") == "total").select(*keys, "value")
+    joined = parts.join(totals, on=keys)
+    assert joined.height > 0
+    assert ((joined["parts"] - joined["value"]).abs() <= 0.6).all()
+
+
+def test_deadwood_share_of_stock(frames: dict[str, pl.DataFrame]) -> None:
+    """Sheet 19 dead wood columns are shares of living + dead stock, not errors."""
+    frame = frames["tree_species_stock_2025"]
+    dry = _one(
+        frame,
+        indicator="deadwood_share_of_stock",
+        deadwood_type="dry_standing",
+        owner="all",
+    )
+    assert dry["value"][0] == pytest.approx(3.2187, abs=0.001)
+    stock = _one(frame, indicator="growing_stock", species="total", owner="all")["value"][0]
+    dead = _one(frame, indicator="deadwood_stock", deadwood_type="dry_standing", owner="all")
+    assert dead["value"][0] / (
+        stock
+        + _one(frame, indicator="deadwood_stock", deadwood_type="total", owner="all")["value"][0]
+    ) * 100 == pytest.approx(dry["value"][0], abs=0.01)
