@@ -2,6 +2,8 @@
 
 ## Avaldamata
 
+- Diagrammid: legend seeriate filtrina, aastavahemiku valik, klaviatuuriga liigutatav kursor koos
+  ekraanilugejale loetava väljundiga (`chart-controls.ts`).
 - Parandus (ülevaatuse leiud C-01, C-02): tabelite 13 ja 15 „Kokku“ rida (`age_class = total`, koos
   suhtelise veaga) on nüüd andmestikes; tabeli 19 surnud puidu osakaalu veerg on uus näitaja
   `deadwood_share_of_stock` (surnud puidu osa elusa ja surnud puidu tagavarast; esialgne ülevaatuse
