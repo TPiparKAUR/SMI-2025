@@ -1,0 +1,54 @@
+/**
+ * Shared interface strings (layout, components). Page prose lives in `pages/*.ts`.
+ * `en` is typed against `et`, so a missing English key is a type error (`npm run check`).
+ */
+import type { Lang } from "./routes";
+
+const et = {
+  siteName: "SMI 2025",
+  skip: "Liigu sisu juurde",
+  navLabel: "Peamenüü",
+  langSwitch: "Language",
+  nav: { home: "Ülevaade", explorer: "Andmete uurija", methodology: "Metoodika", data: "Andmed" },
+  footerSource:
+    'Andmed: Keskkonnaagentuur, <a href="https://keskkonnaportaal.ee/et/teemad/mets/metsastatistika-sh-smi">statistiline metsainventuur (SMI) 2025</a>.',
+  footerEstimates: "SMI tulemused on statistilised hinnangud. Kõik numbrid on koos veaga leitavad",
+  footerDataPage: "andmete lehelt",
+  footerCode: "Kood MIT litsentsiga",
+  footerNoTracking: "Leht ei kasuta küpsiseid ega jälgimist.",
+  badgeEstimate: "Statistiline hinnang",
+  badgeRecomputed: "Statistiline hinnang · arvutatud 2025. a meetodiga",
+  source: "Allikas",
+  showTable: "Näita tabelina",
+  relError: "suhteline viga",
+  yearCol: "Aasta",
+  thousandHa: "tuhat ha",
+  millionM3: "mln m³",
+};
+
+type Strings = typeof et;
+
+const en: Strings = {
+  siteName: "NFI 2025",
+  skip: "Skip to content",
+  navLabel: "Main menu",
+  langSwitch: "Keel",
+  nav: { home: "Overview", explorer: "Data explorer", methodology: "Methodology", data: "Data" },
+  footerSource:
+    'Data: Estonian Environment Agency (Keskkonnaagentuur), <a href="https://keskkonnaportaal.ee/et/teemad/mets/metsastatistika-sh-smi">National Forest Inventory (NFI, Estonian SMI) 2025</a>. The source portal is in Estonian.',
+  footerEstimates: "NFI results are statistical estimates. Every number is available with its error on the",
+  footerDataPage: "data page",
+  footerCode: "Code under the MIT licence",
+  footerNoTracking: "This site uses no cookies or tracking.",
+  badgeEstimate: "Statistical estimate",
+  badgeRecomputed: "Statistical estimate · computed with the 2025 method",
+  source: "Source",
+  showTable: "Show as table",
+  relError: "relative error",
+  yearCol: "Year",
+  thousandHa: "1000 ha",
+  millionM3: "million m³",
+};
+
+export const UI: Record<Lang, Strings> = { et, en };
+export const useUi = (lang: Lang): Strings => UI[lang];

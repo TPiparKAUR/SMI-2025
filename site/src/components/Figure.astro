@@ -4,7 +4,11 @@
  * a subtitle with measure, unit and period, a provenance badge, the source, and the same
  * numbers as an accessible table.
  */
+import { useUi } from "../i18n/ui";
+import { langOf, type Lang } from "../i18n/routes";
+
 interface Props {
+  lang?: Lang;
   id: string;
   title: string;
   subtitle: string;
@@ -15,10 +19,9 @@ interface Props {
   summary: string;
 }
 const { id, title, subtitle, spec, table, provenance, source, summary } = Astro.props;
-const badge =
-  provenance === "smi_recomputed"
-    ? "Statistiline hinnang · arvutatud 2025. a meetodiga"
-    : "Statistiline hinnang";
+const lang = Astro.props.lang ?? langOf(Astro.url.pathname);
+const ui = useUi(lang);
+const badge = provenance === "smi_recomputed" ? ui.badgeRecomputed : ui.badgeEstimate;
 ---
 
 <figure class="fig" aria-labelledby={`${id}-title`}>
@@ -28,10 +31,10 @@ const badge =
   <script type="application/json" data-spec={id} set:html={JSON.stringify(spec)} />
   <figcaption>
     <span class:list={["badge", { recomputed: provenance === "smi_recomputed" }]}>{badge}</span>
-    <span class="muted">Allikas: {source}</span>
+    <span class="muted">{ui.source}: {source}</span>
   </figcaption>
   <details>
-    <summary>Näita tabelina</summary>
+    <summary>{ui.showTable}</summary>
     <div class="table-scroll">
       <table class="data">
         <thead><tr>{table.columns.map((c) => <th scope="col">{c}</th>)}</tr></thead>

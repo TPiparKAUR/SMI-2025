@@ -1,36 +1,43 @@
 ---
 import "../styles/global.css";
+import { LOCALES, path, routeOf, langOf, type Lang, type RouteKey } from "../i18n/routes";
+import { useUi } from "../i18n/ui";
 
 interface Props {
   title: string;
   description: string;
+  lang?: Lang;
 }
 const { title, description } = Astro.props;
+const lang: Lang = Astro.props.lang ?? langOf(Astro.url.pathname);
+const ui = useUi(lang);
 const base = import.meta.env.BASE_URL.replace(/\/$/, "");
-const nav = [
-  { href: `${base}/`, label: "Ülevaade" },
-  { href: `${base}/uurija/`, label: "Andmete uurija" },
-  { href: `${base}/metoodika/`, label: "Metoodika" },
-  { href: `${base}/andmed/`, label: "Andmed" },
-];
+const navKeys: RouteKey[] = ["home", "explorer", "methodology", "data"];
+const nav = navKeys.map((key) => ({ href: path(key, lang), label: ui.nav[key] }));
 const here = Astro.url.pathname.replace(/\/$/, "");
+const route = routeOf(Astro.url.pathname);
+const site = Astro.site?.origin ?? "";
+const alternates = route ? LOCALES.map((l) => ({ lang: l, href: path(route, l) })) : [];
+const otherLang: Lang = lang === "et" ? "en" : "et";
 ---
 
 <!doctype html>
-<html lang="et">
+<html lang={lang}>
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>{title} · SMI 2025</title>
+    <title>{title} · {ui.siteName}</title>
     <meta name="description" content={description} />
     <link rel="icon" href={`${base}/favicon.svg`} type="image/svg+xml" />
+    {alternates.map((a) => <link rel="alternate" hreflang={a.lang} href={`${site}${a.href}`} />)}
+    {alternates.length > 0 && <link rel="alternate" hreflang="x-default" href={`${site}${path(route!, "et")}`} />}
   </head>
   <body>
-    <a class="sr-only" href="#sisu">Liigu sisu juurde</a>
+    <a class="sr-only" href="#sisu">{ui.skip}</a>
     <header class="site-header">
       <div class="wrap bar">
-        <a class="brand" href={`${base}/`}>SMI 2025</a>
-        <nav aria-label="Peamenüü">
+        <a class="brand" href={path("home", lang)}>{ui.siteName}</a>
+        <nav aria-label={ui.navLabel}>
           <ul>
             {nav.map((item) => (
               <li>
@@ -39,6 +46,13 @@ const here = Astro.url.pathname.replace(/\/$/, "");
                 </a>
               </li>
             ))}
+            {route && (
+              <li class="lang">
+                <a href={path(route, otherLang)} hreflang={otherLang} lang={otherLang} aria-label={ui.langSwitch}>
+                  {otherLang.toUpperCase()}
+                </a>
+              </li>
+            )}
           </ul>
         </nav>
       </div>
@@ -49,13 +63,12 @@ const here = Astro.url.pathname.replace(/\/$/, "");
     <footer class="site-footer">
       <div class="wrap">
         <p>
-          Andmed: Keskkonnaagentuur, <a href="https://keskkonnaportaal.ee/et/teemad/mets/metsastatistika-sh-smi">statistiline metsainventuur (SMI) 2025</a>.{" "}
-          SMI tulemused on statistilised hinnangud. Kõik numbrid on koos veaga leitavad{" "}
-          <a href={`${base}/andmed/`}>andmete lehelt</a>.
+          <Fragment set:html={ui.footerSource} />{" "}
+          {ui.footerEstimates} <a href={path("data", lang)}>{ui.footerDataPage}</a>.
         </p>
         <p class="muted">
-          Kood MIT litsentsiga · <a href="https://github.com/TPiparKAUR/SMI-2025">GitHub</a> ·
-          Leht ei kasuta küpsiseid ega jälgimist.
+          {ui.footerCode} · <a href="https://github.com/TPiparKAUR/SMI-2025">GitHub</a> ·
+          {ui.footerNoTracking}
         </p>
       </div>
     </footer>
@@ -70,6 +83,7 @@ const here = Astro.url.pathname.replace(/\/$/, "");
   nav a { text-decoration: none; color: var(--ink-soft); padding: 8px 12px; border-radius: 8px; display: block; }
   nav a:hover { background: var(--bg-soft); color: var(--ink); }
   nav a[aria-current="page"] { color: var(--ink); background: var(--accent-soft); }
+  nav .lang a { border: 1px solid var(--rule); font-weight: 600; font-size: 0.85rem; }
   main { padding-bottom: 64px; }
   .site-footer { border-top: 1px solid var(--rule); padding: 24px 0 40px; font-size: 0.92rem; }
 </style>
