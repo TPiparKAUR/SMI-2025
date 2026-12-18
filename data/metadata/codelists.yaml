@@ -11,6 +11,49 @@ species:
   grey_alder: {et: "Hall lepp", en: "Grey alder"}
   other: {et: "Teised", en: "Other species"}
   total: {et: "Kokku", en: "Total"}
+  larch: {et: "Lehis", en: "Larch"}
+  oak: {et: "Tamm", en: "Oak"}
+  ash: {et: "Saar", en: "Ash"}
+  maple: {et: "Vaher", en: "Maple"}
+  elm: {et: "Jalakas", en: "Elm"}
+  wych_elm: {et: "Künnapuu", en: "Wych elm"}
+  lime: {et: "Pärn", en: "Lime"}
+  goat_willow: {et: "Remmelgas", en: "Goat willow"}
+  bird_cherry: {et: "Toomingas", en: "Bird cherry"}
+  rowan: {et: "Pihlakas", en: "Rowan"}
+  poplar: {et: "Pappel", en: "Poplar"}
+  apple: {et: "Õunapuu", en: "Apple"}
+  other_broadleaves: {et: "Teised lehtpuud", en: "Other broadleaves"}
+
+site_type:  # KKT codes (forest site types); Estonian names from sheet 18
+  total: {et: "Kokku", en: "Total"}
+  KL: {et: "Kastikuloo"}
+  LL: {et: "Leesikaloo"}
+  LU: {et: "Lubikaloo"}
+  KN: {et: "Kanarbiku"}
+  SM: {et: "Sambliku"}
+  JM: {et: "Jänesekapsa-mustika"}
+  JP: {et: "Jänesekapsa-pohla"}
+  KM: {et: "Karusambla-mustika"}
+  MS: {et: "Mustika"}
+  PH: {et: "Pohla"}
+  JK: {et: "Jänesekapsa"}
+  SL: {et: "Sinilille"}
+  ND: {et: "Naadi"}
+  SJ: {et: "Sõnajala"}
+  AN: {et: "Angervaksa"}
+  OS: {et: "Osja"}
+  TA: {et: "Tarna-angervaksa"}
+  TR: {et: "Tarna"}
+  KR: {et: "Karusambla"}
+  SN: {et: "Sinika"}
+  JO: {et: "Jänesekapsa-kõdusoo"}
+  MO: {et: "Mustika-kõdusoo"}
+  LD: {et: "Lodu"}
+  MD: {et: "Madalsoo"}
+  RB: {et: "Raba"}
+  SS: {et: "Siirdesoo"}
+  PU: {et: "Puistangud"}
 
 owner:
   all: {et: "Kõik valdajad", en: "All owners"}
@@ -31,6 +74,7 @@ mgmt_category:
 forest_scope:
   forest_land: {et: "Metsamaa", en: "Forest land"}
   stands: {et: "Puistud", en: "Stands (stocked forest land)"}
+  fra_forest: {et: "Metsamaa FRA määratluse järgi", en: "Forest land by FRA definition"}
 
 land_category:
   forest_land: {et: "Metsamaa", en: "Forest land"}
@@ -48,6 +92,8 @@ land_category:
   utility_corridors: {et: "Trassid", en: "Utility corridors"}
   quarries: {et: "Karjäärid", en: "Quarries"}
   other_land: {et: "Muud maad", en: "Other land"}
+  total_estonia: {et: "Eesti pindala kokku", en: "Total area of Estonia"}
+  total_excl_large_lakes: {et: "Eesti pindala ilma Peipsi ja Võrtsjärveta", en: "Area excluding Lake Peipsi and Lake Võrtsjärv"}
   total: {et: "Kokku", en: "Total"}
 
 harvest_type:
@@ -160,52 +206,3 @@ deadwood_type:
 period:
   2024: {et: "2024", en: "Cutting year 2024"}
   mean_5y: {et: "Viie aasta keskmine", en: "Five-year mean (years not stated in the workbook)"}
-
-species_extra:
-  larch: {et: "Lehis", en: "Larch"}
-  oak: {et: "Tamm", en: "Oak"}
-  ash: {et: "Saar", en: "Ash"}
-  maple: {et: "Vaher", en: "Maple"}
-  elm: {et: "Jalakas", en: "Elm"}
-  wych_elm: {et: "Künnapuu", en: "Wych elm"}
-  lime: {et: "Pärn", en: "Lime"}
-  goat_willow: {et: "Remmelgas", en: "Goat willow"}
-  bird_cherry: {et: "Toomingas", en: "Bird cherry"}
-  rowan: {et: "Pihlakas", en: "Rowan"}
-  poplar: {et: "Pappel", en: "Poplar"}
-  apple: {et: "Õunapuu", en: "Apple"}
-  other_broadleaves: {et: "Teised lehtpuud", en: "Other broadleaves"}
-
-site_type:  # KKT codes (forest site types); Estonian names from sheet 18
-  total: {et: "Kokku", en: "Total"}
-  KL: {et: "Kastikuloo"}
-  LL: {et: "Leesikaloo"}
-  LU: {et: "Lubikaloo"}
-  KN: {et: "Kanarbiku"}
-  SM: {et: "Sambliku"}
-  JM: {et: "Jänesekapsa-mustika"}
-  JP: {et: "Jänesekapsa-pohla"}
-  KM: {et: "Karusambla-mustika"}
-  MS: {et: "Mustika"}
-  PH: {et: "Pohla"}
-  JK: {et: "Jänesekapsa"}
-  SL: {et: "Sinilille"}
-  ND: {et: "Naadi"}
-  SJ: {et: "Sõnajala"}
-  AN: {et: "Angervaksa"}
-  OS: {et: "Osja"}
-  TA: {et: "Tarna-angervaksa"}
-  TR: {et: "Tarna"}
-  KR: {et: "Karusambla"}
-  SN: {et: "Sinika"}
-  JO: {et: "Jänesekapsa-kõdusoo"}
-  MO: {et: "Mustika-kõdusoo"}
-  LD: {et: "Lodu"}
-  MD: {et: "Madalsoo"}
-  RB: {et: "Raba"}
-  SS: {et: "Siirdesoo"}
-  PU: {et: "Puistangud"}
-
-extra_dimension_values:
-  forest_scope: {fra_forest: {et: "Metsamaa FRA määratluse järgi", en: "Forest land by FRA definition"}}
-  land_category: {total_estonia: {et: "Eesti pindala kokku", en: "Total area of Estonia"}, total_excl_large_lakes: {et: "Eesti pindala ilma Peipsi ja Võrtsjärveta", en: "Area excluding Lake Peipsi and Lake Võrtsjärv"}}
