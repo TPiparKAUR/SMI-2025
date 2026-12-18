@@ -2,6 +2,10 @@
 
 ## Avaldamata
 
+- Maakonnakaardi hall taustakaart (Maa- ja Ruumiameti WMS `hallkaart`, EPSG:3301). Laetakse otse
+  külastaja brauserisse alles kaardi nähtavale tulekul ja on välja lülitatav; jaluse märkus täpsustatud
+  (üks kolmanda osapoole päring).
+
 - Maakondade kaart avalehel (metsasus, hektaritagavara, mittemajandatava metsa osakaal; kvintiilid, tabel ja
   klaviatuuriga loetav). Piirid: Maa- ja Ruumiamet (EHAK), vt `docs/county-boundaries.md`.
 - Diagrammid: legend seeriate filtrina, aastavahemiku valik, klaviatuuriga liigutatav kursor koos

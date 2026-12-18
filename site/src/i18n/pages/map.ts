@@ -18,6 +18,10 @@ const et = {
   colValue: "Väärtus",
   colError: "Suhteline viga, %",
   source: "SMI 2025, tabel 24 (maakonnatabel). Piirid: Maa- ja Ruumiamet, haldus- ja asustusjaotus (EHAK), seisuga 01.11.2026 (andmefaili ekspordikuupäev). CRS: EPSG:3301 (L-EST97), lihtsustatud.",
+  basemapToggle: "Näita hallikat taustakaarti",
+  basemapPrivacy:
+    "Taustakaart laetakse Maa- ja Ruumiameti serverist (kaart.maaamet.ee), mistõttu jõuab sinu IP-aadress ja brauseri andmed sellele serverile. Kaart laetakse alles siis, kui jõuad selle jaotuseni; taustakaardi saad välja lülitada.",
+  basemapCredit: "Taustakaart: Maa- ja Ruumiamet (Republic of Estonia Land and Spatial Development Board), hallkaart, WMS, päring tehakse kaardi nägemisel.",
   selected: "Valitud maakond",
   none: "Vali kaardil maakond.",
 };
@@ -42,6 +46,10 @@ const en: typeof et = {
   colError: "Relative error, %",
   source:
     "NFI 2025, table 24 (county table). Boundaries: Estonian Land and Spatial Development Board, administrative and settlement division (EHAK), file exported 2026-11-01. CRS: EPSG:3301 (L-EST97), simplified.",
+  basemapToggle: "Show grey basemap",
+  basemapPrivacy:
+    "The basemap is loaded from the Estonian Land and Spatial Development Board server (kaart.maaamet.ee), so your IP address and browser details reach that server. It loads only when you scroll to this section, and you can switch it off.",
+  basemapCredit: "Base map: Republic of Estonia Land and Spatial Development Board, grayscale map (WMS), requested when the map is in view.",
   selected: "Selected county",
   none: "Select a county on the map.",
 };

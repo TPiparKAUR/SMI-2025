@@ -50,6 +50,12 @@ for (const f of geo.features)
     }
 const W = Math.ceil((maxE - minE) / M_PER_UNIT);
 const H = Math.ceil((maxN - minN) / M_PER_UNIT);
+// Grey basemap: Land Board WMS, EPSG:3301 only. WMS 1.3.0 axis order for EPSG:3301 is
+// northing, easting: BBOX=minN,minE,maxN,maxE. The extent equals the SVG viewBox exactly.
+const bbox = [maxN - H * M_PER_UNIT, minE, maxN, minE + W * M_PER_UNIT].join(",");
+const basemapUrl =
+  "https://kaart.maaamet.ee/wms/hallkaart?service=WMS&version=1.3.0&request=GetMap&layers=kaart_ht&styles=" +
+  `&crs=EPSG:3301&bbox=${bbox}&width=${W * 2}&height=${H * 2}&format=image/png`;
 const toPath = (g: Feature["geometry"]) =>
   rings(g)
     .map(
@@ -110,6 +116,10 @@ const name = (code: string) => label(lists, "county", code, lang);
       {maps.map((m) => <option value={m.def.key}>{t.indicators[m.def.key]} ({m.def.unit})</option>)}
     </select>
   </p>
+  <p class="control">
+    <label><input type="checkbox" id="map-basemap" checked /> {t.basemapToggle}</label>
+  </p>
+  <p class="muted small">{t.basemapPrivacy}</p>
   <p class="muted">{t.hint}</p>
 
   {maps.map((m, i) => (
@@ -117,6 +127,7 @@ const name = (code: string) => label(lists, "county", code, lang);
       <div class="map-grid">
         <div>
           <svg viewBox={`0 0 ${W} ${H}`} role="group" aria-label={t.mapLabel(t.indicators[m.def.key])} class="map-svg">
+            <image class="basemap" data-src={basemapUrl} x="0" y="0" width={W} height={H} preserveAspectRatio="none" aria-hidden="true"></image>
             {shapes.map((s) => {
               const d = m.data.find((x) => x.code === s.code)!;
               const text = `${name(s.code)}: ${fmt(d.value, m.def.digits)} ${m.def.unit}${d.err !== undefined ? ` (± ${fmt(d.err, 1)} %)` : ""}`;
@@ -160,6 +171,7 @@ const name = (code: string) => label(lists, "county", code, lang);
     </div>
   ))}
   <p class="muted small">{t.source}</p>
+  <p class="muted small">{t.basemapCredit}</p>
 </section>
 
 <style>
@@ -167,12 +179,15 @@ const name = (code: string) => label(lists, "county", code, lang);
   .control select { font: inherit; padding: 6px 8px; }
   .map-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 340px), 1fr)); gap: 24px; align-items: start; }
   .map-svg { width: 100%; max-height: 520px; display: block; }
-  .county { stroke: var(--bg); stroke-width: 1.2; cursor: pointer; }
+  .county { stroke: var(--bg); stroke-width: 1.2; cursor: pointer; fill-opacity: 0.78; }
+  .basemap { transition: opacity 0.2s; }
+  @media (prefers-color-scheme: dark) { .basemap { filter: brightness(0.6); } }
+  [data-county-map][data-basemap="off"] .basemap { display: none; }
   .county:hover, .county:focus-visible { stroke: var(--ink); stroke-width: 3; outline: none; }
   .readout { min-height: 1.6em; font-weight: 600; margin: 8px 0 0; }
   .legend { list-style: none; margin: 0 0 12px; padding: 0; display: grid; gap: 4px; }
   .legend li { display: flex; align-items: center; gap: 8px; }
-  .sw { width: 22px; height: 14px; border: 1px solid var(--rule); display: inline-block; }
+  .sw { width: 22px; height: 14px; border: 1px solid var(--rule); display: inline-block; opacity: 0.78; }
   .small { font-size: 0.85rem; }
 </style>
 
@@ -183,6 +198,27 @@ const name = (code: string) => label(lists, "county", code, lang);
   select.addEventListener("change", () => {
     blocks.forEach((b) => (b.hidden = b.dataset.ind !== select.value));
   });
+  // Basemap: loaded from the Land Board server only when the map is about to be seen, and only if enabled.
+  const toggle = root.querySelector<HTMLInputElement>("#map-basemap")!;
+  const images = [...root.querySelectorAll<SVGImageElement>(".basemap")];
+  let near = false;
+  const load = () => {
+    if (!near || !toggle.checked) return;
+    for (const img of images) if (!img.getAttribute("href")) img.setAttribute("href", img.dataset.src ?? "");
+  };
+  toggle.addEventListener("change", () => {
+    root.dataset.basemap = toggle.checked ? "on" : "off";
+    load();
+  });
+  new IntersectionObserver(
+    (entries) => {
+      if (entries.some((e) => e.isIntersecting)) {
+        near = true;
+        load();
+      }
+    },
+    { rootMargin: "200px" },
+  ).observe(root);
   for (const block of blocks) {
     const out = block.querySelector<HTMLElement>("[data-readout]")!;
     for (const p of block.querySelectorAll<SVGPathElement>(".county")) {
