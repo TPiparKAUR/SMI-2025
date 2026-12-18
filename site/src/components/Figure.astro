@@ -10,27 +10,31 @@ interface Props {
   subtitle: string;
   spec: Record<string, unknown>;
   table: { columns: string[]; rows: (string | number)[][] };
-  provenance: "smi_estimate" | "smi_recomputed";
+  provenance: "smi_estimate" | "smi_recomputed" | "derived";
+  /** Render only the title and the table (used for the screen-reader/print copy of scrollytelling figures). */
+  tableOnly?: boolean;
   source: string;
   summary: string;
 }
-const { id, title, subtitle, spec, table, provenance, source, summary } = Astro.props;
+const { id, title, subtitle, spec, table, provenance, source, summary, tableOnly = false } = Astro.props;
 const badge =
   provenance === "smi_recomputed"
     ? "Statistiline hinnang · arvutatud 2025. a meetodiga"
-    : "Statistiline hinnang";
+    : provenance === "derived"
+      ? "Tuletatud näitaja · SMI hinnangute jagatis, viga arvutamata"
+      : "Statistiline hinnang";
 ---
 
 <figure class="fig" aria-labelledby={`${id}-title`}>
   <h3 id={`${id}-title`}>{title}</h3>
   <p class="sub muted">{subtitle}</p>
-  <div class="chart" data-chart={id} role="img" aria-label={`${title}. ${summary}`}></div>
-  <script type="application/json" data-spec={id} set:html={JSON.stringify(spec)} />
+  {!tableOnly && <div class="chart" data-chart={id} role="img" aria-label={`${title}. ${summary}`}></div>}
+  {!tableOnly && <script type="application/json" data-spec={id} set:html={JSON.stringify(spec)} />}
   <figcaption>
     <span class:list={["badge", { recomputed: provenance === "smi_recomputed" }]}>{badge}</span>
     <span class="muted">Allikas: {source}</span>
   </figcaption>
-  <details>
+  <details open={tableOnly}>
     <summary>Näita tabelina</summary>
     <div class="table-scroll">
       <table class="data">

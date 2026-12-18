@@ -9,6 +9,7 @@ const { title, description } = Astro.props;
 const base = import.meta.env.BASE_URL.replace(/\/$/, "");
 const nav = [
   { href: `${base}/`, label: "Ülevaade" },
+  { href: `${base}/lood/`, label: "Lood" },
   { href: `${base}/uurija/`, label: "Andmete uurija" },
   { href: `${base}/metoodika/`, label: "Metoodika" },
   { href: `${base}/andmed/`, label: "Andmed" },
@@ -35,7 +36,7 @@ import { status } from "../lib/status";
           <ul>
             {nav.map((item) => (
               <li>
-                <a href={item.href} aria-current={here === item.href.replace(/\/$/, "") ? "page" : undefined}>
+                <a href={item.href} aria-current={here === item.href.replace(/\/$/, "") || (item.href.endsWith("/lood/") && here.startsWith(`${base}/lood`)) ? "page" : undefined}>
                   {item.label}
                 </a>
               </li>
