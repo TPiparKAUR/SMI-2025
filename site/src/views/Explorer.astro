@@ -1,0 +1,226 @@
+---
+import Base from "../layouts/Base.astro";
+import { codelists, label } from "../lib/data";
+import { SPECIES_ORDER } from "../lib/palette";
+import { type Lang } from "../i18n/routes";
+import { useUi } from "../i18n/ui";
+import { explorer } from "../i18n/pages/explorer";
+
+interface Props {
+  lang: Lang;
+}
+const { lang } = Astro.props;
+const t = explorer[lang];
+const ui = useUi(lang);
+const lists = codelists();
+const species = SPECIES_ORDER.map((code) => ({ code, label: label(lists, "species", code, lang) }));
+---
+
+<Base lang={lang} title={t.title} description={t.description}>
+  <div class="wrap">
+    <h1>{t.h1}</h1>
+    <p class="lead">{t.lead}</p>
+
+    <script type="application/json" id="explorer-i18n" set:html={JSON.stringify(t.client)} />
+    <form id="explorer" class="controls" aria-label={t.formLabel}>
+      <fieldset>
+        <legend>{t.scope}</legend>
+        <label><input type="radio" name="scope" value="forest_land" checked /> {t.forestLand}</label>
+        <label><input type="radio" name="scope" value="stands" /> {t.stands}</label>
+      </fieldset>
+      <fieldset>
+        <legend>{t.mgmt}</legend>
+        <label><input type="radio" name="mgmt" value="all" checked /> {t.mgmtAll}</label>
+        <label><input type="radio" name="mgmt" value="managed" /> {t.mgmtManaged}</label>
+        <label><input type="radio" name="mgmt" value="non_managed" /> {t.mgmtNonManaged}</label>
+      </fieldset>
+      <fieldset>
+        <legend>{t.indicator}</legend>
+        <label><input type="radio" name="indicator" value="area" checked /> {t.area}</label>
+        <label><input type="radio" name="indicator" value="growing_stock" /> {t.stock}</label>
+        <label><input type="radio" name="indicator" value="stock_per_ha" /> {t.stockPerHa}</label>
+      </fieldset>
+      <fieldset>
+        <legend>{t.species}</legend>
+        <label><input type="checkbox" name="species" value="total" /> {t.total}</label>
+        {species.map((s) => (
+          <label><input type="checkbox" name="species" value={s.code} checked /> {s.label}</label>
+        ))}
+      </fieldset>
+    </form>
+
+    <section class="result" aria-live="polite">
+      <h2 id="ex-title">…</h2>
+      <p id="ex-sub" class="muted"></p>
+      <div id="ex-chart" class="chart"></div>
+      <p class="actions">
+        <span id="ex-badge" class="badge"></span>
+        <button type="button" id="ex-download">{t.download}</button>
+      </p>
+      <details>
+        <summary>{ui.showTable}</summary>
+        <div class="table-scroll"><table class="data" id="ex-table"></table></div>
+      </details>
+    </section>
+  </div>
+</Base>
+
+<style>
+  .controls { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 16px; margin: 24px 0; }
+  fieldset { border: 1px solid var(--rule); border-radius: var(--radius); padding: 12px 16px; margin: 0; }
+  legend { font-weight: 600; padding: 0 6px; }
+  label { display: block; padding: 3px 0; cursor: pointer; }
+  .result { border: 1px solid var(--rule); border-radius: var(--radius); padding: 20px; }
+  .result h2 { margin-top: 0; font-size: 1.3rem; }
+  .chart { min-height: 320px; }
+  .actions { display: flex; gap: 12px; align-items: center; flex-wrap: wrap; }
+  button { font: inherit; padding: 8px 14px; border-radius: 8px; border: 1px solid var(--accent); background: var(--accent); color: #fff; cursor: pointer; }
+  .table-scroll { overflow: auto; max-height: 360px; margin-top: 8px; }
+  summary { cursor: pointer; color: var(--accent); }
+</style>
+
+<script>
+  import { renderSpec, type Spec } from "../scripts/charts";
+  import { fmt } from "../lib/format";
+  import { SPECIES_COLORS } from "../lib/palette";
+  import type { Codelists, Row } from "../lib/types";
+
+  const BASE = import.meta.env.BASE_URL.replace(/\/$/, "");
+  const form = document.querySelector<HTMLFormElement>("#explorer")!;
+  const cache = new Map<string, Row[]>();
+  let lists: Codelists = {};
+  let current: Row[] = [];
+
+  const T = JSON.parse(document.querySelector("#explorer-i18n")!.textContent!) as {
+    units: Record<string, { label: string; unit: string }>;
+    scopeLabel: Record<string, string>;
+    mgmtPrefix: Record<string, string>;
+    subtitle: string;
+    badgeEstimate: string;
+    badgeRecomputed: string;
+    empty: string;
+    yearCol: string;
+  };
+  const LANG = document.documentElement.lang === "en" ? "en" : "et";
+  // Scale and precision are language-independent; labels and units come from the page strings.
+  const NUMERIC: Record<string, { scale: number; digits: number }> = {
+    area: { scale: 1, digits: 1 },
+    growing_stock: { scale: 1000, digits: 2 },
+    stock_per_ha: { scale: 1, digits: 1 },
+  };
+
+  function datasetName(scope: string, mgmt: string): string {
+    const suffix = mgmt === "all" ? "" : `_${mgmt}`;
+    return `${scope}${suffix}_series`;
+  }
+
+  async function getJson<T>(name: string): Promise<T> {
+    const res = await fetch(`${BASE}/data/${name}.json`);
+    if (!res.ok) throw new Error(`${name}: HTTP ${res.status}`);
+    return (await res.json()) as T;
+  }
+
+  async function rowsFor(name: string): Promise<Row[]> {
+    if (!cache.has(name)) cache.set(name, await getJson<Row[]>(name));
+    return cache.get(name)!;
+  }
+
+  function state() {
+    const data = new FormData(form);
+    return {
+      scope: String(data.get("scope")),
+      mgmt: String(data.get("mgmt")),
+      indicator: String(data.get("indicator")),
+      species: data.getAll("species").map(String),
+    };
+  }
+
+  function restore() {
+    const params = new URLSearchParams(location.search);
+    for (const key of ["scope", "mgmt", "indicator"]) {
+      const v = params.get(key);
+      if (v) form.querySelector<HTMLInputElement>(`input[name="${key}"][value="${v}"]`)?.click();
+    }
+    const sp = params.get("species");
+    if (sp) {
+      const wanted = new Set(sp.split(","));
+      form.querySelectorAll<HTMLInputElement>('input[name="species"]').forEach((el) => {
+        el.checked = wanted.has(el.value);
+      });
+    }
+  }
+
+  async function update() {
+    const s = state();
+    const params = new URLSearchParams({ ...s, species: s.species.join(",") });
+    history.replaceState(null, "", `?${params}`);
+    const name = datasetName(s.scope, s.mgmt);
+    const all = await rowsFor(name);
+    const u = { ...T.units[s.indicator]!, ...NUMERIC[s.indicator]! };
+    current = all
+      .filter((r) => r.indicator === s.indicator && s.species.includes(r.species ?? ""))
+      .sort((a, b) => a.year - b.year);
+    const label = (code: string) => lists.species?.[code]?.[LANG] ?? code;
+    const scopeLabel = T.scopeLabel[s.scope] ?? s.scope;
+    const mgmtLabel = T.mgmtPrefix[s.mgmt] ?? "";
+    document.querySelector("#ex-title")!.textContent = `${u.label}: ${mgmtLabel}${scopeLabel}`;
+    document.querySelector("#ex-sub")!.textContent = `${u.unit}, ${T.subtitle}, ${current[0]?.year ?? ""}–${current.at(-1)?.year ?? ""}`;
+    const recomputed = current.some((r) => r.provenance === "smi_recomputed");
+    const badge = document.querySelector<HTMLElement>("#ex-badge")!;
+    badge.textContent = recomputed ? T.badgeRecomputed : T.badgeEstimate;
+    badge.classList.toggle("recomputed", recomputed);
+
+    const chartEl = document.querySelector<HTMLElement>("#ex-chart")!;
+    if (current.length === 0) {
+      chartEl.textContent = T.empty;
+    } else {
+      const spec: Spec = {
+        kind: "line",
+        data: current.map((r) => ({ x: r.year, y: r.value / u.scale, series: r.species })),
+        colors: { ...SPECIES_COLORS, total: "#17211B" },
+        labels: Object.fromEntries(s.species.map((c) => [c, label(c)])),
+        order: s.species,
+        yLabel: u.unit,
+        digits: u.digits,
+        yZero: true,
+      };
+      renderSpec(chartEl, spec);
+    }
+
+    const years = [...new Set(current.map((r) => r.year))];
+    const table = document.querySelector<HTMLTableElement>("#ex-table")!;
+    const head = `<thead><tr><th scope="col">${T.yearCol}</th>${s.species.map((c) => `<th scope="col">${label(c)}</th>`).join("")}</tr></thead>`;
+    const body = years
+      .map((y) => {
+        const cells = s.species.map((c) => {
+          const r = current.find((x) => x.year === y && x.species === c);
+          return `<td>${r ? fmt(r.value / u.scale, u.digits) : ""}</td>`;
+        });
+        return `<tr><th scope="row">${y}</th>${cells.join("")}</tr>`;
+      })
+      .join("");
+    table.innerHTML = `${head}<tbody>${body}</tbody>`;
+  }
+
+  function download() {
+    const s = state();
+    const cols = ["indicator", "unit", "year", "forest_scope", "mgmt_category", "species", "value", "provenance"] as const;
+    const lines = [cols.join(",")].concat(current.map((r) => cols.map((c) => String(r[c] ?? "")).join(",")));
+    const blob = new Blob([lines.join("\n") + "\n"], { type: "text/csv;charset=utf-8" });
+    const a = document.createElement("a");
+    a.href = URL.createObjectURL(blob);
+    a.download = `smi2025_${s.scope}_${s.mgmt}_${s.indicator}.csv`;
+    a.click();
+    URL.revokeObjectURL(a.href);
+  }
+
+  async function init() {
+    lists = await getJson<Codelists>("codelists");
+    restore();
+    form.addEventListener("change", () => void update());
+    document.querySelector("#ex-download")!.addEventListener("click", download);
+    await update();
+  }
+
+  void init();
+</script>

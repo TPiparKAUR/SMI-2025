@@ -125,3 +125,83 @@ COUNTIES: Final[dict[str, str]] = {
     "võru maakond": "voru",
     "kokku": "total",
 }
+
+NATURALNESS: Final[dict[str, str]] = {
+    "primaarne": "primary",
+    "sh. loodusmets": "natural_forest",
+    "muudetud looduslik": "modified_natural",
+    "pool-looduslik": "semi_natural",
+    "istandused": "plantations",
+    "kokku": "total",
+}
+
+SITE_CLASSES: Final[dict[str, str]] = {
+    "1a": "1A",
+    "1": "1",
+    "2": "2",
+    "3": "3",
+    "4": "4",
+    "5": "5",
+    "5a-5b": "5A-5B",
+    "kokku": "total",
+}
+
+DEV_CLASSES: Final[dict[str, str]] = {
+    "lage ala": "open_area",
+    "selguseta ala": "unclassified_area",
+    "noorendik": "young_stand",
+    "latimets": "pole_stand",
+    "keskealine": "middle_aged",
+    "valmiv mets": "maturing",
+    "küps mets": "mature",
+    "kokku": "total",
+    "keskmine": "total",
+}
+
+# Sheet 19: tree species at finer resolution than the seven dominant-species groups.
+TREE_SPECIES: Final[dict[str, str]] = {
+    "mänd": "pine",
+    "kuusk": "spruce",
+    "lehis": "larch",
+    "tamm": "oak",
+    "saar": "ash",
+    "vaher": "maple",
+    "jalakas": "elm",
+    "künnapuu": "wych_elm",
+    "pärn": "lime",
+    "kask": "birch",
+    "haab": "aspen",
+    "sanglepp": "black_alder",
+    "hall lepp": "grey_alder",
+    "remmelgas": "goat_willow",
+    "toomingas": "bird_cherry",
+    "pihlakas": "rowan",
+    "pappel": "poplar",
+    "õunapuu": "apple",
+    "teised lehtpuud": "other_broadleaves",
+}
+
+# Sheet 18 group headings (forest type groups, "metsatüübi rühmad").
+FOREST_TYPE_GROUPS: Final[dict[str, str]] = {
+    "loometsad": "alvar",
+    "nõmme-metsad": "heath",
+    "palumetsad": "dry_boreal",
+    "laane-metsad": "boreonemoral",
+    "salumetsad": "nemoral",
+    "sooviku-metsad": "fen_edge",
+    "rabastuvad metsad": "paludifying",
+    "kõdusoo-metsad": "drained_mire",
+    "soometsad": "mire",
+    "puistangud": "spoil_heaps",
+}
+
+DEADWOOD_TYPES: Final[dict[str, str]] = {
+    "dry_standing": "dry_standing",
+    "downed": "downed",
+    "total": "total",
+}
+
+OWNERS_BY_HEADER: Final[dict[str, str]] = {
+    "riigimetskonnad": "rmk",
+    "teisedvaldajad": "other",
+}

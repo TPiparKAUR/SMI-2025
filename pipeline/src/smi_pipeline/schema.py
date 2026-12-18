@@ -30,6 +30,13 @@ SCHEMA: Final[dict[str, pl.DataType]] = {
     "harvest_type": pl.Utf8(),
     "age_class": pl.Utf8(),
     "county": pl.Utf8(),
+    "dev_class": pl.Utf8(),
+    "site_class": pl.Utf8(),
+    "forest_type": pl.Utf8(),
+    "site_type": pl.Utf8(),
+    "naturalness": pl.Utf8(),
+    "deadwood_type": pl.Utf8(),
+    "period": pl.Utf8(),
     "value": pl.Float64(),
     "rel_error_pct": pl.Float64(),
     "provenance": pl.Utf8(),
@@ -45,6 +52,19 @@ UNITS: Final[dict[str, str]] = {
     "harvest_area": "1000 ha",
     "harvest_volume": "1000 m3",
     "harvest_removal_per_ha": "m3/ha",
+    "harvest_volume_dead": "1000 m3",
+    "share_growing_stock": "%",
+    "share_deadwood": "%",
+    "share_increment": "%",
+    "share_volume": "%",
+    "stand_age": "a",
+    "site_index": "class",
+    "relative_stocking": "%",
+    "basal_area": "m2/ha",
+    "increment": "1000 m3/a",
+    "increment_per_ha": "m3/ha/a",
+    "deadwood_stock": "1000 m3",
+    "deadwood_per_ha": "m3/ha",
 }
 
 
@@ -68,6 +88,13 @@ class Record:
     harvest_type: str | None = None
     age_class: str | None = None
     county: str | None = None
+    dev_class: str | None = None
+    site_class: str | None = None
+    forest_type: str | None = None
+    site_type: str | None = None
+    naturalness: str | None = None
+    deadwood_type: str | None = None
+    period: str | None = None
     method_version: str = field(default=METHOD_VERSION)
 
     @property

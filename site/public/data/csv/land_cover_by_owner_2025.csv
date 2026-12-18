@@ -1,157 +1,157 @@
-dataset,source_sheet,indicator,unit,year,owner,mgmt_category,forest_scope,species,land_category,harvest_group,harvest_type,age_class,county,value,rel_error_pct,provenance,method_version
-land_cover_by_owner_2025,2.,area,1000 ha,2025,legal_entities,,,,agricultural_land,,,,,404.512,3.48562421863134,smi_estimate,SMI 2025
-land_cover_by_owner_2025,2.,area,1000 ha,2025,legal_entities,,,,arable_land,,,,,352.207,3.80896371376832,smi_estimate,SMI 2025
-land_cover_by_owner_2025,2.,area,1000 ha,2025,legal_entities,,,,forest_land,,,,,559.618,2.9211023620566,smi_estimate,SMI 2025
-land_cover_by_owner_2025,2.,area,1000 ha,2025,legal_entities,,,,forest_land_stocked,,,,,481.467,3.02921141154121,smi_estimate,SMI 2025
-land_cover_by_owner_2025,2.,area,1000 ha,2025,legal_entities,,,,forest_land_unstocked,,,,,78.152,5.28147339312892,smi_estimate,SMI 2025
-land_cover_by_owner_2025,2.,area,1000 ha,2025,legal_entities,,,,inland_water,,,,,15.261,12.3540507157621,smi_estimate,SMI 2025
-land_cover_by_owner_2025,2.,area,1000 ha,2025,legal_entities,,,,mire,,,,,5.396,31.5990816375591,smi_estimate,SMI 2025
-land_cover_by_owner_2025,2.,area,1000 ha,2025,legal_entities,,,,natural_grassland,,,,,52.305,7.61006899578966,smi_estimate,SMI 2025
-land_cover_by_owner_2025,2.,area,1000 ha,2025,legal_entities,,,,other_land,,,,,8.452,20.526951036232,smi_estimate,SMI 2025
-land_cover_by_owner_2025,2.,area,1000 ha,2025,legal_entities,,,,quarries,,,,,1.405,40.0530961153666,smi_estimate,SMI 2025
-land_cover_by_owner_2025,2.,area,1000 ha,2025,legal_entities,,,,roads,,,,,9.481,12.111319948091,smi_estimate,SMI 2025
-land_cover_by_owner_2025,2.,area,1000 ha,2025,legal_entities,,,,settlement,,,,,38.023,9.754200658083,smi_estimate,SMI 2025
-land_cover_by_owner_2025,2.,area,1000 ha,2025,legal_entities,,,,shrubland,,,,,11.345,12.2894247658602,smi_estimate,SMI 2025
-land_cover_by_owner_2025,2.,area,1000 ha,2025,legal_entities,,,,total,,,,,1069.816,2.05942846663685,smi_estimate,SMI 2025
-land_cover_by_owner_2025,2.,area,1000 ha,2025,legal_entities,,,,utility_corridors,,,,,16.322,9.79779284760821,smi_estimate,SMI 2025
-land_cover_by_owner_2025,2.,area,1000 ha,2025,other_state,,,,agricultural_land,,,,,85.882,6.9205970792118,smi_estimate,SMI 2025
-land_cover_by_owner_2025,2.,area,1000 ha,2025,other_state,,,,arable_land,,,,,69.968,7.85995290425429,smi_estimate,SMI 2025
-land_cover_by_owner_2025,2.,area,1000 ha,2025,other_state,,,,forest_land,,,,,93.158,7.9545311825555,smi_estimate,SMI 2025
-land_cover_by_owner_2025,2.,area,1000 ha,2025,other_state,,,,forest_land_stocked,,,,,87.963,8.04294058898711,smi_estimate,SMI 2025
-land_cover_by_owner_2025,2.,area,1000 ha,2025,other_state,,,,forest_land_unstocked,,,,,5.194,26.5507555592946,smi_estimate,SMI 2025
-land_cover_by_owner_2025,2.,area,1000 ha,2025,other_state,,,,inland_water,,,,,8.413,20.2967727201842,smi_estimate,SMI 2025
-land_cover_by_owner_2025,2.,area,1000 ha,2025,other_state,,,,mire,,,,,7.215,34.9740565700147,smi_estimate,SMI 2025
-land_cover_by_owner_2025,2.,area,1000 ha,2025,other_state,,,,natural_grassland,,,,,15.915,12.9361993344281,smi_estimate,SMI 2025
-land_cover_by_owner_2025,2.,area,1000 ha,2025,other_state,,,,other_land,,,,,13.807,22.2830948754877,smi_estimate,SMI 2025
-land_cover_by_owner_2025,2.,area,1000 ha,2025,other_state,,,,other_water,,,,,187.26599118117974,,smi_estimate,SMI 2025
-land_cover_by_owner_2025,2.,area,1000 ha,2025,other_state,,,,quarries,,,,,27.683,20.5328968240298,smi_estimate,SMI 2025
-land_cover_by_owner_2025,2.,area,1000 ha,2025,other_state,,,,roads,,,,,36.592,7.15943852809698,smi_estimate,SMI 2025
-land_cover_by_owner_2025,2.,area,1000 ha,2025,other_state,,,,settlement,,,,,26.937,10.8021468393301,smi_estimate,SMI 2025
-land_cover_by_owner_2025,2.,area,1000 ha,2025,other_state,,,,shrubland,,,,,3.567,22.01682045043,smi_estimate,SMI 2025
-land_cover_by_owner_2025,2.,area,1000 ha,2025,other_state,,,,total,,,,,497.96699118117976,4.3810695408835,smi_estimate,SMI 2025
-land_cover_by_owner_2025,2.,area,1000 ha,2025,other_state,,,,utility_corridors,,,,,7.447,16.0404321498988,smi_estimate,SMI 2025
-land_cover_by_owner_2025,2.,area,1000 ha,2025,private_individuals,,,,agricultural_land,,,,,673.578,2.62416888380341,smi_estimate,SMI 2025
-land_cover_by_owner_2025,2.,area,1000 ha,2025,private_individuals,,,,arable_land,,,,,544.938,3.00674095222965,smi_estimate,SMI 2025
-land_cover_by_owner_2025,2.,area,1000 ha,2025,private_individuals,,,,forest_land,,,,,618.223,2.37282522834315,smi_estimate,SMI 2025
-land_cover_by_owner_2025,2.,area,1000 ha,2025,private_individuals,,,,forest_land_stocked,,,,,570.437,2.4251793421298,smi_estimate,SMI 2025
-land_cover_by_owner_2025,2.,area,1000 ha,2025,private_individuals,,,,forest_land_unstocked,,,,,47.785,6.08037704718459,smi_estimate,SMI 2025
-land_cover_by_owner_2025,2.,area,1000 ha,2025,private_individuals,,,,inland_water,,,,,20.733,8.27402160866468,smi_estimate,SMI 2025
-land_cover_by_owner_2025,2.,area,1000 ha,2025,private_individuals,,,,mire,,,,,6.031,21.3485917993012,smi_estimate,SMI 2025
-land_cover_by_owner_2025,2.,area,1000 ha,2025,private_individuals,,,,natural_grassland,,,,,128.639,4.95976464835814,smi_estimate,SMI 2025
-land_cover_by_owner_2025,2.,area,1000 ha,2025,private_individuals,,,,other_land,,,,,10.835,16.0138797612303,smi_estimate,SMI 2025
-land_cover_by_owner_2025,2.,area,1000 ha,2025,private_individuals,,,,quarries,,,,,0.625,50.0021038853239,smi_estimate,SMI 2025
-land_cover_by_owner_2025,2.,area,1000 ha,2025,private_individuals,,,,roads,,,,,12.95,10.112793836514,smi_estimate,SMI 2025
-land_cover_by_owner_2025,2.,area,1000 ha,2025,private_individuals,,,,settlement,,,,,125.486,5.11423268995349,smi_estimate,SMI 2025
-land_cover_by_owner_2025,2.,area,1000 ha,2025,private_individuals,,,,shrubland,,,,,28.151,8.31441627462443,smi_estimate,SMI 2025
-land_cover_by_owner_2025,2.,area,1000 ha,2025,private_individuals,,,,total,,,,,1515.184,1.70647154141882,smi_estimate,SMI 2025
-land_cover_by_owner_2025,2.,area,1000 ha,2025,private_individuals,,,,utility_corridors,,,,,18.574,9.06069959480641,smi_estimate,SMI 2025
-land_cover_by_owner_2025,2.,area,1000 ha,2025,rmk,,,,agricultural_land,,,,,33.582,14.9955774543525,smi_estimate,SMI 2025
-land_cover_by_owner_2025,2.,area,1000 ha,2025,rmk,,,,arable_land,,,,,4.939,27.8187842611069,smi_estimate,SMI 2025
-land_cover_by_owner_2025,2.,area,1000 ha,2025,rmk,,,,forest_land,,,,,1088.108,2.48353203396799,smi_estimate,SMI 2025
-land_cover_by_owner_2025,2.,area,1000 ha,2025,rmk,,,,forest_land_stocked,,,,,1010.24,2.51464556316647,smi_estimate,SMI 2025
-land_cover_by_owner_2025,2.,area,1000 ha,2025,rmk,,,,forest_land_unstocked,,,,,77.869,5.88742219709376,smi_estimate,SMI 2025
-land_cover_by_owner_2025,2.,area,1000 ha,2025,rmk,,,,inland_water,,,,,35.74,9.97423504025417,smi_estimate,SMI 2025
-land_cover_by_owner_2025,2.,area,1000 ha,2025,rmk,,,,mire,,,,,210.816,7.15935992564363,smi_estimate,SMI 2025
-land_cover_by_owner_2025,2.,area,1000 ha,2025,rmk,,,,natural_grassland,,,,,28.643,17.0167566794731,smi_estimate,SMI 2025
-land_cover_by_owner_2025,2.,area,1000 ha,2025,rmk,,,,other_land,,,,,17.271,18.4861465933097,smi_estimate,SMI 2025
-land_cover_by_owner_2025,2.,area,1000 ha,2025,rmk,,,,quarries,,,,,0.26,67.3415235181111,smi_estimate,SMI 2025
-land_cover_by_owner_2025,2.,area,1000 ha,2025,rmk,,,,roads,,,,,12.357,10.75659632116,smi_estimate,SMI 2025
-land_cover_by_owner_2025,2.,area,1000 ha,2025,rmk,,,,settlement,,,,,1.205,35.4946260472824,smi_estimate,SMI 2025
-land_cover_by_owner_2025,2.,area,1000 ha,2025,rmk,,,,shrubland,,,,,10.341,13.7264059049884,smi_estimate,SMI 2025
-land_cover_by_owner_2025,2.,area,1000 ha,2025,rmk,,,,total,,,,,1443.153,2.14342789991854,smi_estimate,SMI 2025
-land_cover_by_owner_2025,2.,area,1000 ha,2025,rmk,,,,utility_corridors,,,,,33.473,7.74702113231264,smi_estimate,SMI 2025
-land_cover_by_owner_2025,2.,area,1000 ha,2025,undetermined,,,,agricultural_land,,,,,0.937,40.8020992683222,smi_estimate,SMI 2025
-land_cover_by_owner_2025,2.,area,1000 ha,2025,undetermined,,,,arable_land,,,,,0.468,57.7368491022441,smi_estimate,SMI 2025
-land_cover_by_owner_2025,2.,area,1000 ha,2025,undetermined,,,,forest_land,,,,,1.093,42.8619925656515,smi_estimate,SMI 2025
-land_cover_by_owner_2025,2.,area,1000 ha,2025,undetermined,,,,forest_land_stocked,,,,,1.093,42.8619925656515,smi_estimate,SMI 2025
-land_cover_by_owner_2025,2.,area,1000 ha,2025,undetermined,,,,forest_land_unstocked,,,,,0.0,,smi_estimate,SMI 2025
-land_cover_by_owner_2025,2.,area,1000 ha,2025,undetermined,,,,inland_water,,,,,1.405,38.4847133351841,smi_estimate,SMI 2025
-land_cover_by_owner_2025,2.,area,1000 ha,2025,undetermined,,,,mire,,,,,0.0,,smi_estimate,SMI 2025
-land_cover_by_owner_2025,2.,area,1000 ha,2025,undetermined,,,,natural_grassland,,,,,0.468,57.7010589026065,smi_estimate,SMI 2025
-land_cover_by_owner_2025,2.,area,1000 ha,2025,undetermined,,,,other_land,,,,,2.03,34.4129386238157,smi_estimate,SMI 2025
-land_cover_by_owner_2025,2.,area,1000 ha,2025,undetermined,,,,quarries,,,,,0.0,,smi_estimate,SMI 2025
-land_cover_by_owner_2025,2.,area,1000 ha,2025,undetermined,,,,roads,,,,,0.156,99.947148360654,smi_estimate,SMI 2025
-land_cover_by_owner_2025,2.,area,1000 ha,2025,undetermined,,,,settlement,,,,,2.03,44.183819149448,smi_estimate,SMI 2025
-land_cover_by_owner_2025,2.,area,1000 ha,2025,undetermined,,,,shrubland,,,,,0.0,,smi_estimate,SMI 2025
-land_cover_by_owner_2025,2.,area,1000 ha,2025,undetermined,,,,total,,,,,7.808,19.4875581463702,smi_estimate,SMI 2025
-land_cover_by_owner_2025,2.,area,1000 ha,2025,undetermined,,,,utility_corridors,,,,,0.156,,smi_estimate,SMI 2025
-land_cover_by_owner_2025,2.,share,%,2025,legal_entities,,,,agricultural_land,,,,,37.811361953831316,,smi_estimate,SMI 2025
-land_cover_by_owner_2025,2.,share,%,2025,legal_entities,,,,arable_land,,,,,32.92220344433061,,smi_estimate,SMI 2025
-land_cover_by_owner_2025,2.,share,%,2025,legal_entities,,,,forest_land,,,,,52.30974298384021,,smi_estimate,SMI 2025
-land_cover_by_owner_2025,2.,share,%,2025,legal_entities,,,,forest_land_stocked,,,,,45.0046550060945,,smi_estimate,SMI 2025
-land_cover_by_owner_2025,2.,share,%,2025,legal_entities,,,,forest_land_unstocked,,,,,7.3051814517636675,,smi_estimate,SMI 2025
-land_cover_by_owner_2025,2.,share,%,2025,legal_entities,,,,inland_water,,,,,1.4265069881175827,,smi_estimate,SMI 2025
-land_cover_by_owner_2025,2.,share,%,2025,legal_entities,,,,mire,,,,,0.5043858009227755,,smi_estimate,SMI 2025
-land_cover_by_owner_2025,2.,share,%,2025,legal_entities,,,,natural_grassland,,,,,4.889158509500699,,smi_estimate,SMI 2025
-land_cover_by_owner_2025,2.,share,%,2025,legal_entities,,,,other_land,,,,,0.7900423998145475,,smi_estimate,SMI 2025
-land_cover_by_owner_2025,2.,share,%,2025,legal_entities,,,,other_water,,,,,0.0,,smi_estimate,SMI 2025
-land_cover_by_owner_2025,2.,share,%,2025,legal_entities,,,,quarries,,,,,0.13133099523656405,,smi_estimate,SMI 2025
-land_cover_by_owner_2025,2.,share,%,2025,legal_entities,,,,roads,,,,,0.8862271642974118,,smi_estimate,SMI 2025
-land_cover_by_owner_2025,2.,share,%,2025,legal_entities,,,,settlement,,,,,3.554162584967883,,smi_estimate,SMI 2025
-land_cover_by_owner_2025,2.,share,%,2025,legal_entities,,,,shrubland,,,,,1.0604627337785189,,smi_estimate,SMI 2025
-land_cover_by_owner_2025,2.,share,%,2025,legal_entities,,,,total,,,,,99.99990652598204,,smi_estimate,SMI 2025
-land_cover_by_owner_2025,2.,share,%,2025,legal_entities,,,,utility_corridors,,,,,1.5256829211752299,,smi_estimate,SMI 2025
-land_cover_by_owner_2025,2.,share,%,2025,other_state,,,,agricultural_land,,,,,17.246524673510496,,smi_estimate,SMI 2025
-land_cover_by_owner_2025,2.,share,%,2025,other_state,,,,arable_land,,,,,14.050730518108361,,smi_estimate,SMI 2025
-land_cover_by_owner_2025,2.,share,%,2025,other_state,,,,forest_land,,,,,18.707665698689954,,smi_estimate,SMI 2025
-land_cover_by_owner_2025,2.,share,%,2025,other_state,,,,forest_land_stocked,,,,,17.664423858969325,,smi_estimate,SMI 2025
-land_cover_by_owner_2025,2.,share,%,2025,other_state,,,,forest_land_unstocked,,,,,1.043041023197102,,smi_estimate,SMI 2025
-land_cover_by_owner_2025,2.,share,%,2025,other_state,,,,inland_water,,,,,1.6894694124291911,,smi_estimate,SMI 2025
-land_cover_by_owner_2025,2.,share,%,2025,other_state,,,,mire,,,,,1.4488912172443378,,smi_estimate,SMI 2025
-land_cover_by_owner_2025,2.,share,%,2025,other_state,,,,natural_grassland,,,,,3.19599497192566,,smi_estimate,SMI 2025
-land_cover_by_owner_2025,2.,share,%,2025,other_state,,,,other_land,,,,,2.7726737403316113,,smi_estimate,SMI 2025
-land_cover_by_owner_2025,2.,share,%,2025,other_state,,,,other_water,,,,,37.60610532376534,,smi_estimate,SMI 2025
-land_cover_by_owner_2025,2.,share,%,2025,other_state,,,,quarries,,,,,5.559203820786556,,smi_estimate,SMI 2025
-land_cover_by_owner_2025,2.,share,%,2025,other_state,,,,roads,,,,,7.3482782288849355,,smi_estimate,SMI 2025
-land_cover_by_owner_2025,2.,share,%,2025,other_state,,,,settlement,,,,,5.409394694235722,,smi_estimate,SMI 2025
-land_cover_by_owner_2025,2.,share,%,2025,other_state,,,,shrubland,,,,,0.7163125394193421,,smi_estimate,SMI 2025
-land_cover_by_owner_2025,2.,share,%,2025,other_state,,,,total,,,,,99.99999999999999,,smi_estimate,SMI 2025
-land_cover_by_owner_2025,2.,share,%,2025,other_state,,,,utility_corridors,,,,,1.4954806507025065,,smi_estimate,SMI 2025
-land_cover_by_owner_2025,2.,share,%,2025,private_individuals,,,,agricultural_land,,,,,44.455194880621754,,smi_estimate,SMI 2025
-land_cover_by_owner_2025,2.,share,%,2025,private_individuals,,,,arable_land,,,,,35.965136907464704,,smi_estimate,SMI 2025
-land_cover_by_owner_2025,2.,share,%,2025,private_individuals,,,,forest_land,,,,,40.80184320848161,,smi_estimate,SMI 2025
-land_cover_by_owner_2025,2.,share,%,2025,private_individuals,,,,forest_land_stocked,,,,,37.64803482613333,,smi_estimate,SMI 2025
-land_cover_by_owner_2025,2.,share,%,2025,private_individuals,,,,forest_land_unstocked,,,,,3.1537423837632916,,smi_estimate,SMI 2025
-land_cover_by_owner_2025,2.,share,%,2025,private_individuals,,,,inland_water,,,,,1.368348662604674,,smi_estimate,SMI 2025
-land_cover_by_owner_2025,2.,share,%,2025,private_individuals,,,,mire,,,,,0.39803746607672735,,smi_estimate,SMI 2025
-land_cover_by_owner_2025,2.,share,%,2025,private_individuals,,,,natural_grassland,,,,,8.489991974572066,,smi_estimate,SMI 2025
-land_cover_by_owner_2025,2.,share,%,2025,private_individuals,,,,other_land,,,,,0.7150946683703102,,smi_estimate,SMI 2025
-land_cover_by_owner_2025,2.,share,%,2025,private_individuals,,,,other_water,,,,,0.0,,smi_estimate,SMI 2025
-land_cover_by_owner_2025,2.,share,%,2025,private_individuals,,,,quarries,,,,,0.04124911561896113,,smi_estimate,SMI 2025
-land_cover_by_owner_2025,2.,share,%,2025,private_individuals,,,,roads,,,,,0.8546816756248746,,smi_estimate,SMI 2025
-land_cover_by_owner_2025,2.,share,%,2025,private_individuals,,,,settlement,,,,,8.28189843609753,,smi_estimate,SMI 2025
-land_cover_by_owner_2025,2.,share,%,2025,private_individuals,,,,shrubland,,,,,1.8579261660629995,,smi_estimate,SMI 2025
-land_cover_by_owner_2025,2.,share,%,2025,private_individuals,,,,total,,,,,100.00013199716997,,smi_estimate,SMI 2025
-land_cover_by_owner_2025,2.,share,%,2025,private_individuals,,,,utility_corridors,,,,,1.2258577176105345,,smi_estimate,SMI 2025
-land_cover_by_owner_2025,2.,share,%,2025,rmk,,,,agricultural_land,,,,,2.3269881987564727,,smi_estimate,SMI 2025
-land_cover_by_owner_2025,2.,share,%,2025,rmk,,,,arable_land,,,,,0.34223675521583646,,smi_estimate,SMI 2025
-land_cover_by_owner_2025,2.,share,%,2025,rmk,,,,forest_land,,,,,75.39796542708915,,smi_estimate,SMI 2025
-land_cover_by_owner_2025,2.,share,%,2025,rmk,,,,forest_land_stocked,,,,,70.00227973056218,,smi_estimate,SMI 2025
-land_cover_by_owner_2025,2.,share,%,2025,rmk,,,,forest_land_unstocked,,,,,5.395754989249234,,smi_estimate,SMI 2025
-land_cover_by_owner_2025,2.,share,%,2025,rmk,,,,inland_water,,,,,2.47652189338206,,smi_estimate,SMI 2025
-land_cover_by_owner_2025,2.,share,%,2025,rmk,,,,mire,,,,,14.608014534841422,,smi_estimate,SMI 2025
-land_cover_by_owner_2025,2.,share,%,2025,rmk,,,,natural_grassland,,,,,1.9847514435406364,,smi_estimate,SMI 2025
-land_cover_by_owner_2025,2.,share,%,2025,rmk,,,,other_land,,,,,1.1967546060604801,,smi_estimate,SMI 2025
-land_cover_by_owner_2025,2.,share,%,2025,rmk,,,,other_water,,,,,0.0,,smi_estimate,SMI 2025
-land_cover_by_owner_2025,2.,share,%,2025,rmk,,,,quarries,,,,,0.018016107786215322,,smi_estimate,SMI 2025
-land_cover_by_owner_2025,2.,share,%,2025,rmk,,,,roads,,,,,0.8562501689010105,,smi_estimate,SMI 2025
-land_cover_by_owner_2025,2.,share,%,2025,rmk,,,,settlement,,,,,0.08349773031688255,,smi_estimate,SMI 2025
-land_cover_by_owner_2025,2.,share,%,2025,rmk,,,,shrubland,,,,,0.716556040835587,,smi_estimate,SMI 2025
-land_cover_by_owner_2025,2.,share,%,2025,rmk,,,,total,,,,,99.99999999999999,,smi_estimate,SMI 2025
-land_cover_by_owner_2025,2.,share,%,2025,rmk,,,,utility_corridors,,,,,2.319435292030713,,smi_estimate,SMI 2025
-land_cover_by_owner_2025,2.,share,%,2025,undetermined,,,,agricultural_land,,,,,12.000512295081968,,smi_estimate,SMI 2025
-land_cover_by_owner_2025,2.,share,%,2025,undetermined,,,,arable_land,,,,,5.993852459016394,,smi_estimate,SMI 2025
-land_cover_by_owner_2025,2.,share,%,2025,undetermined,,,,forest_land,,,,,13.998463114754097,,smi_estimate,SMI 2025
-land_cover_by_owner_2025,2.,share,%,2025,undetermined,,,,forest_land_stocked,,,,,13.998463114754097,,smi_estimate,SMI 2025
-land_cover_by_owner_2025,2.,share,%,2025,undetermined,,,,forest_land_unstocked,,,,,0.0,,smi_estimate,SMI 2025
-land_cover_by_owner_2025,2.,share,%,2025,undetermined,,,,inland_water,,,,,17.99436475409836,,smi_estimate,SMI 2025
-land_cover_by_owner_2025,2.,share,%,2025,undetermined,,,,mire,,,,,0.0,,smi_estimate,SMI 2025
-land_cover_by_owner_2025,2.,share,%,2025,undetermined,,,,natural_grassland,,,,,5.993852459016394,,smi_estimate,SMI 2025
-land_cover_by_owner_2025,2.,share,%,2025,undetermined,,,,other_land,,,,,25.99897540983606,,smi_estimate,SMI 2025
-land_cover_by_owner_2025,2.,share,%,2025,undetermined,,,,other_water,,,,,0.0,,smi_estimate,SMI 2025
-land_cover_by_owner_2025,2.,share,%,2025,undetermined,,,,quarries,,,,,0.0,,smi_estimate,SMI 2025
-land_cover_by_owner_2025,2.,share,%,2025,undetermined,,,,roads,,,,,1.9979508196721314,,smi_estimate,SMI 2025
-land_cover_by_owner_2025,2.,share,%,2025,undetermined,,,,settlement,,,,,25.99897540983606,,smi_estimate,SMI 2025
-land_cover_by_owner_2025,2.,share,%,2025,undetermined,,,,shrubland,,,,,0.0,,smi_estimate,SMI 2025
-land_cover_by_owner_2025,2.,share,%,2025,undetermined,,,,total,,,,,99.98719262295081,,smi_estimate,SMI 2025
-land_cover_by_owner_2025,2.,share,%,2025,undetermined,,,,utility_corridors,,,,,1.9979508196721314,,smi_estimate,SMI 2025
+dataset,source_sheet,indicator,unit,year,owner,mgmt_category,forest_scope,species,land_category,harvest_group,harvest_type,age_class,county,dev_class,site_class,forest_type,site_type,naturalness,deadwood_type,period,value,rel_error_pct,provenance,method_version
+land_cover_by_owner_2025,2.,area,1000 ha,2025,legal_entities,,,,agricultural_land,,,,,,,,,,,,404.512,3.48562421863134,smi_estimate,SMI 2025
+land_cover_by_owner_2025,2.,area,1000 ha,2025,legal_entities,,,,arable_land,,,,,,,,,,,,352.207,3.80896371376832,smi_estimate,SMI 2025
+land_cover_by_owner_2025,2.,area,1000 ha,2025,legal_entities,,,,forest_land,,,,,,,,,,,,559.618,2.9211023620566,smi_estimate,SMI 2025
+land_cover_by_owner_2025,2.,area,1000 ha,2025,legal_entities,,,,forest_land_stocked,,,,,,,,,,,,481.467,3.02921141154121,smi_estimate,SMI 2025
+land_cover_by_owner_2025,2.,area,1000 ha,2025,legal_entities,,,,forest_land_unstocked,,,,,,,,,,,,78.152,5.28147339312892,smi_estimate,SMI 2025
+land_cover_by_owner_2025,2.,area,1000 ha,2025,legal_entities,,,,inland_water,,,,,,,,,,,,15.261,12.3540507157621,smi_estimate,SMI 2025
+land_cover_by_owner_2025,2.,area,1000 ha,2025,legal_entities,,,,mire,,,,,,,,,,,,5.396,31.5990816375591,smi_estimate,SMI 2025
+land_cover_by_owner_2025,2.,area,1000 ha,2025,legal_entities,,,,natural_grassland,,,,,,,,,,,,52.305,7.61006899578966,smi_estimate,SMI 2025
+land_cover_by_owner_2025,2.,area,1000 ha,2025,legal_entities,,,,other_land,,,,,,,,,,,,8.452,20.526951036232,smi_estimate,SMI 2025
+land_cover_by_owner_2025,2.,area,1000 ha,2025,legal_entities,,,,quarries,,,,,,,,,,,,1.405,40.0530961153666,smi_estimate,SMI 2025
+land_cover_by_owner_2025,2.,area,1000 ha,2025,legal_entities,,,,roads,,,,,,,,,,,,9.481,12.111319948091,smi_estimate,SMI 2025
+land_cover_by_owner_2025,2.,area,1000 ha,2025,legal_entities,,,,settlement,,,,,,,,,,,,38.023,9.754200658083,smi_estimate,SMI 2025
+land_cover_by_owner_2025,2.,area,1000 ha,2025,legal_entities,,,,shrubland,,,,,,,,,,,,11.345,12.2894247658602,smi_estimate,SMI 2025
+land_cover_by_owner_2025,2.,area,1000 ha,2025,legal_entities,,,,total,,,,,,,,,,,,1069.816,2.05942846663685,smi_estimate,SMI 2025
+land_cover_by_owner_2025,2.,area,1000 ha,2025,legal_entities,,,,utility_corridors,,,,,,,,,,,,16.322,9.79779284760821,smi_estimate,SMI 2025
+land_cover_by_owner_2025,2.,area,1000 ha,2025,other_state,,,,agricultural_land,,,,,,,,,,,,85.882,6.9205970792118,smi_estimate,SMI 2025
+land_cover_by_owner_2025,2.,area,1000 ha,2025,other_state,,,,arable_land,,,,,,,,,,,,69.968,7.85995290425429,smi_estimate,SMI 2025
+land_cover_by_owner_2025,2.,area,1000 ha,2025,other_state,,,,forest_land,,,,,,,,,,,,93.158,7.9545311825555,smi_estimate,SMI 2025
+land_cover_by_owner_2025,2.,area,1000 ha,2025,other_state,,,,forest_land_stocked,,,,,,,,,,,,87.963,8.04294058898711,smi_estimate,SMI 2025
+land_cover_by_owner_2025,2.,area,1000 ha,2025,other_state,,,,forest_land_unstocked,,,,,,,,,,,,5.194,26.5507555592946,smi_estimate,SMI 2025
+land_cover_by_owner_2025,2.,area,1000 ha,2025,other_state,,,,inland_water,,,,,,,,,,,,8.413,20.2967727201842,smi_estimate,SMI 2025
+land_cover_by_owner_2025,2.,area,1000 ha,2025,other_state,,,,mire,,,,,,,,,,,,7.215,34.9740565700147,smi_estimate,SMI 2025
+land_cover_by_owner_2025,2.,area,1000 ha,2025,other_state,,,,natural_grassland,,,,,,,,,,,,15.915,12.9361993344281,smi_estimate,SMI 2025
+land_cover_by_owner_2025,2.,area,1000 ha,2025,other_state,,,,other_land,,,,,,,,,,,,13.807,22.2830948754877,smi_estimate,SMI 2025
+land_cover_by_owner_2025,2.,area,1000 ha,2025,other_state,,,,other_water,,,,,,,,,,,,187.26599118117974,,smi_estimate,SMI 2025
+land_cover_by_owner_2025,2.,area,1000 ha,2025,other_state,,,,quarries,,,,,,,,,,,,27.683,20.5328968240298,smi_estimate,SMI 2025
+land_cover_by_owner_2025,2.,area,1000 ha,2025,other_state,,,,roads,,,,,,,,,,,,36.592,7.15943852809698,smi_estimate,SMI 2025
+land_cover_by_owner_2025,2.,area,1000 ha,2025,other_state,,,,settlement,,,,,,,,,,,,26.937,10.8021468393301,smi_estimate,SMI 2025
+land_cover_by_owner_2025,2.,area,1000 ha,2025,other_state,,,,shrubland,,,,,,,,,,,,3.567,22.01682045043,smi_estimate,SMI 2025
+land_cover_by_owner_2025,2.,area,1000 ha,2025,other_state,,,,total,,,,,,,,,,,,497.96699118117976,4.3810695408835,smi_estimate,SMI 2025
+land_cover_by_owner_2025,2.,area,1000 ha,2025,other_state,,,,utility_corridors,,,,,,,,,,,,7.447,16.0404321498988,smi_estimate,SMI 2025
+land_cover_by_owner_2025,2.,area,1000 ha,2025,private_individuals,,,,agricultural_land,,,,,,,,,,,,673.578,2.62416888380341,smi_estimate,SMI 2025
+land_cover_by_owner_2025,2.,area,1000 ha,2025,private_individuals,,,,arable_land,,,,,,,,,,,,544.938,3.00674095222965,smi_estimate,SMI 2025
+land_cover_by_owner_2025,2.,area,1000 ha,2025,private_individuals,,,,forest_land,,,,,,,,,,,,618.223,2.37282522834315,smi_estimate,SMI 2025
+land_cover_by_owner_2025,2.,area,1000 ha,2025,private_individuals,,,,forest_land_stocked,,,,,,,,,,,,570.437,2.4251793421298,smi_estimate,SMI 2025
+land_cover_by_owner_2025,2.,area,1000 ha,2025,private_individuals,,,,forest_land_unstocked,,,,,,,,,,,,47.785,6.08037704718459,smi_estimate,SMI 2025
+land_cover_by_owner_2025,2.,area,1000 ha,2025,private_individuals,,,,inland_water,,,,,,,,,,,,20.733,8.27402160866468,smi_estimate,SMI 2025
+land_cover_by_owner_2025,2.,area,1000 ha,2025,private_individuals,,,,mire,,,,,,,,,,,,6.031,21.3485917993012,smi_estimate,SMI 2025
+land_cover_by_owner_2025,2.,area,1000 ha,2025,private_individuals,,,,natural_grassland,,,,,,,,,,,,128.639,4.95976464835814,smi_estimate,SMI 2025
+land_cover_by_owner_2025,2.,area,1000 ha,2025,private_individuals,,,,other_land,,,,,,,,,,,,10.835,16.0138797612303,smi_estimate,SMI 2025
+land_cover_by_owner_2025,2.,area,1000 ha,2025,private_individuals,,,,quarries,,,,,,,,,,,,0.625,50.0021038853239,smi_estimate,SMI 2025
+land_cover_by_owner_2025,2.,area,1000 ha,2025,private_individuals,,,,roads,,,,,,,,,,,,12.95,10.112793836514,smi_estimate,SMI 2025
+land_cover_by_owner_2025,2.,area,1000 ha,2025,private_individuals,,,,settlement,,,,,,,,,,,,125.486,5.11423268995349,smi_estimate,SMI 2025
+land_cover_by_owner_2025,2.,area,1000 ha,2025,private_individuals,,,,shrubland,,,,,,,,,,,,28.151,8.31441627462443,smi_estimate,SMI 2025
+land_cover_by_owner_2025,2.,area,1000 ha,2025,private_individuals,,,,total,,,,,,,,,,,,1515.184,1.70647154141882,smi_estimate,SMI 2025
+land_cover_by_owner_2025,2.,area,1000 ha,2025,private_individuals,,,,utility_corridors,,,,,,,,,,,,18.574,9.06069959480641,smi_estimate,SMI 2025
+land_cover_by_owner_2025,2.,area,1000 ha,2025,rmk,,,,agricultural_land,,,,,,,,,,,,33.582,14.9955774543525,smi_estimate,SMI 2025
+land_cover_by_owner_2025,2.,area,1000 ha,2025,rmk,,,,arable_land,,,,,,,,,,,,4.939,27.8187842611069,smi_estimate,SMI 2025
+land_cover_by_owner_2025,2.,area,1000 ha,2025,rmk,,,,forest_land,,,,,,,,,,,,1088.108,2.48353203396799,smi_estimate,SMI 2025
+land_cover_by_owner_2025,2.,area,1000 ha,2025,rmk,,,,forest_land_stocked,,,,,,,,,,,,1010.24,2.51464556316647,smi_estimate,SMI 2025
+land_cover_by_owner_2025,2.,area,1000 ha,2025,rmk,,,,forest_land_unstocked,,,,,,,,,,,,77.869,5.88742219709376,smi_estimate,SMI 2025
+land_cover_by_owner_2025,2.,area,1000 ha,2025,rmk,,,,inland_water,,,,,,,,,,,,35.74,9.97423504025417,smi_estimate,SMI 2025
+land_cover_by_owner_2025,2.,area,1000 ha,2025,rmk,,,,mire,,,,,,,,,,,,210.816,7.15935992564363,smi_estimate,SMI 2025
+land_cover_by_owner_2025,2.,area,1000 ha,2025,rmk,,,,natural_grassland,,,,,,,,,,,,28.643,17.0167566794731,smi_estimate,SMI 2025
+land_cover_by_owner_2025,2.,area,1000 ha,2025,rmk,,,,other_land,,,,,,,,,,,,17.271,18.4861465933097,smi_estimate,SMI 2025
+land_cover_by_owner_2025,2.,area,1000 ha,2025,rmk,,,,quarries,,,,,,,,,,,,0.26,67.3415235181111,smi_estimate,SMI 2025
+land_cover_by_owner_2025,2.,area,1000 ha,2025,rmk,,,,roads,,,,,,,,,,,,12.357,10.75659632116,smi_estimate,SMI 2025
+land_cover_by_owner_2025,2.,area,1000 ha,2025,rmk,,,,settlement,,,,,,,,,,,,1.205,35.4946260472824,smi_estimate,SMI 2025
+land_cover_by_owner_2025,2.,area,1000 ha,2025,rmk,,,,shrubland,,,,,,,,,,,,10.341,13.7264059049884,smi_estimate,SMI 2025
+land_cover_by_owner_2025,2.,area,1000 ha,2025,rmk,,,,total,,,,,,,,,,,,1443.153,2.14342789991854,smi_estimate,SMI 2025
+land_cover_by_owner_2025,2.,area,1000 ha,2025,rmk,,,,utility_corridors,,,,,,,,,,,,33.473,7.74702113231264,smi_estimate,SMI 2025
+land_cover_by_owner_2025,2.,area,1000 ha,2025,undetermined,,,,agricultural_land,,,,,,,,,,,,0.937,40.8020992683222,smi_estimate,SMI 2025
+land_cover_by_owner_2025,2.,area,1000 ha,2025,undetermined,,,,arable_land,,,,,,,,,,,,0.468,57.7368491022441,smi_estimate,SMI 2025
+land_cover_by_owner_2025,2.,area,1000 ha,2025,undetermined,,,,forest_land,,,,,,,,,,,,1.093,42.8619925656515,smi_estimate,SMI 2025
+land_cover_by_owner_2025,2.,area,1000 ha,2025,undetermined,,,,forest_land_stocked,,,,,,,,,,,,1.093,42.8619925656515,smi_estimate,SMI 2025
+land_cover_by_owner_2025,2.,area,1000 ha,2025,undetermined,,,,forest_land_unstocked,,,,,,,,,,,,0.0,,smi_estimate,SMI 2025
+land_cover_by_owner_2025,2.,area,1000 ha,2025,undetermined,,,,inland_water,,,,,,,,,,,,1.405,38.4847133351841,smi_estimate,SMI 2025
+land_cover_by_owner_2025,2.,area,1000 ha,2025,undetermined,,,,mire,,,,,,,,,,,,0.0,,smi_estimate,SMI 2025
+land_cover_by_owner_2025,2.,area,1000 ha,2025,undetermined,,,,natural_grassland,,,,,,,,,,,,0.468,57.7010589026065,smi_estimate,SMI 2025
+land_cover_by_owner_2025,2.,area,1000 ha,2025,undetermined,,,,other_land,,,,,,,,,,,,2.03,34.4129386238157,smi_estimate,SMI 2025
+land_cover_by_owner_2025,2.,area,1000 ha,2025,undetermined,,,,quarries,,,,,,,,,,,,0.0,,smi_estimate,SMI 2025
+land_cover_by_owner_2025,2.,area,1000 ha,2025,undetermined,,,,roads,,,,,,,,,,,,0.156,99.947148360654,smi_estimate,SMI 2025
+land_cover_by_owner_2025,2.,area,1000 ha,2025,undetermined,,,,settlement,,,,,,,,,,,,2.03,44.183819149448,smi_estimate,SMI 2025
+land_cover_by_owner_2025,2.,area,1000 ha,2025,undetermined,,,,shrubland,,,,,,,,,,,,0.0,,smi_estimate,SMI 2025
+land_cover_by_owner_2025,2.,area,1000 ha,2025,undetermined,,,,total,,,,,,,,,,,,7.808,19.4875581463702,smi_estimate,SMI 2025
+land_cover_by_owner_2025,2.,area,1000 ha,2025,undetermined,,,,utility_corridors,,,,,,,,,,,,0.156,,smi_estimate,SMI 2025
+land_cover_by_owner_2025,2.,share,%,2025,legal_entities,,,,agricultural_land,,,,,,,,,,,,37.811361953831316,,smi_estimate,SMI 2025
+land_cover_by_owner_2025,2.,share,%,2025,legal_entities,,,,arable_land,,,,,,,,,,,,32.92220344433061,,smi_estimate,SMI 2025
+land_cover_by_owner_2025,2.,share,%,2025,legal_entities,,,,forest_land,,,,,,,,,,,,52.30974298384021,,smi_estimate,SMI 2025
+land_cover_by_owner_2025,2.,share,%,2025,legal_entities,,,,forest_land_stocked,,,,,,,,,,,,45.0046550060945,,smi_estimate,SMI 2025
+land_cover_by_owner_2025,2.,share,%,2025,legal_entities,,,,forest_land_unstocked,,,,,,,,,,,,7.3051814517636675,,smi_estimate,SMI 2025
+land_cover_by_owner_2025,2.,share,%,2025,legal_entities,,,,inland_water,,,,,,,,,,,,1.4265069881175827,,smi_estimate,SMI 2025
+land_cover_by_owner_2025,2.,share,%,2025,legal_entities,,,,mire,,,,,,,,,,,,0.5043858009227755,,smi_estimate,SMI 2025
+land_cover_by_owner_2025,2.,share,%,2025,legal_entities,,,,natural_grassland,,,,,,,,,,,,4.889158509500699,,smi_estimate,SMI 2025
+land_cover_by_owner_2025,2.,share,%,2025,legal_entities,,,,other_land,,,,,,,,,,,,0.7900423998145475,,smi_estimate,SMI 2025
+land_cover_by_owner_2025,2.,share,%,2025,legal_entities,,,,other_water,,,,,,,,,,,,0.0,,smi_estimate,SMI 2025
+land_cover_by_owner_2025,2.,share,%,2025,legal_entities,,,,quarries,,,,,,,,,,,,0.13133099523656405,,smi_estimate,SMI 2025
+land_cover_by_owner_2025,2.,share,%,2025,legal_entities,,,,roads,,,,,,,,,,,,0.8862271642974118,,smi_estimate,SMI 2025
+land_cover_by_owner_2025,2.,share,%,2025,legal_entities,,,,settlement,,,,,,,,,,,,3.554162584967883,,smi_estimate,SMI 2025
+land_cover_by_owner_2025,2.,share,%,2025,legal_entities,,,,shrubland,,,,,,,,,,,,1.0604627337785189,,smi_estimate,SMI 2025
+land_cover_by_owner_2025,2.,share,%,2025,legal_entities,,,,total,,,,,,,,,,,,99.99990652598204,,smi_estimate,SMI 2025
+land_cover_by_owner_2025,2.,share,%,2025,legal_entities,,,,utility_corridors,,,,,,,,,,,,1.5256829211752299,,smi_estimate,SMI 2025
+land_cover_by_owner_2025,2.,share,%,2025,other_state,,,,agricultural_land,,,,,,,,,,,,17.246524673510496,,smi_estimate,SMI 2025
+land_cover_by_owner_2025,2.,share,%,2025,other_state,,,,arable_land,,,,,,,,,,,,14.050730518108361,,smi_estimate,SMI 2025
+land_cover_by_owner_2025,2.,share,%,2025,other_state,,,,forest_land,,,,,,,,,,,,18.707665698689954,,smi_estimate,SMI 2025
+land_cover_by_owner_2025,2.,share,%,2025,other_state,,,,forest_land_stocked,,,,,,,,,,,,17.664423858969325,,smi_estimate,SMI 2025
+land_cover_by_owner_2025,2.,share,%,2025,other_state,,,,forest_land_unstocked,,,,,,,,,,,,1.043041023197102,,smi_estimate,SMI 2025
+land_cover_by_owner_2025,2.,share,%,2025,other_state,,,,inland_water,,,,,,,,,,,,1.6894694124291911,,smi_estimate,SMI 2025
+land_cover_by_owner_2025,2.,share,%,2025,other_state,,,,mire,,,,,,,,,,,,1.4488912172443378,,smi_estimate,SMI 2025
+land_cover_by_owner_2025,2.,share,%,2025,other_state,,,,natural_grassland,,,,,,,,,,,,3.19599497192566,,smi_estimate,SMI 2025
+land_cover_by_owner_2025,2.,share,%,2025,other_state,,,,other_land,,,,,,,,,,,,2.7726737403316113,,smi_estimate,SMI 2025
+land_cover_by_owner_2025,2.,share,%,2025,other_state,,,,other_water,,,,,,,,,,,,37.60610532376534,,smi_estimate,SMI 2025
+land_cover_by_owner_2025,2.,share,%,2025,other_state,,,,quarries,,,,,,,,,,,,5.559203820786556,,smi_estimate,SMI 2025
+land_cover_by_owner_2025,2.,share,%,2025,other_state,,,,roads,,,,,,,,,,,,7.3482782288849355,,smi_estimate,SMI 2025
+land_cover_by_owner_2025,2.,share,%,2025,other_state,,,,settlement,,,,,,,,,,,,5.409394694235722,,smi_estimate,SMI 2025
+land_cover_by_owner_2025,2.,share,%,2025,other_state,,,,shrubland,,,,,,,,,,,,0.7163125394193421,,smi_estimate,SMI 2025
+land_cover_by_owner_2025,2.,share,%,2025,other_state,,,,total,,,,,,,,,,,,99.99999999999999,,smi_estimate,SMI 2025
+land_cover_by_owner_2025,2.,share,%,2025,other_state,,,,utility_corridors,,,,,,,,,,,,1.4954806507025065,,smi_estimate,SMI 2025
+land_cover_by_owner_2025,2.,share,%,2025,private_individuals,,,,agricultural_land,,,,,,,,,,,,44.455194880621754,,smi_estimate,SMI 2025
+land_cover_by_owner_2025,2.,share,%,2025,private_individuals,,,,arable_land,,,,,,,,,,,,35.965136907464704,,smi_estimate,SMI 2025
+land_cover_by_owner_2025,2.,share,%,2025,private_individuals,,,,forest_land,,,,,,,,,,,,40.80184320848161,,smi_estimate,SMI 2025
+land_cover_by_owner_2025,2.,share,%,2025,private_individuals,,,,forest_land_stocked,,,,,,,,,,,,37.64803482613333,,smi_estimate,SMI 2025
+land_cover_by_owner_2025,2.,share,%,2025,private_individuals,,,,forest_land_unstocked,,,,,,,,,,,,3.1537423837632916,,smi_estimate,SMI 2025
+land_cover_by_owner_2025,2.,share,%,2025,private_individuals,,,,inland_water,,,,,,,,,,,,1.368348662604674,,smi_estimate,SMI 2025
+land_cover_by_owner_2025,2.,share,%,2025,private_individuals,,,,mire,,,,,,,,,,,,0.39803746607672735,,smi_estimate,SMI 2025
+land_cover_by_owner_2025,2.,share,%,2025,private_individuals,,,,natural_grassland,,,,,,,,,,,,8.489991974572066,,smi_estimate,SMI 2025
+land_cover_by_owner_2025,2.,share,%,2025,private_individuals,,,,other_land,,,,,,,,,,,,0.7150946683703102,,smi_estimate,SMI 2025
+land_cover_by_owner_2025,2.,share,%,2025,private_individuals,,,,other_water,,,,,,,,,,,,0.0,,smi_estimate,SMI 2025
+land_cover_by_owner_2025,2.,share,%,2025,private_individuals,,,,quarries,,,,,,,,,,,,0.04124911561896113,,smi_estimate,SMI 2025
+land_cover_by_owner_2025,2.,share,%,2025,private_individuals,,,,roads,,,,,,,,,,,,0.8546816756248746,,smi_estimate,SMI 2025
+land_cover_by_owner_2025,2.,share,%,2025,private_individuals,,,,settlement,,,,,,,,,,,,8.28189843609753,,smi_estimate,SMI 2025
+land_cover_by_owner_2025,2.,share,%,2025,private_individuals,,,,shrubland,,,,,,,,,,,,1.8579261660629995,,smi_estimate,SMI 2025
+land_cover_by_owner_2025,2.,share,%,2025,private_individuals,,,,total,,,,,,,,,,,,100.00013199716997,,smi_estimate,SMI 2025
+land_cover_by_owner_2025,2.,share,%,2025,private_individuals,,,,utility_corridors,,,,,,,,,,,,1.2258577176105345,,smi_estimate,SMI 2025
+land_cover_by_owner_2025,2.,share,%,2025,rmk,,,,agricultural_land,,,,,,,,,,,,2.3269881987564727,,smi_estimate,SMI 2025
+land_cover_by_owner_2025,2.,share,%,2025,rmk,,,,arable_land,,,,,,,,,,,,0.34223675521583646,,smi_estimate,SMI 2025
+land_cover_by_owner_2025,2.,share,%,2025,rmk,,,,forest_land,,,,,,,,,,,,75.39796542708915,,smi_estimate,SMI 2025
+land_cover_by_owner_2025,2.,share,%,2025,rmk,,,,forest_land_stocked,,,,,,,,,,,,70.00227973056218,,smi_estimate,SMI 2025
+land_cover_by_owner_2025,2.,share,%,2025,rmk,,,,forest_land_unstocked,,,,,,,,,,,,5.395754989249234,,smi_estimate,SMI 2025
+land_cover_by_owner_2025,2.,share,%,2025,rmk,,,,inland_water,,,,,,,,,,,,2.47652189338206,,smi_estimate,SMI 2025
+land_cover_by_owner_2025,2.,share,%,2025,rmk,,,,mire,,,,,,,,,,,,14.608014534841422,,smi_estimate,SMI 2025
+land_cover_by_owner_2025,2.,share,%,2025,rmk,,,,natural_grassland,,,,,,,,,,,,1.9847514435406364,,smi_estimate,SMI 2025
+land_cover_by_owner_2025,2.,share,%,2025,rmk,,,,other_land,,,,,,,,,,,,1.1967546060604801,,smi_estimate,SMI 2025
+land_cover_by_owner_2025,2.,share,%,2025,rmk,,,,other_water,,,,,,,,,,,,0.0,,smi_estimate,SMI 2025
+land_cover_by_owner_2025,2.,share,%,2025,rmk,,,,quarries,,,,,,,,,,,,0.018016107786215322,,smi_estimate,SMI 2025
+land_cover_by_owner_2025,2.,share,%,2025,rmk,,,,roads,,,,,,,,,,,,0.8562501689010105,,smi_estimate,SMI 2025
+land_cover_by_owner_2025,2.,share,%,2025,rmk,,,,settlement,,,,,,,,,,,,0.08349773031688255,,smi_estimate,SMI 2025
+land_cover_by_owner_2025,2.,share,%,2025,rmk,,,,shrubland,,,,,,,,,,,,0.716556040835587,,smi_estimate,SMI 2025
+land_cover_by_owner_2025,2.,share,%,2025,rmk,,,,total,,,,,,,,,,,,99.99999999999999,,smi_estimate,SMI 2025
+land_cover_by_owner_2025,2.,share,%,2025,rmk,,,,utility_corridors,,,,,,,,,,,,2.319435292030713,,smi_estimate,SMI 2025
+land_cover_by_owner_2025,2.,share,%,2025,undetermined,,,,agricultural_land,,,,,,,,,,,,12.000512295081968,,smi_estimate,SMI 2025
+land_cover_by_owner_2025,2.,share,%,2025,undetermined,,,,arable_land,,,,,,,,,,,,5.993852459016394,,smi_estimate,SMI 2025
+land_cover_by_owner_2025,2.,share,%,2025,undetermined,,,,forest_land,,,,,,,,,,,,13.998463114754097,,smi_estimate,SMI 2025
+land_cover_by_owner_2025,2.,share,%,2025,undetermined,,,,forest_land_stocked,,,,,,,,,,,,13.998463114754097,,smi_estimate,SMI 2025
+land_cover_by_owner_2025,2.,share,%,2025,undetermined,,,,forest_land_unstocked,,,,,,,,,,,,0.0,,smi_estimate,SMI 2025
+land_cover_by_owner_2025,2.,share,%,2025,undetermined,,,,inland_water,,,,,,,,,,,,17.99436475409836,,smi_estimate,SMI 2025
+land_cover_by_owner_2025,2.,share,%,2025,undetermined,,,,mire,,,,,,,,,,,,0.0,,smi_estimate,SMI 2025
+land_cover_by_owner_2025,2.,share,%,2025,undetermined,,,,natural_grassland,,,,,,,,,,,,5.993852459016394,,smi_estimate,SMI 2025
+land_cover_by_owner_2025,2.,share,%,2025,undetermined,,,,other_land,,,,,,,,,,,,25.99897540983606,,smi_estimate,SMI 2025
+land_cover_by_owner_2025,2.,share,%,2025,undetermined,,,,other_water,,,,,,,,,,,,0.0,,smi_estimate,SMI 2025
+land_cover_by_owner_2025,2.,share,%,2025,undetermined,,,,quarries,,,,,,,,,,,,0.0,,smi_estimate,SMI 2025
+land_cover_by_owner_2025,2.,share,%,2025,undetermined,,,,roads,,,,,,,,,,,,1.9979508196721314,,smi_estimate,SMI 2025
+land_cover_by_owner_2025,2.,share,%,2025,undetermined,,,,settlement,,,,,,,,,,,,25.99897540983606,,smi_estimate,SMI 2025
+land_cover_by_owner_2025,2.,share,%,2025,undetermined,,,,shrubland,,,,,,,,,,,,0.0,,smi_estimate,SMI 2025
+land_cover_by_owner_2025,2.,share,%,2025,undetermined,,,,total,,,,,,,,,,,,99.98719262295081,,smi_estimate,SMI 2025
+land_cover_by_owner_2025,2.,share,%,2025,undetermined,,,,utility_corridors,,,,,,,,,,,,1.9979508196721314,,smi_estimate,SMI 2025

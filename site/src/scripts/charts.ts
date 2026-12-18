@@ -23,6 +23,8 @@ interface Spec {
   labels?: Record<string, string>;
   digits?: number;
   yZero?: boolean;
+  /** Category order on the x axis of grouped bars; defaults to order of appearance. */
+  catOrder?: string[];
 }
 
 const INK = "currentColor";
@@ -234,9 +236,9 @@ function groupedBar(spec: Spec, width: number) {
     height: 376,
     marginBottom: 100,
     x: { axis: null, domain: spec.order },
-    fx: { label: spec.xLabel ?? null, domain: cats, padding: 0.15, tickRotate: -45 },
+    fx: { label: spec.xLabel ?? null, domain: spec.catOrder ?? cats, padding: 0.15, tickRotate: -45 },
     y: { label: spec.yLabel ?? null, grid: true, tickFormat: (d: number) => fmt(d, 0) },
-    color: { ...color(spec), legend: true },
+    color: { ...color(spec), legend: spec.order === undefined || spec.order.length > 1 },
     marks: [
       Plot.barY(spec.data, {
         fx: "x",
@@ -244,8 +246,13 @@ function groupedBar(spec: Spec, width: number) {
         y: "y",
         fill: "series",
         tip: true,
-        title: (d: Point) => `${d.x} · ${lab(spec, d.series)}\n${fmt(d.y, digits)} ${spec.yLabel ?? ""}`,
+        title: (d: Point) =>
+          `${d.x} · ${lab(spec, d.series)}\n${fmt(d.y, digits)} ${spec.yLabel ?? ""}${d.err !== undefined ? ` (± ${fmt(d.err, digits)}, suhteline viga)` : ""}`,
       }),
+      Plot.ruleX(
+        spec.data.filter((d) => d.err !== undefined),
+        { fx: "x", x: "series", y1: (d: Point) => d.y - (d.err ?? 0), y2: (d: Point) => d.y + (d.err ?? 0), stroke: "currentColor", strokeWidth: 1.2 },
+      ),
       Plot.ruleY([0]),
     ],
   });

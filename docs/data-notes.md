@@ -53,7 +53,19 @@ viitab üldiselt EL avaandmete direktiivile. Seni kasutab leht allikaviidet (vt
 | 35 | Lahtrites `#DIV/0!`, kus raieliigil puudub raiutud pindala | Puuduv väärtus |
 | 24 | Metsasus 54,3% on arvutatud maakondade pindalast (4346,7 tuhat ha), tabelis 1 on metsamaa osakaal 52,1% kogu Eesti pindalast (4533,9 tuhat ha) | Mõlemad on õiged; lehel öeldakse, millest osakaal on arvutatud |
 
-## Mida torustik veel ei loe
+## Tabelid 3 ja 5–23 (2025. a läbilõiked)
 
-Tabelid 3, 5–23 (puuliikide, vanuse, boniteedi, kasvukohatüüpide, surnud puidu,
-kahjustuste ja raiete 2025. a läbilõiked). Need lisatakse järgmistes sammudes.
+Lisatud 20 andmestikku (`pipeline/src/smi_pipeline/datasets_cross.py`). Kõik on päritolult
+`smi_estimate`, välja arvatud tabelite 11 ja 12 juurdekasv.
+
+| Küsimus | Kuidas käsitletud |
+| --- | --- |
+| Juurdekasv (tabelid 11, 12) | Faili joonealuse märkuse järgi arvutatud mudeli alusel ilma TÜ matemaatikute täiendust arvestamata. Päritolusilt `smi_model_increment`; lehel on hoiatus. Ei ole võrreldav aegridade tagavaraga. |
+| Tabel 23 „viie aasta keskmine“ | Faili ei nimeta aastaid. `year` = 2024, `period` = `mean_5y`. **Vaja KAURilt:** täpne periood. |
+| Tabel 19 surnud puidu osakaalud | Elusate puude osakaalud on elusa tagavara suhtes, surnud puidu osakaalud elusa ja surnud puidu summa suhtes (3,22% = 16106 / (461709 + 38688)). Lehel on ainult elusate osakaalud, surnud puidu osakaalu saab arvutada. |
+| Tabel 5 „sh. loodusmets“ | Alamhulk primaarsest metsast; kontrollsummades ei lähe topelt arvesse. |
+| Tabel 18 | Metsatüübi rühma „Kokku“ on `site_type = total`; parempoolne paneel (majandatav mets) on veerud 14–25, vasakpoolne 1–12. Allpool olevad kokkuvõtte­tabelid (read 45+) on tuletatud ega ole sisse loetud. |
+| Tabel 20 kõdupuit | Antud ainult kogu metsamaa kohta (`deadwood_type = decayed`, `species = total`), valdajate kaupa. |
+| Tabelid 7–10, 14–17 | Keskmised (`Keskmine`) kirjutatakse `species = total` / `age_class = total`. Keskmine vanus, boniteet ja täius on keskmised, mitte summad. |
+| Täiustatud kontrollid | `validate.py`: liigid/klassid liituvad kokkuvõtteks, RMK + teised valdajad = kõik valdajad (tolerants 0,3 tuh ha / 30 tuh m³ nominaalselt). Muudetud väärtustega on kontrollitud, et need ka tegelikult vea tabavad. |
+

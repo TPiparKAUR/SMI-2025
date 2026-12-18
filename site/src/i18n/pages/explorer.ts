@@ -1,0 +1,76 @@
+/** Strings for the data explorer. `client` is serialised into the page for the browser script. */
+const et = {
+  title: "Andmete uurija",
+  description: "Vali metsa liik, majandatavus, näitaja ja puuliigid ning vaata SMI aegrida 1999–2025.",
+  h1: "Andmete uurija",
+  lead: "Vali, mida vaadata. Joonis, tabel ja allalaaditav fail muutuvad koos valikuga ning aadressiriba link jätab valiku meelde.",
+  formLabel: "Andmete valik",
+  scope: "Ala",
+  forestLand: "Metsamaa",
+  stands: "Puistud",
+  mgmt: "Majandatavus",
+  mgmtAll: "Kõik",
+  mgmtManaged: "Majandatav",
+  mgmtNonManaged: "Mittemajandatav",
+  indicator: "Näitaja",
+  area: "Pindala",
+  stock: "Tagavara",
+  stockPerHa: "Hektaritagavara",
+  species: "Enamuspuuliik",
+  total: "Kokku",
+  download: "Laadi valik alla (CSV)",
+  client: {
+    units: {
+      area: { label: "Pindala", unit: "tuhat ha" },
+      growing_stock: { label: "Tagavara", unit: "mln m³" },
+      stock_per_ha: { label: "Hektaritagavara", unit: "m³/ha" },
+    },
+    scopeLabel: { forest_land: "metsamaa", stands: "puistud" },
+    mgmtPrefix: { all: "", managed: "majandatav ", non_managed: "mittemajandatav " },
+    subtitle: "enamuspuuliigi järgi",
+    badgeEstimate: "Statistiline hinnang",
+    badgeRecomputed: "Statistiline hinnang · arvutatud 2025. a meetodiga",
+    empty: "Vali vähemalt üks puuliik.",
+    yearCol: "Aasta",
+  },
+};
+
+type S = typeof et;
+
+const en: S = {
+  title: "Data explorer",
+  description: "Choose the area, availability for wood supply, indicator and tree species to view the NFI time series 1999–2025.",
+  h1: "Data explorer",
+  lead: "Choose what to look at. The chart, the table and the downloadable file change with your selection, and the link in the address bar remembers it.",
+  formLabel: "Data selection",
+  scope: "Area",
+  forestLand: "Forest land",
+  stands: "Stands (stocked forest land)",
+  mgmt: "Availability for wood supply",
+  mgmtAll: "All",
+  mgmtManaged: "Available (FAWS)",
+  mgmtNonManaged: "Not available (FNAWS)",
+  indicator: "Indicator",
+  area: "Area",
+  stock: "Growing stock",
+  stockPerHa: "Growing stock per hectare",
+  species: "Dominant tree species",
+  total: "Total",
+  download: "Download selection (CSV)",
+  client: {
+    units: {
+      area: { label: "Area", unit: "1000 ha" },
+      growing_stock: { label: "Growing stock", unit: "million m³" },
+      stock_per_ha: { label: "Growing stock per hectare", unit: "m³/ha" },
+    },
+    scopeLabel: { forest_land: "forest land", stands: "stands" },
+    mgmtPrefix: { all: "", managed: "available for wood supply, ", non_managed: "not available for wood supply, " },
+    subtitle: "by dominant tree species",
+    badgeEstimate: "Statistical estimate",
+    badgeRecomputed: "Statistical estimate · computed with the 2025 method",
+    empty: "Select at least one tree species.",
+    yearCol: "Year",
+  },
+};
+
+export const explorer = { et, en };

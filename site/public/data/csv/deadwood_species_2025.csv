@@ -1,0 +1,103 @@
+dataset,source_sheet,indicator,unit,year,owner,mgmt_category,forest_scope,species,land_category,harvest_group,harvest_type,age_class,county,dev_class,site_class,forest_type,site_type,naturalness,deadwood_type,period,value,rel_error_pct,provenance,method_version
+deadwood_species_2025,20.,deadwood_per_ha,m3/ha,2025,all,all,forest_land,total,,,,,,,,,,,decayed,,2.90311374058037,,smi_estimate,SMI 2025
+deadwood_species_2025,20.,deadwood_per_ha,m3/ha,2025,other,all,forest_land,total,,,,,,,,,,,decayed,,2.63407996637276,,smi_estimate,SMI 2025
+deadwood_species_2025,20.,deadwood_per_ha,m3/ha,2025,rmk,all,forest_land,total,,,,,,,,,,,decayed,,3.21318282470896,,smi_estimate,SMI 2025
+deadwood_species_2025,20.,deadwood_stock,1000 m3,2025,all,all,forest_land,aspen,,,,,,,,,,,downed,,2134.724491821184,,smi_estimate,SMI 2025
+deadwood_species_2025,20.,deadwood_stock,1000 m3,2025,all,all,forest_land,aspen,,,,,,,,,,,dry_standing,,567.635723987945,,smi_estimate,SMI 2025
+deadwood_species_2025,20.,deadwood_stock,1000 m3,2025,all,all,forest_land,birch,,,,,,,,,,,downed,,4065.92263139873,,smi_estimate,SMI 2025
+deadwood_species_2025,20.,deadwood_stock,1000 m3,2025,all,all,forest_land,birch,,,,,,,,,,,dry_standing,,1895.936179791101,,smi_estimate,SMI 2025
+deadwood_species_2025,20.,deadwood_stock,1000 m3,2025,all,all,forest_land,black_alder,,,,,,,,,,,downed,,612.428757414842,,smi_estimate,SMI 2025
+deadwood_species_2025,20.,deadwood_stock,1000 m3,2025,all,all,forest_land,black_alder,,,,,,,,,,,dry_standing,,323.740504879105,,smi_estimate,SMI 2025
+deadwood_species_2025,20.,deadwood_stock,1000 m3,2025,all,all,forest_land,grey_alder,,,,,,,,,,,downed,,2371.738123731425,,smi_estimate,SMI 2025
+deadwood_species_2025,20.,deadwood_stock,1000 m3,2025,all,all,forest_land,grey_alder,,,,,,,,,,,dry_standing,,1281.452235555602,,smi_estimate,SMI 2025
+deadwood_species_2025,20.,deadwood_stock,1000 m3,2025,all,all,forest_land,other,,,,,,,,,,,downed,,3251.4686450214704,,smi_estimate,SMI 2025
+deadwood_species_2025,20.,deadwood_stock,1000 m3,2025,all,all,forest_land,other,,,,,,,,,,,dry_standing,,906.330741919091,,smi_estimate,SMI 2025
+deadwood_species_2025,20.,deadwood_stock,1000 m3,2025,all,all,forest_land,pine,,,,,,,,,,,downed,,3746.95184701133,,smi_estimate,SMI 2025
+deadwood_species_2025,20.,deadwood_stock,1000 m3,2025,all,all,forest_land,pine,,,,,,,,,,,dry_standing,,5005.28941389718,,smi_estimate,SMI 2025
+deadwood_species_2025,20.,deadwood_stock,1000 m3,2025,all,all,forest_land,spruce,,,,,,,,,,,downed,,6398.89467621013,,smi_estimate,SMI 2025
+deadwood_species_2025,20.,deadwood_stock,1000 m3,2025,all,all,forest_land,spruce,,,,,,,,,,,dry_standing,,6125.69384432682,,smi_estimate,SMI 2025
+deadwood_species_2025,20.,deadwood_stock,1000 m3,2025,all,all,forest_land,total,,,,,,,,,,,decayed,,6851.92905051779,,smi_estimate,SMI 2025
+deadwood_species_2025,20.,deadwood_stock,1000 m3,2025,all,all,forest_land,total,,,,,,,,,,,downed,,22582.129172609115,,smi_estimate,SMI 2025
+deadwood_species_2025,20.,deadwood_stock,1000 m3,2025,all,all,forest_land,total,,,,,,,,,,,dry_standing,,16106.078644356843,,smi_estimate,SMI 2025
+deadwood_species_2025,20.,deadwood_stock,1000 m3,2025,other,all,forest_land,aspen,,,,,,,,,,,downed,,712.684383632424,,smi_estimate,SMI 2025
+deadwood_species_2025,20.,deadwood_stock,1000 m3,2025,other,all,forest_land,aspen,,,,,,,,,,,dry_standing,,244.530364953327,,smi_estimate,SMI 2025
+deadwood_species_2025,20.,deadwood_stock,1000 m3,2025,other,all,forest_land,birch,,,,,,,,,,,downed,,1748.68086867598,,smi_estimate,SMI 2025
+deadwood_species_2025,20.,deadwood_stock,1000 m3,2025,other,all,forest_land,birch,,,,,,,,,,,dry_standing,,876.989057944061,,smi_estimate,SMI 2025
+deadwood_species_2025,20.,deadwood_stock,1000 m3,2025,other,all,forest_land,black_alder,,,,,,,,,,,downed,,298.763616239186,,smi_estimate,SMI 2025
+deadwood_species_2025,20.,deadwood_stock,1000 m3,2025,other,all,forest_land,black_alder,,,,,,,,,,,dry_standing,,151.50118187524,,smi_estimate,SMI 2025
+deadwood_species_2025,20.,deadwood_stock,1000 m3,2025,other,all,forest_land,grey_alder,,,,,,,,,,,downed,,1752.45256861859,,smi_estimate,SMI 2025
+deadwood_species_2025,20.,deadwood_stock,1000 m3,2025,other,all,forest_land,grey_alder,,,,,,,,,,,dry_standing,,893.139461898681,,smi_estimate,SMI 2025
+deadwood_species_2025,20.,deadwood_stock,1000 m3,2025,other,all,forest_land,other,,,,,,,,,,,downed,,2165.39013936782,,smi_estimate,SMI 2025
+deadwood_species_2025,20.,deadwood_stock,1000 m3,2025,other,all,forest_land,other,,,,,,,,,,,dry_standing,,575.343723434771,,smi_estimate,SMI 2025
+deadwood_species_2025,20.,deadwood_stock,1000 m3,2025,other,all,forest_land,pine,,,,,,,,,,,downed,,1533.44429446771,,smi_estimate,SMI 2025
+deadwood_species_2025,20.,deadwood_stock,1000 m3,2025,other,all,forest_land,pine,,,,,,,,,,,dry_standing,,1791.05664598109,,smi_estimate,SMI 2025
+deadwood_species_2025,20.,deadwood_stock,1000 m3,2025,other,all,forest_land,spruce,,,,,,,,,,,downed,,2512.26183252043,,smi_estimate,SMI 2025
+deadwood_species_2025,20.,deadwood_stock,1000 m3,2025,other,all,forest_land,spruce,,,,,,,,,,,dry_standing,,2295.47147555951,,smi_estimate,SMI 2025
+deadwood_species_2025,20.,deadwood_stock,1000 m3,2025,other,all,forest_land,total,,,,,,,,,,,decayed,,3350.7920525830573,,smi_estimate,SMI 2025
+deadwood_species_2025,20.,deadwood_stock,1000 m3,2025,other,all,forest_land,total,,,,,,,,,,,downed,,10723.67770352214,,smi_estimate,SMI 2025
+deadwood_species_2025,20.,deadwood_stock,1000 m3,2025,other,all,forest_land,total,,,,,,,,,,,dry_standing,,6828.03191164668,,smi_estimate,SMI 2025
+deadwood_species_2025,20.,deadwood_stock,1000 m3,2025,rmk,all,forest_land,aspen,,,,,,,,,,,downed,,1422.04010818876,,smi_estimate,SMI 2025
+deadwood_species_2025,20.,deadwood_stock,1000 m3,2025,rmk,all,forest_land,aspen,,,,,,,,,,,dry_standing,,323.105359034618,,smi_estimate,SMI 2025
+deadwood_species_2025,20.,deadwood_stock,1000 m3,2025,rmk,all,forest_land,birch,,,,,,,,,,,downed,,2317.24176272275,,smi_estimate,SMI 2025
+deadwood_species_2025,20.,deadwood_stock,1000 m3,2025,rmk,all,forest_land,birch,,,,,,,,,,,dry_standing,,1018.94712184704,,smi_estimate,SMI 2025
+deadwood_species_2025,20.,deadwood_stock,1000 m3,2025,rmk,all,forest_land,black_alder,,,,,,,,,,,downed,,313.665141175656,,smi_estimate,SMI 2025
+deadwood_species_2025,20.,deadwood_stock,1000 m3,2025,rmk,all,forest_land,black_alder,,,,,,,,,,,dry_standing,,172.239323003865,,smi_estimate,SMI 2025
+deadwood_species_2025,20.,deadwood_stock,1000 m3,2025,rmk,all,forest_land,grey_alder,,,,,,,,,,,downed,,619.285555112835,,smi_estimate,SMI 2025
+deadwood_species_2025,20.,deadwood_stock,1000 m3,2025,rmk,all,forest_land,grey_alder,,,,,,,,,,,dry_standing,,388.312773656921,,smi_estimate,SMI 2025
+deadwood_species_2025,20.,deadwood_stock,1000 m3,2025,rmk,all,forest_land,other,,,,,,,,,,,downed,,1086.07850565365,,smi_estimate,SMI 2025
+deadwood_species_2025,20.,deadwood_stock,1000 m3,2025,rmk,all,forest_land,other,,,,,,,,,,,dry_standing,,330.98701848432,,smi_estimate,SMI 2025
+deadwood_species_2025,20.,deadwood_stock,1000 m3,2025,rmk,all,forest_land,pine,,,,,,,,,,,downed,,2213.50755254362,,smi_estimate,SMI 2025
+deadwood_species_2025,20.,deadwood_stock,1000 m3,2025,rmk,all,forest_land,pine,,,,,,,,,,,dry_standing,,3214.23276791609,,smi_estimate,SMI 2025
+deadwood_species_2025,20.,deadwood_stock,1000 m3,2025,rmk,all,forest_land,spruce,,,,,,,,,,,downed,,3886.6328436897,,smi_estimate,SMI 2025
+deadwood_species_2025,20.,deadwood_stock,1000 m3,2025,rmk,all,forest_land,spruce,,,,,,,,,,,dry_standing,,3830.22236876731,,smi_estimate,SMI 2025
+deadwood_species_2025,20.,deadwood_stock,1000 m3,2025,rmk,all,forest_land,total,,,,,,,,,,,decayed,,3496.2899370284167,,smi_estimate,SMI 2025
+deadwood_species_2025,20.,deadwood_stock,1000 m3,2025,rmk,all,forest_land,total,,,,,,,,,,,downed,,11858.451469086971,,smi_estimate,SMI 2025
+deadwood_species_2025,20.,deadwood_stock,1000 m3,2025,rmk,all,forest_land,total,,,,,,,,,,,dry_standing,,9278.046732710163,,smi_estimate,SMI 2025
+deadwood_species_2025,20.,share_deadwood,%,2025,all,all,forest_land,aspen,,,,,,,,,,,downed,,9.453158626027559,,smi_estimate,SMI 2025
+deadwood_species_2025,20.,share_deadwood,%,2025,all,all,forest_land,aspen,,,,,,,,,,,dry_standing,,3.5243570860547733,,smi_estimate,SMI 2025
+deadwood_species_2025,20.,share_deadwood,%,2025,all,all,forest_land,birch,,,,,,,,,,,downed,,18.005045495579182,,smi_estimate,SMI 2025
+deadwood_species_2025,20.,share_deadwood,%,2025,all,all,forest_land,birch,,,,,,,,,,,dry_standing,,11.771556700149285,,smi_estimate,SMI 2025
+deadwood_species_2025,20.,share_deadwood,%,2025,all,all,forest_land,black_alder,,,,,,,,,,,downed,,2.712006262711864,,smi_estimate,SMI 2025
+deadwood_species_2025,20.,share_deadwood,%,2025,all,all,forest_land,black_alder,,,,,,,,,,,dry_standing,,2.010051683142224,,smi_estimate,SMI 2025
+deadwood_species_2025,20.,share_deadwood,%,2025,all,all,forest_land,grey_alder,,,,,,,,,,,downed,,10.502721446692515,,smi_estimate,SMI 2025
+deadwood_species_2025,20.,share_deadwood,%,2025,all,all,forest_land,grey_alder,,,,,,,,,,,dry_standing,,7.956326700320628,,smi_estimate,SMI 2025
+deadwood_species_2025,20.,share_deadwood,%,2025,all,all,forest_land,other,,,,,,,,,,,downed,,14.398414871195245,,smi_estimate,SMI 2025
+deadwood_species_2025,20.,share_deadwood,%,2025,all,all,forest_land,other,,,,,,,,,,,dry_standing,,5.627258887355837,,smi_estimate,SMI 2025
+deadwood_species_2025,20.,share_deadwood,%,2025,all,all,forest_land,pine,,,,,,,,,,,downed,,16.592553422979165,,smi_estimate,SMI 2025
+deadwood_species_2025,20.,share_deadwood,%,2025,all,all,forest_land,pine,,,,,,,,,,,dry_standing,,31.07702082189264,,smi_estimate,SMI 2025
+deadwood_species_2025,20.,share_deadwood,%,2025,all,all,forest_land,spruce,,,,,,,,,,,downed,,28.33609987481445,,smi_estimate,SMI 2025
+deadwood_species_2025,20.,share_deadwood,%,2025,all,all,forest_land,spruce,,,,,,,,,,,dry_standing,,38.03342812108462,,smi_estimate,SMI 2025
+deadwood_species_2025,20.,share_deadwood,%,2025,all,all,forest_land,total,,,,,,,,,,,downed,,99.99999999999999,,smi_estimate,SMI 2025
+deadwood_species_2025,20.,share_deadwood,%,2025,all,all,forest_land,total,,,,,,,,,,,dry_standing,,100.00000000000001,,smi_estimate,SMI 2025
+deadwood_species_2025,20.,share_deadwood,%,2025,other,all,forest_land,aspen,,,,,,,,,,,downed,,6.645895217443417,,smi_estimate,SMI 2025
+deadwood_species_2025,20.,share_deadwood,%,2025,other,all,forest_land,aspen,,,,,,,,,,,dry_standing,,3.581271559909199,,smi_estimate,SMI 2025
+deadwood_species_2025,20.,share_deadwood,%,2025,other,all,forest_land,birch,,,,,,,,,,,downed,,16.306727197719066,,smi_estimate,SMI 2025
+deadwood_species_2025,20.,share_deadwood,%,2025,other,all,forest_land,birch,,,,,,,,,,,dry_standing,,12.843950779552848,,smi_estimate,SMI 2025
+deadwood_species_2025,20.,share_deadwood,%,2025,other,all,forest_land,black_alder,,,,,,,,,,,downed,,2.786018234593702,,smi_estimate,SMI 2025
+deadwood_species_2025,20.,share_deadwood,%,2025,other,all,forest_land,black_alder,,,,,,,,,,,dry_standing,,2.2188118602202502,,smi_estimate,SMI 2025
+deadwood_species_2025,20.,share_deadwood,%,2025,other,all,forest_land,grey_alder,,,,,,,,,,,downed,,16.34189889950726,,smi_estimate,SMI 2025
+deadwood_species_2025,20.,share_deadwood,%,2025,other,all,forest_land,grey_alder,,,,,,,,,,,dry_standing,,13.080481659367162,,smi_estimate,SMI 2025
+deadwood_species_2025,20.,share_deadwood,%,2025,other,all,forest_land,other,,,,,,,,,,,downed,,20.192607417291256,,smi_estimate,SMI 2025
+deadwood_species_2025,20.,share_deadwood,%,2025,other,all,forest_land,other,,,,,,,,,,,dry_standing,,8.426201442518135,,smi_estimate,SMI 2025
+deadwood_species_2025,20.,share_deadwood,%,2025,other,all,forest_land,pine,,,,,,,,,,,downed,,14.299611913588727,,smi_estimate,SMI 2025
+deadwood_species_2025,20.,share_deadwood,%,2025,other,all,forest_land,pine,,,,,,,,,,,dry_standing,,26.23093549000638,,smi_estimate,SMI 2025
+deadwood_species_2025,20.,share_deadwood,%,2025,other,all,forest_land,spruce,,,,,,,,,,,downed,,23.427241119856575,,smi_estimate,SMI 2025
+deadwood_species_2025,20.,share_deadwood,%,2025,other,all,forest_land,spruce,,,,,,,,,,,dry_standing,,33.61834720842603,,smi_estimate,SMI 2025
+deadwood_species_2025,20.,share_deadwood,%,2025,other,all,forest_land,total,,,,,,,,,,,downed,,100.0,,smi_estimate,SMI 2025
+deadwood_species_2025,20.,share_deadwood,%,2025,other,all,forest_land,total,,,,,,,,,,,dry_standing,,100.00000000000001,,smi_estimate,SMI 2025
+deadwood_species_2025,20.,share_deadwood,%,2025,rmk,all,forest_land,aspen,,,,,,,,,,,downed,,11.991785874368034,,smi_estimate,SMI 2025
+deadwood_species_2025,20.,share_deadwood,%,2025,rmk,all,forest_land,aspen,,,,,,,,,,,dry_standing,,3.4824717781976218,,smi_estimate,SMI 2025
+deadwood_species_2025,20.,share_deadwood,%,2025,rmk,all,forest_land,birch,,,,,,,,,,,downed,,19.540846195335178,,smi_estimate,SMI 2025
+deadwood_species_2025,20.,share_deadwood,%,2025,rmk,all,forest_land,birch,,,,,,,,,,,dry_standing,,10.98234521986936,,smi_estimate,SMI 2025
+deadwood_species_2025,20.,share_deadwood,%,2025,rmk,all,forest_land,black_alder,,,,,,,,,,,downed,,2.6450767369865225,,smi_estimate,SMI 2025
+deadwood_species_2025,20.,share_deadwood,%,2025,rmk,all,forest_land,black_alder,,,,,,,,,,,dry_standing,,1.8564179289658853,,smi_estimate,SMI 2025
+deadwood_species_2025,20.,share_deadwood,%,2025,rmk,all,forest_land,grey_alder,,,,,,,,,,,downed,,5.222313863890326,,smi_estimate,SMI 2025
+deadwood_species_2025,20.,share_deadwood,%,2025,rmk,all,forest_land,grey_alder,,,,,,,,,,,dry_standing,,4.185285813315718,,smi_estimate,SMI 2025
+deadwood_species_2025,20.,share_deadwood,%,2025,rmk,all,forest_land,other,,,,,,,,,,,downed,,9.158687443169773,,smi_estimate,SMI 2025
+deadwood_species_2025,20.,share_deadwood,%,2025,rmk,all,forest_land,other,,,,,,,,,,,dry_standing,,3.5674213336025855,,smi_estimate,SMI 2025
+deadwood_species_2025,20.,share_deadwood,%,2025,rmk,all,forest_land,pine,,,,,,,,,,,downed,,18.666075906402025,,smi_estimate,SMI 2025
+deadwood_species_2025,20.,share_deadwood,%,2025,rmk,all,forest_land,pine,,,,,,,,,,,dry_standing,,34.64342075993399,,smi_estimate,SMI 2025
+deadwood_species_2025,20.,share_deadwood,%,2025,rmk,all,forest_land,spruce,,,,,,,,,,,downed,,32.77521397984814,,smi_estimate,SMI 2025
+deadwood_species_2025,20.,share_deadwood,%,2025,rmk,all,forest_land,spruce,,,,,,,,,,,dry_standing,,41.282637166114846,,smi_estimate,SMI 2025
+deadwood_species_2025,20.,share_deadwood,%,2025,rmk,all,forest_land,total,,,,,,,,,,,downed,,99.99999999999999,,smi_estimate,SMI 2025
+deadwood_species_2025,20.,share_deadwood,%,2025,rmk,all,forest_land,total,,,,,,,,,,,dry_standing,,99.99999999999999,,smi_estimate,SMI 2025

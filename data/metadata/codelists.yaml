@@ -11,6 +11,49 @@ species:
   grey_alder: {et: "Hall lepp", en: "Grey alder"}
   other: {et: "Teised", en: "Other species"}
   total: {et: "Kokku", en: "Total"}
+  larch: {et: "Lehis", en: "Larch"}
+  oak: {et: "Tamm", en: "Oak"}
+  ash: {et: "Saar", en: "Ash"}
+  maple: {et: "Vaher", en: "Maple"}
+  elm: {et: "Jalakas", en: "Elm"}
+  wych_elm: {et: "Künnapuu", en: "Wych elm"}
+  lime: {et: "Pärn", en: "Lime"}
+  goat_willow: {et: "Remmelgas", en: "Goat willow"}
+  bird_cherry: {et: "Toomingas", en: "Bird cherry"}
+  rowan: {et: "Pihlakas", en: "Rowan"}
+  poplar: {et: "Pappel", en: "Poplar"}
+  apple: {et: "Õunapuu", en: "Apple"}
+  other_broadleaves: {et: "Teised lehtpuud", en: "Other broadleaves"}
+
+site_type:  # KKT codes (forest site types); Estonian names from sheet 18
+  total: {et: "Kokku", en: "Total"}
+  KL: {et: "Kastikuloo"}
+  LL: {et: "Leesikaloo"}
+  LU: {et: "Lubikaloo"}
+  KN: {et: "Kanarbiku"}
+  SM: {et: "Sambliku"}
+  JM: {et: "Jänesekapsa-mustika"}
+  JP: {et: "Jänesekapsa-pohla"}
+  KM: {et: "Karusambla-mustika"}
+  MS: {et: "Mustika"}
+  PH: {et: "Pohla"}
+  JK: {et: "Jänesekapsa"}
+  SL: {et: "Sinilille"}
+  ND: {et: "Naadi"}
+  SJ: {et: "Sõnajala"}
+  AN: {et: "Angervaksa"}
+  OS: {et: "Osja"}
+  TA: {et: "Tarna-angervaksa"}
+  TR: {et: "Tarna"}
+  KR: {et: "Karusambla"}
+  SN: {et: "Sinika"}
+  JO: {et: "Jänesekapsa-kõdusoo"}
+  MO: {et: "Mustika-kõdusoo"}
+  LD: {et: "Lodu"}
+  MD: {et: "Madalsoo"}
+  RB: {et: "Raba"}
+  SS: {et: "Siirdesoo"}
+  PU: {et: "Puistangud"}
 
 owner:
   all: {et: "Kõik valdajad", en: "All owners"}
@@ -31,6 +74,7 @@ mgmt_category:
 forest_scope:
   forest_land: {et: "Metsamaa", en: "Forest land"}
   stands: {et: "Puistud", en: "Stands (stocked forest land)"}
+  fra_forest: {et: "Metsamaa FRA määratluse järgi", en: "Forest land by FRA definition"}
 
 land_category:
   forest_land: {et: "Metsamaa", en: "Forest land"}
@@ -48,6 +92,8 @@ land_category:
   utility_corridors: {et: "Trassid", en: "Utility corridors"}
   quarries: {et: "Karjäärid", en: "Quarries"}
   other_land: {et: "Muud maad", en: "Other land"}
+  total_estonia: {et: "Eesti pindala kokku", en: "Total area of Estonia"}
+  total_excl_large_lakes: {et: "Eesti pindala ilma Peipsi ja Võrtsjärveta", en: "Area excluding Lake Peipsi and Lake Võrtsjärv"}
   total: {et: "Kokku", en: "Total"}
 
 harvest_type:
@@ -88,6 +134,7 @@ county:
 provenance:
   smi_estimate: {et: "SMI statistiline hinnang (5 aasta mõõtmised)", en: "NFI statistical estimate (5-year measurements)"}
   smi_recomputed: {et: "SMI aegrida, arvutatud 2025. a meetodiga", en: "NFI series computed with the 2025 method"}
+  smi_model_increment: {et: "SMI juurdekasv (mudelipõhine, ilma TÜ täienduseta)", en: "NFI increment (model-based, without the University of Tartu supplement)"}
   derived: {et: "Tuletatud (selle lehe arvutus)", en: "Derived (computed by this site)"}
 
 age_class:
@@ -108,3 +155,54 @@ age_class:
   "121-130": {et: "121…130", en: "121–130 years"}
   "131-140": {et: "131…140", en: "131–140 years"}
   "141+": {et: "141…", en: "≥141 years"}
+
+naturalness:
+  primary: {et: "Primaarne", en: "Primary forest"}
+  natural_forest: {et: "sh. loodusmets", en: "of which natural forest"}
+  modified_natural: {et: "Muudetud looduslik", en: "Modified natural"}
+  semi_natural: {et: "Pool-looduslik", en: "Semi-natural"}
+  plantations: {et: "Istandused", en: "Plantations"}
+  total: {et: "Kokku", en: "Total"}
+
+site_class:
+  1A: {et: "1A", en: "1A"}
+  1: {et: "1", en: "1"}
+  2: {et: "2", en: "2"}
+  3: {et: "3", en: "3"}
+  4: {et: "4", en: "4"}
+  5: {et: "5", en: "5"}
+  5A-5B: {et: "5A-5B", en: "5A-5B"}
+  total: {et: "Kokku", en: "Total"}
+
+dev_class:
+  open_area: {et: "Lage ala", en: "Open area"}
+  unclassified_area: {et: "Selguseta ala", en: "Unclassified area"}
+  young_stand: {et: "Noorendik", en: "Young stand"}
+  pole_stand: {et: "Latimets", en: "Pole stand"}
+  middle_aged: {et: "Keskealine", en: "Middle-aged stand"}
+  maturing: {et: "Valmiv mets", en: "Maturing stand"}
+  mature: {et: "Küps mets", en: "Mature stand"}
+  total: {et: "Kokku", en: "Total"}
+
+forest_type:
+  alvar: {et: "Loometsad", en: "Alvar forests"}
+  heath: {et: "Nõmme-metsad", en: "Heath forests"}
+  dry_boreal: {et: "Palumetsad", en: "Dry boreal forests"}
+  boreonemoral: {et: "Laane-metsad", en: "Boreonemoral forests"}
+  nemoral: {et: "Salumetsad", en: "Nemoral forests"}
+  fen_edge: {et: "Sooviku-metsad", en: "Fen-edge forests"}
+  paludifying: {et: "Rabastuvad metsad", en: "Paludifying forests"}
+  drained_mire: {et: "Kõdusoo-metsad", en: "Drained-mire forests"}
+  mire: {et: "Soometsad", en: "Mire forests"}
+  spoil_heaps: {et: "Puistangud", en: "Spoil heaps"}
+  total: {et: "Kokku", en: "Total"}
+
+deadwood_type:
+  dry_standing: {et: "Kuivanud (jalalseisev) puit", en: "Dry standing trees"}
+  downed: {et: "Murdunud ja lamapuud", en: "Broken and downed trees"}
+  decayed: {et: "Kõdupuit", en: "Decayed wood"}
+  total: {et: "Surnud puit kokku", en: "Dead wood, total"}
+
+period:
+  2024: {et: "2024", en: "Cutting year 2024"}
+  mean_5y: {et: "Viie aasta keskmine", en: "Five-year mean (years not stated in the workbook)"}

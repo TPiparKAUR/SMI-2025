@@ -1,0 +1,37 @@
+dataset,source_sheet,indicator,unit,year,owner,mgmt_category,forest_scope,species,land_category,harvest_group,harvest_type,age_class,county,dev_class,site_class,forest_type,site_type,naturalness,deadwood_type,period,value,rel_error_pct,provenance,method_version
+naturalness_2025,5.,area,1000 ha,2025,all,all,forest_land,,,,,,,,,,,modified_natural,,,1609.589,1.45223735891109,smi_estimate,SMI 2025
+naturalness_2025,5.,area,1000 ha,2025,all,all,forest_land,,,,,,,,,,,natural_forest,,,40.249,9.59562677037375,smi_estimate,SMI 2025
+naturalness_2025,5.,area,1000 ha,2025,all,all,forest_land,,,,,,,,,,,plantations,,,4.635,23.5373620988611,smi_estimate,SMI 2025
+naturalness_2025,5.,area,1000 ha,2025,all,all,forest_land,,,,,,,,,,,primary,,,449.517,3.60131353620273,smi_estimate,SMI 2025
+naturalness_2025,5.,area,1000 ha,2025,all,all,forest_land,,,,,,,,,,,semi_natural,,,296.459,3.54936937144322,smi_estimate,SMI 2025
+naturalness_2025,5.,area,1000 ha,2025,all,all,forest_land,,,,,,,,,,,total,,,2360.2,1.20217270792949,smi_estimate,SMI 2025
+naturalness_2025,5.,area,1000 ha,2025,other,all,forest_land,,,,,,,,,,,modified_natural,,,1010.751,1.95432851083074,smi_estimate,SMI 2025
+naturalness_2025,5.,area,1000 ha,2025,other,all,forest_land,,,,,,,,,,,natural_forest,,,5.309,20.8800994645244,smi_estimate,SMI 2025
+naturalness_2025,5.,area,1000 ha,2025,other,all,forest_land,,,,,,,,,,,plantations,,,2.906,26.5335155315308,smi_estimate,SMI 2025
+naturalness_2025,5.,area,1000 ha,2025,other,all,forest_land,,,,,,,,,,,primary,,,148.914,4.74824280812934,smi_estimate,SMI 2025
+naturalness_2025,5.,area,1000 ha,2025,other,all,forest_land,,,,,,,,,,,semi_natural,,,109.521,5.14827407802183,smi_estimate,SMI 2025
+naturalness_2025,5.,area,1000 ha,2025,other,all,forest_land,,,,,,,,,,,total,,,1272.092,1.79959690028889,smi_estimate,SMI 2025
+naturalness_2025,5.,area,1000 ha,2025,rmk,all,forest_land,,,,,,,,,,,modified_natural,,,598.838,3.01105090608374,smi_estimate,SMI 2025
+naturalness_2025,5.,area,1000 ha,2025,rmk,all,forest_land,,,,,,,,,,,natural_forest,,,34.94,10.6217683018796,smi_estimate,SMI 2025
+naturalness_2025,5.,area,1000 ha,2025,rmk,all,forest_land,,,,,,,,,,,plantations,,,1.729,44.6367464263597,smi_estimate,SMI 2025
+naturalness_2025,5.,area,1000 ha,2025,rmk,all,forest_land,,,,,,,,,,,primary,,,300.603,4.77577519496444,smi_estimate,SMI 2025
+naturalness_2025,5.,area,1000 ha,2025,rmk,all,forest_land,,,,,,,,,,,semi_natural,,,186.939,4.86708042281418,smi_estimate,SMI 2025
+naturalness_2025,5.,area,1000 ha,2025,rmk,all,forest_land,,,,,,,,,,,total,,,1088.108,2.48353203396799,smi_estimate,SMI 2025
+naturalness_2025,5.,share,%,2025,all,all,forest_land,,,,,,,,,,,modified_natural,,,68.19714430980426,,smi_estimate,SMI 2025
+naturalness_2025,5.,share,%,2025,all,all,forest_land,,,,,,,,,,,natural_forest,,,1.7053215829167023,,smi_estimate,SMI 2025
+naturalness_2025,5.,share,%,2025,all,all,forest_land,,,,,,,,,,,plantations,,,0.19638166257096856,,smi_estimate,SMI 2025
+naturalness_2025,5.,share,%,2025,all,all,forest_land,,,,,,,,,,,primary,,,19.045716464706384,,smi_estimate,SMI 2025
+naturalness_2025,5.,share,%,2025,all,all,forest_land,,,,,,,,,,,semi_natural,,,12.560757562918399,,smi_estimate,SMI 2025
+naturalness_2025,5.,share,%,2025,all,all,forest_land,,,,,,,,,,,total,,,100.00000000000001,,smi_estimate,SMI 2025
+naturalness_2025,5.,share,%,2025,other,all,forest_land,,,,,,,,,,,modified_natural,,,79.45580979992012,,smi_estimate,SMI 2025
+naturalness_2025,5.,share,%,2025,other,all,forest_land,,,,,,,,,,,natural_forest,,,0.4173440285765495,,smi_estimate,SMI 2025
+naturalness_2025,5.,share,%,2025,other,all,forest_land,,,,,,,,,,,plantations,,,0.22844259691909072,,smi_estimate,SMI 2025
+naturalness_2025,5.,share,%,2025,other,all,forest_land,,,,,,,,,,,primary,,,11.706228794772704,,smi_estimate,SMI 2025
+naturalness_2025,5.,share,%,2025,other,all,forest_land,,,,,,,,,,,semi_natural,,,8.609518808388072,,smi_estimate,SMI 2025
+naturalness_2025,5.,share,%,2025,other,all,forest_land,,,,,,,,,,,total,,,99.99999999999999,,smi_estimate,SMI 2025
+naturalness_2025,5.,share,%,2025,rmk,all,forest_land,,,,,,,,,,,modified_natural,,,55.03479434026769,,smi_estimate,SMI 2025
+naturalness_2025,5.,share,%,2025,rmk,all,forest_land,,,,,,,,,,,natural_forest,,,3.211078312079316,,smi_estimate,SMI 2025
+naturalness_2025,5.,share,%,2025,rmk,all,forest_land,,,,,,,,,,,plantations,,,0.15889966804765707,,smi_estimate,SMI 2025
+naturalness_2025,5.,share,%,2025,rmk,all,forest_land,,,,,,,,,,,primary,,,27.626209898282156,,smi_estimate,SMI 2025
+naturalness_2025,5.,share,%,2025,rmk,all,forest_land,,,,,,,,,,,semi_natural,,,17.18018799604451,,smi_estimate,SMI 2025
+naturalness_2025,5.,share,%,2025,rmk,all,forest_land,,,,,,,,,,,total,,,100.00009190264201,,smi_estimate,SMI 2025

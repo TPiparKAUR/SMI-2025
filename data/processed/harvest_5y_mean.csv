@@ -1,0 +1,198 @@
+dataset,source_sheet,indicator,unit,year,owner,mgmt_category,forest_scope,species,land_category,harvest_group,harvest_type,age_class,county,dev_class,site_class,forest_type,site_type,naturalness,deadwood_type,period,value,rel_error_pct,provenance,method_version
+harvest_5y_mean,23.,harvest_area,1000 ha,2024,all,all,forest_land,,,other,other,,,,,,,,,mean_5y,11.022,12.9891282644686,smi_estimate,SMI 2025
+harvest_5y_mean,23.,harvest_area,1000 ha,2024,all,all,forest_land,,,other,selective,,,,,,,,,mean_5y,2.469,24.4309930175786,smi_estimate,SMI 2025
+harvest_5y_mean,23.,harvest_area,1000 ha,2024,all,all,forest_land,,,other,subtotal,,,,,,,,,mean_5y,13.491,11.602641474484,smi_estimate,SMI 2025
+harvest_5y_mean,23.,harvest_area,1000 ha,2024,all,all,forest_land,,,regeneration,clear_cut,,,,,,,,,mean_5y,32.501,8.27943891078909,smi_estimate,SMI 2025
+harvest_5y_mean,23.,harvest_area,1000 ha,2024,all,all,forest_land,,,regeneration,shelterwood,,,,,,,,,mean_5y,1.871,33.0543701274059,smi_estimate,SMI 2025
+harvest_5y_mean,23.,harvest_area,1000 ha,2024,all,all,forest_land,,,regeneration,subtotal,,,,,,,,,mean_5y,34.372,8.36595327645418,smi_estimate,SMI 2025
+harvest_5y_mean,23.,harvest_area,1000 ha,2024,all,all,forest_land,,,tending,cleaning,,,,,,,,,mean_5y,21.325,10.7752843079018,smi_estimate,SMI 2025
+harvest_5y_mean,23.,harvest_area,1000 ha,2024,all,all,forest_land,,,tending,sanitary,,,,,,,,,mean_5y,16.141,10.870889577334,smi_estimate,SMI 2025
+harvest_5y_mean,23.,harvest_area,1000 ha,2024,all,all,forest_land,,,tending,subtotal,,,,,,,,,mean_5y,58.547,6.42200455535593,smi_estimate,SMI 2025
+harvest_5y_mean,23.,harvest_area,1000 ha,2024,all,all,forest_land,,,tending,thinning,,,,,,,,,mean_5y,21.081,10.3826214893705,smi_estimate,SMI 2025
+harvest_5y_mean,23.,harvest_area,1000 ha,2024,all,all,forest_land,,,total,total,,,,,,,,,mean_5y,106.41,4.79687488791669,smi_estimate,SMI 2025
+harvest_5y_mean,23.,harvest_area,1000 ha,2024,other,all,forest_land,,,other,other,,,,,,,,,mean_5y,6.716,15.0818646589312,smi_estimate,SMI 2025
+harvest_5y_mean,23.,harvest_area,1000 ha,2024,other,all,forest_land,,,other,selective,,,,,,,,,mean_5y,2.313,25.1915609485169,smi_estimate,SMI 2025
+harvest_5y_mean,23.,harvest_area,1000 ha,2024,other,all,forest_land,,,other,subtotal,,,,,,,,,mean_5y,9.029,13.1087445719141,smi_estimate,SMI 2025
+harvest_5y_mean,23.,harvest_area,1000 ha,2024,other,all,forest_land,,,regeneration,clear_cut,,,,,,,,,mean_5y,21.297,10.4514158766289,smi_estimate,SMI 2025
+harvest_5y_mean,23.,harvest_area,1000 ha,2024,other,all,forest_land,,,regeneration,shelterwood,,,,,,,,,mean_5y,1.871,33.0543701274059,smi_estimate,SMI 2025
+harvest_5y_mean,23.,harvest_area,1000 ha,2024,other,all,forest_land,,,regeneration,subtotal,,,,,,,,,mean_5y,23.167,10.5500260078811,smi_estimate,SMI 2025
+harvest_5y_mean,23.,harvest_area,1000 ha,2024,other,all,forest_land,,,tending,cleaning,,,,,,,,,mean_5y,11.295,14.4612262073315,smi_estimate,SMI 2025
+harvest_5y_mean,23.,harvest_area,1000 ha,2024,other,all,forest_land,,,tending,sanitary,,,,,,,,,mean_5y,13.248,12.2943572057871,smi_estimate,SMI 2025
+harvest_5y_mean,23.,harvest_area,1000 ha,2024,other,all,forest_land,,,tending,subtotal,,,,,,,,,mean_5y,37.736,7.67423310972636,smi_estimate,SMI 2025
+harvest_5y_mean,23.,harvest_area,1000 ha,2024,other,all,forest_land,,,tending,thinning,,,,,,,,,mean_5y,13.193,11.6425354494108,smi_estimate,SMI 2025
+harvest_5y_mean,23.,harvest_area,1000 ha,2024,other,all,forest_land,,,total,total,,,,,,,,,mean_5y,69.933,6.09913443304287,smi_estimate,SMI 2025
+harvest_5y_mean,23.,harvest_area,1000 ha,2024,rmk,all,forest_land,,,other,other,,,,,,,,,mean_5y,4.306,21.829400320672,smi_estimate,SMI 2025
+harvest_5y_mean,23.,harvest_area,1000 ha,2024,rmk,all,forest_land,,,other,selective,,,,,,,,,mean_5y,0.156,,smi_estimate,SMI 2025
+harvest_5y_mean,23.,harvest_area,1000 ha,2024,rmk,all,forest_land,,,other,subtotal,,,,,,,,,mean_5y,4.462,21.3545748293842,smi_estimate,SMI 2025
+harvest_5y_mean,23.,harvest_area,1000 ha,2024,rmk,all,forest_land,,,regeneration,clear_cut,,,,,,,,,mean_5y,11.204,14.6244276756388,smi_estimate,SMI 2025
+harvest_5y_mean,23.,harvest_area,1000 ha,2024,rmk,all,forest_land,,,regeneration,shelterwood,,,,,,,,,mean_5y,0.0,,smi_estimate,SMI 2025
+harvest_5y_mean,23.,harvest_area,1000 ha,2024,rmk,all,forest_land,,,regeneration,subtotal,,,,,,,,,mean_5y,11.204,14.6244276756388,smi_estimate,SMI 2025
+harvest_5y_mean,23.,harvest_area,1000 ha,2024,rmk,all,forest_land,,,tending,cleaning,,,,,,,,,mean_5y,10.03,16.0668917116962,smi_estimate,SMI 2025
+harvest_5y_mean,23.,harvest_area,1000 ha,2024,rmk,all,forest_land,,,tending,sanitary,,,,,,,,,mean_5y,2.892,24.1272869323328,smi_estimate,SMI 2025
+harvest_5y_mean,23.,harvest_area,1000 ha,2024,rmk,all,forest_land,,,tending,subtotal,,,,,,,,,mean_5y,20.81,12.064165913326,smi_estimate,SMI 2025
+harvest_5y_mean,23.,harvest_area,1000 ha,2024,rmk,all,forest_land,,,tending,thinning,,,,,,,,,mean_5y,7.888,20.301126677819,smi_estimate,SMI 2025
+harvest_5y_mean,23.,harvest_area,1000 ha,2024,rmk,all,forest_land,,,total,total,,,,,,,,,mean_5y,36.477,8.825846082595,smi_estimate,SMI 2025
+harvest_5y_mean,23.,harvest_removal_per_ha,m3/ha,2024,all,all,forest_land,,,other,other,,,,,,,,,mean_5y,17.34,20.1449504862067,smi_estimate,SMI 2025
+harvest_5y_mean,23.,harvest_removal_per_ha,m3/ha,2024,all,all,forest_land,,,other,selective,,,,,,,,,mean_5y,37.227,31.1765625950641,smi_estimate,SMI 2025
+harvest_5y_mean,23.,harvest_removal_per_ha,m3/ha,2024,all,all,forest_land,,,other,subtotal,,,,,,,,,mean_5y,20.979,17.2424851033676,smi_estimate,SMI 2025
+harvest_5y_mean,23.,harvest_removal_per_ha,m3/ha,2024,all,all,forest_land,,,regeneration,clear_cut,,,,,,,,,mean_5y,278.426,3.98213243451715,smi_estimate,SMI 2025
+harvest_5y_mean,23.,harvest_removal_per_ha,m3/ha,2024,all,all,forest_land,,,regeneration,shelterwood,,,,,,,,,mean_5y,185.96,18.5237639359019,smi_estimate,SMI 2025
+harvest_5y_mean,23.,harvest_removal_per_ha,m3/ha,2024,all,all,forest_land,,,regeneration,subtotal,,,,,,,,,mean_5y,273.393,4.03116039257538,smi_estimate,SMI 2025
+harvest_5y_mean,23.,harvest_removal_per_ha,m3/ha,2024,all,all,forest_land,,,tending,cleaning,,,,,,,,,mean_5y,1.493,20.1950458882527,smi_estimate,SMI 2025
+harvest_5y_mean,23.,harvest_removal_per_ha,m3/ha,2024,all,all,forest_land,,,tending,sanitary,,,,,,,,,mean_5y,43.792,14.3894221744368,smi_estimate,SMI 2025
+harvest_5y_mean,23.,harvest_removal_per_ha,m3/ha,2024,all,all,forest_land,,,tending,subtotal,,,,,,,,,mean_5y,37.863,7.82655269197875,smi_estimate,SMI 2025
+harvest_5y_mean,23.,harvest_removal_per_ha,m3/ha,2024,all,all,forest_land,,,tending,thinning,,,,,,,,,mean_5y,70.117,6.92834568640172,smi_estimate,SMI 2025
+harvest_5y_mean,23.,harvest_removal_per_ha,m3/ha,2024,all,all,forest_land,,,total,total,,,,,,,,,mean_5y,111.802,5.65796742530554,smi_estimate,SMI 2025
+harvest_5y_mean,23.,harvest_removal_per_ha,m3/ha,2024,other,all,forest_land,,,other,other,,,,,,,,,mean_5y,18.216,27.3511196477489,smi_estimate,SMI 2025
+harvest_5y_mean,23.,harvest_removal_per_ha,m3/ha,2024,other,all,forest_land,,,other,selective,,,,,,,,,mean_5y,36.202,34.0856861578448,smi_estimate,SMI 2025
+harvest_5y_mean,23.,harvest_removal_per_ha,m3/ha,2024,other,all,forest_land,,,other,subtotal,,,,,,,,,mean_5y,22.823,21.6030171862937,smi_estimate,SMI 2025
+harvest_5y_mean,23.,harvest_removal_per_ha,m3/ha,2024,other,all,forest_land,,,regeneration,clear_cut,,,,,,,,,mean_5y,259.647,4.93428310296074,smi_estimate,SMI 2025
+harvest_5y_mean,23.,harvest_removal_per_ha,m3/ha,2024,other,all,forest_land,,,regeneration,shelterwood,,,,,,,,,mean_5y,185.96,18.5237639359019,smi_estimate,SMI 2025
+harvest_5y_mean,23.,harvest_removal_per_ha,m3/ha,2024,other,all,forest_land,,,regeneration,subtotal,,,,,,,,,mean_5y,253.696,4.99253708757338,smi_estimate,SMI 2025
+harvest_5y_mean,23.,harvest_removal_per_ha,m3/ha,2024,other,all,forest_land,,,tending,cleaning,,,,,,,,,mean_5y,2.315,22.8537460861161,smi_estimate,SMI 2025
+harvest_5y_mean,23.,harvest_removal_per_ha,m3/ha,2024,other,all,forest_land,,,tending,sanitary,,,,,,,,,mean_5y,38.498,17.6452128152178,smi_estimate,SMI 2025
+harvest_5y_mean,23.,harvest_removal_per_ha,m3/ha,2024,other,all,forest_land,,,tending,subtotal,,,,,,,,,mean_5y,41.032,9.43362433822585,smi_estimate,SMI 2025
+harvest_5y_mean,23.,harvest_removal_per_ha,m3/ha,2024,other,all,forest_land,,,tending,thinning,,,,,,,,,mean_5y,76.727,8.3195276305631,smi_estimate,SMI 2025
+harvest_5y_mean,23.,harvest_removal_per_ha,m3/ha,2024,other,all,forest_land,,,total,total,,,,,,,,,mean_5y,109.133,6.70777204515586,smi_estimate,SMI 2025
+harvest_5y_mean,23.,harvest_removal_per_ha,m3/ha,2024,rmk,all,forest_land,,,other,other,,,,,,,,,mean_5y,15.973,28.4459153348226,smi_estimate,SMI 2025
+harvest_5y_mean,23.,harvest_removal_per_ha,m3/ha,2024,rmk,all,forest_land,,,other,selective,,,,,,,,,mean_5y,52.41,,smi_estimate,SMI 2025
+harvest_5y_mean,23.,harvest_removal_per_ha,m3/ha,2024,rmk,all,forest_land,,,other,subtotal,,,,,,,,,mean_5y,17.248,26.2360406100733,smi_estimate,SMI 2025
+harvest_5y_mean,23.,harvest_removal_per_ha,m3/ha,2024,rmk,all,forest_land,,,regeneration,clear_cut,,,,,,,,,mean_5y,314.119,6.3153381102069,smi_estimate,SMI 2025
+harvest_5y_mean,23.,harvest_removal_per_ha,m3/ha,2024,rmk,all,forest_land,,,regeneration,subtotal,,,,,,,,,mean_5y,314.119,6.3153381102069,smi_estimate,SMI 2025
+harvest_5y_mean,23.,harvest_removal_per_ha,m3/ha,2024,rmk,all,forest_land,,,tending,cleaning,,,,,,,,,mean_5y,0.569,19.0881932636406,smi_estimate,SMI 2025
+harvest_5y_mean,23.,harvest_removal_per_ha,m3/ha,2024,rmk,all,forest_land,,,tending,sanitary,,,,,,,,,mean_5y,68.039,24.3390835599318,smi_estimate,SMI 2025
+harvest_5y_mean,23.,harvest_removal_per_ha,m3/ha,2024,rmk,all,forest_land,,,tending,subtotal,,,,,,,,,mean_5y,32.117,13.7056196125049,smi_estimate,SMI 2025
+harvest_5y_mean,23.,harvest_removal_per_ha,m3/ha,2024,rmk,all,forest_land,,,tending,thinning,,,,,,,,,mean_5y,59.061,11.5011015348165,smi_estimate,SMI 2025
+harvest_5y_mean,23.,harvest_removal_per_ha,m3/ha,2024,rmk,all,forest_land,,,total,total,,,,,,,,,mean_5y,116.918,10.6442515632539,smi_estimate,SMI 2025
+harvest_5y_mean,23.,harvest_volume,1000 m3,2024,all,all,forest_land,,,other,other,,,,,,,,,mean_5y,191.124,,smi_estimate,SMI 2025
+harvest_5y_mean,23.,harvest_volume,1000 m3,2024,all,all,forest_land,,,other,selective,,,,,,,,,mean_5y,91.911,,smi_estimate,SMI 2025
+harvest_5y_mean,23.,harvest_volume,1000 m3,2024,all,all,forest_land,,,other,subtotal,,,,,,,,,mean_5y,283.035,,smi_estimate,SMI 2025
+harvest_5y_mean,23.,harvest_volume,1000 m3,2024,all,all,forest_land,,,regeneration,clear_cut,,,,,,,,,mean_5y,9049.045,,smi_estimate,SMI 2025
+harvest_5y_mean,23.,harvest_volume,1000 m3,2024,all,all,forest_land,,,regeneration,shelterwood,,,,,,,,,mean_5y,347.923,,smi_estimate,SMI 2025
+harvest_5y_mean,23.,harvest_volume,1000 m3,2024,all,all,forest_land,,,regeneration,subtotal,,,,,,,,,mean_5y,9396.969,,smi_estimate,SMI 2025
+harvest_5y_mean,23.,harvest_volume,1000 m3,2024,all,all,forest_land,,,tending,cleaning,,,,,,,,,mean_5y,31.848,,smi_estimate,SMI 2025
+harvest_5y_mean,23.,harvest_volume,1000 m3,2024,all,all,forest_land,,,tending,sanitary,,,,,,,,,mean_5y,706.827,,smi_estimate,SMI 2025
+harvest_5y_mean,23.,harvest_volume,1000 m3,2024,all,all,forest_land,,,tending,subtotal,,,,,,,,,mean_5y,2216.776,,smi_estimate,SMI 2025
+harvest_5y_mean,23.,harvest_volume,1000 m3,2024,all,all,forest_land,,,tending,thinning,,,,,,,,,mean_5y,1478.1,,smi_estimate,SMI 2025
+harvest_5y_mean,23.,harvest_volume,1000 m3,2024,all,all,forest_land,,,total,total,,,,,,,,,mean_5y,11896.779,,smi_estimate,SMI 2025
+harvest_5y_mean,23.,harvest_volume,1000 m3,2024,other,all,forest_land,,,other,other,,,,,,,,,mean_5y,122.345,,smi_estimate,SMI 2025
+harvest_5y_mean,23.,harvest_volume,1000 m3,2024,other,all,forest_land,,,other,selective,,,,,,,,,mean_5y,83.726,,smi_estimate,SMI 2025
+harvest_5y_mean,23.,harvest_volume,1000 m3,2024,other,all,forest_land,,,other,subtotal,,,,,,,,,mean_5y,206.071,,smi_estimate,SMI 2025
+harvest_5y_mean,23.,harvest_volume,1000 m3,2024,other,all,forest_land,,,regeneration,clear_cut,,,,,,,,,mean_5y,5529.583,,smi_estimate,SMI 2025
+harvest_5y_mean,23.,harvest_volume,1000 m3,2024,other,all,forest_land,,,regeneration,shelterwood,,,,,,,,,mean_5y,347.923,,smi_estimate,SMI 2025
+harvest_5y_mean,23.,harvest_volume,1000 m3,2024,other,all,forest_land,,,regeneration,subtotal,,,,,,,,,mean_5y,5877.507,,smi_estimate,SMI 2025
+harvest_5y_mean,23.,harvest_volume,1000 m3,2024,other,all,forest_land,,,tending,cleaning,,,,,,,,,mean_5y,26.145,,smi_estimate,SMI 2025
+harvest_5y_mean,23.,harvest_volume,1000 m3,2024,other,all,forest_land,,,tending,sanitary,,,,,,,,,mean_5y,510.032,,smi_estimate,SMI 2025
+harvest_5y_mean,23.,harvest_volume,1000 m3,2024,other,all,forest_land,,,tending,subtotal,,,,,,,,,mean_5y,1548.406,,smi_estimate,SMI 2025
+harvest_5y_mean,23.,harvest_volume,1000 m3,2024,other,all,forest_land,,,tending,thinning,,,,,,,,,mean_5y,1012.229,,smi_estimate,SMI 2025
+harvest_5y_mean,23.,harvest_volume,1000 m3,2024,other,all,forest_land,,,total,total,,,,,,,,,mean_5y,7631.984,,smi_estimate,SMI 2025
+harvest_5y_mean,23.,harvest_volume,1000 m3,2024,rmk,all,forest_land,,,other,other,,,,,,,,,mean_5y,68.779,,smi_estimate,SMI 2025
+harvest_5y_mean,23.,harvest_volume,1000 m3,2024,rmk,all,forest_land,,,other,selective,,,,,,,,,mean_5y,8.184,,smi_estimate,SMI 2025
+harvest_5y_mean,23.,harvest_volume,1000 m3,2024,rmk,all,forest_land,,,other,subtotal,,,,,,,,,mean_5y,76.963,,smi_estimate,SMI 2025
+harvest_5y_mean,23.,harvest_volume,1000 m3,2024,rmk,all,forest_land,,,regeneration,clear_cut,,,,,,,,,mean_5y,3519.462,,smi_estimate,SMI 2025
+harvest_5y_mean,23.,harvest_volume,1000 m3,2024,rmk,all,forest_land,,,regeneration,shelterwood,,,,,,,,,mean_5y,0.0,,smi_estimate,SMI 2025
+harvest_5y_mean,23.,harvest_volume,1000 m3,2024,rmk,all,forest_land,,,regeneration,subtotal,,,,,,,,,mean_5y,3519.462,,smi_estimate,SMI 2025
+harvest_5y_mean,23.,harvest_volume,1000 m3,2024,rmk,all,forest_land,,,tending,cleaning,,,,,,,,,mean_5y,5.703,,smi_estimate,SMI 2025
+harvest_5y_mean,23.,harvest_volume,1000 m3,2024,rmk,all,forest_land,,,tending,sanitary,,,,,,,,,mean_5y,196.796,,smi_estimate,SMI 2025
+harvest_5y_mean,23.,harvest_volume,1000 m3,2024,rmk,all,forest_land,,,tending,subtotal,,,,,,,,,mean_5y,668.369,,smi_estimate,SMI 2025
+harvest_5y_mean,23.,harvest_volume,1000 m3,2024,rmk,all,forest_land,,,tending,thinning,,,,,,,,,mean_5y,465.871,,smi_estimate,SMI 2025
+harvest_5y_mean,23.,harvest_volume,1000 m3,2024,rmk,all,forest_land,,,total,total,,,,,,,,,mean_5y,4264.794,,smi_estimate,SMI 2025
+harvest_5y_mean,23.,harvest_volume_dead,1000 m3,2024,all,all,forest_land,,,other,other,,,,,,,,,mean_5y,12.622,24.3139007390013,smi_estimate,SMI 2025
+harvest_5y_mean,23.,harvest_volume_dead,1000 m3,2024,all,all,forest_land,,,other,selective,,,,,,,,,mean_5y,11.119,39.2705470060169,smi_estimate,SMI 2025
+harvest_5y_mean,23.,harvest_volume_dead,1000 m3,2024,all,all,forest_land,,,other,subtotal,,,,,,,,,mean_5y,23.741,20.9324915885976,smi_estimate,SMI 2025
+harvest_5y_mean,23.,harvest_volume_dead,1000 m3,2024,all,all,forest_land,,,regeneration,clear_cut,,,,,,,,,mean_5y,388.277,9.07173626592619,smi_estimate,SMI 2025
+harvest_5y_mean,23.,harvest_volume_dead,1000 m3,2024,all,all,forest_land,,,regeneration,shelterwood,,,,,,,,,mean_5y,55.34,37.019419723532,smi_estimate,SMI 2025
+harvest_5y_mean,23.,harvest_volume_dead,1000 m3,2024,all,all,forest_land,,,regeneration,subtotal,,,,,,,,,mean_5y,443.616,9.04463554364578,smi_estimate,SMI 2025
+harvest_5y_mean,23.,harvest_volume_dead,1000 m3,2024,all,all,forest_land,,,tending,cleaning,,,,,,,,,mean_5y,0.473,22.4881070689175,smi_estimate,SMI 2025
+harvest_5y_mean,23.,harvest_volume_dead,1000 m3,2024,all,all,forest_land,,,tending,sanitary,,,,,,,,,mean_5y,330.654,18.1933545333258,smi_estimate,SMI 2025
+harvest_5y_mean,23.,harvest_volume_dead,1000 m3,2024,all,all,forest_land,,,tending,subtotal,,,,,,,,,mean_5y,370.752,9.9969429952941,smi_estimate,SMI 2025
+harvest_5y_mean,23.,harvest_volume_dead,1000 m3,2024,all,all,forest_land,,,tending,thinning,,,,,,,,,mean_5y,39.626,11.322711720434,smi_estimate,SMI 2025
+harvest_5y_mean,23.,harvest_volume_dead,1000 m3,2024,all,all,forest_land,,,total,total,,,,,,,,,mean_5y,838.109,7.59423886435224,smi_estimate,SMI 2025
+harvest_5y_mean,23.,harvest_volume_dead,1000 m3,2024,other,all,forest_land,,,other,other,,,,,,,,,mean_5y,4.374,31.184736666098,smi_estimate,SMI 2025
+harvest_5y_mean,23.,harvest_volume_dead,1000 m3,2024,other,all,forest_land,,,other,selective,,,,,,,,,mean_5y,8.405,41.987436895498,smi_estimate,SMI 2025
+harvest_5y_mean,23.,harvest_volume_dead,1000 m3,2024,other,all,forest_land,,,other,subtotal,,,,,,,,,mean_5y,12.779,25.3935113379925,smi_estimate,SMI 2025
+harvest_5y_mean,23.,harvest_volume_dead,1000 m3,2024,other,all,forest_land,,,regeneration,clear_cut,,,,,,,,,mean_5y,257.768,11.7253517434061,smi_estimate,SMI 2025
+harvest_5y_mean,23.,harvest_volume_dead,1000 m3,2024,other,all,forest_land,,,regeneration,shelterwood,,,,,,,,,mean_5y,55.34,37.019419723532,smi_estimate,SMI 2025
+harvest_5y_mean,23.,harvest_volume_dead,1000 m3,2024,other,all,forest_land,,,regeneration,subtotal,,,,,,,,,mean_5y,313.107,11.6379937842113,smi_estimate,SMI 2025
+harvest_5y_mean,23.,harvest_volume_dead,1000 m3,2024,other,all,forest_land,,,tending,cleaning,,,,,,,,,mean_5y,0.473,26.8653077735042,smi_estimate,SMI 2025
+harvest_5y_mean,23.,harvest_volume_dead,1000 m3,2024,other,all,forest_land,,,tending,sanitary,,,,,,,,,mean_5y,198.949,22.1880020026434,smi_estimate,SMI 2025
+harvest_5y_mean,23.,harvest_volume_dead,1000 m3,2024,other,all,forest_land,,,tending,subtotal,,,,,,,,,mean_5y,219.503,11.8013457774807,smi_estimate,SMI 2025
+harvest_5y_mean,23.,harvest_volume_dead,1000 m3,2024,other,all,forest_land,,,tending,thinning,,,,,,,,,mean_5y,20.08,13.6536002301554,smi_estimate,SMI 2025
+harvest_5y_mean,23.,harvest_volume_dead,1000 m3,2024,other,all,forest_land,,,total,total,,,,,,,,,mean_5y,545.389,9.67930203682676,smi_estimate,SMI 2025
+harvest_5y_mean,23.,harvest_volume_dead,1000 m3,2024,rmk,all,forest_land,,,other,other,,,,,,,,,mean_5y,8.248,38.2317238809423,smi_estimate,SMI 2025
+harvest_5y_mean,23.,harvest_volume_dead,1000 m3,2024,rmk,all,forest_land,,,other,selective,,,,,,,,,mean_5y,2.714,,smi_estimate,SMI 2025
+harvest_5y_mean,23.,harvest_volume_dead,1000 m3,2024,rmk,all,forest_land,,,other,subtotal,,,,,,,,,mean_5y,10.962,35.7835185964384,smi_estimate,SMI 2025
+harvest_5y_mean,23.,harvest_volume_dead,1000 m3,2024,rmk,all,forest_land,,,regeneration,clear_cut,,,,,,,,,mean_5y,130.509,15.6816430318568,smi_estimate,SMI 2025
+harvest_5y_mean,23.,harvest_volume_dead,1000 m3,2024,rmk,all,forest_land,,,regeneration,shelterwood,,,,,,,,,mean_5y,0.0,,smi_estimate,SMI 2025
+harvest_5y_mean,23.,harvest_volume_dead,1000 m3,2024,rmk,all,forest_land,,,regeneration,subtotal,,,,,,,,,mean_5y,130.509,15.6816430318568,smi_estimate,SMI 2025
+harvest_5y_mean,23.,harvest_volume_dead,1000 m3,2024,rmk,all,forest_land,,,tending,cleaning,,,,,,,,,mean_5y,0.0,23.4008543436928,smi_estimate,SMI 2025
+harvest_5y_mean,23.,harvest_volume_dead,1000 m3,2024,rmk,all,forest_land,,,tending,sanitary,,,,,,,,,mean_5y,131.704,31.7558993957893,smi_estimate,SMI 2025
+harvest_5y_mean,23.,harvest_volume_dead,1000 m3,2024,rmk,all,forest_land,,,tending,subtotal,,,,,,,,,mean_5y,151.25,18.8016547076132,smi_estimate,SMI 2025
+harvest_5y_mean,23.,harvest_volume_dead,1000 m3,2024,rmk,all,forest_land,,,tending,thinning,,,,,,,,,mean_5y,19.545,20.8724768971992,smi_estimate,SMI 2025
+harvest_5y_mean,23.,harvest_volume_dead,1000 m3,2024,rmk,all,forest_land,,,total,total,,,,,,,,,mean_5y,292.721,13.593422480524,smi_estimate,SMI 2025
+harvest_5y_mean,23.,share,%,2024,all,all,forest_land,,,other,other,,,,,,,,,mean_5y,10.358049055539894,,smi_estimate,SMI 2025
+harvest_5y_mean,23.,share,%,2024,all,all,forest_land,,,other,selective,,,,,,,,,mean_5y,2.320270651254581,,smi_estimate,SMI 2025
+harvest_5y_mean,23.,share,%,2024,all,all,forest_land,,,other,subtotal,,,,,,,,,mean_5y,12.678319706794476,,smi_estimate,SMI 2025
+harvest_5y_mean,23.,share,%,2024,all,all,forest_land,,,regeneration,clear_cut,,,,,,,,,mean_5y,30.543182031763934,,smi_estimate,SMI 2025
+harvest_5y_mean,23.,share,%,2024,all,all,forest_land,,,regeneration,shelterwood,,,,,,,,,mean_5y,1.7582933934780567,,smi_estimate,SMI 2025
+harvest_5y_mean,23.,share,%,2024,all,all,forest_land,,,regeneration,subtotal,,,,,,,,,mean_5y,32.30147542524199,,smi_estimate,SMI 2025
+harvest_5y_mean,23.,share,%,2024,all,all,forest_land,,,tending,cleaning,,,,,,,,,mean_5y,20.040409735927074,,smi_estimate,SMI 2025
+harvest_5y_mean,23.,share,%,2024,all,all,forest_land,,,tending,sanitary,,,,,,,,,mean_5y,15.16868715346302,,smi_estimate,SMI 2025
+harvest_5y_mean,23.,share,%,2024,all,all,forest_land,,,tending,subtotal,,,,,,,,,mean_5y,55.02020486796354,,smi_estimate,SMI 2025
+harvest_5y_mean,23.,share,%,2024,all,all,forest_land,,,tending,thinning,,,,,,,,,mean_5y,19.811107978573443,,smi_estimate,SMI 2025
+harvest_5y_mean,23.,share,%,2024,all,all,forest_land,,,total,total,,,,,,,,,mean_5y,100.0,,smi_estimate,SMI 2025
+harvest_5y_mean,23.,share,%,2024,other,all,forest_land,,,other,other,,,,,,,,,mean_5y,6.311436895028663,,smi_estimate,SMI 2025
+harvest_5y_mean,23.,share,%,2024,other,all,forest_land,,,other,selective,,,,,,,,,mean_5y,2.173667888356358,,smi_estimate,SMI 2025
+harvest_5y_mean,23.,share,%,2024,other,all,forest_land,,,other,subtotal,,,,,,,,,mean_5y,8.48510478338502,,smi_estimate,SMI 2025
+harvest_5y_mean,23.,share,%,2024,other,all,forest_land,,,regeneration,clear_cut,,,,,,,,,mean_5y,20.014096419509446,,smi_estimate,SMI 2025
+harvest_5y_mean,23.,share,%,2024,other,all,forest_land,,,regeneration,shelterwood,,,,,,,,,mean_5y,1.7582933934780567,,smi_estimate,SMI 2025
+harvest_5y_mean,23.,share,%,2024,other,all,forest_land,,,regeneration,subtotal,,,,,,,,,mean_5y,21.771450051686873,,smi_estimate,SMI 2025
+harvest_5y_mean,23.,share,%,2024,other,all,forest_land,,,tending,cleaning,,,,,,,,,mean_5y,10.614603890611784,,smi_estimate,SMI 2025
+harvest_5y_mean,23.,share,%,2024,other,all,forest_land,,,tending,sanitary,,,,,,,,,mean_5y,12.449957710741472,,smi_estimate,SMI 2025
+harvest_5y_mean,23.,share,%,2024,other,all,forest_land,,,tending,subtotal,,,,,,,,,mean_5y,35.46283244056009,,smi_estimate,SMI 2025
+harvest_5y_mean,23.,share,%,2024,other,all,forest_land,,,tending,thinning,,,,,,,,,mean_5y,12.398270839206841,,smi_estimate,SMI 2025
+harvest_5y_mean,23.,share,%,2024,other,all,forest_land,,,total,total,,,,,,,,,mean_5y,65.71938727563199,,smi_estimate,SMI 2025
+harvest_5y_mean,23.,share,%,2024,rmk,all,forest_land,,,other,other,,,,,,,,,mean_5y,4.04661216051123,,smi_estimate,SMI 2025
+harvest_5y_mean,23.,share,%,2024,rmk,all,forest_land,,,other,selective,,,,,,,,,mean_5y,0.14660276289822385,,smi_estimate,SMI 2025
+harvest_5y_mean,23.,share,%,2024,rmk,all,forest_land,,,other,subtotal,,,,,,,,,mean_5y,4.193214923409454,,smi_estimate,SMI 2025
+harvest_5y_mean,23.,share,%,2024,rmk,all,forest_land,,,regeneration,clear_cut,,,,,,,,,mean_5y,10.529085612254487,,smi_estimate,SMI 2025
+harvest_5y_mean,23.,share,%,2024,rmk,all,forest_land,,,regeneration,shelterwood,,,,,,,,,mean_5y,0.0,,smi_estimate,SMI 2025
+harvest_5y_mean,23.,share,%,2024,rmk,all,forest_land,,,regeneration,subtotal,,,,,,,,,mean_5y,10.529085612254487,,smi_estimate,SMI 2025
+harvest_5y_mean,23.,share,%,2024,rmk,all,forest_land,,,tending,cleaning,,,,,,,,,mean_5y,9.42580584531529,,smi_estimate,SMI 2025
+harvest_5y_mean,23.,share,%,2024,rmk,all,forest_land,,,tending,sanitary,,,,,,,,,mean_5y,2.717789681420919,,smi_estimate,SMI 2025
+harvest_5y_mean,23.,share,%,2024,rmk,all,forest_land,,,tending,subtotal,,,,,,,,,mean_5y,19.55643266610281,,smi_estimate,SMI 2025
+harvest_5y_mean,23.,share,%,2024,rmk,all,forest_land,,,tending,thinning,,,,,,,,,mean_5y,7.4128371393666015,,smi_estimate,SMI 2025
+harvest_5y_mean,23.,share,%,2024,rmk,all,forest_land,,,total,total,,,,,,,,,mean_5y,34.278733201766755,,smi_estimate,SMI 2025
+harvest_5y_mean,23.,share_volume,%,2024,all,all,forest_land,,,other,other,,,,,,,,,mean_5y,1.6065188737220384,,smi_estimate,SMI 2025
+harvest_5y_mean,23.,share_volume,%,2024,all,all,forest_land,,,other,selective,,,,,,,,,mean_5y,0.7725704579365558,,smi_estimate,SMI 2025
+harvest_5y_mean,23.,share_volume,%,2024,all,all,forest_land,,,other,subtotal,,,,,,,,,mean_5y,2.3790893316585944,,smi_estimate,SMI 2025
+harvest_5y_mean,23.,share_volume,%,2024,all,all,forest_land,,,regeneration,clear_cut,,,,,,,,,mean_5y,76.06298309819826,,smi_estimate,SMI 2025
+harvest_5y_mean,23.,share_volume,%,2024,all,all,forest_land,,,regeneration,shelterwood,,,,,,,,,mean_5y,2.9245142739896237,,smi_estimate,SMI 2025
+harvest_5y_mean,23.,share_volume,%,2024,all,all,forest_land,,,regeneration,subtotal,,,,,,,,,mean_5y,78.9875057778244,,smi_estimate,SMI 2025
+harvest_5y_mean,23.,share_volume,%,2024,all,all,forest_land,,,tending,cleaning,,,,,,,,,mean_5y,0.2677027118012363,,smi_estimate,SMI 2025
+harvest_5y_mean,23.,share_volume,%,2024,all,all,forest_land,,,tending,sanitary,,,,,,,,,mean_5y,5.941330842575121,,smi_estimate,SMI 2025
+harvest_5y_mean,23.,share_volume,%,2024,all,all,forest_land,,,tending,subtotal,,,,,,,,,mean_5y,18.63341329615352,,smi_estimate,SMI 2025
+harvest_5y_mean,23.,share_volume,%,2024,all,all,forest_land,,,tending,thinning,,,,,,,,,mean_5y,12.424371336140647,,smi_estimate,SMI 2025
+harvest_5y_mean,23.,share_volume,%,2024,all,all,forest_land,,,total,total,,,,,,,,,mean_5y,100.0000084056365,,smi_estimate,SMI 2025
+harvest_5y_mean,23.,share_volume,%,2024,other,all,forest_land,,,other,other,,,,,,,,,mean_5y,1.0283875997024068,,smi_estimate,SMI 2025
+harvest_5y_mean,23.,share_volume,%,2024,other,all,forest_land,,,other,selective,,,,,,,,,mean_5y,0.703770323042901,,smi_estimate,SMI 2025
+harvest_5y_mean,23.,share_volume,%,2024,other,all,forest_land,,,other,subtotal,,,,,,,,,mean_5y,1.7321579227453077,,smi_estimate,SMI 2025
+harvest_5y_mean,23.,share_volume,%,2024,other,all,forest_land,,,regeneration,clear_cut,,,,,,,,,mean_5y,46.479664789940195,,smi_estimate,SMI 2025
+harvest_5y_mean,23.,share_volume,%,2024,other,all,forest_land,,,regeneration,shelterwood,,,,,,,,,mean_5y,2.9245142739896237,,smi_estimate,SMI 2025
+harvest_5y_mean,23.,share_volume,%,2024,other,all,forest_land,,,regeneration,subtotal,,,,,,,,,mean_5y,49.40418746956634,,smi_estimate,SMI 2025
+harvest_5y_mean,23.,share_volume,%,2024,other,all,forest_land,,,tending,cleaning,,,,,,,,,mean_5y,0.2197653667433849,,smi_estimate,SMI 2025
+harvest_5y_mean,23.,share_volume,%,2024,other,all,forest_land,,,tending,sanitary,,,,,,,,,mean_5y,4.2871436041637825,,smi_estimate,SMI 2025
+harvest_5y_mean,23.,share_volume,%,2024,other,all,forest_land,,,tending,subtotal,,,,,,,,,mean_5y,13.015338017122113,,smi_estimate,SMI 2025
+harvest_5y_mean,23.,share_volume,%,2024,other,all,forest_land,,,tending,thinning,,,,,,,,,mean_5y,8.508429046214946,,smi_estimate,SMI 2025
+harvest_5y_mean,23.,share_volume,%,2024,other,all,forest_land,,,total,total,,,,,,,,,mean_5y,64.15168340943376,,smi_estimate,SMI 2025
+harvest_5y_mean,23.,share_volume,%,2024,rmk,all,forest_land,,,other,other,,,,,,,,,mean_5y,0.5781312740196317,,smi_estimate,SMI 2025
+harvest_5y_mean,23.,share_volume,%,2024,rmk,all,forest_land,,,other,selective,,,,,,,,,mean_5y,0.06879172925713758,,smi_estimate,SMI 2025
+harvest_5y_mean,23.,share_volume,%,2024,rmk,all,forest_land,,,other,subtotal,,,,,,,,,mean_5y,0.6469230032767692,,smi_estimate,SMI 2025
+harvest_5y_mean,23.,share_volume,%,2024,rmk,all,forest_land,,,regeneration,clear_cut,,,,,,,,,mean_5y,29.583318308258054,,smi_estimate,SMI 2025
+harvest_5y_mean,23.,share_volume,%,2024,rmk,all,forest_land,,,regeneration,shelterwood,,,,,,,,,mean_5y,0.0,,smi_estimate,SMI 2025
+harvest_5y_mean,23.,share_volume,%,2024,rmk,all,forest_land,,,regeneration,subtotal,,,,,,,,,mean_5y,29.583318308258054,,smi_estimate,SMI 2025
+harvest_5y_mean,23.,share_volume,%,2024,rmk,all,forest_land,,,tending,cleaning,,,,,,,,,mean_5y,0.047937345057851376,,smi_estimate,SMI 2025
+harvest_5y_mean,23.,share_volume,%,2024,rmk,all,forest_land,,,tending,sanitary,,,,,,,,,mean_5y,1.6541956440478554,,smi_estimate,SMI 2025
+harvest_5y_mean,23.,share_volume,%,2024,rmk,all,forest_land,,,tending,subtotal,,,,,,,,,mean_5y,5.618066873394891,,smi_estimate,SMI 2025
+harvest_5y_mean,23.,share_volume,%,2024,rmk,all,forest_land,,,tending,thinning,,,,,,,,,mean_5y,3.9159422899257015,,smi_estimate,SMI 2025
+harvest_5y_mean,23.,share_volume,%,2024,rmk,all,forest_land,,,total,total,,,,,,,,,mean_5y,35.848308184929714,,smi_estimate,SMI 2025
