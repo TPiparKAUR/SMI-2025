@@ -1,0 +1,194 @@
+---
+import Base from "../../layouts/Base.astro";
+import Scrolly from "../../components/Scrolly.astro";
+import Figure from "../../components/Figure.astro";
+import { codelists, label, load, one } from "../../lib/data";
+import { fmt } from "../../lib/format";
+import { pick, stories } from "../../lib/stories";
+import { REFS } from "../../lib/refs";
+import { MGMT_COLORS, SPECIES_ORDER } from "../../lib/palette";
+
+const lists = codelists();
+const base = import.meta.env.BASE_URL.replace(/\/$/, "");
+const mgmt = load("mgmt_categories_2025");
+const nmShare = (owner: string) => one(mgmt, { indicator: "share", mgmt_category: "non_managed", owner }).value;
+const rows = stories().filter((r) => r.story === "deadwood");
+
+const KINDS = ["standing_dead", "broken_lying", "decayed"] as const;
+const KIND_LABEL: Record<string, string> = {
+  standing_dead: "Kuivanud puud",
+  broken_lying: "Murdunud, lamapuud",
+  decayed: "Kõdupuit",
+};
+const perHa = (owner: "all" | "rmk" | "other", kind: string) =>
+  pick(rows, { owner, category: kind, species: "total", indicator: "volume_per_ha" });
+const vol = (owner: "all" | "rmk" | "other", kind: string, species = "total") =>
+  pick(rows, { owner, category: kind, species, indicator: "volume" });
+const share = (kind: string, species: string) =>
+  pick(rows, { owner: "all", category: kind, species, indicator: "share" }).value;
+
+const all = Object.fromEntries(KINDS.map((k) => [k, perHa("all", k).value]));
+const totalPerHa = KINDS.reduce((s, k) => s + all[k]!, 0);
+const rmkTotal = KINDS.reduce((s, k) => s + perHa("rmk", k).value, 0);
+const otherTotal = KINDS.reduce((s, k) => s + perHa("other", k).value, 0);
+
+// Species: build-time check of the sentence in step 4, so the text cannot drift from the data.
+const conifers = ["pine", "spruce"];
+const broadleaves = ["birch", "aspen", "black_alder", "grey_alder", "other"];
+for (const s of conifers) if (!(share("standing_dead", s) > share("broken_lying", s))) throw new Error(`${s}: standing share not larger`);
+for (const s of broadleaves) if (!(share("broken_lying", s) > share("standing_dead", s))) throw new Error(`${s}: lying share not larger`);
+
+const sp = (s: string) => label(lists, "species", s);
+const speciesData = SPECIES_ORDER.flatMap((s) =>
+  (["standing_dead", "broken_lying"] as const).map((k) => ({
+    x: sp(s),
+    series: k,
+    y: vol("all", k, s).value / 1000,
+  })),
+);
+
+const figures = [
+  {
+    id: "dw-categories",
+    title: `Surnud puitu on metsamaal keskmiselt ${fmt(totalPerHa, 1)} m³/ha`,
+    subtitle: "Kolm SMI surnud puidu kategooriat, m³ metsamaa hektari kohta, Eesti 2025",
+    spec: {
+      kind: "hbar-error",
+      xLabel: "m³/ha",
+      digits: 1,
+      data: KINDS.map((k) => ({ x: KIND_LABEL[k], y: all[k]! })),
+    },
+    table: {
+      columns: ["Kategooria", "m³/ha", "Tuhat m³", "Päritolu"],
+      rows: KINDS.map((k) => [
+        KIND_LABEL[k]!,
+        fmt(all[k]!, 1),
+        fmt(vol("all", k).value, 0),
+        k === "decayed" ? "SMI tabel 20 (otse)" : "tuletatud: tabel 20 ÷ metsamaa pindala",
+      ]),
+    },
+    provenance: "derived",
+    source: "SMI 2025 tabelid 5 ja 20; hektaritagavara = maht ÷ metsamaa pindala (2 360,2 tuh ha)",
+    summary: "Murdunud ja lamapuud moodustavad suurima osa, seejärel kuivanud puud ja kõdupuit.",
+  },
+  {
+    id: "dw-owners",
+    title: "Riigimetsas on surnud puitu hektari kohta rohkem kui teiste valdajate metsades",
+    subtitle: "m³ metsamaa hektari kohta, Eesti 2025, valdajarühma järgi",
+    spec: {
+      kind: "grouped-bar",
+      yLabel: "m³/ha",
+      digits: 1,
+      order: ["rmk", "other"],
+      colors: { rmk: MGMT_COLORS.non_managed!, other: MGMT_COLORS.commercial! },
+      labels: { rmk: "Riigimetskonnad (RMK)", other: "Teised valdajad" },
+      data: KINDS.flatMap((k) =>
+        (["rmk", "other"] as const).map((o) => ({ x: KIND_LABEL[k]!, series: o, y: perHa(o, k).value })),
+      ),
+    },
+    table: {
+      columns: ["Kategooria", "RMK m³/ha", "Teised valdajad m³/ha"],
+      rows: KINDS.map((k) => [KIND_LABEL[k]!, fmt(perHa("rmk", k).value, 1), fmt(perHa("other", k).value, 1)]),
+    },
+    provenance: "derived",
+    source: "SMI 2025 tabelid 5 ja 20; hektaritagavara arvutatud valdajarühma metsamaa pindalaga",
+    summary: "Kõigis kolmes kategoorias on riigimetskondade hektarikohane maht suurem.",
+  },
+  {
+    id: "dw-species",
+    title: "Kuuske ja mändi on surnud puidus kõige rohkem",
+    subtitle: "Surnud puidu maht puuliigiti, miljonit m³, Eesti 2025 (kõdupuit ei ole puuliigiti jaotatud)",
+    spec: {
+      kind: "grouped-bar",
+      yLabel: "mln m³",
+      digits: 2,
+      order: ["standing_dead", "broken_lying"],
+      colors: { standing_dead: "#0072B2", broken_lying: "#E69F00" },
+      labels: { standing_dead: "Kuivanud", broken_lying: "Murdunud ja lamapuud" },
+      data: speciesData,
+    },
+    table: {
+      columns: ["Puuliik", "Kuivanud, tuh m³", "Murdunud ja lamapuud, tuh m³"],
+      rows: SPECIES_ORDER.map((s) => [sp(s), fmt(vol("all", "standing_dead", s).value, 0), fmt(vol("all", "broken_lying", s).value, 0)]),
+    },
+    provenance: "smi_estimate",
+    source: "SMI 2025 tabel 20",
+    summary: "Kuusk on mõlemas kategoorias suurim, mänd on kuivanud puudes teisel kohal.",
+  },
+] as const;
+
+const fm = (n: number, d = 1) => fmt(n, d);
+const steps = [
+  {
+    fig: "dw-categories",
+    heading: "Surnud puit on metsa elupaik",
+    html: `<p>Surnud puit on paljudele seentele, putukatele, samblikele ja sammaldele elupaik ja toit. Stokland jt (2012) võtavad selle teema kokku raamatus <em>Biodiversity in Dead Wood</em> ning märgivad, et puitu asustavat liigirikkust ohustavad metsakadu, killustumine ja surnud puidu vähenemine majandatavates metsades [<a href="#v-stokland2012">1</a>].</p>
+<p>SMI 2025 järgi on Eesti metsamaal murdunud ja lamapuitu ${fm(all.broken_lying!)} m³/ha, kuivanud seisvat puitu ${fm(all.standing_dead!)} m³/ha ja kõdupuitu ${fm(all.decayed!)} m³/ha. Kolme kategooria summa on ${fm(totalPerHa)} m³/ha. <strong>Summeerimine on meie eeldus:</strong> tabel 20 ei ütle, et kategooriad on omavahel välistavad.</p>`,
+  },
+  {
+    fig: "dw-categories",
+    heading: "Mida SMI surnud puiduna loeb",
+    html: `<p>SMI välitööde juhendi (2023) järgi mõõdetakse kuivanud, murdunud ja lamapuud, mille läbimõõt rinnakõrgusel on vähemalt 4 cm ja millel on vähemalt küttepuidu väärtus. Kütteväärtuseta kõdupuit mõõdetakse siis, kui see on üle 15 cm jämedune ja vähemalt 1 m pikk.</p>
+<p>Seega jäävad hõlmamata peened ja tugevalt lagunenud tükid. <strong>Number ei ole otse võrreldav</strong> uuringutega, mis mõõdavad kogu surnud puitu ilma sellise alampiirita. Veel tuleb kontrollida, kas 2025. a välitööde definitsioon on sama mis 2023. a juhendis.</p>`,
+  },
+  {
+    fig: "dw-owners",
+    heading: "Riigimetsas on hektari kohta rohkem",
+    html: `<p>Riigimetskondade metsamaal on kolme kategooria summa ${fm(rmkTotal)} m³/ha, teiste valdajate metsamaal ${fm(otherTotal)} m³/ha.</p>
+<p>Põhjust ei saa sellest tabelist välja lugeda. Riigimetskondade metsamaast on mittemajandatavad metsad ${fm(nmShare("rmk"), 0)}%, teistel valdajatel ${fm(nmShare("other"), 0)}% (tabel 4), ja metsade vanuseline ning kasvukohatüüpide koosseis võib samuti erineda. Seetõttu ei ole vahe tõend majandamise mõjust.</p>
+<p>Hektarikohased arvud on meie jagatis. Tabel 20 ei anna mahtudele suhtelist viga, seega ei saa me vigu edasi arvutada.</p>`,
+  },
+  {
+    fig: "dw-species",
+    heading: "Okaspuid on rohkem kuivanud, lehtpuid lamapuuna",
+    html: `<p>Kuusk on kõige suurem nii kuivanud (${fm(vol("all", "standing_dead", "spruce").value / 1000, 1)} mln m³) kui ka murdunud ja lamapuidu (${fm(vol("all", "broken_lying", "spruce").value / 1000, 1)} mln m³) poolest. Mänd moodustab kuivanud puidu mahust ${fm(share("standing_dead", "pine"), 0)}% ja murdunud ning lamapuidu mahust ${fm(share("broken_lying", "pine"), 0)}%.</p>
+<p>Üldine muster: mänd ja kuusk moodustavad suurema osa kuivanud puudest kui lamapuidust, lehtpuudel (kask, haab, sanglepp, hall lepp ja teised) on vastupidi. Tabel ei selgita põhjust (näiteks suremuse tüüpi või lagunemiskiirust).</p>`,
+  },
+  {
+    fig: "dw-categories",
+    heading: "Mis see tähendab elurikkusele?",
+    html: `<p>Müller ja Bütler (2010) kogusid 36 Euroopa metsade kriitilist väärtust. Boreaalsetes ja madalikumetsades jäävad need vahemikku 10–80 m³/ha, okasmetsades on kõige sagedasem väärtus 20–30 m³/ha [<a href="#v-muller2010">2</a>]. Need on elupaigalävendid, mitte eesmärgid, ja nad sõltuvad metsatüübist ning mõõtmismeetodist.</p>
+<p>Meie ${fm(totalPerHa)} m³/ha jääb samasse suurusjärku, aga <strong>võrdlust ei tohi teha</strong>: SMI mõõdab alampiiriga (vt eelmist sammu) ja läved on mõeldud kogu surnud puidule.</p>
+<p>Kontekstiks: ICP Forests 1. taseme andmestikus oli riikide keskmine surnud puit 5,6–33,1 m³/ha ja kõigi riikide keskmine 15,8 m³/ha (mõõdetud 2006–2008) [<a href="#v-puletti2019">3</a>]. Läänetaiga elupaigatüübi *9010 100 Natura-prooviala uuringus Ida-Eestis oli lamapuitu umbes 41–44 m³/ha [<a href="#v-poldveer2025">4</a>]. Lahemaa rahvuspargi läänetaiga hindamisel ei olnud umbes 32%-l vanametsa klassist olulist hulka jämedat surnud puitu (lävi üle 5 m³/ha) [<a href="#v-lahemaa2018">5</a>]. Kõik need on teise meetodi ja valimiga tulemused, mitte SMI.</p>`,
+  },
+  {
+    fig: "dw-categories",
+    heading: "Mida see leht veel ei näita",
+    html: `<p>Tabelis 20 on ainult 2025. aasta läbilõige. <strong>Suundumust ei saa sellest välja lugeda.</strong> Samuti puudub jaotus kasvukohatüübi, vanuseklassi või kaitsekategooria järgi. Need lisanduvad, kui vastavad SMI tabelid on lehel olemas.</p>
+<p>Hinnangu vea saab täpsemalt anda, kui KAUR kinnitab, kuidas surnud puidu mahtude viga on arvutatud.</p>`,
+  },
+];
+const refKeys = ["stokland2012", "muller2010", "puletti2019", "poldveer2025", "lahemaa2018"];
+---
+
+<Base title="Surnud puit" description="Kui palju surnud puitu on Eesti metsamaal ja kuidas see jaguneb: SMI 2025 tabel 20 koos piirangutega.">
+  <section class="wrap hero-s">
+    <p><a href={`${base}/lood/`}>← Kõik lood</a></p>
+    <p class="badge">Lugu · SMI 2025 tabel 20</p>
+    <h1>Surnud puit Eesti metsas</h1>
+    <p class="lead">Kuivanud, murdunud ja lamapuud ning kõdupuit on metsa elurikkuse oluline tingimus. Siin on näha, kui palju seda SMI 2025 järgi on ja mida see arv ei tähenda.</p>
+  </section>
+  <div class="wrap">
+    <Scrolly figures={figures as any} steps={steps} />
+
+    <section class="after">
+      <h2>Joonised tabelitena</h2>
+      {figures.map((f) => <Figure {...(f as any)} id={`${f.id}-t`} tableOnly />)}
+    </section>
+
+    <section class="after">
+      <h2>Kirjandus</h2>
+      <p class="muted">Allikad on avatud ja kontrollitud 2026-12-18. Leheküljel on kasutatud ainult seda, mida kokkuvõte või avaleht kinnitas.</p>
+      <ol class="refs">
+        {refKeys.map((k) => <li id={`v-${k}`}>{REFS[k]!.text} <a href={REFS[k]!.url}>{REFS[k]!.url}</a></li>)}
+      </ol>
+    </section>
+  </div>
+</Base>
+
+<style>
+  .hero-s { padding-top: 32px; }
+  .after { max-width: var(--measure); margin-top: 48px; display: grid; gap: 24px; }
+  .after :global(.fig) { max-width: 100%; }
+  .refs li { margin-bottom: 8px; overflow-wrap: anywhere; }
+</style>

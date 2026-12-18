@@ -1,0 +1,77 @@
+---
+/**
+ * Scrollytelling block: text steps scroll past a sticky figure panel; the figure that
+ * belongs to the step in view is shown. Without JavaScript, or on narrow screens, all
+ * figures are simply stacked, so nothing depends on the scroll effect. Every figure is
+ * also available as a table (see the `tableOnly` copy rendered after the story).
+ */
+import Figure from "./Figure.astro";
+
+type FigureProps = Parameters<typeof Figure>[0];
+interface Step {
+  fig: string;
+  heading: string;
+  /** Trusted, author-written HTML. */
+  html: string;
+}
+interface Props {
+  figures: FigureProps[];
+  steps: Step[];
+}
+const { figures, steps } = Astro.props;
+---
+
+<div class="scrolly" data-scrolly>
+  <ol class="steps">
+    {steps.map((s, i) => (
+      <li class="step" data-fig={s.fig} data-first={i === 0 ? "" : undefined}>
+        <h2>{s.heading}</h2>
+        <div set:html={s.html} />
+      </li>
+    ))}
+  </ol>
+  <div class="stage">
+    <div class="stack">
+      {figures.map((f, i) => (
+        <div class:list={["slot", { active: i === 0 }]} data-slot={f.id}>
+          <Figure {...f} />
+        </div>
+      ))}
+    </div>
+  </div>
+</div>
+
+<style>
+  .scrolly { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: 40px; align-items: start; }
+  .steps { list-style: none; margin: 0; padding: 0; }
+  .step { min-height: 70vh; padding: 8px 0 40px; max-width: var(--measure); }
+  .step h2 { margin-top: 24px; font-size: 1.35rem; }
+  .stage { position: sticky; top: 76px; align-self: start; }
+  .stack { display: grid; }
+  .slot { grid-area: 1 / 1; min-width: 0; }
+  :global(.js) .slot { visibility: hidden; opacity: 0; transition: opacity 0.25s; }
+  :global(.js) .slot.active { visibility: visible; opacity: 1; }
+  @media (max-width: 900px) {
+    .scrolly { grid-template-columns: 1fr; }
+    .step { min-height: 0; }
+    .stage { position: static; order: 2; }
+    .stack { display: flex; flex-direction: column; gap: 24px; }
+    :global(.js) .slot, :global(.js) .slot.active { visibility: visible; opacity: 1; }
+  }
+</style>
+
+<script>
+  document.documentElement.classList.add("js");
+  const root = document.querySelector<HTMLElement>("[data-scrolly]");
+  if (root) {
+    const slots = [...root.querySelectorAll<HTMLElement>("[data-slot]")];
+    const show = (id: string) => slots.forEach((s) => s.classList.toggle("active", s.dataset.slot === id));
+    const io = new IntersectionObserver(
+      (entries) => {
+        for (const e of entries) if (e.isIntersecting) show((e.target as HTMLElement).dataset.fig!);
+      },
+      { rootMargin: "-40% 0px -50% 0px" },
+    );
+    root.querySelectorAll(".step").forEach((s) => io.observe(s));
+  }
+</script>
