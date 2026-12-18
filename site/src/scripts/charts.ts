@@ -202,7 +202,7 @@ function hbarError(spec: Spec, width: number) {
   const sorted = [...spec.data].sort((a, b) => b.y - a.y);
   return Plot.plot({
     ...base(width),
-    marginLeft: 130,
+    marginLeft: 170,
     height: sorted.length * 26 + 50,
     x: { label: spec.xLabel ?? null, grid: true, tickFormat: (d: number) => fmt(d, 0) },
     y: { label: null, domain: sorted.map((d) => String(d.x)) },
@@ -231,8 +231,8 @@ function groupedBar(spec: Spec, width: number) {
   const cats = [...new Set(spec.data.map((d) => String(d.x)))];
   return Plot.plot({
     ...base(width),
-    height: 340,
-    marginBottom: 64,
+    height: 376,
+    marginBottom: 100,
     x: { axis: null, domain: spec.order },
     fx: { label: spec.xLabel ?? null, domain: cats, padding: 0.15, tickRotate: -45 },
     y: { label: spec.yLabel ?? null, grid: true, tickFormat: (d: number) => fmt(d, 0) },

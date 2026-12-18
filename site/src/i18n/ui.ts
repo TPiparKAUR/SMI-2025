@@ -9,7 +9,7 @@ const et = {
   skip: "Liigu sisu juurde",
   navLabel: "Peamenüü",
   langSwitch: "Language",
-  nav: { home: "Ülevaade", explorer: "Andmete uurija", methodology: "Metoodika", data: "Andmed" },
+  nav: { stories: "Lood", home: "Ülevaade", explorer: "Andmete uurija", methodology: "Metoodika", data: "Andmed" },
   footerSource:
     'Andmed: Keskkonnaagentuur, <a href="https://keskkonnaportaal.ee/et/teemad/mets/metsastatistika-sh-smi">statistiline metsainventuur (SMI) 2025</a>.',
   footerEstimates: "SMI tulemused on statistilised hinnangud. Kõik numbrid on koos veaga leitavad",
@@ -18,6 +18,7 @@ const et = {
   footerNoTracking: "Leht ei kasuta küpsiseid ega jälgimist.",
   badgeEstimate: "Statistiline hinnang",
   badgeRecomputed: "Statistiline hinnang · arvutatud 2025. a meetodiga",
+  badgeDerived: "Tuletatud näitaja · SMI hinnangute jagatis, viga arvutamata",
   source: "Allikas",
   showTable: "Näita tabelina",
   relError: "suhteline viga",
@@ -33,7 +34,7 @@ const en: Strings = {
   skip: "Skip to content",
   navLabel: "Main menu",
   langSwitch: "Keel",
-  nav: { home: "Overview", explorer: "Data explorer", methodology: "Methodology", data: "Data" },
+  nav: { stories: "Stories (in Estonian)", home: "Overview", explorer: "Data explorer", methodology: "Methodology", data: "Data" },
   footerSource:
     'Data: Estonian Environment Agency (Keskkonnaagentuur), <a href="https://keskkonnaportaal.ee/et/teemad/mets/metsastatistika-sh-smi">National Forest Inventory (NFI, Estonian SMI) 2025</a>. The source portal is in Estonian.',
   footerEstimates: "NFI results are statistical estimates. Every number is available with its error on the",
@@ -42,6 +43,7 @@ const en: Strings = {
   footerNoTracking: "This site uses no cookies or tracking.",
   badgeEstimate: "Statistical estimate",
   badgeRecomputed: "Statistical estimate · computed with the 2025 method",
+  badgeDerived: "Derived indicator · ratio of SMI estimates, error not computed",
   source: "Source",
   showTable: "Show as table",
   relError: "relative error",
