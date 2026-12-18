@@ -43,6 +43,7 @@ chart data colours, not text colours. They are used as fills/lines only and ever
 | `dl.defs` | Glossary: `<dt>` term, `<dd>` meaning |
 | `.media-frame` | 16:9 iframe (e.g. video embed) |
 | `table.data` | Numeric tables, tabular figures, text left / numbers right |
+| `.chart-export` | Per-chart download row (CSV/SVG/PNG, copy link); `.is-dim` dims non-highlighted series marks |
 | `.chart-tip` | Tooltip surface: uses `--tooltip-*`, contrast ≥ 7:1 (charts.ts owns its use) |
 | `.lead`, `.muted`, `.num`, `.prose`, `.wrap`, `.grid-2`, `.grid-kpi` | Typography and layout helpers |
 

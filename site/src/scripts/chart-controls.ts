@@ -86,7 +86,11 @@ function el<K extends keyof HTMLElementTagNameMap>(
 }
 
 /** Legend buttons and year selectors. `onChange` re-renders the chart. */
-export function buildToolbar(state: ViewState, onChange: () => void): HTMLElement | null {
+export function buildToolbar(
+  state: ViewState,
+  onChange: () => void,
+  onHighlight: (series: string | null) => void = () => {},
+): HTMLElement | null {
   const t = text();
   const { spec } = state;
   const bar = el("div", { class: "chart-controls" });
@@ -104,6 +108,12 @@ export function buildToolbar(state: ViewState, onChange: () => void): HTMLElemen
         swatch,
         label,
       );
+      if (!off) {
+        btn.addEventListener("pointerenter", () => onHighlight(s));
+        btn.addEventListener("pointerleave", () => onHighlight(null));
+        btn.addEventListener("focus", () => onHighlight(s));
+        btn.addEventListener("blur", () => onHighlight(null));
+      }
       btn.addEventListener("click", () => {
         if (off) state.hidden.delete(s);
         else if (state.hidden.size < seriesOf(spec).length - 1) state.hidden.add(s);
@@ -194,6 +204,7 @@ export function addKeyboard(wrap: HTMLElement, chart: Element, state: ViewState,
       const pos = scale.apply(/^\d+$/.test(x) ? Number(x) : x) + (scale.bandwidth ? scale.bandwidth / 2 : 0);
       const h = Number(svg.getAttribute("height") ?? 300);
       marker = document.createElementNS("http://www.w3.org/2000/svg", "line");
+      marker.setAttribute("class", "chart-marker");
       for (const [k, v] of Object.entries({ x1: pos, x2: pos, y1: 0, y2: h, stroke: "currentColor", "stroke-width": 1.5, "stroke-dasharray": "4 3", opacity: 0.7, "pointer-events": "none" }))
         marker.setAttribute(k, String(v));
       svg.append(marker);
@@ -231,4 +242,87 @@ function spec_xs(spec: Spec, data: Point[]): string[] {
   if (order) return order.filter((c) => seen.includes(c));
   if (spec.kind === "hbar-error") return [...data].sort((a, b) => b.y - a.y).map((d) => String(d.x));
   return numericYears(spec).length ? seen.sort((a, b) => Number(a) - Number(b)) : seen;
+}
+
+/* ---------- series highlight ---------- */
+
+const norm = (c: string | null): string => (c ?? "").trim().toLowerCase();
+
+/**
+ * Tag every non-text mark with the series it belongs to (matched on its fill or stroke colour,
+ * which is unique per series in the palette) so that a series can be highlighted and the rest dimmed.
+ * Returns a function that highlights one series, or clears the highlight when given null.
+ */
+export function enableHighlight(svg: SVGSVGElement | null, spec: Spec, visible: string[]): (series: string | null) => void {
+  if (!svg || visible.length < 2 || spec.kind === "hbar-error") return () => {};
+  const byColor = new Map<string, string>();
+  for (const s of visible) byColor.set(norm(spec.colors?.[s] ?? "#0B6E4F"), s);
+  const marks: SVGElement[] = [];
+  svg.querySelectorAll<SVGElement>("[fill], [stroke]").forEach((node) => {
+    if (node.closest('[aria-label="tip"]') || node.tagName.toLowerCase() === "text") return;
+    const series = byColor.get(norm(node.getAttribute("stroke"))) ?? byColor.get(norm(node.getAttribute("fill")));
+    if (!series) return;
+    node.setAttribute("data-ser", series);
+    marks.push(node);
+  });
+  const set = (series: string | null) => {
+    svg.toggleAttribute("data-hl", series !== null);
+    for (const m of marks) m.classList.toggle("is-dim", series !== null && m.getAttribute("data-ser") !== series);
+  };
+  svg.addEventListener("pointerover", (e) => {
+    const hit = (e.target as Element | null)?.closest("[data-ser]");
+    if (hit) set(hit.getAttribute("data-ser"));
+  });
+  svg.addEventListener("pointerleave", () => set(null));
+  return set;
+}
+
+/* ---------- state in the URL ---------- */
+
+const key = (id: string, name: string) => `${id}.${name}`;
+
+/** Read `<id>.hide`, `<id>.from`, `<id>.to` from the query string into the view state. */
+export function loadUrlState(id: string, state: ViewState): void {
+  const q = new URLSearchParams(location.search);
+  const known = new Set(seriesOf(state.spec));
+  const hide = (q.get(key(id, "hide")) ?? "").split(",").filter((s) => known.has(s));
+  if (hide.length && hide.length < known.size) for (const s of hide) state.hidden.add(s);
+  if (hasRange(state.spec)) {
+    const years = numericYears(state.spec);
+    const num = (n: string) => {
+      const v = Number(q.get(key(id, n)));
+      return q.has(key(id, n)) && years.includes(v) ? v : undefined;
+    };
+    state.from = num("from");
+    state.to = num("to");
+    if (state.from !== undefined && state.to !== undefined && state.from > state.to) {
+      state.from = undefined;
+      state.to = undefined;
+    }
+  }
+}
+
+/** Write the non-default selection back with replaceState (no history entries). */
+export function saveUrlState(id: string, state: ViewState): void {
+  const q = new URLSearchParams(location.search);
+  for (const n of ["hide", "from", "to"]) q.delete(key(id, n));
+  if (state.hidden.size) q.set(key(id, "hide"), [...state.hidden].join(","));
+  if (state.from !== undefined) q.set(key(id, "from"), String(state.from));
+  if (state.to !== undefined) q.set(key(id, "to"), String(state.to));
+  const qs = q.toString();
+  history.replaceState(history.state, "", `${location.pathname}${qs ? `?${qs}` : ""}${location.hash}`);
+  syncLangLink();
+}
+
+/** Keep the ET/EN switch on the same chart selection. */
+export function syncLangLink(): void {
+  const a = document.querySelector<HTMLAnchorElement>("li.lang a");
+  if (!a) return;
+  a.dataset.base ??= a.getAttribute("href") ?? "";
+  a.setAttribute("href", `${a.dataset.base}${location.search}`);
+}
+
+/** Absolute link to this chart with its current selection. */
+export function shareUrl(id: string): string {
+  return `${location.origin}${location.pathname}${location.search}#${id}-title`;
 }

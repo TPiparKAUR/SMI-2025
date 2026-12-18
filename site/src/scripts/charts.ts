@@ -5,7 +5,8 @@
  */
 import * as Plot from "@observablehq/plot";
 import { fmt } from "../lib/format";
-import { addKeyboard, buildToolbar, visibleData, type ViewState } from "./chart-controls";
+import { addKeyboard, buildToolbar, enableHighlight, loadUrlState, saveUrlState, seriesOf, syncLangLink, visibleData, type ViewState } from "./chart-controls";
+import { buildExport } from "./chart-export";
 
 interface Point {
   x: number | string;
@@ -311,6 +312,7 @@ export function renderSpec(el: HTMLElement, spec: Spec): void {
   let state = states.get(el);
   if (!state || state.spec !== spec) {
     state = { spec, hidden: new Set() };
+    if (el.dataset.chart) loadUrlState(el.dataset.chart, state);
     states.set(el, state);
   }
   // The container used to be a role="img" with the chart summary; the interactive wrapper
@@ -323,7 +325,10 @@ export function renderSpec(el: HTMLElement, spec: Spec): void {
   const focused = document.activeElement instanceof HTMLElement && el.contains(document.activeElement)
     ? document.activeElement.getAttribute("data-ctl")
     : null;
-  const rerender = () => renderSpec(el, spec);
+  const rerender = () => {
+    if (el.dataset.chart) saveUrlState(el.dataset.chart, state);
+    renderSpec(el, spec);
+  };
   const view: Spec = { ...spec, data: visibleData(state) };
   const width = Math.max(280, Math.floor(el.clientWidth));
   const chart = RENDERERS[spec.kind](view, width);
@@ -335,8 +340,11 @@ export function renderSpec(el: HTMLElement, spec: Spec): void {
   if (label) wrap.dataset.label = label;
   wrap.append(chart);
   const readout = addKeyboard(wrap, chart, state, view.data);
-  const toolbar = buildToolbar(state, rerender);
-  el.replaceChildren(...(toolbar ? [toolbar] : []), wrap, readout);
+  const svg = chart instanceof SVGSVGElement ? chart : chart.querySelector("svg");
+  const highlight = enableHighlight(svg, spec, seriesOf(spec).filter((s) => !state.hidden.has(s)));
+  const toolbar = buildToolbar(state, rerender, highlight);
+  const actions = buildExport(el, { ...state, spec }, () => svg);
+  el.replaceChildren(...(toolbar ? [toolbar] : []), wrap, readout, actions);
   if (focused) el.querySelector<HTMLElement>(`[data-ctl="${CSS.escape(focused)}"]`)?.focus();
 }
 
@@ -359,6 +367,7 @@ let started = false;
 export function renderAll(): void {
   if (started) return;
   started = true;
+  syncLangLink();
   const els = [...document.querySelectorAll<HTMLElement>("[data-chart]")];
   els.forEach(renderOne);
   let timer: number | undefined;
