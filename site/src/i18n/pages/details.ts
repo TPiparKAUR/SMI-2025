@@ -36,7 +36,7 @@ const et = {
   v1Axis: "mln m³",
   v1Peak: (y: number) => `tipp ${y}`,
   v1ErrLabel: "2025. a viga",
-  v1Window: "SMI 2025 aken (2021–2025)",
+  v1Window: "Viie aasta aken (eeldus, D10)",
   v1Note: (err: string, abs: string) =>
     `Veariba (±${err} % ehk ±${abs} mln m³) on allika suhteline viga ainult 2025. a hinnangul. Teiste aastate veahinnangut tulemustes ei ole, seega aegrea ebakindlusriba ei ole joonistatud. Viga ei ole teisendatud usaldusvahemikuks (definitsioon avatud, D2). Aastad kattuvad viieaastases aknas, seega naaberaastad ei ole sõltumatud.`,
   v1Cols: ["Aasta", "Tagavara, mln m³"],
@@ -175,7 +175,7 @@ const en: S = {
   v1Axis: "million m³",
   v1Peak: (y) => `peak ${y}`,
   v1ErrLabel: "2025 error",
-  v1Window: "NFI 2025 window (2021–2025)",
+  v1Window: "Five-year window (assumed, D10)",
   v1Note: (err, abs) =>
     `The error bar (±${err} % or ±${abs} million m³) is the source's relative error for the 2025 estimate only. The results contain no error estimate for other years, so no uncertainty band is drawn on the time series. The error is not converted into a confidence interval (definition open, D2). Years overlap within the five-year window, so neighbouring years are not independent.`,
   v1Cols: ["Year", "Growing stock, million m³"],
