@@ -151,5 +151,19 @@ code { font-family: var(--font-mono); font-size: 0.9em; background: var(--bg-sof
 .chart-plot:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; border-radius: 4px; }
 .chart-readout { min-height: 1.5em; margin: 6px 0 0; font-size: 0.92rem; font-weight: 600; }
 
+/* Series highlight: dim the other marks (never text) while a legend item or mark is hovered or focused. */
+.chart-plot svg [data-ser].is-dim { opacity: 0.18; }
+.chart-plot svg [data-ser] { transition: opacity 120ms; }
+@media (prefers-reduced-motion: reduce) { .chart-plot svg [data-ser] { transition: none; } }
+
+/* Per-chart export row. */
+.chart-export { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 10px; margin: 8px 0 0; font-size: var(--text-sm, 0.9rem); }
+.chart-export button {
+  font: inherit; color: var(--ink); background: var(--bg); border: 1px solid var(--rule-strong, var(--rule));
+  border-radius: var(--radius-sm, 6px); padding: 4px 12px; min-height: 32px; cursor: pointer;
+}
+.chart-export button:hover { background: var(--accent-soft); }
+.chart-export-status { flex-basis: 100%; min-height: 1.2em; font-size: var(--text-sm, 0.9rem); }
+
 /* Every scrollable table wrapper scrolls inside itself; views may refine max-height. */
 .table-scroll { overflow-x: auto; max-width: 100%; }
