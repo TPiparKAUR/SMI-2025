@@ -1,7 +1,10 @@
 ---
 import { fmt } from "../lib/format";
+import { useUi } from "../i18n/ui";
+import { langOf, type Lang } from "../i18n/routes";
 
 interface Props {
+  lang?: Lang;
   label: string;
   value: number;
   unit: string;
@@ -10,12 +13,14 @@ interface Props {
   note?: string;
 }
 const { label, value, unit, digits = 1, relError, note } = Astro.props;
+const lang = Astro.props.lang ?? langOf(Astro.url.pathname);
+const ui = useUi(lang);
 ---
 
 <div class="kpi">
   <p class="label">{label}</p>
-  <p class="value num">{fmt(value, digits)} <span class="unit">{unit}</span></p>
-  {relError !== undefined && <p class="err num">suhteline viga ±{fmt(relError, 1)}%</p>}
+  <p class="value num">{fmt(value, digits, lang)} <span class="unit">{unit}</span></p>
+  {relError !== undefined && <p class="err num">{ui.relError} ±{fmt(relError, 1, lang)}%</p>}
   {note && <p class="note-small">{note}</p>}
 </div>
 
