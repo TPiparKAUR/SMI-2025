@@ -26,7 +26,11 @@ def test_primary_forest_area(records: list[dict]) -> None:
 
 def test_deadwood_per_ha_is_derived_and_plausible(records: list[dict]) -> None:
     kw = {"story": "deadwood", "owner": "all", "species": "total", "category": "broken_lying"}
-    hit = next(r for r in records if r["indicator"] == "volume_per_ha" and all(r[k] == v for k, v in kw.items()))
+    hit = next(
+        r
+        for r in records
+        if r["indicator"] == "volume_per_ha" and all(r[k] == v for k, v in kw.items())
+    )
     assert hit["provenance"] == "derived"
     assert hit["value"] == pytest.approx(22582.13 / 2360.2, rel=1e-3)
 
