@@ -8,6 +8,7 @@
   hinnang, et see on suhteline viga, oli vale). Andmestikud `age_species_2025`,
   `stock_per_ha_age_2025`, `tree_species_stock_2025` said lisaridu.
 
+- Leht „Detailid“ (`/detailid/`, `/en/details/`): tagavara ja 2025. a viga, muutus vs vea suurusjärk, raie/tagavara/juurdekasv (ajutine), meetodimuutuse kohatäitja, omand, viga näitajati, aruandluse maatriks; katvusmaatriks `docs/personas/coverage.md`.
 - KKK ja aruandluse vastavustabel (metoodika §8–9), raie ja tagavara tabel avalehel, prindivaade ja pealkirjade püsilingid.
 
 - Staatuse ja vastutuse lõik, versiooniriba, andmelitsentsi kohatäitja, avatud otsuste fail; ausamad pealkirjad ja vea selgitus.

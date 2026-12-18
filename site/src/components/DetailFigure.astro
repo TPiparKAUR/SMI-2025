@@ -1,0 +1,66 @@
+---
+/**
+ * Server-rendered SVG figure for the "Details" page: title that states the finding, subtitle with
+ * measure and unit, provenance badges, source, and the same numbers as an accessible table.
+ * Needs no JavaScript; text colour follows the theme through `currentColor`.
+ */
+import { useUi } from "../i18n/ui";
+import { langOf, type Lang } from "../i18n/routes";
+
+interface Badge {
+  text: string;
+  tone?: "estimate" | "recomputed" | "provisional" | "unverified";
+}
+interface Props {
+  lang?: Lang;
+  id: string;
+  title: string;
+  subtitle: string;
+  summary: string;
+  badges: Badge[];
+  source: string;
+  note?: string;
+  table?: { columns: string[]; rows: (string | number)[][] };
+}
+const { id, title, subtitle, summary, badges, source, note, table } = Astro.props;
+const lang = Astro.props.lang ?? langOf(Astro.url.pathname);
+const ui = useUi(lang);
+---
+
+<figure class="dfig" id={id} aria-labelledby={`${id}-title`}>
+  <h3 id={`${id}-title`}>{title}</h3>
+  <p class="sub muted">{subtitle}</p>
+  <div class="canvas" role="img" aria-label={`${title}. ${summary}`}><slot /></div>
+  {note && <p class="note-line">{note}</p>}
+  <figcaption>
+    {badges.map((b) => <span class:list={["badge", b.tone]}>{b.text}</span>)}
+    <span class="muted">{ui.source}: {source}</span>
+  </figcaption>
+  {table && (
+    <details>
+      <summary>{ui.showTable}</summary>
+      <div class="table-scroll">
+        <table class="data">
+          <thead><tr>{table.columns.map((c) => <th scope="col">{c}</th>)}</tr></thead>
+          <tbody>
+            {table.rows.map((r) => <tr>{r.map((v, i) => (i === 0 ? <th scope="row">{v}</th> : <td>{v}</td>))}</tr>)}
+          </tbody>
+        </table>
+      </div>
+    </details>
+  )}
+</figure>
+
+<style>
+  .dfig { margin: 0 0 24px; padding: 20px; border: 1px solid var(--rule); border-radius: var(--radius); background: var(--bg); min-width: 0; }
+  h3 { margin: 0; }
+  .sub { margin: 4px 0 12px; font-size: 0.92rem; }
+  .canvas { width: 100%; overflow-x: auto; }
+  .canvas > :global(svg) { display: block; width: 100%; height: auto; min-width: 320px; font-family: inherit; }
+  .note-line { margin: 10px 0 0; font-size: 0.9rem; color: var(--ink-soft); }
+  figcaption { display: flex; flex-wrap: wrap; gap: 8px 12px; align-items: center; font-size: 0.85rem; margin-top: 10px; }
+  .badge.recomputed, .badge.provisional, .badge.unverified { background: var(--warn-soft); }
+  details { margin-top: 10px; font-size: 0.9rem; }
+  summary { cursor: pointer; color: var(--accent); }
+  .table-scroll { overflow-x: auto; max-height: 320px; overflow-y: auto; margin-top: 8px; }
+</style>
