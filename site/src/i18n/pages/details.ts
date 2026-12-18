@@ -75,7 +75,7 @@ const et = {
   v4Summary: "Joonisel on uus tagavara aegrida. Vana, varem avaldatud rida puudub ja selle koht on märgitud kohatäitjaga.",
   v4New: "uus rida (2025. a meetod)",
   v4Old: "vana rida (varem avaldatud): andmed puuduvad",
-  v4Placeholder: "KAUR peab andma vana rea (D3)",
+  v4Placeholder: "Vana rida ei ole kättesaadav (D3)",
   v4Note:
     "Vana ja uue rea vahe oleks vastus küsimusele „miks 2025. a numbrid erinevad“. Ettekandes on see joonis olemas, aga selle andmeid meile ei ole antud. Kuni selleni ei näita sait vahet.",
   v4Source: "SMI 2025 tulemused, tabel 25; vana rida: puudub",
@@ -136,7 +136,7 @@ const et = {
   v7Note: "Maatriks on lugemisjuhis, mitte vastavustabel. Enne aruandluses kasutamist tuleb kontrollida mõisted raamistiku kehtivast juhendist ja kinnitada, et numbrid ühtivad esitatuga.",
   // V7 landuse
   v8Title: "Maakasutuse muutuste voog: andmed puuduvad",
-  v8Html: `LULUCF-aruandluse maakasutuse muutuste maatriks (7 kategooriat, vt Tartu Ülikooli 2024. a lõpparuanne) ei ole tulemuste failis ega meile kättesaadav. Joonist ei ole mõtet teha ilma andmeteta. Kui KAUR otsustab selle avalikustada (D7), tuleb siia vooskeem kategooriate vahelisest üleminekust.`,
+  v8Html: `LULUCF-aruandluse maakasutuse muutuste maatriks (7 kategooriat, vt Tartu Ülikooli 2024. a lõpparuanne) ei ole tulemuste failis ega meile kättesaadav. Joonist ei ole mõtet teha ilma andmeteta. Kui maatriks avalikustatakse, tuleb siia vooskeem kategooriate vahelisest üleminekust.`,
   statusPlaceholder: "Seisund: kohatäitja",
   back: "Tagasi ülevaatesse",
 };
@@ -211,7 +211,7 @@ const en: S = {
   v4Summary: "The figure shows the new growing stock series. The old, previously published series is missing and its place is marked with a placeholder.",
   v4New: "new series (2025 method)",
   v4Old: "old series (previously published): data missing",
-  v4Placeholder: "KAUR must supply the old series (D3)",
+  v4Placeholder: "Old series not available (D3)",
   v4Note:
     "The gap between the old and the new series would answer the question \"why do the 2025 numbers differ\". The presentation contains this figure, but we have not been given its data. Until then the site does not show the gap.",
   v4Source: "NFI 2025 results, table 25; old series: not available",
@@ -267,7 +267,7 @@ const en: S = {
   v7Source: "Methodology, section \"Link to international reporting\"; definitions unverified (D9)",
   v7Note: "The matrix is a reading aid, not a correspondence table. Before use in reporting, check the concepts against the framework's current guidance and confirm that the numbers match what was submitted.",
   v8Title: "Land-use change flow: data missing",
-  v8Html: `The land-use change matrix for LULUCF reporting (7 categories, see the University of Tartu 2024 final report) is neither in the results file nor available to us. A figure without data would be pointless. If KAUR decides to publish it (D7), a flow diagram of transitions between categories will go here.`,
+  v8Html: `The land-use change matrix for LULUCF reporting (7 categories, see the University of Tartu 2024 final report) is neither in the results file nor available to us. A figure without data would be pointless. If the matrix is published, a flow diagram of transitions between categories will go here.`,
   statusPlaceholder: "Status: placeholder",
   back: "Back to the overview",
 };

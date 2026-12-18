@@ -68,7 +68,7 @@ const x = addenda(lang);
     <div class="prose"><Fragment set:html={t.fiveHtml} /></div>
     <figure class="diagram wide">
       <svg viewBox="0 0 720 150" role="img" aria-label={t.fiveAria}>
-        {[2020, 2021, 2022, 2023, 2024, 2025].map((y, i) => (
+        {t.fiveYears.map((y, i) => (
           <text x={150 + i * 95 + 42} y="22" text-anchor="middle" font-size="13" fill="currentColor">{y}</text>
         ))}
         <text x="10" y="64" font-size="14" font-weight="600" fill="currentColor">{t.smi24}</text>
