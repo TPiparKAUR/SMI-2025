@@ -42,7 +42,7 @@ const otherLang: Lang = lang === "et" ? "en" : "et";
     {alternates.length > 0 && <link rel="alternate" hreflang="x-default" href={`${site}${path(route!, "et")}`} />}
   </head>
   <body>
-    <a class="sr-only" href="#sisu">{ui.skip}</a>
+    <a class="skip" href="#sisu">{ui.skip}</a>
     <header class="site-header">
       <div class="wrap bar">
         <a class="brand" href={path("home", lang)}>{ui.siteName}</a>

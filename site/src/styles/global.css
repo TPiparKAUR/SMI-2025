@@ -7,6 +7,7 @@
   --rule: #d9dfdb;
   --accent: #0b6e4f;
   --accent-soft: #e3f1eb;
+  --on-accent: #ffffff;
   --warn-soft: #fff4dc;
   --radius: 10px;
   --space: 8px;
@@ -25,6 +26,7 @@
     --rule: #2e3832;
     --accent: #5cc79d;
     --accent-soft: #1d3329;
+    --on-accent: #0b1410;
     --warn-soft: #3a3020;
   }
 }
@@ -74,6 +76,13 @@ table.data thead th { font-weight: 600; color: var(--ink-soft); }
   position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px;
   overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0;
 }
+
+.skip {
+  position: absolute; left: 8px; top: -100px; z-index: 100;
+  padding: 10px 16px; border-radius: 8px; background: var(--accent); color: var(--on-accent);
+  font-weight: 600; text-decoration: none;
+}
+.skip:focus { top: 8px; }
 
 @media (prefers-reduced-motion: reduce) {
   * { animation: none !important; transition: none !important; }
