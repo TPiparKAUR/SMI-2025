@@ -1,28 +1,5 @@
 ---
-import Base from "../../layouts/Base.astro";
-const base = import.meta.env.BASE_URL.replace(/\/$/, "");
+import Stories from "../../views/Stories.astro";
 ---
 
-<Base title="Lood" description="Lood SMI 2025 andmetest: surnud puit ja elurikkuse tingimused.">
-  <section class="wrap">
-    <h1>Lood</h1>
-    <p class="lead">Lühikesed jutustused, kus tekst ja joonis liiguvad koos. Iga number on SMI 2025 hinnang või sellest tuletatud ja on märgitud.</p>
-    <div class="grid grid-2">
-      <a class="card" href={`${base}/lood/surnud-puit/`}>
-        <h2>Surnud puit Eesti metsas</h2>
-        <p>Kuivanud, murdunud ja lamapuud ning kõdupuit: kui palju, kus ja miks ei saa seda lävenditega võrrelda.</p>
-      </a>
-      <a class="card" href={`${base}/lood/elurikkus/`}>
-        <h2>Elurikkuse tingimused</h2>
-        <p>Looduslikkus, majanduskategooria, vanad puistud ja kahjustused: mida SMI elurikkuse kohta ütleb ja mida mitte.</p>
-      </a>
-    </div>
-  </section>
-</Base>
-
-<style>
-  .card { display: block; padding: 20px; border: 1px solid var(--rule); border-radius: var(--radius); text-decoration: none; color: var(--ink); }
-  .card:hover { background: var(--bg-soft); }
-  .card h2 { margin: 0 0 8px; font-size: 1.3rem; }
-  .card p { margin: 0; color: var(--ink-soft); }
-</style>
+<Stories lang="et" />
