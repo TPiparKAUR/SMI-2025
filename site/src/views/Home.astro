@@ -78,6 +78,8 @@ const yearTable = (rows: Row[], digits = 1, scale = 1) =>
 const speciesLabels = Object.fromEntries(SPECIES_ORDER.map((s) => [s, lab("species", s)]));
 
 // Estonian names take the "-maa" ending ("Harjumaa"), so the suffix is dropped there; English keeps "County".
+// Estonian species names are common nouns (lower-case mid-sentence); English ones start with a proper noun ("Norway spruce").
+const speciesInSentence = (code: string) => (lang === "et" ? lab("species", code).toLowerCase() : lab("species", code));
 const countyName = (code: string) => t.countyShort(lab("county", code));
 ---
 
@@ -138,7 +140,7 @@ const countyName = (code: string) => t.countyShort(lab("county", code));
     <Figure
       lang={lang}
       id="species-area"
-      title={t.speciesTitle(last.year, lab("species", topSpecies.species!).toLowerCase(), fmt(topSpecies.value, 0), lab("species", secondSpecies.species!).toLowerCase(), fmt(secondSpecies.value, 0))}
+      title={t.speciesTitle(last.year, speciesInSentence(topSpecies.species!), fmt(topSpecies.value, 0), speciesInSentence(secondSpecies.species!), fmt(secondSpecies.value, 0))}
       subtitle={t.speciesSub(first.year, last.year)}
       spec={{
         kind: "facets",
@@ -196,7 +198,7 @@ const countyName = (code: string) => t.countyShort(lab("county", code));
         subtitle={t.ageSub(compareYear, last.year)}
         spec={{
           kind: "grouped-bar",
-          data: ageRows.map((r) => ({ x: ageLabel(r.age_class!), y: r.value, series: String(r.year) })),
+          data: ageRows.map((r) => ({ x: ageLabel(r.age_class!).replace(" years", ""), y: r.value, series: String(r.year) })),
           order: [String(compareYear), String(last.year)],
           colors: { [String(compareYear)]: "#A8B5AD", [String(last.year)]: "#0B6E4F" },
           yLabel: ui.thousandHa,
