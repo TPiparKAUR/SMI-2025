@@ -14,6 +14,7 @@ const nav = [
   { href: `${base}/andmed/`, label: "Andmed" },
 ];
 const here = Astro.url.pathname.replace(/\/$/, "");
+import { status } from "../lib/status";
 ---
 
 <!doctype html>
@@ -55,7 +56,9 @@ const here = Astro.url.pathname.replace(/\/$/, "");
         </p>
         <p class="muted">
           Kood MIT litsentsiga · <a href="https://github.com/TPiparKAUR/SMI-2025">GitHub</a> ·
-          Leht ei kasuta küpsiseid ega jälgimist.
+          Leht ei kasuta küpsiseid ega jälgimist.<br />
+          {status.dataEdition} · leht v{status.siteVersion} · ehitatud {status.builtOn} ·
+          <a href={`${base}/andmed/#staatus`}>staatus ja vastutus</a>
         </p>
       </div>
     </footer>

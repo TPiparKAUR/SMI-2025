@@ -1,5 +1,9 @@
 # Muudatuste logi / Changelog
 
+## Avaldamata
+
+- Staatuse ja vastutuse lõik, versiooniriba, andmelitsentsi kohatäitja, avatud otsuste fail; ausamad pealkirjad ja vea selgitus.
+
 ## 0.1.0 – 2026-12-17
 
 - Andmetorustik: SMI 2025 tulemuste failist 15 korrastatud andmestikku (tabelid 1, 2, 4,

@@ -3,6 +3,7 @@ import fs from "node:fs";
 import path from "node:path";
 import Base from "../layouts/Base.astro";
 import { fmt } from "../lib/format";
+import { status } from "../lib/status";
 
 interface Resource {
   name: string;
@@ -27,6 +28,25 @@ const repo = "https://github.com/TPiparKAUR/SMI-2025";
       Kõik lehe numbrid on siin allalaaditavad. Andmestikud on tehtud Keskkonnaagentuuri
       avaldatud failist „SMI 2025 tulemused“ ilma numbreid muutmata.
     </p>
+
+    <h2 id="staatus">Staatus ja vastutus</h2>
+    <div class="prose">
+      <dl class="status">
+        <dt>Mis see leht on</dt>
+        <dd>
+          Keskkonnaagentuuri avaldatud SMI 2025 tulemuste täiendav, selgitav esitus koos
+          korrastatud andmestikega. See ei asenda ametlikku avaldamist
+          <a href="https://keskkonnaportaal.ee/et/teemad/mets/metsastatistika-sh-smi">Keskkonnaportaalis</a>;
+          lahknevuse korral kehtib ametlik allikas.
+        </dd>
+        <dt>Andmete väljaanne</dt>
+        <dd>{status.dataEdition}. Lehe versioon {status.siteVersion}, ehitatud {status.builtOn}. Muudatused: <a href={`${repo}/blob/main/CHANGELOG.md`}>muudatuste logi</a>.</dd>
+        <dt>Vastutaja ja kontakt</dt>
+        <dd>{status.contact ?? "Määramata: ootab Keskkonnaagentuuri otsust. Vigadest ja parandusettepanekutest saab teada anda GitHubi probleemide lehel."} <a href={`${repo}/issues`}>Teata veast</a>.</dd>
+        <dt>Avatud küsimused</dt>
+        <dd>Lehe avatud otsused ja kontrollimata väited on loetletud <a href={`${repo}/blob/main/docs/open-decisions.md`}>avatud otsuste failis</a>.</dd>
+      </dl>
+    </div>
 
     <h2>Andmestikud</h2>
     <div class="table-scroll">
@@ -74,10 +94,10 @@ const repo = "https://github.com/TPiparKAUR/SMI-2025";
         Keskkonnaportaal. SHA-256: <code class="hash">{pkg.sources[0]?.sha256}</code>
       </p>
       <p>
-        Lehe kood on MIT litsentsiga. Andmete litsentsi pole Keskkonnaagentuur seni märkinud;
-        kasuta andmeid allikale viidates:
+        Lehe kood on MIT litsentsiga. Andmete litsents: {status.dataLicense ?? "määramata, Keskkonnaagentuur ei ole seda seni märkinud"}.
+        Kuni litsents on kinnitatud, kasuta andmeid allikale viidates ja lisa kasutatud väljaande ning lehe versioon:
       </p>
-      <blockquote>Keskkonnaagentuur. Statistiline metsainventuur (SMI) 2025. Keskkonnaportaal, 2026.</blockquote>
+      <blockquote>Keskkonnaagentuur. Statistiline metsainventuur (SMI) 2025. Keskkonnaportaal, 2026. Korrastatud andmestik: SMI-2025 versioon {status.siteVersion}.</blockquote>
       <p class="muted">
         Andmete töötlemise kood, testid ja märkused: <a href={repo}>GitHub</a>
         (<a href={`${repo}/blob/main/docs/data-notes.md`}>andmete märkused</a>).
@@ -94,4 +114,6 @@ const repo = "https://github.com/TPiparKAUR/SMI-2025";
   .hash { word-break: break-all; font-size: 0.8rem; }
   blockquote { margin: 0; padding: 12px 16px; background: var(--bg-soft); border-radius: var(--radius); }
   code { font-size: 0.9em; }
+  .status dt { font-weight: 600; margin-top: 12px; }
+  .status dd { margin: 2px 0 0; }
 </style>
