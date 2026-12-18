@@ -1,0 +1,67 @@
+---
+import Base from "../layouts/Base.astro";
+import { path, type Lang } from "../i18n/routes";
+import { collected } from "../i18n/pages/collected";
+
+interface Props {
+  lang: Lang;
+}
+const { lang } = Astro.props;
+const t = collected[lang];
+const method = path("methodology", lang);
+const withMethod = (html: string) => html.replaceAll("__METHOD__", method);
+const links = {
+  manual: "https://keskkonnaportaal.ee/sites/default/files/Teemad/Mets/SMI_valitoode_juhend_2023.pdf",
+  twenty: "https://keskkonnaportaal.ee/et/statistiline-mets-20-aastat-statistilist-metsainventeerimist-eestis",
+  dev: "https://keskkonnaportaal.ee/et/statistilise-metsainventuuri-smi-arendamine",
+  portal: "https://keskkonnaportaal.ee/et/teemad/mets/metsastatistika-sh-smi",
+  yearbooks: "https://keskkonnaportaal.ee/et/metsa-aastaraamatud",
+};
+---
+
+<Base lang={lang} title={t.title} description={t.description}>
+  <div class="wrap">
+    <h1>{t.h1}</h1>
+    <p class="lead">{t.lead}</p>
+
+    <h2 id="proovitukid">{t.h2Plots}</h2>
+    <div class="prose" set:html={withMethod(t.plotsIntroHtml)} />
+    <div class="table-scroll">
+      <table class="data list">
+        <thead><tr>{t.plotCols.map((c) => <th scope="col">{c}</th>)}</tr></thead>
+        <tbody>
+          {t.plotTypes.map((p) => (
+            <tr><th scope="row">{p.type}</th><td>{p.radius}</td><td>{p.purpose}</td></tr>
+          ))}
+        </tbody>
+      </table>
+    </div>
+    <p class="prose muted">{t.plotsNoteHtml}</p>
+
+    <h2 id="tunnused">{t.h2Vars}</h2>
+    <p class="prose">{t.varsIntro}</p>
+    {t.groups.map((g) => (
+      <section aria-labelledby={`g-${g.id}`}>
+        <h3 id={`g-${g.id}`}>{g.title}</h3>
+        <p class="prose muted">{g.intro}</p>
+        <dl class="vars">
+          {g.rows.map((r) => (<><dt>{r.what}</dt><dd>{r.detail}</dd></>))}
+        </dl>
+      </section>
+    ))}
+
+    <h2 id="naitajad">{t.h2Use}</h2>
+    <div class="prose" set:html={withMethod(t.useHtml)} />
+
+    <h2 id="allikad">{t.h2Sources}</h2>
+    <div class="prose" set:html={t.sourcesHtml(links)} />
+    <p class="note">{t.caveat}</p>
+  </div>
+</Base>
+
+<style>
+  .vars { max-width: var(--measure); margin: 0 0 24px; }
+  .vars dt { font-weight: 600; margin-top: 10px; }
+  .vars dd { margin: 2px 0 0; color: var(--ink-soft); }
+  table.list th, table.list td { text-align: left; vertical-align: top; }
+</style>

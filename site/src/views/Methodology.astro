@@ -1,6 +1,6 @@
 ---
 import Base from "../layouts/Base.astro";
-import { type Lang } from "../i18n/routes";
+import { path, type Lang } from "../i18n/routes";
 import { methodology } from "../i18n/pages/methodology";
 import { addenda } from "../i18n/pages/addenda";
 
@@ -16,6 +16,7 @@ const x = addenda(lang);
   <div class="wrap">
     <h1>{t.h1}</h1>
     <p class="lead">{t.lead}</p>
+    <p class="prose"><a href={path("collected", lang)}>{t.collectedLink}</a></p>
 
     <h2 id="valim">{t.h2Sample}</h2>
     <div class="two">

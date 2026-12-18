@@ -18,6 +18,7 @@ export const ROUTES = {
   details: { et: "detailid", en: "details" },
   explorer: { et: "uurija", en: "explorer" },
   methodology: { et: "metoodika", en: "methodology" },
+  collected: { et: "mida-kogutakse", en: "what-is-collected" },
   data: { et: "andmed", en: "data" },
 } as const satisfies Record<string, Record<Lang, string>>;
 
