@@ -195,6 +195,51 @@ const changes = [
       <div class="note"><strong>Sobib</strong><ul><li>Eesti ja maakonna metsade seis ning trendid</li><li>Rahvusvaheline aruandlus: FRA, Forest Europe, LULUCF, JFSQ</li><li>Puuliikide, vanuse ja majandatavuse struktuur</li></ul></div>
       <div class="note warn"><strong>Ei sobi</strong><ul><li>Konkreetse kinnistu või eraldise kirjeldamiseks</li><li>Väga väikeste osakogumite täpseks hindamiseks (viga on suur)</li><li>Aasta-aastase väikese muutuse tõlgendamiseks ilma veata</li></ul></div>
     </div>
+    <h2 id="kkk">8. Korduma kippuvad küsimused</h2>
+    <div class="prose faq">
+      <details>
+        <summary>Kas mets Eestis kahaneb?</summary>
+        <p>Metsamaa pindala on aegreas kasvanud. Kasvava metsa tagavara hinnang on 2025. aastal madalam kui 2017. aasta tipp, kuid muutuse statistilist olulisust leht ei hinda: vea tüüp on avatud (<a href="#viga">vt 5</a>) ja viieaastased aknad kattuvad (<a href="#viis-aastat">vt 3</a>). Seega ei saa lehe põhjal öelda, et tagavara kahaneb või on stabiilne.</p>
+      </details>
+      <details>
+        <summary>Kas raiutakse rohkem, kui metsa juurde kasvab?</summary>
+        <p>Sellele lehel veel ei vastata. Raiemaht on olemas, juurdekasv aga mitte: faili tabelite 11 ja 12 juurdekasv on mudelipõhine ning ootab Keskkonnaagentuuri kinnitust. Tagavara muutus ei võrdu juurdekasvuga, sest sinna kuuluvad ka raie ja suremus.</p>
+      </details>
+      <details>
+        <summary>Miks erinevad 2025. aasta numbrid varem avaldatutest?</summary>
+        <p>2025. aastal muutus arvutusmeetod (<a href="#muutused-2025">vt 4</a>). Vana ja uut rida kõrvuti lehel ei ole; selle lisamine vajab Keskkonnaagentuurilt vana rida.</p>
+      </details>
+      <details>
+        <summary>Kas saan andmeid kinnistu või väikese piirkonna kohta kasutada?</summary>
+        <p>Ei. SMI on riigi- ja maakonnataseme valikuuring; väikeste osakogumite viga on suur.</p>
+      </details>
+      <details>
+        <summary>Kas andmeid võib taaskasutada?</summary>
+        <p>Andmete litsents on seni määramata; vaata <a href="../andmed/#staatus">staatust ja viitamise juhist</a>.</p>
+      </details>
+    </div>
+
+    <h2 id="aruandlus">9. Seos rahvusvahelise aruandlusega</h2>
+    <div class="prose">
+      <p>
+        SMI on Eesti metsaandmete üks põhiallikas järgmistes aruandlusraamistikes. Tabelis on
+        ainult see, millisest raamistikust millist laadi näitajat tavaliselt küsitakse; mõistete
+        täpne vastavus on <strong>kontrollimata</strong> ja tuleb enne kasutamist üle vaadata
+        raamistiku kehtivast juhendist.
+      </p>
+    </div>
+    <div class="table-scroll">
+      <table class="data changes">
+        <thead><tr><th scope="col">Raamistik</th><th scope="col">Milleks</th><th scope="col">SMI näitajad, mida see tavaliselt kasutab</th><th scope="col">Seisund</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">FRA (FAO)</th><td>Maailma metsaressursside hindamine</td><td>Metsamaa pindala, tagavara, majandatav ja mittemajandatav mets</td><td>Definitsioonid kontrollimata</td></tr>
+          <tr><th scope="row">Forest Europe</th><td>Euroopa metsade seisundi aruanne</td><td>Pindala, tagavara, puuliigid, vanuseklassid, surnud puit, elurikkuse näitajad</td><td>Definitsioonid kontrollimata</td></tr>
+          <tr><th scope="row">LULUCF (EL määrus 2018/841, muudetud 2023/839)</th><td>Maakasutuse ja metsanduse kasvuhoonegaasid</td><td>Maakasutus ja selle muutused, tagavara, juurdekasv, raie</td><td>Maakasutuse muutuste maatriksit lehel ei ole; avalikustamine otsustamata</td></tr>
+          <tr><th scope="row">JFSQ</th><td>Metsasektori ühine küsimustik</td><td>Raiemaht tuleb sageli teisest allikast kui SMI; seose peab kinnitama aruandlusega tegelev ekspert</td><td>Kontrollimata</td></tr>
+        </tbody>
+      </table>
+    </div>
+
   </div>
 </Base>
 
@@ -218,5 +263,7 @@ const changes = [
   .cat { border: 1px solid var(--rule); border-radius: var(--radius); padding: 16px; }
   .cat p { margin: 6px 0 0; color: var(--ink-soft); }
   .note ul { margin: 8px 0 0; padding-left: 18px; }
+  .faq details { border: 1px solid var(--rule); border-radius: var(--radius); padding: 10px 14px; margin-bottom: 8px; }
+  .faq summary { cursor: pointer; font-weight: 600; }
   .note.warn { border-left-color: #E69F00; }
 </style>

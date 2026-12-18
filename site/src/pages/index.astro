@@ -54,6 +54,14 @@ const oldClasses = ["101-110", "111-120", "121-130", "131-140", "141+"];
 const sumOld = (y: number) =>
   ages.filter((r) => r.year === y && oldClasses.includes(r.age_class!)).reduce((s, r) => s + r.value, 0);
 
+const harvestTotalRows = harvest.filter((r) => r.owner === "all" && r.harvest_type === "total");
+const harvestStockRows = stock
+  .filter((r) => r.year >= lastHarvestYear - 5 && r.year <= lastHarvestYear)
+  .map((r) => [
+    r.year,
+    fmt(r.value / 1000, 1),
+    fmt((harvestTotalRows.find((h) => h.year === r.year)?.value ?? NaN) / 1000, 1),
+  ]);
 const harvestGroups = harvest.filter((r) => r.owner === "all" && r.harvest_type === "subtotal");
 const recent = harvest
   .filter((r) => r.owner === "all" && r.harvest_type === "total" && r.year > lastHarvestYear - 5)
@@ -206,6 +214,24 @@ const speciesLabels = Object.fromEntries(SPECIES_ORDER.map((s) => [s, label(list
         source="SMI 2025, tabel 31"
         summary={`Noorte (kuni 10 a) ja vanade (üle 100 a) metsade pindala on suurenenud.`}
       />
+    </div>
+
+    <h2 id="raie-ja-tagavara">Raie ja tagavara</h2>
+    <div class="prose">
+      <p>
+        Raiemaht ja tagavara on siin kõrvuti, kuid <strong>juurdekasvu lehel veel ei ole</strong>
+        (ootab Keskkonnaagentuuri kinnitust), seega raie ja juurdekasvu suhet sellest tabelist
+        välja lugeda ei saa. Tagavara muutus ei võrdu juurdekasvuga: see sisaldab ka raiet ja suremust.
+      </p>
+      <div class="table-scroll">
+        <table class="data">
+          <thead><tr><th scope="col">Aasta</th><th scope="col">Tagavara, mln m³</th><th scope="col">Raiemaht, mln m³</th></tr></thead>
+          <tbody>
+            {harvestStockRows.map((r) => <tr><th scope="row">{r[0]}</th><td>{r[1]}</td><td>{r[2]}</td></tr>)}
+          </tbody>
+        </table>
+      </div>
+      <p class="muted small">Allikas: SMI 2025, tabelid 25 ja 34. Tagavara on arvutatud 2025. a meetodiga, raiemaht kuni {lastHarvestYear}.</p>
     </div>
 
     <h2>Raie</h2>

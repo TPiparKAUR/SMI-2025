@@ -62,6 +62,17 @@ import { status } from "../lib/status";
         </p>
       </div>
     </footer>
+    <script is:inline>
+      // Püsilingid: lisa ankruga pealkirjadele nähtav link.
+      document.querySelectorAll("h2[id], h3[id]").forEach(function (h) {
+        var a = document.createElement("a");
+        a.className = "anchor-link";
+        a.href = "#" + h.id;
+        a.setAttribute("aria-label", "Link sellele jaotisele");
+        a.textContent = "#";
+        h.appendChild(a);
+      });
+    </script>
   </body>
 </html>
 
