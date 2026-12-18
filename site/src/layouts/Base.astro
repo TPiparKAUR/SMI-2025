@@ -69,6 +69,11 @@ const otherLang: Lang = lang === "et" ? "en" : "et";
     </main>
     <footer class="site-footer">
       <div class="wrap">
+        <p class="more">
+          {(["collected", "glossary", "resources"] as const).map((k, i) => (
+            <>{i > 0 && " · "}<a href={path(k, lang)}>{ui.footerLinks[k]}</a></>
+          ))}
+        </p>
         <p>
           <Fragment set:html={ui.footerSource} />{" "}
           {ui.footerEstimates} <a href={path("data", lang)}>{ui.footerDataPage}</a>.

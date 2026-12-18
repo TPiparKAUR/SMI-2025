@@ -10,6 +10,7 @@ const et = {
   description: "Kuidas statistiline metsainventuur (SMI) töötab, mis muutus 2025. aastal ja kuidas tulemusi lugeda.",
   h1: "Kuidas SMI töötab",
   lead: "Statistiline metsainventuur on valikuuring: kogu Eesti metsa ei mõõdeta, vaid süstemaatiliselt paigutatud proovitükke. Nende põhjal arvutatakse hinnang kogu riigile koos veaga. SMI on Eestis tehtud alates 1999. aastast.",
+  collectedLink: "Mida kohapeal mõõdetakse? Vaata lehte „Mida SMI kogub“.",
   h2Sample: "1. Valim: traktid ja proovitükid",
   sampleHtml: `<p>Proovitükid asuvad 800 × 800 m ruudukujuliste <strong>traktide</strong> külgedel. Traktid on paigutatud süstemaatiliselt üle kogu Eesti, nii et iga maakategooria on valimis esindatud oma pindala järgi.</p>
 <ul>
@@ -80,6 +81,7 @@ const en: S = {
   description: "How the Estonian National Forest Inventory (SMI) works, what changed in 2025 and how to read the results.",
   h1: "How the National Forest Inventory works",
   lead: "The Estonian National Forest Inventory (NFI, Estonian abbreviation SMI) is a sample-based survey: not all forest in Estonia is measured, only systematically placed sample plots. From these, national estimates are computed together with their error. The NFI has been carried out in Estonia since 1999.",
+  collectedLink: "What is measured on site? See the page “What the NFI collects”.",
   h2Sample: "1. Sample: clusters and plots",
   sampleHtml: `<p>Plots are located along the sides of square <strong>clusters</strong> of 800 × 800 m. The clusters are placed systematically across Estonia, so that every land category is represented in the sample in proportion to its area.</p>
 <ul>

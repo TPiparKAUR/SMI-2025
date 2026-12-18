@@ -109,3 +109,6 @@ h2:hover > .anchor-link, h3:hover > .anchor-link, .anchor-link:focus { opacity: 
   .chart [aria-label="tip"] text { fill: var(--tooltip-ink, #111613); }
 }
 :focus-visible { scroll-margin-top: 80px; }
+
+/* Observable Plot colour legends default to 10 px; keep them readable. */
+.chart [class*="-swatches"] { font-size: 0.85rem; }
