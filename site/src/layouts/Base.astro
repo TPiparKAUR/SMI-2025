@@ -17,6 +17,7 @@ const nav = navKeys.map((key) => ({ href: path(key, lang), label: ui.nav[key] })
 // Tables page exists in Estonian only for now.
 nav.splice(3, 0, { href: `${base}/tabelid/`, label: ui.nav.tables });
 const here = Astro.url.pathname.replace(/\/$/, "");
+import { status } from "../lib/status";
 const storiesRoot = path("stories", lang).replace(/\/$/, "");
 // The stories section has sub-pages, so its nav item is current for everything below it.
 const isCurrent = (href: string) => {
@@ -76,10 +77,23 @@ const otherLang: Lang = lang === "et" ? "en" : "et";
         </p>
         <p class="muted">
           {ui.footerCode} · <a href="https://github.com/TPiparKAUR/SMI-2025">GitHub</a> ·{" "}
-          {ui.footerNoTracking}
+          {ui.footerNoTracking}<br />
+          {status.dataEdition} · {ui.footerVersion} {status.siteVersion} · {ui.footerBuilt} {status.builtOn} ·{" "}
+          <a href={path("data", lang, "#staatus")}>{ui.footerStatus}</a>
         </p>
       </div>
     </footer>
+    <script is:inline>
+      // Püsilingid: lisa ankruga pealkirjadele nähtav link.
+      document.querySelectorAll("h2[id], h3[id]").forEach(function (h) {
+        var a = document.createElement("a");
+        a.className = "anchor-link";
+        a.href = "#" + h.id;
+        a.setAttribute("aria-label", document.documentElement.lang === "en" ? "Link to this section" : "Link sellele jaotisele");
+        a.textContent = "#";
+        h.appendChild(a);
+      });
+    </script>
   </body>
 </html>
 

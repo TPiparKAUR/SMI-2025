@@ -2,6 +2,9 @@
 
 ## Avaldamata
 
+- KKK ja aruandluse vastavustabel (metoodika §8–9), raie ja tagavara tabel avalehel, prindivaade ja pealkirjade püsilingid.
+
+- Staatuse ja vastutuse lõik, versiooniriba, andmelitsentsi kohatäitja, avatud otsuste fail; ausamad pealkirjad ja vea selgitus.
 - Lood (`/lood/`): „Surnud puit Eesti metsas“ (tabel 20) ja „Elurikkuse tingimused“
   (tabelid 4, 5, 21, 31) kerimisjutustusena; `smi-pipeline stories` loeb lehed 5, 20 ja 21.
   Surnud puidu hektarikohane maht on tuletatud näitaja (viga arvutamata). Kirjandusviited
