@@ -20,7 +20,7 @@ const watch = `https://www.youtube.com/watch?v=${VIDEO_ID}`;
     <h2 id="video">{t.h2Video}</h2>
     <figure class="video" data-embed={embed} data-title={t.videoTitle}>
       <div class="frame">
-        <button type="button" class="play">{t.videoButton}</button>
+        <button type="button" class="btn play">{t.videoButton}</button>
       </div>
       <figcaption class="muted">
         {t.videoCaption} <a href={watch} rel="noopener">{t.videoFallback}</a>
@@ -67,7 +67,6 @@ const watch = `https://www.youtube.com/watch?v=${VIDEO_ID}`;
   .video { margin: 0 0 24px; max-width: 800px; }
   .frame { position: relative; aspect-ratio: 16 / 9; background: var(--bg-soft); border: 1px solid var(--rule); border-radius: var(--radius); display: grid; place-items: center; overflow: hidden; }
   .frame :global(iframe) { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
-  .play { font: inherit; font-weight: 600; padding: 12px 20px; border-radius: var(--radius); border: 1px solid var(--accent); background: var(--accent); color: #fff; cursor: pointer; }
   .play:focus-visible { outline: 3px solid var(--ink); outline-offset: 2px; }
   .links li { margin-bottom: 8px; }
   .small { font-size: 0.85rem; }

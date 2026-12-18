@@ -55,7 +55,7 @@ const otherLang: Lang = lang === "et" ? "en" : "et";
             ))}
             {route && (
               <li class="lang">
-                <a href={path(route, otherLang)} hreflang={otherLang} lang={otherLang} aria-label={ui.langSwitch}>
+                <a href={path(route, otherLang)} hreflang={otherLang} lang={otherLang} aria-label={`${otherLang.toUpperCase()}: ${ui.otherLangName}`}>
                   {otherLang.toUpperCase()}
                 </a>
               </li>
