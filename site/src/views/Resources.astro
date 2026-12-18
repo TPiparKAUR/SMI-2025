@@ -1,0 +1,74 @@
+---
+import Base from "../layouts/Base.astro";
+import { type Lang } from "../i18n/routes";
+import { resources, VIDEO_ID } from "../i18n/pages/resources";
+
+interface Props {
+  lang: Lang;
+}
+const { lang } = Astro.props;
+const t = resources[lang];
+const embed = `https://www.youtube-nocookie.com/embed/${VIDEO_ID}?rel=0`;
+const watch = `https://www.youtube.com/watch?v=${VIDEO_ID}`;
+---
+
+<Base lang={lang} title={t.title} description={t.description}>
+  <div class="wrap">
+    <h1>{t.h1}</h1>
+    <p class="lead">{t.lead}</p>
+
+    <h2 id="video">{t.h2Video}</h2>
+    <figure class="video" data-embed={embed} data-title={t.videoTitle}>
+      <div class="frame">
+        <button type="button" class="play">{t.videoButton}</button>
+      </div>
+      <figcaption class="muted">
+        {t.videoCaption} <a href={watch} rel="noopener">{t.videoFallback}</a>
+        <br /><span class="small">{t.videoNote}</span>
+      </figcaption>
+    </figure>
+
+    <h2 id="metaandmed">{t.h2Meta}</h2>
+    <div class="prose note" set:html={t.metaIntroHtml} />
+
+    {t.sections.map((s) => (
+      <section aria-labelledby={`s-${s.id}`}>
+        <h2 id={`s-${s.id}`}>{s.title}</h2>
+        <p class="prose muted">{s.intro}</p>
+        <ul class="links prose">
+          {s.links.map((l) => (
+            <li><a href={l.url} rel="noopener">{l.title}</a> <span class="muted">{l.note}</span></li>
+          ))}
+        </ul>
+      </section>
+    ))}
+    <p class="muted small prose">{t.footnote}</p>
+  </div>
+</Base>
+
+<script>
+  // The iframe is created only on click, so no request goes to YouTube before the visitor asks for it.
+  document.querySelectorAll<HTMLElement>("figure.video").forEach((fig) => {
+    fig.querySelector("button.play")?.addEventListener("click", () => {
+      const frame = fig.querySelector(".frame");
+      if (!frame) return;
+      const iframe = document.createElement("iframe");
+      iframe.src = `${fig.dataset.embed}&autoplay=1`;
+      iframe.title = fig.dataset.title ?? "";
+      iframe.allow = "autoplay; encrypted-media; picture-in-picture";
+      iframe.allowFullscreen = true;
+      iframe.referrerPolicy = "strict-origin-when-cross-origin";
+      frame.replaceChildren(iframe);
+    });
+  });
+</script>
+
+<style>
+  .video { margin: 0 0 24px; max-width: 800px; }
+  .frame { position: relative; aspect-ratio: 16 / 9; background: var(--bg-soft); border: 1px solid var(--rule); border-radius: var(--radius); display: grid; place-items: center; overflow: hidden; }
+  .frame :global(iframe) { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+  .play { font: inherit; font-weight: 600; padding: 12px 20px; border-radius: var(--radius); border: 1px solid var(--accent); background: var(--accent); color: #fff; cursor: pointer; }
+  .play:focus-visible { outline: 3px solid var(--ink); outline-offset: 2px; }
+  .links li { margin-bottom: 8px; }
+  .small { font-size: 0.85rem; }
+</style>
