@@ -2,6 +2,10 @@
 
 ## Avaldamata
 
+- Maakonnakaardi hall taustakaart (Maa- ja Ruumiameti WMS `hallkaart`, EPSG:3301). Laetakse otse
+  külastaja brauserisse alles kaardi nähtavale tulekul ja on välja lülitatav; jaluse märkus täpsustatud
+  (üks kolmanda osapoole päring).
+
 - Sisuparandused (audit 2026-12): metoodika §3 ei nimeta enam mõõtmisakna aastaid (D10), skeem kasutab suhtelisi aastaid;
   meetodimuutuse mõjunumbrid seotud allika sõnastusega (uus vs praegune mudel, 12–15% aruande sõnastuses);
   avalehe tagavara märge ja pealkiri ilma allikata väideteta; maakonnakaardi vea märkus (suhteline viga → absoluutne);
