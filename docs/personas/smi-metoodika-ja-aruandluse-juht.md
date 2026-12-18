@@ -56,7 +56,7 @@ tuleb selgitada. Vastab ka kolleegide, ajakirjanike ja teadlaste päringutele.
 
 **Motivatsioon.** (a) Kaitsta SMI metoodilist usaldusväärsust ja aegrea järjepidevust;
 (b) vältida mitut „tõde“ (avalik leht vs aruandlus); (c) vähendada korduvaid päringuid
-(isetegevus: „vaata lehelt“); (d) näidata, et Eesti andmed vastavad rahvusvahelistele
+(vastus „vaata lehelt“); (d) näidata, et Eesti andmed vastavad rahvusvahelistele
 nõuetele (FAIR, läbipaistvus, järjepidevus); (e) säästa aega aastasel uuendamisel.
 
 **Vajadused (N) ja hirmud (H).**
@@ -94,7 +94,7 @@ Küsimused tuletatud vajadustest. Hinnang: **Jah** (vastab täielikult), **Osali
 | RQ9 | Kas juurdekasv, suremus, raie ja netojuurdekasv on kättesaadavad (Forest Europe, FRA)? | N5 | **Ei** (PR #4 ei kata tabeleid 11, 12) | Tabelid 11, 12 ootavad (data-notes); suremus ja netojuurdekasv puuduvad. |
 | RQ10 | Surnud puit ja elurikkuse näitajad (Forest Europe)? | N5 | **Osaliselt** | Lood (PR #2) ja tabelid 3, 5–23 (PR #4) on avatud; main-is puuduvad. |
 | RQ11 | Mis on SMI hinnang ja mis teisest allikast (süsinik, JFSQ raiumaht)? | N2, N4 | **Osaliselt** | Päritolusildid `smi_estimate`/`smi_recomputed` on olemas; „mudelipõhine“, „teine allikas“ sildid puuduvad; süsinikku SMI ei avalda, lehel pole selgitust. |
-| RQ12 | Kas andmeid saab masinloetavalt ja stabiilselt kasutada? | N6, N7 | **Jah, osaliselt** | CSV/JSON/Parquet, datapackage.json, SHA-256. Puudu: versioonitud URL-id, semver, veerukirjeldus väljaspool ristkasutust, uurija CSV veergude kontroll (**?**: kas viga on mukanaas). |
+| RQ12 | Kas andmeid saab masinloetavalt ja stabiilselt kasutada? | N6, N7 | **Jah, osaliselt** | CSV/JSON/Parquet, datapackage.json, SHA-256. Puudu: versioonitud URL-id, semver, veerukirjeldus väljaspool ristkasutust, uurija CSV veergude kontroll (**?**: kas viga on kaasas). |
 | RQ13 | Kuidas viidata (andmed, versioon, tabel)? | N7 | **Osaliselt** | Viitamisrida on; puudub DOI, versioon, kuupäev, kasutamiskuupäeva muster; CITATION.cff litsents „MIT“ vastuolus andmelitsentsi avatud küsimusega. |
 | RQ14 | Mis on andmelitsents ja kes selle eest vastutab? | N7, H1 | **Ei** | LICENSE-DATA: litsentsi ei ole kinnitatud. |
 | RQ15 | Kuidas tagada, et number ühtib esitatud aruandlusega? | H1 | **Ei** | Puudub „vastavus aruandega“ märge (kontrollitud X vastu, kuupäev). Torustik kontrollib sisemisi summasid ja kolme kontrollnumbrit; seda ei näidata lehel. |
@@ -211,7 +211,7 @@ luba Crossrefi, seega **ei ole masinaga kontrollitud**. Kontrolli enne avaldamis
 - Sandve, G.K. et al. (2013). Ten simple rules for reproducible computational research.
   *PLoS Computational Biology* 9(10): e1003285.
 - Spiegelhalter, D., Pearson, M., Short, I. (2011). Visualizing uncertainty about the future.
-  *Science* 333: 1393–1401.
+  *Science* 333: 1393–1400.
 - van der Bles, A.M. et al. (2019). Communicating uncertainty about facts, numbers and science.
   *Royal Society Open Science* 6: 181870. Ja van der Bles et al. (2020), *PNAS* 117(14): 7672–7683.
 - FAO FRA, Forest Europe (SoEF) ja Eurostat/FAO JFSQ juhendid: **kasuta kehtivat versiooni
