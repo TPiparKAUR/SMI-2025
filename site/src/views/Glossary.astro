@@ -1,0 +1,60 @@
+---
+import Base from "../layouts/Base.astro";
+import { path, type Lang } from "../i18n/routes";
+import { glossary } from "../i18n/pages/glossary";
+
+interface Props {
+  lang: Lang;
+}
+const { lang } = Astro.props;
+const t = glossary[lang];
+const fill = (html: string) =>
+  html
+    .replaceAll("__COLLECTED__", path("collected", lang))
+    .replaceAll("__DATA__", path("data", lang).replace(/\/$/, "/"));
+const other = lang === "et" ? "en" : "et";
+const sorted = [...t.terms].sort((a, b) => a.term.localeCompare(b.term, lang === "et" ? "et" : "en"));
+---
+
+<Base lang={lang} title={t.title} description={t.description}>
+  <div class="wrap">
+    <h1>{t.h1}</h1>
+    <p class="lead">{t.lead}</p>
+
+    <nav class="jump" aria-label={t.h2Glossary}>
+      <a href="#sonastik">{t.h2Glossary}</a> · <a href="#kkk">{t.h2Faq}</a>
+    </nav>
+
+    <h2 id="sonastik">{t.h2Glossary}</h2>
+    <dl class="glossary prose">
+      {sorted.map((x) => (
+        <div class="term" id={x.id}>
+          <dt>{x.term} <span class="alt muted" lang={other}>({x.alt})</span></dt>
+          <dd>{x.def}</dd>
+        </div>
+      ))}
+    </dl>
+
+    <h2 id="kkk">{t.h2Faq}</h2>
+    <div class="prose faq">
+      {t.faq.map((f) => (
+        <details>
+          <summary>{f.q}</summary>
+          <p set:html={fill(f.a)} />
+        </details>
+      ))}
+      <p class="muted">{t.faqMore} <a href={path("methodology", lang, "#kkk")}>→</a></p>
+    </div>
+  </div>
+</Base>
+
+<style>
+  .jump { margin: 8px 0 0; }
+  .glossary { margin: 0; }
+  .term { padding: 10px 0; border-bottom: 1px solid var(--rule); }
+  .term dt { font-weight: 600; }
+  .term dd { margin: 4px 0 0; color: var(--ink-soft); }
+  .alt { font-weight: 400; }
+  .faq details { border: 1px solid var(--rule); border-radius: var(--radius); padding: 10px 14px; margin-bottom: 8px; }
+  .faq summary { cursor: pointer; font-weight: 600; }
+</style>
