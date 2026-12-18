@@ -86,7 +86,7 @@ export const TABLES: TableDef[] = [
   { name: "deadwood_species_2025", sheet: "20", title: "Surnud puit puuliigiti", group: GROUPS[4], x: "species", series: "deadwood_type", defaultIndicator: "deadwood_stock", defaults: { owner: "all" } },
   { name: "damaged_forest_2025", sheet: "21", title: "Kahjustatud metsamaa", group: GROUPS[4], x: "species", series: "owner", defaultIndicator: "area" },
   { name: "harvest_2024", sheet: "22", title: "Raied 2024. aastal", group: GROUPS[5], x: ["harvest_group", "harvest_type"], series: "owner", defaultIndicator: "harvest_area" },
-  { name: "harvest_5y_mean", sheet: "23", title: "Raied, viie aasta keskmine", group: GROUPS[5], x: ["harvest_group", "harvest_type"], series: "owner", defaultIndicator: "harvest_area", note: "Tabel ei nimeta aastaid; viie aasta vahemik vajab KAURi kinnitust." },
+  { name: "harvest_5y_mean", sheet: "23", title: "Raied, viie aasta keskmine", group: GROUPS[5], x: ["harvest_group", "harvest_type"], series: "owner", defaultIndicator: "harvest_area", note: "Tabel ei nimeta aastaid; viie aasta vahemik on kinnitamata." },
 ];
 
 export const DIMS: Dim[] = [
@@ -167,7 +167,7 @@ export const NOTES_EN: Record<string, string> = {
   tree_species_stock_2025:
     "Shares are of living growing stock. Dead wood shares are not shown here; they can be computed from the stock.",
   harvest_5y_mean:
-    "The table does not name the years; the five-year range needs confirmation from the Environment Agency (KAUR).",
+    "The table does not name the years; the five-year range is unconfirmed.",
 };
 
 export const GROUPS_EN: Record<string, string> = {

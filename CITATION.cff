@@ -1,10 +1,11 @@
 cff-version: 1.2.0
 message: "Kui kasutad neid andmeid, viita allikale. / If you use these data, please cite the source."
 title: "SMI 2025: tulemused ja metoodika / Estonian National Forest Inventory 2025: results and methodology"
-type: dataset
+type: software
 authors:
   - name: "Keskkonnaagentuur"
 repository-code: "https://github.com/TPiparKAUR/SMI-2025"
 url: "https://keskkonnaportaal.ee/et/teemad/mets/metsastatistika-sh-smi"
 license: MIT
+# The licence above applies to the code only. The data licence is unconfirmed, see LICENSE-DATA.md.
 keywords: [forest inventory, NFI, Estonia, SMI, forest statistics]

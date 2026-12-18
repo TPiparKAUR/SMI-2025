@@ -32,8 +32,8 @@ export const REFS: Record<string, Ref> = {
   },
   poldveer2025: {
     id: "poldveer2025",
-    text: "Põldveer, E., Paluots, T., Korjus, H., Arumäe, T., Kangur, A. jt (2025). Ecological quality and structural diversity of Western Taiga habitat (*9010) in Estonia's Natura 2000 network. Environmental Monitoring and Assessment 197, 482.",
-    textEn: "Põldveer, E., Paluots, T., Korjus, H., Arumäe, T., Kangur, A. et al. (2025). Ecological quality and structural diversity of Western Taiga habitat (*9010) in Estonia's Natura 2000 network. Environmental Monitoring and Assessment 197, 482.",
+    text: "Põldveer, E., Paluots, T., Korjus, H., Arumäe, T., Kangur, A., Laarmann, D. (2025). Ecological quality and structural diversity of Western Taiga habitat (*9010) in Estonia's Natura 2000 network. Environmental Monitoring and Assessment 197, 482.",
+    textEn: "Põldveer, E., Paluots, T., Korjus, H., Arumäe, T., Kangur, A., Laarmann, D. (2025). Ecological quality and structural diversity of Western Taiga habitat (*9010) in Estonia's Natura 2000 network. Environmental Monitoring and Assessment 197, 482.",
     url: "https://doi.org/10.1007/s10661-025-13922-w",
   },
   lahemaa2018: {
