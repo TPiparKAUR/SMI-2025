@@ -79,6 +79,86 @@ vastutab selle eest, et avaldatud riiklik statistika (SMI) oleks usaldusväärne
 **Mis teda ei huvita:** andmestiku sisemine ehitus, parsimine, koodikaust
 (kuigi tahab teada, et see on olemas).
 
+## 2a. Motivatsioon ja vajadused
+
+**Motivatsioonid** (hinnang, kinnitada intervjuuga):
+
+| Kood | Motivatsioon | Väljendub |
+|---|---|---|
+| M1 | Kaitsta asutuse usaldusväärsust: ükski avalikult öeldud number ei tohi hiljem ümber lükkuda | tahab teada, mis on kindel ja mis mitte |
+| M2 | Täita seadusjärgset ja rahvusvahelist aruandlust (FRA, Forest Europe, LULUCF) ja olla selles järjekindel | tahab, et riiklik number on üks ja sama igal pool |
+| M3 | Olla kohtumisel ja avalikkuses kursis, ilma et peaks alluvalt küsima | tahab kiiret, ennast seletavat ülevaadet |
+| M4 | Tõendada, et riiklik seire annab ühiskonnale väärtust (raha, ressursid) | tahab nähtavat mõju ja kasutust |
+| M5 | Vältida õiguslikke ja andmekaitse riske (litsents, GDPR, vastutus) | tahab selgeid reegleid ja vastutajat |
+
+**Vajadused (töö-, teadmis- ja riskivajadused):**
+
+- *Teadmisvajadus:* mis on seis, mis on muutunud, kui kindel see on, kuidas see
+  seostub varasemaga.
+- *Tegevusvajadus:* mida võib öelda ja mida mitte; kellele edasi suunata.
+- *Usaldusvajadus:* ametlik staatus, allikas, versioon, vastutaja.
+- *Ajavajadus:* vastus alla viie minuti, mobiilis, jagatavalt.
+
+## 2b. Uurimisküsimused, mida persoona lehelt vastust ootab
+
+Tuletatud motivatsioonidest (M) ja olukordadest (1–5).
+
+| ID | Uurimisküsimus | Tuleneb |
+|---|---|---|
+| Q1 | Kui palju metsa Eestis on ja kuidas see on aja jooksul muutunud? | M3, olukord 1 |
+| Q2 | Kas metsa tagavara kahaneb? Kas muutus on statistiliselt usaldusväärne? | M1, olukord 3 |
+| Q3 | Kui kindlad need numbrid on ja mida viga täpselt tähendab? | M1 |
+| Q4 | Miks erinevad 2025. a numbrid varem avaldatutest (meetodi muutus)? | M1, M2, olukord 2 |
+| Q5 | Kui palju metsa raiutakse ja kuidas see on seotud juurdekasvuga ning tagavaraga? | M3, olukord 3 |
+| Q6 | Kui suur osa metsast on mittemajandatav/kaitstud ja kuidas see on muutunud? | M3, M4 |
+| Q7 | Kas puuliigiline ja vanuseline struktuur muutub (nt vanad metsad, kuusk, haab)? | M3 |
+| Q8 | Kuidas on Eesti piirkonnad (maakonnad) võrreldavad? | M3, olukord 3 |
+| Q9 | Mida SMI abil *ei* saa väita (väikesed alamhulgad, üksikud kinnistud, juurdekasv)? | M1, M5 |
+| Q10 | Kas see on ametlik Keskkonnaagentuuri väljund ja kes vastutab? | M5, olukord 4 |
+| Q11 | Kas ja kuidas võin andmeid taaskasutada, kuidas viidata? | M5, olukord 5 |
+| Q12 | Kas arvud klapivad aruandlusega (FRA, LULUCF, Forest Europe)? | M2 |
+| Q13 | Kui värske on seis ja millal järgmine uuendus? | M1, M3 |
+| Q14 | Mida annab SMI ühiskonnale ja otsustajatele (kasutuslood)? | M4 |
+| Q15 | Kus saan sama inglise keeles, et partneritele jagada? | M2, olukord 5 |
+
+## 2c. Kas leht vastab küsimustele?
+
+Kontrollitud: live-lehe Ülevaade, Metoodika ja Andmed (kokkuvõte põhineb nende
+lehtede teksti lugemisel 2026-12-18); Andmete uurijat ei ole siin
+interaktiivselt katsetatud. Hinnang: **Jah** / **Osaliselt** / **Ei**.
+
+| Q | Vastus? | Kus lehel | Mis puudub |
+|---|---|---|---|
+| Q1 | **Jah** | Ülevaade: metsamaa 2192,6 -> 2360,2 tuh ha (1999-2025), osakaal 52,1% | Lause „52,1% Eesti pindalast“ vs maakonnapõhine 54,3% on dokumenteeritud repos (docs/data-notes.md), aga mitte lehe lugejale nähtavalt |
+| Q2 | **Osaliselt** | Ülevaade: tagavara tipp 496,8 mln m3 (2017), 466,2 (2025); viieaastane aken | Ei ole öeldud, kas langus 2017-2025 on usaldusvahemike arvestamisel oluline; puudub avalik vastus küsimusele sõnaselgelt (vt Q9 ja KKK) |
+| Q3 | **Osaliselt** | Metoodika „Kuidas lugeda viga“ | Vea tüüp (SE või CI) ja usaldusnivoo teadmata, leht ütleb seda ausalt |
+| Q4 | **Osaliselt** | Metoodika „Mis muutus 2025. aastal“, silt `smi_recomputed` | Vana ja uue rea võrdlus; kinnitus, et *kogu* aegrida on ümber arvutatud; vana numbri ja uue vahe kvantitatiivselt |
+| Q5 | **Osaliselt** | Ülevaade: raie 12,5 mln m3 (2024); aegrida tabelid 33-35 | Raie vs juurdekasv vs tagavara muutus ei ole ühes vaates; juurdekasv (tabelid 11, 12) ei ole lehel |
+| Q6 | **Jah** | Ülevaade: mittemajandatav 20,2% (±4,2%), 213,2 -> 476,2 tuh ha | Kaitsekorra kategooriate selgitus on metoodikas, aga ei ole seotud kaitsealade statistikaga |
+| Q7 | **Osaliselt** | Ülevaade: puuliigid ja vanuseklassid (>100 a 95 -> 184 tuh ha) | Ei ole tõlgendust; tabelid 5-23 (PR #4) ootel |
+| Q8 | **Osaliselt** | Ülevaade „Maakonnad“: tagavara hektari kohta | Kaarti ei ole; ainult üks näitaja |
+| Q9 | **Jah** | Metoodika „Milleks SMI sobib“ | Peaks olema ka Ülevaates lühikese hoiatusena |
+| Q10 | **Ei** | - | Staatus, vastutaja, kontakt, domeen puuduvad |
+| Q11 | **Osaliselt** | Andmed: viitevorm, MIT koodile | Andmelitsents puudub, kontakti ei ole |
+| Q12 | **Osaliselt** | Metoodika nimetab FRA, Forest Europe, LULUCF, JFSQ | Ei ole öeldud, kas numbrid klapivad aruandluses esitatuga |
+| Q13 | **Ei** | - | Versioon, kuupäev, uuendamise ajakava puuduvad |
+| Q14 | **Ei** | - | Kasutuslugusid ega näiteid ei ole (PR #2 lood ootel) |
+| Q15 | **Ei (praegu)** | PR #3 ootel | Vajab KAURi ülevaatust |
+
+Tulemus: 15 küsimusest vastab leht täielikult **3** (Q1, Q6, Q9), osaliselt **8**
+(Q2, Q3, Q4, Q5, Q7, Q8, Q11, Q12) ja ei vasta **4** (Q10, Q13, Q14, Q15).
+
+## 2d. Põhiprobleemid, mis küsimuste analüüsist selguvad
+
+1. **Usaldusahel katkeb institutsioonilisel tasandil:** sisu on aus, aga
+   kes vastutab, mis on staatus, litsents (Q10, Q11, Q13).
+2. **Peamised poliitilised küsimused (Q2, Q5) jäävad sõnastamata:** leht
+   näitab numbreid, aga ei vasta otse „kas mets kahaneb?“ ega seosta raiet
+   ja juurdekasvu.
+3. **Meetodimuutuse mõju (Q4) on kirjeldatud, mitte kvantifitseeritud.**
+4. **Aruandluse kooskõla (Q12) on lubatud, mitte näidatud.**
+5. **Kasutuslugu (Q14) ja inglise keel (Q15) puuduvad.**
+
 ## 3. Hinnang: mil määral leht ootusi täidab
 
 Alus: live-leht 2026-12-18 (4 lehte: Ülevaade, Andmete uurija, Metoodika,
@@ -99,7 +179,7 @@ kasutajaga testimata.
 | N9 litsents/viide/versioon | **Osaliselt, kriitiline lünk** | Viitevorm olemas; andmete litsents „pole veel määratud“; versiooninumbrit ega uuendamise kuupäeva ei ole; allikafail tuvastatav SHA-256-ga |
 | N10 ligipääsetavus/GDPR | **Hästi/teadmata** | Skip-link, tabelivaated, küpsiseid ei kasutata. WCAG-auditit ei ole tehtud; värvipimedus ja kontrastsus kontrollimata |
 
-Kokkuvõte: sisuline aus­tus on tugev, institutsiooniline usaldusväärsus
+Kokkuvõte: sisuline ausameelsus on tugev, institutsiooniline usaldusväärsus
 (vastutus, domeen, litsents, kontakt, ametlik staatus) on nõrk. Peadirektori
 jaoks on see just **kõige olulisem** lünk: ta ei saa lehte oma nime all jagada.
 
@@ -142,7 +222,7 @@ ilma persoonale viitamata.
    „kopeeri viide“ nupuga.
 6. **Prindi/PDF-vaade** ühele leheküljele (CSS print, mitte eraldi dokument).
 7. **KKK lõik**: „Kas mets kahaneb?“, „Miks number erineb varasemast?“,
-   „Kas saan seda parcelli kohta kasutada?“ — vastused on metoodikas juba
+   „Kas saan seda kinnistu kohta kasutada?“ — vastused on metoodikas juba
    olemas, tuleb ainult ümber paigutada.
 8. Kontrolli pealkirjade tõlgendusi (nt „stabiliseerunud“) ekspertidega ja
    lisa nähtav tingimus („viieaastase akna ja suhtelise vea piires“).
