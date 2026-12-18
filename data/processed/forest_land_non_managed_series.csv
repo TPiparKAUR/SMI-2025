@@ -1,649 +1,649 @@
-dataset,source_sheet,indicator,unit,year,owner,mgmt_category,forest_scope,species,land_category,harvest_group,harvest_type,age_class,county,value,rel_error_pct,provenance,method_version
-forest_land_non_managed_series,27.,area,1000 ha,1999,all,non_managed,forest_land,aspen,,,,,,13.706398482024,,smi_estimate,SMI 2025
-forest_land_non_managed_series,27.,area,1000 ha,1999,all,non_managed,forest_land,birch,,,,,,51.9273759690719,,smi_estimate,SMI 2025
-forest_land_non_managed_series,27.,area,1000 ha,1999,all,non_managed,forest_land,black_alder,,,,,,14.2139921058082,,smi_estimate,SMI 2025
-forest_land_non_managed_series,27.,area,1000 ha,1999,all,non_managed,forest_land,grey_alder,,,,,,1.78582950222037,,smi_estimate,SMI 2025
-forest_land_non_managed_series,27.,area,1000 ha,1999,all,non_managed,forest_land,other,,,,,,6.85319924101198,,smi_estimate,SMI 2025
-forest_land_non_managed_series,27.,area,1000 ha,1999,all,non_managed,forest_land,pine,,,,,,107.125441275917,,smi_estimate,SMI 2025
-forest_land_non_managed_series,27.,area,1000 ha,1999,all,non_managed,forest_land,spruce,,,,,,17.5858803523735,,smi_estimate,SMI 2025
-forest_land_non_managed_series,27.,area,1000 ha,1999,all,non_managed,forest_land,total,,,,,,213.19811692842694,,smi_estimate,SMI 2025
-forest_land_non_managed_series,27.,area,1000 ha,2000,all,non_managed,forest_land,aspen,,,,,,9.52990285668189,,smi_estimate,SMI 2025
-forest_land_non_managed_series,27.,area,1000 ha,2000,all,non_managed,forest_land,birch,,,,,,56.5774075708096,,smi_estimate,SMI 2025
-forest_land_non_managed_series,27.,area,1000 ha,2000,all,non_managed,forest_land,black_alder,,,,,,7.76748746896882,,smi_estimate,SMI 2025
-forest_land_non_managed_series,27.,area,1000 ha,2000,all,non_managed,forest_land,grey_alder,,,,,,3.36170126182059,,smi_estimate,SMI 2025
-forest_land_non_managed_series,27.,area,1000 ha,2000,all,non_managed,forest_land,other,,,,,,5.60582520981288,,smi_estimate,SMI 2025
-forest_land_non_managed_series,27.,area,1000 ha,2000,all,non_managed,forest_land,pine,,,,,,106.588992364626,,smi_estimate,SMI 2025
-forest_land_non_managed_series,27.,area,1000 ha,2000,all,non_managed,forest_land,spruce,,,,,,20.4312708509445,,smi_estimate,SMI 2025
-forest_land_non_managed_series,27.,area,1000 ha,2000,all,non_managed,forest_land,total,,,,,,209.8625875836643,,smi_estimate,SMI 2025
-forest_land_non_managed_series,27.,area,1000 ha,2001,all,non_managed,forest_land,aspen,,,,,,7.97430644335498,,smi_estimate,SMI 2025
-forest_land_non_managed_series,27.,area,1000 ha,2001,all,non_managed,forest_land,birch,,,,,,44.2429122920768,,smi_estimate,SMI 2025
-forest_land_non_managed_series,27.,area,1000 ha,2001,all,non_managed,forest_land,black_alder,,,,,,5.55750419640683,,smi_estimate,SMI 2025
-forest_land_non_managed_series,27.,area,1000 ha,2001,all,non_managed,forest_land,grey_alder,,,,,,4.48787140255205,,smi_estimate,SMI 2025
-forest_land_non_managed_series,27.,area,1000 ha,2001,all,non_managed,forest_land,other,,,,,,4.86315752810555,,smi_estimate,SMI 2025
-forest_land_non_managed_series,27.,area,1000 ha,2001,all,non_managed,forest_land,pine,,,,,,104.697646519846,,smi_estimate,SMI 2025
-forest_land_non_managed_series,27.,area,1000 ha,2001,all,non_managed,forest_land,spruce,,,,,,17.3751266253196,,smi_estimate,SMI 2025
-forest_land_non_managed_series,27.,area,1000 ha,2001,all,non_managed,forest_land,total,,,,,,189.1985250076618,,smi_estimate,SMI 2025
-forest_land_non_managed_series,27.,area,1000 ha,2002,all,non_managed,forest_land,aspen,,,,,,7.16327378560325,,smi_estimate,SMI 2025
-forest_land_non_managed_series,27.,area,1000 ha,2002,all,non_managed,forest_land,birch,,,,,,44.0387285184165,,smi_estimate,SMI 2025
-forest_land_non_managed_series,27.,area,1000 ha,2002,all,non_managed,forest_land,black_alder,,,,,,4.40240409737649,,smi_estimate,SMI 2025
-forest_land_non_managed_series,27.,area,1000 ha,2002,all,non_managed,forest_land,grey_alder,,,,,,4.16382173217473,,smi_estimate,SMI 2025
-forest_land_non_managed_series,27.,area,1000 ha,2002,all,non_managed,forest_land,other,,,,,,4.99765224442182,,smi_estimate,SMI 2025
-forest_land_non_managed_series,27.,area,1000 ha,2002,all,non_managed,forest_land,pine,,,,,,104.239836630559,,smi_estimate,SMI 2025
-forest_land_non_managed_series,27.,area,1000 ha,2002,all,non_managed,forest_land,spruce,,,,,,19.0039891304343,,smi_estimate,SMI 2025
-forest_land_non_managed_series,27.,area,1000 ha,2002,all,non_managed,forest_land,total,,,,,,188.0097061389861,,smi_estimate,SMI 2025
-forest_land_non_managed_series,27.,area,1000 ha,2003,all,non_managed,forest_land,aspen,,,,,,6.08936093060316,,smi_estimate,SMI 2025
-forest_land_non_managed_series,27.,area,1000 ha,2003,all,non_managed,forest_land,birch,,,,,,47.7148705961109,,smi_estimate,SMI 2025
-forest_land_non_managed_series,27.,area,1000 ha,2003,all,non_managed,forest_land,black_alder,,,,,,4.96720595711477,,smi_estimate,SMI 2025
-forest_land_non_managed_series,27.,area,1000 ha,2003,all,non_managed,forest_land,grey_alder,,,,,,3.94206492814287,,smi_estimate,SMI 2025
-forest_land_non_managed_series,27.,area,1000 ha,2003,all,non_managed,forest_land,other,,,,,,5.03797860437889,,smi_estimate,SMI 2025
-forest_land_non_managed_series,27.,area,1000 ha,2003,all,non_managed,forest_land,pine,,,,,,108.218474645399,,smi_estimate,SMI 2025
-forest_land_non_managed_series,27.,area,1000 ha,2003,all,non_managed,forest_land,spruce,,,,,,19.9845001980666,,smi_estimate,SMI 2025
-forest_land_non_managed_series,27.,area,1000 ha,2003,all,non_managed,forest_land,total,,,,,,195.9544558598162,,smi_estimate,SMI 2025
-forest_land_non_managed_series,27.,area,1000 ha,2004,all,non_managed,forest_land,aspen,,,,,,5.56774105941536,,smi_estimate,SMI 2025
-forest_land_non_managed_series,27.,area,1000 ha,2004,all,non_managed,forest_land,birch,,,,,,50.4546334331826,,smi_estimate,SMI 2025
-forest_land_non_managed_series,27.,area,1000 ha,2004,all,non_managed,forest_land,black_alder,,,,,,7.69924460957817,,smi_estimate,SMI 2025
-forest_land_non_managed_series,27.,area,1000 ha,2004,all,non_managed,forest_land,grey_alder,,,,,,4.84121277633567,,smi_estimate,SMI 2025
-forest_land_non_managed_series,27.,area,1000 ha,2004,all,non_managed,forest_land,other,,,,,,4.74770457665099,,smi_estimate,SMI 2025
-forest_land_non_managed_series,27.,area,1000 ha,2004,all,non_managed,forest_land,pine,,,,,,115.445616095352,,smi_estimate,SMI 2025
-forest_land_non_managed_series,27.,area,1000 ha,2004,all,non_managed,forest_land,spruce,,,,,,24.9183058900774,,smi_estimate,SMI 2025
-forest_land_non_managed_series,27.,area,1000 ha,2004,all,non_managed,forest_land,total,,,,,,213.6744584405922,,smi_estimate,SMI 2025
-forest_land_non_managed_series,27.,area,1000 ha,2005,all,non_managed,forest_land,aspen,,,,,,5.29893053739937,,smi_estimate,SMI 2025
-forest_land_non_managed_series,27.,area,1000 ha,2005,all,non_managed,forest_land,birch,,,,,,55.5599807832316,,smi_estimate,SMI 2025
-forest_land_non_managed_series,27.,area,1000 ha,2005,all,non_managed,forest_land,black_alder,,,,,,8.38969380268041,,smi_estimate,SMI 2025
-forest_land_non_managed_series,27.,area,1000 ha,2005,all,non_managed,forest_land,grey_alder,,,,,,5.00693264739135,,smi_estimate,SMI 2025
-forest_land_non_managed_series,27.,area,1000 ha,2005,all,non_managed,forest_land,other,,,,,,3.84601347881196,,smi_estimate,SMI 2025
-forest_land_non_managed_series,27.,area,1000 ha,2005,all,non_managed,forest_land,pine,,,,,,116.536943350921,,smi_estimate,SMI 2025
-forest_land_non_managed_series,27.,area,1000 ha,2005,all,non_managed,forest_land,spruce,,,,,,26.2930147469994,,smi_estimate,SMI 2025
-forest_land_non_managed_series,27.,area,1000 ha,2005,all,non_managed,forest_land,total,,,,,,220.93150934743508,,smi_estimate,SMI 2025
-forest_land_non_managed_series,27.,area,1000 ha,2006,all,non_managed,forest_land,aspen,,,,,,5.55369700871752,,smi_estimate,SMI 2025
-forest_land_non_managed_series,27.,area,1000 ha,2006,all,non_managed,forest_land,birch,,,,,,57.6035980622089,,smi_estimate,SMI 2025
-forest_land_non_managed_series,27.,area,1000 ha,2006,all,non_managed,forest_land,black_alder,,,,,,8.86325022987496,,smi_estimate,SMI 2025
-forest_land_non_managed_series,27.,area,1000 ha,2006,all,non_managed,forest_land,grey_alder,,,,,,4.63369745628468,,smi_estimate,SMI 2025
-forest_land_non_managed_series,27.,area,1000 ha,2006,all,non_managed,forest_land,other,,,,,,3.32922360888925,,smi_estimate,SMI 2025
-forest_land_non_managed_series,27.,area,1000 ha,2006,all,non_managed,forest_land,pine,,,,,,114.962238982525,,smi_estimate,SMI 2025
-forest_land_non_managed_series,27.,area,1000 ha,2006,all,non_managed,forest_land,spruce,,,,,,26.4450538075892,,smi_estimate,SMI 2025
-forest_land_non_managed_series,27.,area,1000 ha,2006,all,non_managed,forest_land,total,,,,,,221.39075915608947,,smi_estimate,SMI 2025
-forest_land_non_managed_series,27.,area,1000 ha,2007,all,non_managed,forest_land,aspen,,,,,,6.67547797635792,,smi_estimate,SMI 2025
-forest_land_non_managed_series,27.,area,1000 ha,2007,all,non_managed,forest_land,birch,,,,,,61.7028953918482,,smi_estimate,SMI 2025
-forest_land_non_managed_series,27.,area,1000 ha,2007,all,non_managed,forest_land,black_alder,,,,,,10.0633196412021,,smi_estimate,SMI 2025
-forest_land_non_managed_series,27.,area,1000 ha,2007,all,non_managed,forest_land,grey_alder,,,,,,4.60706934718864,,smi_estimate,SMI 2025
-forest_land_non_managed_series,27.,area,1000 ha,2007,all,non_managed,forest_land,other,,,,,,3.51859234539656,,smi_estimate,SMI 2025
-forest_land_non_managed_series,27.,area,1000 ha,2007,all,non_managed,forest_land,pine,,,,,,116.475212412416,,smi_estimate,SMI 2025
-forest_land_non_managed_series,27.,area,1000 ha,2007,all,non_managed,forest_land,spruce,,,,,,24.4934326221481,,smi_estimate,SMI 2025
-forest_land_non_managed_series,27.,area,1000 ha,2007,all,non_managed,forest_land,total,,,,,,227.53599973655753,,smi_estimate,SMI 2025
-forest_land_non_managed_series,27.,area,1000 ha,2008,all,non_managed,forest_land,aspen,,,,,,7.09995841060418,,smi_estimate,SMI 2025
-forest_land_non_managed_series,27.,area,1000 ha,2008,all,non_managed,forest_land,birch,,,,,,59.0714010071001,,smi_estimate,SMI 2025
-forest_land_non_managed_series,27.,area,1000 ha,2008,all,non_managed,forest_land,black_alder,,,,,,10.0739319238105,,smi_estimate,SMI 2025
-forest_land_non_managed_series,27.,area,1000 ha,2008,all,non_managed,forest_land,grey_alder,,,,,,4.15192884330772,,smi_estimate,SMI 2025
-forest_land_non_managed_series,27.,area,1000 ha,2008,all,non_managed,forest_land,other,,,,,,3.1048620770043,,smi_estimate,SMI 2025
-forest_land_non_managed_series,27.,area,1000 ha,2008,all,non_managed,forest_land,pine,,,,,,115.389863406212,,smi_estimate,SMI 2025
-forest_land_non_managed_series,27.,area,1000 ha,2008,all,non_managed,forest_land,spruce,,,,,,23.8382492670308,,smi_estimate,SMI 2025
-forest_land_non_managed_series,27.,area,1000 ha,2008,all,non_managed,forest_land,total,,,,,,222.73019493506962,,smi_estimate,SMI 2025
-forest_land_non_managed_series,27.,area,1000 ha,2009,all,non_managed,forest_land,aspen,,,,,,7.6957014431579,,smi_estimate,SMI 2025
-forest_land_non_managed_series,27.,area,1000 ha,2009,all,non_managed,forest_land,birch,,,,,,62.4317173521768,,smi_estimate,SMI 2025
-forest_land_non_managed_series,27.,area,1000 ha,2009,all,non_managed,forest_land,black_alder,,,,,,8.47503035045413,,smi_estimate,SMI 2025
-forest_land_non_managed_series,27.,area,1000 ha,2009,all,non_managed,forest_land,grey_alder,,,,,,3.66117851705959,,smi_estimate,SMI 2025
-forest_land_non_managed_series,27.,area,1000 ha,2009,all,non_managed,forest_land,other,,,,,,2.46894208621295,,smi_estimate,SMI 2025
-forest_land_non_managed_series,27.,area,1000 ha,2009,all,non_managed,forest_land,pine,,,,,,115.512173882368,,smi_estimate,SMI 2025
-forest_land_non_managed_series,27.,area,1000 ha,2009,all,non_managed,forest_land,spruce,,,,,,21.4746215524689,,smi_estimate,SMI 2025
-forest_land_non_managed_series,27.,area,1000 ha,2009,all,non_managed,forest_land,total,,,,,,221.71936518389828,,smi_estimate,SMI 2025
-forest_land_non_managed_series,27.,area,1000 ha,2010,all,non_managed,forest_land,aspen,,,,,,8.50696524968646,,smi_estimate,SMI 2025
-forest_land_non_managed_series,27.,area,1000 ha,2010,all,non_managed,forest_land,birch,,,,,,58.4608243931676,,smi_estimate,SMI 2025
-forest_land_non_managed_series,27.,area,1000 ha,2010,all,non_managed,forest_land,black_alder,,,,,,8.04001817062227,,smi_estimate,SMI 2025
-forest_land_non_managed_series,27.,area,1000 ha,2010,all,non_managed,forest_land,grey_alder,,,,,,3.23764354758087,,smi_estimate,SMI 2025
-forest_land_non_managed_series,27.,area,1000 ha,2010,all,non_managed,forest_land,other,,,,,,2.46305562176537,,smi_estimate,SMI 2025
-forest_land_non_managed_series,27.,area,1000 ha,2010,all,non_managed,forest_land,pine,,,,,,111.339521903167,,smi_estimate,SMI 2025
-forest_land_non_managed_series,27.,area,1000 ha,2010,all,non_managed,forest_land,spruce,,,,,,20.3179844825567,,smi_estimate,SMI 2025
-forest_land_non_managed_series,27.,area,1000 ha,2010,all,non_managed,forest_land,total,,,,,,212.36601336854625,,smi_estimate,SMI 2025
-forest_land_non_managed_series,27.,area,1000 ha,2011,all,non_managed,forest_land,aspen,,,,,,9.50883512379105,,smi_estimate,SMI 2025
-forest_land_non_managed_series,27.,area,1000 ha,2011,all,non_managed,forest_land,birch,,,,,,63.8895994584621,,smi_estimate,SMI 2025
-forest_land_non_managed_series,27.,area,1000 ha,2011,all,non_managed,forest_land,black_alder,,,,,,8.66715117516074,,smi_estimate,SMI 2025
-forest_land_non_managed_series,27.,area,1000 ha,2011,all,non_managed,forest_land,grey_alder,,,,,,3.10191839595441,,smi_estimate,SMI 2025
-forest_land_non_managed_series,27.,area,1000 ha,2011,all,non_managed,forest_land,other,,,,,,3.50206016220825,,smi_estimate,SMI 2025
-forest_land_non_managed_series,27.,area,1000 ha,2011,all,non_managed,forest_land,pine,,,,,,115.792626708525,,smi_estimate,SMI 2025
-forest_land_non_managed_series,27.,area,1000 ha,2011,all,non_managed,forest_land,spruce,,,,,,22.2522152397469,,smi_estimate,SMI 2025
-forest_land_non_managed_series,27.,area,1000 ha,2011,all,non_managed,forest_land,total,,,,,,226.71440626384845,,smi_estimate,SMI 2025
-forest_land_non_managed_series,27.,area,1000 ha,2012,all,non_managed,forest_land,aspen,,,,,,9.12828085433212,,smi_estimate,SMI 2025
-forest_land_non_managed_series,27.,area,1000 ha,2012,all,non_managed,forest_land,birch,,,,,,66.1761549892163,,smi_estimate,SMI 2025
-forest_land_non_managed_series,27.,area,1000 ha,2012,all,non_managed,forest_land,black_alder,,,,,,10.7334845987173,,smi_estimate,SMI 2025
-forest_land_non_managed_series,27.,area,1000 ha,2012,all,non_managed,forest_land,grey_alder,,,,,,3.3232489567159,,smi_estimate,SMI 2025
-forest_land_non_managed_series,27.,area,1000 ha,2012,all,non_managed,forest_land,other,,,,,,3.51667361146578,,smi_estimate,SMI 2025
-forest_land_non_managed_series,27.,area,1000 ha,2012,all,non_managed,forest_land,pine,,,,,,123.69623367879,,smi_estimate,SMI 2025
-forest_land_non_managed_series,27.,area,1000 ha,2012,all,non_managed,forest_land,spruce,,,,,,26.5758223764682,,smi_estimate,SMI 2025
-forest_land_non_managed_series,27.,area,1000 ha,2012,all,non_managed,forest_land,total,,,,,,243.1498990657056,,smi_estimate,SMI 2025
-forest_land_non_managed_series,27.,area,1000 ha,2013,all,non_managed,forest_land,aspen,,,,,,10.3776299608459,,smi_estimate,SMI 2025
-forest_land_non_managed_series,27.,area,1000 ha,2013,all,non_managed,forest_land,birch,,,,,,68.4117797509371,,smi_estimate,SMI 2025
-forest_land_non_managed_series,27.,area,1000 ha,2013,all,non_managed,forest_land,black_alder,,,,,,11.0938833739895,,smi_estimate,SMI 2025
-forest_land_non_managed_series,27.,area,1000 ha,2013,all,non_managed,forest_land,grey_alder,,,,,,4.96341264785211,,smi_estimate,SMI 2025
-forest_land_non_managed_series,27.,area,1000 ha,2013,all,non_managed,forest_land,other,,,,,,3.91356005050533,,smi_estimate,SMI 2025
-forest_land_non_managed_series,27.,area,1000 ha,2013,all,non_managed,forest_land,pine,,,,,,127.397630582252,,smi_estimate,SMI 2025
-forest_land_non_managed_series,27.,area,1000 ha,2013,all,non_managed,forest_land,spruce,,,,,,31.5653455558818,,smi_estimate,SMI 2025
-forest_land_non_managed_series,27.,area,1000 ha,2013,all,non_managed,forest_land,total,,,,,,257.72324192226375,,smi_estimate,SMI 2025
-forest_land_non_managed_series,27.,area,1000 ha,2014,all,non_managed,forest_land,aspen,,,,,,10.508110514702,,smi_estimate,SMI 2025
-forest_land_non_managed_series,27.,area,1000 ha,2014,all,non_managed,forest_land,birch,,,,,,65.1345989226084,,smi_estimate,SMI 2025
-forest_land_non_managed_series,27.,area,1000 ha,2014,all,non_managed,forest_land,black_alder,,,,,,11.6152177547544,,smi_estimate,SMI 2025
-forest_land_non_managed_series,27.,area,1000 ha,2014,all,non_managed,forest_land,grey_alder,,,,,,5.0370243333785,,smi_estimate,SMI 2025
-forest_land_non_managed_series,27.,area,1000 ha,2014,all,non_managed,forest_land,other,,,,,,4.83048911149582,,smi_estimate,SMI 2025
-forest_land_non_managed_series,27.,area,1000 ha,2014,all,non_managed,forest_land,pine,,,,,,128.048458747347,,smi_estimate,SMI 2025
-forest_land_non_managed_series,27.,area,1000 ha,2014,all,non_managed,forest_land,spruce,,,,,,34.2651953052075,,smi_estimate,SMI 2025
-forest_land_non_managed_series,27.,area,1000 ha,2014,all,non_managed,forest_land,total,,,,,,259.43909468949363,,smi_estimate,SMI 2025
-forest_land_non_managed_series,27.,area,1000 ha,2015,all,non_managed,forest_land,aspen,,,,,,13.0398317053405,,smi_estimate,SMI 2025
-forest_land_non_managed_series,27.,area,1000 ha,2015,all,non_managed,forest_land,birch,,,,,,74.837928013958,,smi_estimate,SMI 2025
-forest_land_non_managed_series,27.,area,1000 ha,2015,all,non_managed,forest_land,black_alder,,,,,,13.0988753776622,,smi_estimate,SMI 2025
-forest_land_non_managed_series,27.,area,1000 ha,2015,all,non_managed,forest_land,grey_alder,,,,,,5.22701528945024,,smi_estimate,SMI 2025
-forest_land_non_managed_series,27.,area,1000 ha,2015,all,non_managed,forest_land,other,,,,,,4.92807460936918,,smi_estimate,SMI 2025
-forest_land_non_managed_series,27.,area,1000 ha,2015,all,non_managed,forest_land,pine,,,,,,136.251121923288,,smi_estimate,SMI 2025
-forest_land_non_managed_series,27.,area,1000 ha,2015,all,non_managed,forest_land,spruce,,,,,,40.8100878181077,,smi_estimate,SMI 2025
-forest_land_non_managed_series,27.,area,1000 ha,2015,all,non_managed,forest_land,total,,,,,,288.1929347371758,,smi_estimate,SMI 2025
-forest_land_non_managed_series,27.,area,1000 ha,2016,all,non_managed,forest_land,aspen,,,,,,14.2590031780683,,smi_estimate,SMI 2025
-forest_land_non_managed_series,27.,area,1000 ha,2016,all,non_managed,forest_land,birch,,,,,,80.8944723851386,,smi_estimate,SMI 2025
-forest_land_non_managed_series,27.,area,1000 ha,2016,all,non_managed,forest_land,black_alder,,,,,,16.5409212844106,,smi_estimate,SMI 2025
-forest_land_non_managed_series,27.,area,1000 ha,2016,all,non_managed,forest_land,grey_alder,,,,,,5.7733111204117,,smi_estimate,SMI 2025
-forest_land_non_managed_series,27.,area,1000 ha,2016,all,non_managed,forest_land,other,,,,,,5.45193913594736,,smi_estimate,SMI 2025
-forest_land_non_managed_series,27.,area,1000 ha,2016,all,non_managed,forest_land,pine,,,,,,143.19877814093,,smi_estimate,SMI 2025
-forest_land_non_managed_series,27.,area,1000 ha,2016,all,non_managed,forest_land,spruce,,,,,,49.1726730001655,,smi_estimate,SMI 2025
-forest_land_non_managed_series,27.,area,1000 ha,2016,all,non_managed,forest_land,total,,,,,,315.2910982450721,,smi_estimate,SMI 2025
-forest_land_non_managed_series,27.,area,1000 ha,2017,all,non_managed,forest_land,aspen,,,,,,16.0370194628109,,smi_estimate,SMI 2025
-forest_land_non_managed_series,27.,area,1000 ha,2017,all,non_managed,forest_land,birch,,,,,,88.1397064514664,,smi_estimate,SMI 2025
-forest_land_non_managed_series,27.,area,1000 ha,2017,all,non_managed,forest_land,black_alder,,,,,,15.7513654755229,,smi_estimate,SMI 2025
-forest_land_non_managed_series,27.,area,1000 ha,2017,all,non_managed,forest_land,grey_alder,,,,,,6.39683574306372,,smi_estimate,SMI 2025
-forest_land_non_managed_series,27.,area,1000 ha,2017,all,non_managed,forest_land,other,,,,,,5.63304032346686,,smi_estimate,SMI 2025
-forest_land_non_managed_series,27.,area,1000 ha,2017,all,non_managed,forest_land,pine,,,,,,159.942973981638,,smi_estimate,SMI 2025
-forest_land_non_managed_series,27.,area,1000 ha,2017,all,non_managed,forest_land,spruce,,,,,,56.7688195794719,,smi_estimate,SMI 2025
-forest_land_non_managed_series,27.,area,1000 ha,2017,all,non_managed,forest_land,total,,,,,,348.6697610174407,,smi_estimate,SMI 2025
-forest_land_non_managed_series,27.,area,1000 ha,2018,all,non_managed,forest_land,aspen,,,,,,15.9062668723326,,smi_estimate,SMI 2025
-forest_land_non_managed_series,27.,area,1000 ha,2018,all,non_managed,forest_land,birch,,,,,,74.9645961249629,,smi_estimate,SMI 2025
-forest_land_non_managed_series,27.,area,1000 ha,2018,all,non_managed,forest_land,black_alder,,,,,,13.2659150810463,,smi_estimate,SMI 2025
-forest_land_non_managed_series,27.,area,1000 ha,2018,all,non_managed,forest_land,grey_alder,,,,,,6.97064807469658,,smi_estimate,SMI 2025
-forest_land_non_managed_series,27.,area,1000 ha,2018,all,non_managed,forest_land,other,,,,,,4.20140605107689,,smi_estimate,SMI 2025
-forest_land_non_managed_series,27.,area,1000 ha,2018,all,non_managed,forest_land,pine,,,,,,146.059407910424,,smi_estimate,SMI 2025
-forest_land_non_managed_series,27.,area,1000 ha,2018,all,non_managed,forest_land,spruce,,,,,,46.466030048287,,smi_estimate,SMI 2025
-forest_land_non_managed_series,27.,area,1000 ha,2018,all,non_managed,forest_land,total,,,,,,307.8342701628262,,smi_estimate,SMI 2025
-forest_land_non_managed_series,27.,area,1000 ha,2019,all,non_managed,forest_land,aspen,,,,,,17.0012759564898,,smi_estimate,SMI 2025
-forest_land_non_managed_series,27.,area,1000 ha,2019,all,non_managed,forest_land,birch,,,,,,83.5260513281623,,smi_estimate,SMI 2025
-forest_land_non_managed_series,27.,area,1000 ha,2019,all,non_managed,forest_land,black_alder,,,,,,14.1251024315993,,smi_estimate,SMI 2025
-forest_land_non_managed_series,27.,area,1000 ha,2019,all,non_managed,forest_land,grey_alder,,,,,,7.51787926905401,,smi_estimate,SMI 2025
-forest_land_non_managed_series,27.,area,1000 ha,2019,all,non_managed,forest_land,other,,,,,,4.44472384253062,,smi_estimate,SMI 2025
-forest_land_non_managed_series,27.,area,1000 ha,2019,all,non_managed,forest_land,pine,,,,,,149.922482659265,,smi_estimate,SMI 2025
-forest_land_non_managed_series,27.,area,1000 ha,2019,all,non_managed,forest_land,spruce,,,,,,52.2476153631834,,smi_estimate,SMI 2025
-forest_land_non_managed_series,27.,area,1000 ha,2019,all,non_managed,forest_land,total,,,,,,328.7851308502844,,smi_estimate,SMI 2025
-forest_land_non_managed_series,27.,area,1000 ha,2020,all,non_managed,forest_land,aspen,,,,,,17.4543100654322,,smi_estimate,SMI 2025
-forest_land_non_managed_series,27.,area,1000 ha,2020,all,non_managed,forest_land,birch,,,,,,85.2601371804859,,smi_estimate,SMI 2025
-forest_land_non_managed_series,27.,area,1000 ha,2020,all,non_managed,forest_land,black_alder,,,,,,15.0533104388868,,smi_estimate,SMI 2025
-forest_land_non_managed_series,27.,area,1000 ha,2020,all,non_managed,forest_land,grey_alder,,,,,,8.42234258338629,,smi_estimate,SMI 2025
-forest_land_non_managed_series,27.,area,1000 ha,2020,all,non_managed,forest_land,other,,,,,,4.60376277735403,,smi_estimate,SMI 2025
-forest_land_non_managed_series,27.,area,1000 ha,2020,all,non_managed,forest_land,pine,,,,,,155.217830160773,,smi_estimate,SMI 2025
-forest_land_non_managed_series,27.,area,1000 ha,2020,all,non_managed,forest_land,spruce,,,,,,59.7306879090355,,smi_estimate,SMI 2025
-forest_land_non_managed_series,27.,area,1000 ha,2020,all,non_managed,forest_land,total,,,,,,345.7423811153537,,smi_estimate,SMI 2025
-forest_land_non_managed_series,27.,area,1000 ha,2021,all,non_managed,forest_land,aspen,,,,,,20.7476205957884,,smi_estimate,SMI 2025
-forest_land_non_managed_series,27.,area,1000 ha,2021,all,non_managed,forest_land,birch,,,,,,98.314174451439,,smi_estimate,SMI 2025
-forest_land_non_managed_series,27.,area,1000 ha,2021,all,non_managed,forest_land,black_alder,,,,,,16.4949711732315,,smi_estimate,SMI 2025
-forest_land_non_managed_series,27.,area,1000 ha,2021,all,non_managed,forest_land,grey_alder,,,,,,9.89565477623265,,smi_estimate,SMI 2025
-forest_land_non_managed_series,27.,area,1000 ha,2021,all,non_managed,forest_land,other,,,,,,4.8887892845645,,smi_estimate,SMI 2025
-forest_land_non_managed_series,27.,area,1000 ha,2021,all,non_managed,forest_land,pine,,,,,,189.257740848733,,smi_estimate,SMI 2025
-forest_land_non_managed_series,27.,area,1000 ha,2021,all,non_managed,forest_land,spruce,,,,,,67.9552318353437,,smi_estimate,SMI 2025
-forest_land_non_managed_series,27.,area,1000 ha,2021,all,non_managed,forest_land,total,,,,,,407.55418296533276,,smi_estimate,SMI 2025
-forest_land_non_managed_series,27.,area,1000 ha,2022,all,non_managed,forest_land,aspen,,,,,,24.2510877895208,,smi_estimate,SMI 2025
-forest_land_non_managed_series,27.,area,1000 ha,2022,all,non_managed,forest_land,birch,,,,,,101.482207741992,,smi_estimate,SMI 2025
-forest_land_non_managed_series,27.,area,1000 ha,2022,all,non_managed,forest_land,black_alder,,,,,,19.2380569689066,,smi_estimate,SMI 2025
-forest_land_non_managed_series,27.,area,1000 ha,2022,all,non_managed,forest_land,grey_alder,,,,,,11.9796490333303,,smi_estimate,SMI 2025
-forest_land_non_managed_series,27.,area,1000 ha,2022,all,non_managed,forest_land,other,,,,,,6.13542270100773,,smi_estimate,SMI 2025
-forest_land_non_managed_series,27.,area,1000 ha,2022,all,non_managed,forest_land,pine,,,,,,192.843104883081,,smi_estimate,SMI 2025
-forest_land_non_managed_series,27.,area,1000 ha,2022,all,non_managed,forest_land,spruce,,,,,,65.7331339780092,,smi_estimate,SMI 2025
-forest_land_non_managed_series,27.,area,1000 ha,2022,all,non_managed,forest_land,total,,,,,,421.6626630958476,,smi_estimate,SMI 2025
-forest_land_non_managed_series,27.,area,1000 ha,2023,all,non_managed,forest_land,aspen,,,,,,25.3371568448319,,smi_estimate,SMI 2025
-forest_land_non_managed_series,27.,area,1000 ha,2023,all,non_managed,forest_land,birch,,,,,,104.937580660645,,smi_estimate,SMI 2025
-forest_land_non_managed_series,27.,area,1000 ha,2023,all,non_managed,forest_land,black_alder,,,,,,20.8926375319031,,smi_estimate,SMI 2025
-forest_land_non_managed_series,27.,area,1000 ha,2023,all,non_managed,forest_land,grey_alder,,,,,,11.7862311350233,,smi_estimate,SMI 2025
-forest_land_non_managed_series,27.,area,1000 ha,2023,all,non_managed,forest_land,other,,,,,,6.45802391305031,,smi_estimate,SMI 2025
-forest_land_non_managed_series,27.,area,1000 ha,2023,all,non_managed,forest_land,pine,,,,,,195.069101973241,,smi_estimate,SMI 2025
-forest_land_non_managed_series,27.,area,1000 ha,2023,all,non_managed,forest_land,spruce,,,,,,65.1296757668665,,smi_estimate,SMI 2025
-forest_land_non_managed_series,27.,area,1000 ha,2023,all,non_managed,forest_land,total,,,,,,429.6104078255611,,smi_estimate,SMI 2025
-forest_land_non_managed_series,27.,area,1000 ha,2024,all,non_managed,forest_land,aspen,,,,,,28.4069048175095,,smi_estimate,SMI 2025
-forest_land_non_managed_series,27.,area,1000 ha,2024,all,non_managed,forest_land,birch,,,,,,108.053865392079,,smi_estimate,SMI 2025
-forest_land_non_managed_series,27.,area,1000 ha,2024,all,non_managed,forest_land,black_alder,,,,,,21.7582841191551,,smi_estimate,SMI 2025
-forest_land_non_managed_series,27.,area,1000 ha,2024,all,non_managed,forest_land,grey_alder,,,,,,11.4679241510428,,smi_estimate,SMI 2025
-forest_land_non_managed_series,27.,area,1000 ha,2024,all,non_managed,forest_land,other,,,,,,6.30689417149289,,smi_estimate,SMI 2025
-forest_land_non_managed_series,27.,area,1000 ha,2024,all,non_managed,forest_land,pine,,,,,,216.603885564359,,smi_estimate,SMI 2025
-forest_land_non_managed_series,27.,area,1000 ha,2024,all,non_managed,forest_land,spruce,,,,,,70.4393144226535,,smi_estimate,SMI 2025
-forest_land_non_managed_series,27.,area,1000 ha,2024,all,non_managed,forest_land,total,,,,,,463.03707263829176,,smi_estimate,SMI 2025
-forest_land_non_managed_series,27.,area,1000 ha,2025,all,non_managed,forest_land,aspen,,,,,,27.3422643654428,,smi_estimate,SMI 2025
-forest_land_non_managed_series,27.,area,1000 ha,2025,all,non_managed,forest_land,birch,,,,,,111.682197629681,,smi_estimate,SMI 2025
-forest_land_non_managed_series,27.,area,1000 ha,2025,all,non_managed,forest_land,black_alder,,,,,,22.1249328825232,,smi_estimate,SMI 2025
-forest_land_non_managed_series,27.,area,1000 ha,2025,all,non_managed,forest_land,grey_alder,,,,,,11.6937835235982,,smi_estimate,SMI 2025
-forest_land_non_managed_series,27.,area,1000 ha,2025,all,non_managed,forest_land,other,,,,,,5.84473674955834,,smi_estimate,SMI 2025
-forest_land_non_managed_series,27.,area,1000 ha,2025,all,non_managed,forest_land,pine,,,,,,228.43150052666,,smi_estimate,SMI 2025
-forest_land_non_managed_series,27.,area,1000 ha,2025,all,non_managed,forest_land,spruce,,,,,,69.0335215755343,,smi_estimate,SMI 2025
-forest_land_non_managed_series,27.,area,1000 ha,2025,all,non_managed,forest_land,total,,,,,,476.15293725299784,,smi_estimate,SMI 2025
-forest_land_non_managed_series,27.,growing_stock,1000 m3,1999,all,non_managed,forest_land,aspen,,,,,,4440.545873623,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,growing_stock,1000 m3,1999,all,non_managed,forest_land,birch,,,,,,7265.2534773598,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,growing_stock,1000 m3,1999,all,non_managed,forest_land,black_alder,,,,,,2456.87694544977,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,growing_stock,1000 m3,1999,all,non_managed,forest_land,grey_alder,,,,,,263.427161331038,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,growing_stock,1000 m3,1999,all,non_managed,forest_land,other,,,,,,1730.86676435346,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,growing_stock,1000 m3,1999,all,non_managed,forest_land,pine,,,,,,20325.6208306433,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,growing_stock,1000 m3,1999,all,non_managed,forest_land,spruce,,,,,,3405.21554410231,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,growing_stock,1000 m3,1999,all,non_managed,forest_land,total,,,,,,39887.806596862676,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,growing_stock,1000 m3,2000,all,non_managed,forest_land,aspen,,,,,,2889.21913585323,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,growing_stock,1000 m3,2000,all,non_managed,forest_land,birch,,,,,,9561.47898309514,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,growing_stock,1000 m3,2000,all,non_managed,forest_land,black_alder,,,,,,1313.46446123303,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,growing_stock,1000 m3,2000,all,non_managed,forest_land,grey_alder,,,,,,654.671720616383,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,growing_stock,1000 m3,2000,all,non_managed,forest_land,other,,,,,,1561.38196922904,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,growing_stock,1000 m3,2000,all,non_managed,forest_land,pine,,,,,,21618.9359420117,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,growing_stock,1000 m3,2000,all,non_managed,forest_land,spruce,,,,,,5103.43558220883,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,growing_stock,1000 m3,2000,all,non_managed,forest_land,total,,,,,,42702.58779424735,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,growing_stock,1000 m3,2001,all,non_managed,forest_land,aspen,,,,,,2981.49121952649,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,growing_stock,1000 m3,2001,all,non_managed,forest_land,birch,,,,,,7236.98051452228,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,growing_stock,1000 m3,2001,all,non_managed,forest_land,black_alder,,,,,,1018.52337420842,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,growing_stock,1000 m3,2001,all,non_managed,forest_land,grey_alder,,,,,,998.973707838665,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,growing_stock,1000 m3,2001,all,non_managed,forest_land,other,,,,,,1327.12290425648,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,growing_stock,1000 m3,2001,all,non_managed,forest_land,pine,,,,,,20362.4057968249,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,growing_stock,1000 m3,2001,all,non_managed,forest_land,spruce,,,,,,4339.70655791337,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,growing_stock,1000 m3,2001,all,non_managed,forest_land,total,,,,,,38265.20407509061,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,growing_stock,1000 m3,2002,all,non_managed,forest_land,aspen,,,,,,2614.12815835545,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,growing_stock,1000 m3,2002,all,non_managed,forest_land,birch,,,,,,7596.94655787387,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,growing_stock,1000 m3,2002,all,non_managed,forest_land,black_alder,,,,,,910.282604059255,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,growing_stock,1000 m3,2002,all,non_managed,forest_land,grey_alder,,,,,,880.786601147167,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,growing_stock,1000 m3,2002,all,non_managed,forest_land,other,,,,,,1349.10008235316,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,growing_stock,1000 m3,2002,all,non_managed,forest_land,pine,,,,,,20374.8906978059,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,growing_stock,1000 m3,2002,all,non_managed,forest_land,spruce,,,,,,4793.92206592415,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,growing_stock,1000 m3,2002,all,non_managed,forest_land,total,,,,,,38520.056767518945,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,growing_stock,1000 m3,2003,all,non_managed,forest_land,aspen,,,,,,2193.12413394753,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,growing_stock,1000 m3,2003,all,non_managed,forest_land,birch,,,,,,8342.27573998598,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,growing_stock,1000 m3,2003,all,non_managed,forest_land,black_alder,,,,,,1095.7892756269,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,growing_stock,1000 m3,2003,all,non_managed,forest_land,grey_alder,,,,,,839.126818381263,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,growing_stock,1000 m3,2003,all,non_managed,forest_land,other,,,,,,1279.1618090205,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,growing_stock,1000 m3,2003,all,non_managed,forest_land,pine,,,,,,20383.59537507,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,growing_stock,1000 m3,2003,all,non_managed,forest_land,spruce,,,,,,4894.18808820697,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,growing_stock,1000 m3,2003,all,non_managed,forest_land,total,,,,,,39027.261240239146,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,growing_stock,1000 m3,2004,all,non_managed,forest_land,aspen,,,,,,2045.95573316886,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,growing_stock,1000 m3,2004,all,non_managed,forest_land,birch,,,,,,9217.34133389882,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,growing_stock,1000 m3,2004,all,non_managed,forest_land,black_alder,,,,,,1837.68574560852,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,growing_stock,1000 m3,2004,all,non_managed,forest_land,grey_alder,,,,,,1080.30855161146,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,growing_stock,1000 m3,2004,all,non_managed,forest_land,other,,,,,,1210.88237735546,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,growing_stock,1000 m3,2004,all,non_managed,forest_land,pine,,,,,,22488.5498404667,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,growing_stock,1000 m3,2004,all,non_managed,forest_land,spruce,,,,,,6001.80625498954,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,growing_stock,1000 m3,2004,all,non_managed,forest_land,total,,,,,,43882.52983709936,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,growing_stock,1000 m3,2005,all,non_managed,forest_land,aspen,,,,,,2133.28009744312,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,growing_stock,1000 m3,2005,all,non_managed,forest_land,birch,,,,,,10328.2056437035,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,growing_stock,1000 m3,2005,all,non_managed,forest_land,black_alder,,,,,,2009.22052349915,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,growing_stock,1000 m3,2005,all,non_managed,forest_land,grey_alder,,,,,,1220.72316736253,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,growing_stock,1000 m3,2005,all,non_managed,forest_land,other,,,,,,927.552465641339,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,growing_stock,1000 m3,2005,all,non_managed,forest_land,pine,,,,,,22808.1961368396,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,growing_stock,1000 m3,2005,all,non_managed,forest_land,spruce,,,,,,6188.2413767884,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,growing_stock,1000 m3,2005,all,non_managed,forest_land,total,,,,,,45615.41941127764,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,growing_stock,1000 m3,2006,all,non_managed,forest_land,aspen,,,,,,2034.94213560346,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,growing_stock,1000 m3,2006,all,non_managed,forest_land,birch,,,,,,11248.2076876009,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,growing_stock,1000 m3,2006,all,non_managed,forest_land,black_alder,,,,,,2056.43011422801,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,growing_stock,1000 m3,2006,all,non_managed,forest_land,grey_alder,,,,,,1174.88326699008,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,growing_stock,1000 m3,2006,all,non_managed,forest_land,other,,,,,,819.928069536566,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,growing_stock,1000 m3,2006,all,non_managed,forest_land,pine,,,,,,22608.559007502,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,growing_stock,1000 m3,2006,all,non_managed,forest_land,spruce,,,,,,6323.69518811453,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,growing_stock,1000 m3,2006,all,non_managed,forest_land,total,,,,,,46266.645469575546,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,growing_stock,1000 m3,2007,all,non_managed,forest_land,aspen,,,,,,2654.34188781423,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,growing_stock,1000 m3,2007,all,non_managed,forest_land,birch,,,,,,12154.8368036717,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,growing_stock,1000 m3,2007,all,non_managed,forest_land,black_alder,,,,,,2437.54542675527,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,growing_stock,1000 m3,2007,all,non_managed,forest_land,grey_alder,,,,,,1139.91071516445,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,growing_stock,1000 m3,2007,all,non_managed,forest_land,other,,,,,,872.991797675009,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,growing_stock,1000 m3,2007,all,non_managed,forest_land,pine,,,,,,23150.6780674637,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,growing_stock,1000 m3,2007,all,non_managed,forest_land,spruce,,,,,,5960.07949955773,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,growing_stock,1000 m3,2007,all,non_managed,forest_land,total,,,,,,48370.38419810209,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,growing_stock,1000 m3,2008,all,non_managed,forest_land,aspen,,,,,,2974.58563206757,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,growing_stock,1000 m3,2008,all,non_managed,forest_land,birch,,,,,,11743.4461877071,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,growing_stock,1000 m3,2008,all,non_managed,forest_land,black_alder,,,,,,2328.90950556016,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,growing_stock,1000 m3,2008,all,non_managed,forest_land,grey_alder,,,,,,1005.83201100062,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,growing_stock,1000 m3,2008,all,non_managed,forest_land,other,,,,,,789.784436684963,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,growing_stock,1000 m3,2008,all,non_managed,forest_land,pine,,,,,,23985.8660823382,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,growing_stock,1000 m3,2008,all,non_managed,forest_land,spruce,,,,,,6039.10594687523,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,growing_stock,1000 m3,2008,all,non_managed,forest_land,total,,,,,,48867.52980223383,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,growing_stock,1000 m3,2009,all,non_managed,forest_land,aspen,,,,,,3277.24208030875,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,growing_stock,1000 m3,2009,all,non_managed,forest_land,birch,,,,,,12890.1804463655,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,growing_stock,1000 m3,2009,all,non_managed,forest_land,black_alder,,,,,,2049.83204918544,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,growing_stock,1000 m3,2009,all,non_managed,forest_land,grey_alder,,,,,,852.839190981517,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,growing_stock,1000 m3,2009,all,non_managed,forest_land,other,,,,,,651.719087624661,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,growing_stock,1000 m3,2009,all,non_managed,forest_land,pine,,,,,,24519.8329718566,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,growing_stock,1000 m3,2009,all,non_managed,forest_land,spruce,,,,,,5934.58048986285,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,growing_stock,1000 m3,2009,all,non_managed,forest_land,total,,,,,,50176.22631618532,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,growing_stock,1000 m3,2010,all,non_managed,forest_land,aspen,,,,,,3580.0484958449,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,growing_stock,1000 m3,2010,all,non_managed,forest_land,birch,,,,,,12621.7250421465,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,growing_stock,1000 m3,2010,all,non_managed,forest_land,black_alder,,,,,,2019.21878271131,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,growing_stock,1000 m3,2010,all,non_managed,forest_land,grey_alder,,,,,,679.083762456391,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,growing_stock,1000 m3,2010,all,non_managed,forest_land,other,,,,,,650.1652556168,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,growing_stock,1000 m3,2010,all,non_managed,forest_land,pine,,,,,,23984.5679382388,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,growing_stock,1000 m3,2010,all,non_managed,forest_land,spruce,,,,,,5643.23097970978,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,growing_stock,1000 m3,2010,all,non_managed,forest_land,total,,,,,,49178.04025672448,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,growing_stock,1000 m3,2011,all,non_managed,forest_land,aspen,,,,,,3718.94800249294,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,growing_stock,1000 m3,2011,all,non_managed,forest_land,birch,,,,,,13787.912625917,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,growing_stock,1000 m3,2011,all,non_managed,forest_land,black_alder,,,,,,2244.52475285163,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,growing_stock,1000 m3,2011,all,non_managed,forest_land,grey_alder,,,,,,586.599690255347,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,growing_stock,1000 m3,2011,all,non_managed,forest_land,other,,,,,,875.151010386969,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,growing_stock,1000 m3,2011,all,non_managed,forest_land,pine,,,,,,26091.7631025007,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,growing_stock,1000 m3,2011,all,non_managed,forest_land,spruce,,,,,,6403.95645724982,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,growing_stock,1000 m3,2011,all,non_managed,forest_land,total,,,,,,53708.8556416544,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,growing_stock,1000 m3,2012,all,non_managed,forest_land,aspen,,,,,,3582.01801632921,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,growing_stock,1000 m3,2012,all,non_managed,forest_land,birch,,,,,,14647.9623780258,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,growing_stock,1000 m3,2012,all,non_managed,forest_land,black_alder,,,,,,2922.31627307795,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,growing_stock,1000 m3,2012,all,non_managed,forest_land,grey_alder,,,,,,599.921662144455,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,growing_stock,1000 m3,2012,all,non_managed,forest_land,other,,,,,,829.863261042496,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,growing_stock,1000 m3,2012,all,non_managed,forest_land,pine,,,,,,28203.9481468316,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,growing_stock,1000 m3,2012,all,non_managed,forest_land,spruce,,,,,,7679.36003678731,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,growing_stock,1000 m3,2012,all,non_managed,forest_land,total,,,,,,58465.38977423882,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,growing_stock,1000 m3,2013,all,non_managed,forest_land,aspen,,,,,,3825.30979426501,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,growing_stock,1000 m3,2013,all,non_managed,forest_land,birch,,,,,,15573.9978671771,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,growing_stock,1000 m3,2013,all,non_managed,forest_land,black_alder,,,,,,3405.19053223865,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,growing_stock,1000 m3,2013,all,non_managed,forest_land,grey_alder,,,,,,865.347726249158,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,growing_stock,1000 m3,2013,all,non_managed,forest_land,other,,,,,,1057.23353513212,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,growing_stock,1000 m3,2013,all,non_managed,forest_land,pine,,,,,,29017.8123839253,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,growing_stock,1000 m3,2013,all,non_managed,forest_land,spruce,,,,,,8840.55842140856,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,growing_stock,1000 m3,2013,all,non_managed,forest_land,total,,,,,,62585.450260395904,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,growing_stock,1000 m3,2014,all,non_managed,forest_land,aspen,,,,,,3885.14564527848,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,growing_stock,1000 m3,2014,all,non_managed,forest_land,birch,,,,,,14825.8346822635,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,growing_stock,1000 m3,2014,all,non_managed,forest_land,black_alder,,,,,,3708.52856999909,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,growing_stock,1000 m3,2014,all,non_managed,forest_land,grey_alder,,,,,,979.97614678055,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,growing_stock,1000 m3,2014,all,non_managed,forest_land,other,,,,,,1183.80260030861,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,growing_stock,1000 m3,2014,all,non_managed,forest_land,pine,,,,,,29966.6450301274,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,growing_stock,1000 m3,2014,all,non_managed,forest_land,spruce,,,,,,9798.8919904592,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,growing_stock,1000 m3,2014,all,non_managed,forest_land,total,,,,,,64348.82466521684,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,growing_stock,1000 m3,2015,all,non_managed,forest_land,aspen,,,,,,4829.29525006863,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,growing_stock,1000 m3,2015,all,non_managed,forest_land,birch,,,,,,16904.0228809491,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,growing_stock,1000 m3,2015,all,non_managed,forest_land,black_alder,,,,,,4113.6744177063,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,growing_stock,1000 m3,2015,all,non_managed,forest_land,grey_alder,,,,,,977.679816428055,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,growing_stock,1000 m3,2015,all,non_managed,forest_land,other,,,,,,1232.48331399636,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,growing_stock,1000 m3,2015,all,non_managed,forest_land,pine,,,,,,32684.9790903326,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,growing_stock,1000 m3,2015,all,non_managed,forest_land,spruce,,,,,,11453.8238324242,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,growing_stock,1000 m3,2015,all,non_managed,forest_land,total,,,,,,72195.95860190522,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,growing_stock,1000 m3,2016,all,non_managed,forest_land,aspen,,,,,,5542.79155376785,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,growing_stock,1000 m3,2016,all,non_managed,forest_land,birch,,,,,,18499.2806262643,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,growing_stock,1000 m3,2016,all,non_managed,forest_land,black_alder,,,,,,5185.25134806933,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,growing_stock,1000 m3,2016,all,non_managed,forest_land,grey_alder,,,,,,1082.40314835809,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,growing_stock,1000 m3,2016,all,non_managed,forest_land,other,,,,,,1388.22984116261,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,growing_stock,1000 m3,2016,all,non_managed,forest_land,pine,,,,,,33958.7820788545,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,growing_stock,1000 m3,2016,all,non_managed,forest_land,spruce,,,,,,13760.8855508277,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,growing_stock,1000 m3,2016,all,non_managed,forest_land,total,,,,,,79417.62414730438,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,growing_stock,1000 m3,2017,all,non_managed,forest_land,aspen,,,,,,6041.83208125677,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,growing_stock,1000 m3,2017,all,non_managed,forest_land,birch,,,,,,19868.7590709078,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,growing_stock,1000 m3,2017,all,non_managed,forest_land,black_alder,,,,,,4814.92403784512,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,growing_stock,1000 m3,2017,all,non_managed,forest_land,grey_alder,,,,,,1246.0471651173,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,growing_stock,1000 m3,2017,all,non_managed,forest_land,other,,,,,,1480.70470216642,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,growing_stock,1000 m3,2017,all,non_managed,forest_land,pine,,,,,,38246.8092714581,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,growing_stock,1000 m3,2017,all,non_managed,forest_land,spruce,,,,,,15826.5740668398,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,growing_stock,1000 m3,2017,all,non_managed,forest_land,total,,,,,,87525.6503955913,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,growing_stock,1000 m3,2018,all,non_managed,forest_land,aspen,,,,,,5945.28289606947,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,growing_stock,1000 m3,2018,all,non_managed,forest_land,birch,,,,,,16541.7954276569,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,growing_stock,1000 m3,2018,all,non_managed,forest_land,black_alder,,,,,,3834.97211913317,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,growing_stock,1000 m3,2018,all,non_managed,forest_land,grey_alder,,,,,,1331.32529940465,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,growing_stock,1000 m3,2018,all,non_managed,forest_land,other,,,,,,1061.2281691779,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,growing_stock,1000 m3,2018,all,non_managed,forest_land,pine,,,,,,33857.1434647117,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,growing_stock,1000 m3,2018,all,non_managed,forest_land,spruce,,,,,,13470.4727099195,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,growing_stock,1000 m3,2018,all,non_managed,forest_land,total,,,,,,76042.22008607328,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,growing_stock,1000 m3,2019,all,non_managed,forest_land,aspen,,,,,,6121.07043636248,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,growing_stock,1000 m3,2019,all,non_managed,forest_land,birch,,,,,,18701.4113515569,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,growing_stock,1000 m3,2019,all,non_managed,forest_land,black_alder,,,,,,4153.94690263159,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,growing_stock,1000 m3,2019,all,non_managed,forest_land,grey_alder,,,,,,1457.16397002146,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,growing_stock,1000 m3,2019,all,non_managed,forest_land,other,,,,,,1218.37355903871,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,growing_stock,1000 m3,2019,all,non_managed,forest_land,pine,,,,,,35631.7177984351,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,growing_stock,1000 m3,2019,all,non_managed,forest_land,spruce,,,,,,15069.4997000071,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,growing_stock,1000 m3,2019,all,non_managed,forest_land,total,,,,,,82353.18371805335,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,growing_stock,1000 m3,2020,all,non_managed,forest_land,aspen,,,,,,6101.52315691995,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,growing_stock,1000 m3,2020,all,non_managed,forest_land,birch,,,,,,19113.1996881847,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,growing_stock,1000 m3,2020,all,non_managed,forest_land,black_alder,,,,,,4497.7030167985,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,growing_stock,1000 m3,2020,all,non_managed,forest_land,grey_alder,,,,,,1615.02398248697,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,growing_stock,1000 m3,2020,all,non_managed,forest_land,other,,,,,,1283.17127632647,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,growing_stock,1000 m3,2020,all,non_managed,forest_land,pine,,,,,,37436.6480143594,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,growing_stock,1000 m3,2020,all,non_managed,forest_land,spruce,,,,,,17199.3930464699,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,growing_stock,1000 m3,2020,all,non_managed,forest_land,total,,,,,,87246.6621815459,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,growing_stock,1000 m3,2021,all,non_managed,forest_land,aspen,,,,,,7272.93892610217,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,growing_stock,1000 m3,2021,all,non_managed,forest_land,birch,,,,,,21882.321813082,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,growing_stock,1000 m3,2021,all,non_managed,forest_land,black_alder,,,,,,4837.492788558,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,growing_stock,1000 m3,2021,all,non_managed,forest_land,grey_alder,,,,,,1927.49918229489,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,growing_stock,1000 m3,2021,all,non_managed,forest_land,other,,,,,,1299.4798331242,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,growing_stock,1000 m3,2021,all,non_managed,forest_land,pine,,,,,,47119.6021364754,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,growing_stock,1000 m3,2021,all,non_managed,forest_land,spruce,,,,,,20066.3961959777,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,growing_stock,1000 m3,2021,all,non_managed,forest_land,total,,,,,,104405.73087561438,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,growing_stock,1000 m3,2022,all,non_managed,forest_land,aspen,,,,,,8756.69709183866,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,growing_stock,1000 m3,2022,all,non_managed,forest_land,birch,,,,,,23215.9927181875,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,growing_stock,1000 m3,2022,all,non_managed,forest_land,black_alder,,,,,,5835.36389929516,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,growing_stock,1000 m3,2022,all,non_managed,forest_land,grey_alder,,,,,,2298.23914691166,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,growing_stock,1000 m3,2022,all,non_managed,forest_land,other,,,,,,1539.94243193822,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,growing_stock,1000 m3,2022,all,non_managed,forest_land,pine,,,,,,48618.7533581368,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,growing_stock,1000 m3,2022,all,non_managed,forest_land,spruce,,,,,,19718.7384684843,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,growing_stock,1000 m3,2022,all,non_managed,forest_land,total,,,,,,109983.72711479229,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,growing_stock,1000 m3,2023,all,non_managed,forest_land,aspen,,,,,,10123.7832216058,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,growing_stock,1000 m3,2023,all,non_managed,forest_land,birch,,,,,,24355.1130929954,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,growing_stock,1000 m3,2023,all,non_managed,forest_land,black_alder,,,,,,6360.91727157353,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,growing_stock,1000 m3,2023,all,non_managed,forest_land,grey_alder,,,,,,2245.28658933707,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,growing_stock,1000 m3,2023,all,non_managed,forest_land,other,,,,,,1727.31383641233,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,growing_stock,1000 m3,2023,all,non_managed,forest_land,pine,,,,,,50453.1442324513,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,growing_stock,1000 m3,2023,all,non_managed,forest_land,spruce,,,,,,19706.1837291604,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,growing_stock,1000 m3,2023,all,non_managed,forest_land,total,,,,,,114971.74197353584,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,growing_stock,1000 m3,2024,all,non_managed,forest_land,aspen,,,,,,11070.6363815591,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,growing_stock,1000 m3,2024,all,non_managed,forest_land,birch,,,,,,25077.1746091931,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,growing_stock,1000 m3,2024,all,non_managed,forest_land,black_alder,,,,,,6529.8062274852,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,growing_stock,1000 m3,2024,all,non_managed,forest_land,grey_alder,,,,,,2177.55403849564,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,growing_stock,1000 m3,2024,all,non_managed,forest_land,other,,,,,,1750.85023521367,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,growing_stock,1000 m3,2024,all,non_managed,forest_land,pine,,,,,,54726.3865914317,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,growing_stock,1000 m3,2024,all,non_managed,forest_land,spruce,,,,,,20988.2944402153,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,growing_stock,1000 m3,2024,all,non_managed,forest_land,total,,,,,,122320.7025235937,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,growing_stock,1000 m3,2025,all,non_managed,forest_land,aspen,,,,,,10996.2857565807,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,growing_stock,1000 m3,2025,all,non_managed,forest_land,birch,,,,,,26416.8652130991,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,growing_stock,1000 m3,2025,all,non_managed,forest_land,black_alder,,,,,,6734.96478629322,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,growing_stock,1000 m3,2025,all,non_managed,forest_land,grey_alder,,,,,,2202.93155260777,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,growing_stock,1000 m3,2025,all,non_managed,forest_land,other,,,,,,1474.96886983761,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,growing_stock,1000 m3,2025,all,non_managed,forest_land,pine,,,,,,58687.106825287,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,growing_stock,1000 m3,2025,all,non_managed,forest_land,spruce,,,,,,20779.3966486408,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,growing_stock,1000 m3,2025,all,non_managed,forest_land,total,,,,,,127292.51965234621,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,stock_per_ha,m3/ha,1999,all,non_managed,forest_land,aspen,,,,,,323.97612541666547,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,stock_per_ha,m3/ha,1999,all,non_managed,forest_land,birch,,,,,,139.91181610422615,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,stock_per_ha,m3/ha,1999,all,non_managed,forest_land,black_alder,,,,,,172.84918460351665,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,stock_per_ha,m3/ha,1999,all,non_managed,forest_land,grey_alder,,,,,,147.50969283658486,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,stock_per_ha,m3/ha,1999,all,non_managed,forest_land,other,,,,,,252.56332166666598,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,stock_per_ha,m3/ha,1999,all,non_managed,forest_land,pine,,,,,,189.7366357473547,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,stock_per_ha,m3/ha,1999,all,non_managed,forest_land,spruce,,,,,,193.6334989133894,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,stock_per_ha,m3/ha,1999,all,non_managed,forest_land,total,,,,,,187.0926777943985,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2000,all,non_managed,forest_land,aspen,,,,,,303.17403852941214,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2000,all,non_managed,forest_land,birch,,,,,,168.99818131695847,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2000,all,non_managed,forest_land,black_alder,,,,,,169.09772516278036,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2000,all,non_managed,forest_land,grey_alder,,,,,,194.74416958211026,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2000,all,non_managed,forest_land,other,,,,,,278.52847900000046,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2000,all,non_managed,forest_land,pine,,,,,,202.82522108902532,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2000,all,non_managed,forest_land,spruce,,,,,,249.78551845554472,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2000,all,non_managed,forest_land,total,,,,,,203.47880146680953,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2001,all,non_managed,forest_land,aspen,,,,,,373.88721397971585,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2001,all,non_managed,forest_land,birch,,,,,,163.57378254727385,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2001,all,non_managed,forest_land,black_alder,,,,,,183.26992445042868,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2001,all,non_managed,forest_land,grey_alder,,,,,,222.59410268988407,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2001,all,non_managed,forest_land,other,,,,,,272.8932584615376,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2001,all,non_managed,forest_land,pine,,,,,,194.48771270102137,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2001,all,non_managed,forest_land,spruce,,,,,,249.76546367088963,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2001,all,non_managed,forest_land,total,,,,,,202.24895555364935,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2002,all,non_managed,forest_land,aspen,,,,,,364.93483797999255,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2002,all,non_managed,forest_land,birch,,,,,,172.50603760498927,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2002,all,non_managed,forest_land,black_alder,,,,,,206.76943413752426,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2002,all,non_managed,forest_land,grey_alder,,,,,,211.53321582937684,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2002,all,non_managed,forest_land,other,,,,,,269.9467702777782,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2002,all,non_managed,forest_land,pine,,,,,,195.46165224737877,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2002,all,non_managed,forest_land,spruce,,,,,,252.25872489301904,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2002,all,non_managed,forest_land,total,,,,,,204.88334117730608,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2003,all,non_managed,forest_land,aspen,,,,,,360.1566993550336,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2003,all,non_managed,forest_land,birch,,,,,,174.83597117134244,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2003,all,non_managed,forest_land,black_alder,,,,,,220.604759514219,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2003,all,non_managed,forest_land,grey_alder,,,,,,212.86478880412062,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2003,all,non_managed,forest_land,other,,,,,,253.90377956521755,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2003,all,non_managed,forest_land,pine,,,,,,188.35596640833475,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2003,all,non_managed,forest_land,spruce,,,,,,244.89919886415066,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2003,all,non_managed,forest_land,total,,,,,,199.1649593727986,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2004,all,non_managed,forest_land,aspen,,,,,,367.46603538773326,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2004,all,non_managed,forest_land,birch,,,,,,182.6857259027638,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2004,all,non_managed,forest_land,black_alder,,,,,,238.68390196648187,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2004,all,non_managed,forest_land,grey_alder,,,,,,223.14833111490486,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2004,all,non_managed,forest_land,other,,,,,,255.04585590909096,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2004,all,non_managed,forest_land,pine,,,,,,194.79778099059513,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2004,all,non_managed,forest_land,spruce,,,,,,240.8593217157468,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2004,all,non_managed,forest_land,total,,,,,,205.37096552089778,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2005,all,non_managed,forest_land,aspen,,,,,,402.58691492304405,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2005,all,non_managed,forest_land,birch,,,,,,185.89289445579914,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2005,all,non_managed,forest_land,black_alder,,,,,,239.48675252691905,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2005,all,non_managed,forest_land,grey_alder,,,,,,243.80658845062274,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2005,all,non_managed,forest_land,other,,,,,,241.17244277777766,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2005,all,non_managed,forest_land,pine,,,,,,195.71644391048244,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2005,all,non_managed,forest_land,spruce,,,,,,235.35685946757442,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2005,all,non_managed,forest_land,total,,,,,,206.46859991140153,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2006,all,non_managed,forest_land,aspen,,,,,,366.4121633587959,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2006,all,non_managed,forest_land,birch,,,,,,195.26918571047278,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2006,all,non_managed,forest_land,black_alder,,,,,,232.01760763748868,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2006,all,non_managed,forest_land,grey_alder,,,,,,253.5520020618927,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2006,all,non_managed,forest_land,other,,,,,,246.28206628936042,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2006,all,non_managed,forest_land,pine,,,,,,196.660740149108,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2006,all,non_managed,forest_land,spruce,,,,,,239.1258204322411,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2006,all,non_managed,forest_land,total,,,,,,208.9818276333552,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2007,all,non_managed,forest_land,aspen,,,,,,397.6257426381946,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2007,all,non_managed,forest_land,birch,,,,,,196.98973162412602,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2007,all,non_managed,forest_land,black_alder,,,,,,242.22080920248862,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2007,all,non_managed,forest_land,grey_alder,,,,,,247.42642866013182,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2007,all,non_managed,forest_land,other,,,,,,248.10825238597488,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2007,all,non_managed,forest_land,pine,,,,,,198.76055675684597,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2007,all,non_managed,forest_land,spruce,,,,,,243.33377813971038,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2007,all,non_managed,forest_land,total,,,,,,212.5834340680402,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2008,all,non_managed,forest_land,aspen,,,,,,418.9581769415525,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2008,all,non_managed,forest_land,birch,,,,,,198.8008746617605,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2008,all,non_managed,forest_land,black_alder,,,,,,231.18177918748947,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2008,all,non_managed,forest_land,grey_alder,,,,,,242.25656290373777,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2008,all,non_managed,forest_land,other,,,,,,254.37021584127172,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2008,all,non_managed,forest_land,pine,,,,,,207.86805161472202,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2008,all,non_managed,forest_land,spruce,,,,,,253.33680671036282,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2008,all,non_managed,forest_land,total,,,,,,219.40235726224597,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2009,all,non_managed,forest_land,aspen,,,,,,425.8535891127225,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2009,all,non_managed,forest_land,birch,,,,,,206.46845855051689,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2009,all,non_managed,forest_land,black_alder,,,,,,241.8672222307264,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2009,all,non_managed,forest_land,grey_alder,,,,,,232.94116553116334,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2009,all,non_managed,forest_land,other,,,,,,263.9669400363769,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2009,all,non_managed,forest_land,pine,,,,,,212.27055251186258,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2009,all,non_managed,forest_land,spruce,,,,,,276.35320489177894,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2009,all,non_managed,forest_land,total,,,,,,226.30511446110356,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2010,all,non_managed,forest_land,aspen,,,,,,420.8373245649322,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2010,all,non_managed,forest_land,birch,,,,,,215.90056543269716,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2010,all,non_managed,forest_land,black_alder,,,,,,251.14604716807864,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2010,all,non_managed,forest_land,grey_alder,,,,,,209.7463023574027,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2010,all,non_managed,forest_land,other,,,,,,263.9669400363767,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2010,all,non_managed,forest_land,pine,,,,,,215.41827671128675,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2010,all,non_managed,forest_land,spruce,,,,,,277.74560929282035,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2010,all,non_managed,forest_land,total,,,,,,231.57208385966854,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2011,all,non_managed,forest_land,aspen,,,,,,391.1044785273597,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2011,all,non_managed,forest_land,birch,,,,,,215.8084061065562,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2011,all,non_managed,forest_land,black_alder,,,,,,258.9691477038306,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2011,all,non_managed,forest_land,grey_alder,,,,,,189.10867900986796,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2011,all,non_managed,forest_land,other,,,,,,249.89605256670862,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2011,all,non_managed,forest_land,pine,,,,,,225.33181813190308,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2011,all,non_managed,forest_land,spruce,,,,,,287.78961502273603,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2011,all,non_managed,forest_land,total,,,,,,236.9009386159098,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2012,all,non_managed,forest_land,aspen,,,,,,392.40883069775924,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2012,all,non_managed,forest_land,birch,,,,,,221.34804266601392,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2012,all,non_managed,forest_land,black_alder,,,,,,272.2616542839387,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2012,all,non_managed,forest_land,grey_alder,,,,,,180.52263611851382,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2012,all,non_managed,forest_land,other,,,,,,235.97960821180723,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2012,all,non_managed,forest_land,pine,,,,,,228.00975670828115,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2012,all,non_managed,forest_land,spruce,,,,,,288.9603914416236,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2012,all,non_managed,forest_land,total,,,,,,240.44998578609284,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2013,all,non_managed,forest_land,aspen,,,,,,368.6111191763097,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2013,all,non_managed,forest_land,birch,,,,,,227.65082159646298,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2013,all,non_managed,forest_land,black_alder,,,,,,306.94306199598174,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2013,all,non_managed,forest_land,grey_alder,,,,,,174.34531191430005,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2013,all,non_managed,forest_land,other,,,,,,270.1462406321342,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2013,all,non_managed,forest_land,pine,,,,,,227.77356416523355,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2013,all,non_managed,forest_land,spruce,,,,,,280.07165027728433,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2013,all,non_managed,forest_land,total,,,,,,242.83976017682315,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2014,all,non_managed,forest_land,aspen,,,,,,369.7282817727064,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2014,all,non_managed,forest_land,birch,,,,,,227.61842288887436,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2014,all,non_managed,forest_land,black_alder,,,,,,319.28188074486127,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2014,all,non_managed,forest_land,grey_alder,,,,,,194.55457864013286,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2014,all,non_managed,forest_land,other,,,,,,245.06888908854845,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2014,all,non_managed,forest_land,pine,,,,,,234.02581587689957,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2014,all,non_managed,forest_land,spruce,,,,,,285.97216222403966,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2014,all,non_managed,forest_land,total,,,,,,248.03056278866495,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2015,all,non_managed,forest_land,aspen,,,,,,370.3495075086573,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2015,all,non_managed,forest_land,birch,,,,,,225.87507871404907,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2015,all,non_managed,forest_land,black_alder,,,,,,314.04790862591454,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2015,all,non_managed,forest_land,grey_alder,,,,,,187.0436113705885,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2015,all,non_managed,forest_land,other,,,,,,250.0942886808535,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2015,all,non_managed,forest_land,pine,,,,,,239.8877794836425,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2015,all,non_managed,forest_land,spruce,,,,,,280.6615825840508,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2015,all,non_managed,forest_land,total,,,,,,250.51259035113404,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2016,all,non_managed,forest_land,aspen,,,,,,388.7222328621954,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2016,all,non_managed,forest_land,birch,,,,,,228.684112533539,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2016,all,non_managed,forest_land,black_alder,,,,,,313.4802021551422,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2016,all,non_managed,forest_land,grey_alder,,,,,,187.4839456566309,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2016,all,non_managed,forest_land,other,,,,,,254.63047303835742,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2016,all,non_managed,forest_land,pine,,,,,,237.1443563955116,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2016,all,non_managed,forest_land,spruce,,,,,,279.84823096318934,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2016,all,non_managed,forest_land,total,,,,,,251.8866678740609,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2017,all,non_managed,forest_land,aspen,,,,,,376.74282900681743,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2017,all,non_managed,forest_land,birch,,,,,,225.4234767828324,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2017,all,non_managed,forest_land,black_alder,,,,,,305.68296096788265,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2017,all,non_managed,forest_land,grey_alder,,,,,,194.79117725797886,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2017,all,non_managed,forest_land,other,,,,,,262.86066087578064,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2017,all,non_managed,forest_land,pine,,,,,,239.12778610612156,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2017,all,non_managed,forest_land,spruce,,,,,,278.7899093917892,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2017,all,non_managed,forest_land,total,,,,,,251.0273622243175,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2018,all,non_managed,forest_land,aspen,,,,,,373.76984453911746,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2018,all,non_managed,forest_land,birch,,,,,,220.66143596748535,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2018,all,non_managed,forest_land,black_alder,,,,,,289.0846274609728,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2018,all,non_managed,forest_land,grey_alder,,,,,,190.99017553867833,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2018,all,non_managed,forest_land,other,,,,,,252.58881342970642,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2018,all,non_managed,forest_land,pine,,,,,,231.80392108309633,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2018,all,non_managed,forest_land,spruce,,,,,,289.899367256491,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2018,all,non_managed,forest_land,total,,,,,,247.02324418217447,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2019,all,non_managed,forest_land,aspen,,,,,,360.0359438919594,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2019,all,non_managed,forest_land,birch,,,,,,223.8991434909528,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2019,all,non_managed,forest_land,black_alder,,,,,,294.0826038428426,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2019,all,non_managed,forest_land,grey_alder,,,,,,193.8264659316374,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2019,all,non_managed,forest_land,other,,,,,,274.1168185479493,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2019,all,non_managed,forest_land,pine,,,,,,237.66760772910072,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2019,all,non_managed,forest_land,spruce,,,,,,288.42464091913206,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2019,all,non_managed,forest_land,total,,,,,,250.477214419875,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2020,all,non_managed,forest_land,aspen,,,,,,349.5711451238543,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2020,all,non_managed,forest_land,birch,,,,,,224.17509894130544,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2020,all,non_managed,forest_land,black_alder,,,,,,298.784977235287,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2020,all,non_managed,forest_land,grey_alder,,,,,,191.75472459084332,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2020,all,non_managed,forest_land,other,,,,,,278.7222840061192,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2020,all,non_managed,forest_land,pine,,,,,,241.1878066816352,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2020,all,non_managed,forest_land,spruce,,,,,,287.9490199855565,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2020,all,non_managed,forest_land,total,,,,,,252.34587064533713,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2021,all,non_managed,forest_land,aspen,,,,,,350.54327760256604,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2021,all,non_managed,forest_land,birch,,,,,,222.57545196486885,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2021,all,non_managed,forest_land,black_alder,,,,,,293.2707634196062,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2021,all,non_managed,forest_land,grey_alder,,,,,,194.78237932515097,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2021,all,non_managed,forest_land,other,,,,,,265.80810861026083,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2021,all,non_managed,forest_land,pine,,,,,,248.97054104717665,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2021,all,non_managed,forest_land,spruce,,,,,,295.28846645095416,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2021,all,non_managed,forest_land,total,,,,,,256.1763202035281,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2022,all,non_managed,forest_land,aspen,,,,,,361.08471371838993,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2022,all,non_managed,forest_land,birch,,,,,,228.76909395991618,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2022,all,non_managed,forest_land,black_alder,,,,,,303.3239743871501,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2022,all,non_managed,forest_land,grey_alder,,,,,,191.84528198759406,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2022,all,non_managed,forest_land,other,,,,,,250.99206802577558,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2022,all,non_managed,forest_land,pine,,,,,,252.1155910013682,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2022,all,non_managed,forest_land,spruce,,,,,,299.98171812530853,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2022,all,non_managed,forest_land,total,,,,,,260.8334499129984,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2023,all,non_managed,forest_land,aspen,,,,,,399.56271666964005,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2023,all,non_managed,forest_land,birch,,,,,,232.09142939703165,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2023,all,non_managed,forest_land,black_alder,,,,,,304.45736024761817,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2023,all,non_managed,forest_land,grey_alder,,,,,,190.50081095602332,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2023,all,non_managed,forest_land,other,,,,,,267.46786008670415,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2023,all,non_managed,forest_land,pine,,,,,,258.642418107673,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2023,all,non_managed,forest_land,spruce,,,,,,302.5684297845921,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2023,all,non_managed,forest_land,total,,,,,,267.6186141659281,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2024,all,non_managed,forest_land,aspen,,,,,,389.7163894721596,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2024,all,non_managed,forest_land,birch,,,,,,232.0803102989355,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2024,all,non_managed,forest_land,black_alder,,,,,,300.10667163485687,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2024,all,non_managed,forest_land,grey_alder,,,,,,189.88214517425376,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2024,all,non_managed,forest_land,other,,,,,,277.6089446890513,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2024,all,non_managed,forest_land,pine,,,,,,252.65653221705932,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2024,all,non_managed,forest_land,spruce,,,,,,297.9627870067032,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2024,all,non_managed,forest_land,total,,,,,,264.1704298678182,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2025,all,non_managed,forest_land,aspen,,,,,,402.17172980298693,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2025,all,non_managed,forest_land,birch,,,,,,236.53604400490838,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2025,all,non_managed,forest_land,black_alder,,,,,,304.40611151472757,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2025,all,non_managed,forest_land,grey_alder,,,,,,188.3848412416928,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2025,all,non_managed,forest_land,other,,,,,,252.35847789878076,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2025,all,non_managed,forest_land,pine,,,,,,256.9133709229288,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2025,all,non_managed,forest_land,spruce,,,,,,301.00444210867386,,smi_recomputed,SMI 2025
-forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2025,all,non_managed,forest_land,total,,,,,,267.33536578964953,,smi_recomputed,SMI 2025
+dataset,source_sheet,indicator,unit,year,owner,mgmt_category,forest_scope,species,land_category,harvest_group,harvest_type,age_class,county,dev_class,site_class,forest_type,site_type,naturalness,deadwood_type,period,value,rel_error_pct,provenance,method_version
+forest_land_non_managed_series,27.,area,1000 ha,1999,all,non_managed,forest_land,aspen,,,,,,,,,,,,,13.706398482024,,smi_estimate,SMI 2025
+forest_land_non_managed_series,27.,area,1000 ha,1999,all,non_managed,forest_land,birch,,,,,,,,,,,,,51.9273759690719,,smi_estimate,SMI 2025
+forest_land_non_managed_series,27.,area,1000 ha,1999,all,non_managed,forest_land,black_alder,,,,,,,,,,,,,14.2139921058082,,smi_estimate,SMI 2025
+forest_land_non_managed_series,27.,area,1000 ha,1999,all,non_managed,forest_land,grey_alder,,,,,,,,,,,,,1.78582950222037,,smi_estimate,SMI 2025
+forest_land_non_managed_series,27.,area,1000 ha,1999,all,non_managed,forest_land,other,,,,,,,,,,,,,6.85319924101198,,smi_estimate,SMI 2025
+forest_land_non_managed_series,27.,area,1000 ha,1999,all,non_managed,forest_land,pine,,,,,,,,,,,,,107.125441275917,,smi_estimate,SMI 2025
+forest_land_non_managed_series,27.,area,1000 ha,1999,all,non_managed,forest_land,spruce,,,,,,,,,,,,,17.5858803523735,,smi_estimate,SMI 2025
+forest_land_non_managed_series,27.,area,1000 ha,1999,all,non_managed,forest_land,total,,,,,,,,,,,,,213.19811692842694,,smi_estimate,SMI 2025
+forest_land_non_managed_series,27.,area,1000 ha,2000,all,non_managed,forest_land,aspen,,,,,,,,,,,,,9.52990285668189,,smi_estimate,SMI 2025
+forest_land_non_managed_series,27.,area,1000 ha,2000,all,non_managed,forest_land,birch,,,,,,,,,,,,,56.5774075708096,,smi_estimate,SMI 2025
+forest_land_non_managed_series,27.,area,1000 ha,2000,all,non_managed,forest_land,black_alder,,,,,,,,,,,,,7.76748746896882,,smi_estimate,SMI 2025
+forest_land_non_managed_series,27.,area,1000 ha,2000,all,non_managed,forest_land,grey_alder,,,,,,,,,,,,,3.36170126182059,,smi_estimate,SMI 2025
+forest_land_non_managed_series,27.,area,1000 ha,2000,all,non_managed,forest_land,other,,,,,,,,,,,,,5.60582520981288,,smi_estimate,SMI 2025
+forest_land_non_managed_series,27.,area,1000 ha,2000,all,non_managed,forest_land,pine,,,,,,,,,,,,,106.588992364626,,smi_estimate,SMI 2025
+forest_land_non_managed_series,27.,area,1000 ha,2000,all,non_managed,forest_land,spruce,,,,,,,,,,,,,20.4312708509445,,smi_estimate,SMI 2025
+forest_land_non_managed_series,27.,area,1000 ha,2000,all,non_managed,forest_land,total,,,,,,,,,,,,,209.8625875836643,,smi_estimate,SMI 2025
+forest_land_non_managed_series,27.,area,1000 ha,2001,all,non_managed,forest_land,aspen,,,,,,,,,,,,,7.97430644335498,,smi_estimate,SMI 2025
+forest_land_non_managed_series,27.,area,1000 ha,2001,all,non_managed,forest_land,birch,,,,,,,,,,,,,44.2429122920768,,smi_estimate,SMI 2025
+forest_land_non_managed_series,27.,area,1000 ha,2001,all,non_managed,forest_land,black_alder,,,,,,,,,,,,,5.55750419640683,,smi_estimate,SMI 2025
+forest_land_non_managed_series,27.,area,1000 ha,2001,all,non_managed,forest_land,grey_alder,,,,,,,,,,,,,4.48787140255205,,smi_estimate,SMI 2025
+forest_land_non_managed_series,27.,area,1000 ha,2001,all,non_managed,forest_land,other,,,,,,,,,,,,,4.86315752810555,,smi_estimate,SMI 2025
+forest_land_non_managed_series,27.,area,1000 ha,2001,all,non_managed,forest_land,pine,,,,,,,,,,,,,104.697646519846,,smi_estimate,SMI 2025
+forest_land_non_managed_series,27.,area,1000 ha,2001,all,non_managed,forest_land,spruce,,,,,,,,,,,,,17.3751266253196,,smi_estimate,SMI 2025
+forest_land_non_managed_series,27.,area,1000 ha,2001,all,non_managed,forest_land,total,,,,,,,,,,,,,189.1985250076618,,smi_estimate,SMI 2025
+forest_land_non_managed_series,27.,area,1000 ha,2002,all,non_managed,forest_land,aspen,,,,,,,,,,,,,7.16327378560325,,smi_estimate,SMI 2025
+forest_land_non_managed_series,27.,area,1000 ha,2002,all,non_managed,forest_land,birch,,,,,,,,,,,,,44.0387285184165,,smi_estimate,SMI 2025
+forest_land_non_managed_series,27.,area,1000 ha,2002,all,non_managed,forest_land,black_alder,,,,,,,,,,,,,4.40240409737649,,smi_estimate,SMI 2025
+forest_land_non_managed_series,27.,area,1000 ha,2002,all,non_managed,forest_land,grey_alder,,,,,,,,,,,,,4.16382173217473,,smi_estimate,SMI 2025
+forest_land_non_managed_series,27.,area,1000 ha,2002,all,non_managed,forest_land,other,,,,,,,,,,,,,4.99765224442182,,smi_estimate,SMI 2025
+forest_land_non_managed_series,27.,area,1000 ha,2002,all,non_managed,forest_land,pine,,,,,,,,,,,,,104.239836630559,,smi_estimate,SMI 2025
+forest_land_non_managed_series,27.,area,1000 ha,2002,all,non_managed,forest_land,spruce,,,,,,,,,,,,,19.0039891304343,,smi_estimate,SMI 2025
+forest_land_non_managed_series,27.,area,1000 ha,2002,all,non_managed,forest_land,total,,,,,,,,,,,,,188.0097061389861,,smi_estimate,SMI 2025
+forest_land_non_managed_series,27.,area,1000 ha,2003,all,non_managed,forest_land,aspen,,,,,,,,,,,,,6.08936093060316,,smi_estimate,SMI 2025
+forest_land_non_managed_series,27.,area,1000 ha,2003,all,non_managed,forest_land,birch,,,,,,,,,,,,,47.7148705961109,,smi_estimate,SMI 2025
+forest_land_non_managed_series,27.,area,1000 ha,2003,all,non_managed,forest_land,black_alder,,,,,,,,,,,,,4.96720595711477,,smi_estimate,SMI 2025
+forest_land_non_managed_series,27.,area,1000 ha,2003,all,non_managed,forest_land,grey_alder,,,,,,,,,,,,,3.94206492814287,,smi_estimate,SMI 2025
+forest_land_non_managed_series,27.,area,1000 ha,2003,all,non_managed,forest_land,other,,,,,,,,,,,,,5.03797860437889,,smi_estimate,SMI 2025
+forest_land_non_managed_series,27.,area,1000 ha,2003,all,non_managed,forest_land,pine,,,,,,,,,,,,,108.218474645399,,smi_estimate,SMI 2025
+forest_land_non_managed_series,27.,area,1000 ha,2003,all,non_managed,forest_land,spruce,,,,,,,,,,,,,19.9845001980666,,smi_estimate,SMI 2025
+forest_land_non_managed_series,27.,area,1000 ha,2003,all,non_managed,forest_land,total,,,,,,,,,,,,,195.9544558598162,,smi_estimate,SMI 2025
+forest_land_non_managed_series,27.,area,1000 ha,2004,all,non_managed,forest_land,aspen,,,,,,,,,,,,,5.56774105941536,,smi_estimate,SMI 2025
+forest_land_non_managed_series,27.,area,1000 ha,2004,all,non_managed,forest_land,birch,,,,,,,,,,,,,50.4546334331826,,smi_estimate,SMI 2025
+forest_land_non_managed_series,27.,area,1000 ha,2004,all,non_managed,forest_land,black_alder,,,,,,,,,,,,,7.69924460957817,,smi_estimate,SMI 2025
+forest_land_non_managed_series,27.,area,1000 ha,2004,all,non_managed,forest_land,grey_alder,,,,,,,,,,,,,4.84121277633567,,smi_estimate,SMI 2025
+forest_land_non_managed_series,27.,area,1000 ha,2004,all,non_managed,forest_land,other,,,,,,,,,,,,,4.74770457665099,,smi_estimate,SMI 2025
+forest_land_non_managed_series,27.,area,1000 ha,2004,all,non_managed,forest_land,pine,,,,,,,,,,,,,115.445616095352,,smi_estimate,SMI 2025
+forest_land_non_managed_series,27.,area,1000 ha,2004,all,non_managed,forest_land,spruce,,,,,,,,,,,,,24.9183058900774,,smi_estimate,SMI 2025
+forest_land_non_managed_series,27.,area,1000 ha,2004,all,non_managed,forest_land,total,,,,,,,,,,,,,213.6744584405922,,smi_estimate,SMI 2025
+forest_land_non_managed_series,27.,area,1000 ha,2005,all,non_managed,forest_land,aspen,,,,,,,,,,,,,5.29893053739937,,smi_estimate,SMI 2025
+forest_land_non_managed_series,27.,area,1000 ha,2005,all,non_managed,forest_land,birch,,,,,,,,,,,,,55.5599807832316,,smi_estimate,SMI 2025
+forest_land_non_managed_series,27.,area,1000 ha,2005,all,non_managed,forest_land,black_alder,,,,,,,,,,,,,8.38969380268041,,smi_estimate,SMI 2025
+forest_land_non_managed_series,27.,area,1000 ha,2005,all,non_managed,forest_land,grey_alder,,,,,,,,,,,,,5.00693264739135,,smi_estimate,SMI 2025
+forest_land_non_managed_series,27.,area,1000 ha,2005,all,non_managed,forest_land,other,,,,,,,,,,,,,3.84601347881196,,smi_estimate,SMI 2025
+forest_land_non_managed_series,27.,area,1000 ha,2005,all,non_managed,forest_land,pine,,,,,,,,,,,,,116.536943350921,,smi_estimate,SMI 2025
+forest_land_non_managed_series,27.,area,1000 ha,2005,all,non_managed,forest_land,spruce,,,,,,,,,,,,,26.2930147469994,,smi_estimate,SMI 2025
+forest_land_non_managed_series,27.,area,1000 ha,2005,all,non_managed,forest_land,total,,,,,,,,,,,,,220.93150934743508,,smi_estimate,SMI 2025
+forest_land_non_managed_series,27.,area,1000 ha,2006,all,non_managed,forest_land,aspen,,,,,,,,,,,,,5.55369700871752,,smi_estimate,SMI 2025
+forest_land_non_managed_series,27.,area,1000 ha,2006,all,non_managed,forest_land,birch,,,,,,,,,,,,,57.6035980622089,,smi_estimate,SMI 2025
+forest_land_non_managed_series,27.,area,1000 ha,2006,all,non_managed,forest_land,black_alder,,,,,,,,,,,,,8.86325022987496,,smi_estimate,SMI 2025
+forest_land_non_managed_series,27.,area,1000 ha,2006,all,non_managed,forest_land,grey_alder,,,,,,,,,,,,,4.63369745628468,,smi_estimate,SMI 2025
+forest_land_non_managed_series,27.,area,1000 ha,2006,all,non_managed,forest_land,other,,,,,,,,,,,,,3.32922360888925,,smi_estimate,SMI 2025
+forest_land_non_managed_series,27.,area,1000 ha,2006,all,non_managed,forest_land,pine,,,,,,,,,,,,,114.962238982525,,smi_estimate,SMI 2025
+forest_land_non_managed_series,27.,area,1000 ha,2006,all,non_managed,forest_land,spruce,,,,,,,,,,,,,26.4450538075892,,smi_estimate,SMI 2025
+forest_land_non_managed_series,27.,area,1000 ha,2006,all,non_managed,forest_land,total,,,,,,,,,,,,,221.39075915608947,,smi_estimate,SMI 2025
+forest_land_non_managed_series,27.,area,1000 ha,2007,all,non_managed,forest_land,aspen,,,,,,,,,,,,,6.67547797635792,,smi_estimate,SMI 2025
+forest_land_non_managed_series,27.,area,1000 ha,2007,all,non_managed,forest_land,birch,,,,,,,,,,,,,61.7028953918482,,smi_estimate,SMI 2025
+forest_land_non_managed_series,27.,area,1000 ha,2007,all,non_managed,forest_land,black_alder,,,,,,,,,,,,,10.0633196412021,,smi_estimate,SMI 2025
+forest_land_non_managed_series,27.,area,1000 ha,2007,all,non_managed,forest_land,grey_alder,,,,,,,,,,,,,4.60706934718864,,smi_estimate,SMI 2025
+forest_land_non_managed_series,27.,area,1000 ha,2007,all,non_managed,forest_land,other,,,,,,,,,,,,,3.51859234539656,,smi_estimate,SMI 2025
+forest_land_non_managed_series,27.,area,1000 ha,2007,all,non_managed,forest_land,pine,,,,,,,,,,,,,116.475212412416,,smi_estimate,SMI 2025
+forest_land_non_managed_series,27.,area,1000 ha,2007,all,non_managed,forest_land,spruce,,,,,,,,,,,,,24.4934326221481,,smi_estimate,SMI 2025
+forest_land_non_managed_series,27.,area,1000 ha,2007,all,non_managed,forest_land,total,,,,,,,,,,,,,227.53599973655753,,smi_estimate,SMI 2025
+forest_land_non_managed_series,27.,area,1000 ha,2008,all,non_managed,forest_land,aspen,,,,,,,,,,,,,7.09995841060418,,smi_estimate,SMI 2025
+forest_land_non_managed_series,27.,area,1000 ha,2008,all,non_managed,forest_land,birch,,,,,,,,,,,,,59.0714010071001,,smi_estimate,SMI 2025
+forest_land_non_managed_series,27.,area,1000 ha,2008,all,non_managed,forest_land,black_alder,,,,,,,,,,,,,10.0739319238105,,smi_estimate,SMI 2025
+forest_land_non_managed_series,27.,area,1000 ha,2008,all,non_managed,forest_land,grey_alder,,,,,,,,,,,,,4.15192884330772,,smi_estimate,SMI 2025
+forest_land_non_managed_series,27.,area,1000 ha,2008,all,non_managed,forest_land,other,,,,,,,,,,,,,3.1048620770043,,smi_estimate,SMI 2025
+forest_land_non_managed_series,27.,area,1000 ha,2008,all,non_managed,forest_land,pine,,,,,,,,,,,,,115.389863406212,,smi_estimate,SMI 2025
+forest_land_non_managed_series,27.,area,1000 ha,2008,all,non_managed,forest_land,spruce,,,,,,,,,,,,,23.8382492670308,,smi_estimate,SMI 2025
+forest_land_non_managed_series,27.,area,1000 ha,2008,all,non_managed,forest_land,total,,,,,,,,,,,,,222.73019493506962,,smi_estimate,SMI 2025
+forest_land_non_managed_series,27.,area,1000 ha,2009,all,non_managed,forest_land,aspen,,,,,,,,,,,,,7.6957014431579,,smi_estimate,SMI 2025
+forest_land_non_managed_series,27.,area,1000 ha,2009,all,non_managed,forest_land,birch,,,,,,,,,,,,,62.4317173521768,,smi_estimate,SMI 2025
+forest_land_non_managed_series,27.,area,1000 ha,2009,all,non_managed,forest_land,black_alder,,,,,,,,,,,,,8.47503035045413,,smi_estimate,SMI 2025
+forest_land_non_managed_series,27.,area,1000 ha,2009,all,non_managed,forest_land,grey_alder,,,,,,,,,,,,,3.66117851705959,,smi_estimate,SMI 2025
+forest_land_non_managed_series,27.,area,1000 ha,2009,all,non_managed,forest_land,other,,,,,,,,,,,,,2.46894208621295,,smi_estimate,SMI 2025
+forest_land_non_managed_series,27.,area,1000 ha,2009,all,non_managed,forest_land,pine,,,,,,,,,,,,,115.512173882368,,smi_estimate,SMI 2025
+forest_land_non_managed_series,27.,area,1000 ha,2009,all,non_managed,forest_land,spruce,,,,,,,,,,,,,21.4746215524689,,smi_estimate,SMI 2025
+forest_land_non_managed_series,27.,area,1000 ha,2009,all,non_managed,forest_land,total,,,,,,,,,,,,,221.71936518389828,,smi_estimate,SMI 2025
+forest_land_non_managed_series,27.,area,1000 ha,2010,all,non_managed,forest_land,aspen,,,,,,,,,,,,,8.50696524968646,,smi_estimate,SMI 2025
+forest_land_non_managed_series,27.,area,1000 ha,2010,all,non_managed,forest_land,birch,,,,,,,,,,,,,58.4608243931676,,smi_estimate,SMI 2025
+forest_land_non_managed_series,27.,area,1000 ha,2010,all,non_managed,forest_land,black_alder,,,,,,,,,,,,,8.04001817062227,,smi_estimate,SMI 2025
+forest_land_non_managed_series,27.,area,1000 ha,2010,all,non_managed,forest_land,grey_alder,,,,,,,,,,,,,3.23764354758087,,smi_estimate,SMI 2025
+forest_land_non_managed_series,27.,area,1000 ha,2010,all,non_managed,forest_land,other,,,,,,,,,,,,,2.46305562176537,,smi_estimate,SMI 2025
+forest_land_non_managed_series,27.,area,1000 ha,2010,all,non_managed,forest_land,pine,,,,,,,,,,,,,111.339521903167,,smi_estimate,SMI 2025
+forest_land_non_managed_series,27.,area,1000 ha,2010,all,non_managed,forest_land,spruce,,,,,,,,,,,,,20.3179844825567,,smi_estimate,SMI 2025
+forest_land_non_managed_series,27.,area,1000 ha,2010,all,non_managed,forest_land,total,,,,,,,,,,,,,212.36601336854625,,smi_estimate,SMI 2025
+forest_land_non_managed_series,27.,area,1000 ha,2011,all,non_managed,forest_land,aspen,,,,,,,,,,,,,9.50883512379105,,smi_estimate,SMI 2025
+forest_land_non_managed_series,27.,area,1000 ha,2011,all,non_managed,forest_land,birch,,,,,,,,,,,,,63.8895994584621,,smi_estimate,SMI 2025
+forest_land_non_managed_series,27.,area,1000 ha,2011,all,non_managed,forest_land,black_alder,,,,,,,,,,,,,8.66715117516074,,smi_estimate,SMI 2025
+forest_land_non_managed_series,27.,area,1000 ha,2011,all,non_managed,forest_land,grey_alder,,,,,,,,,,,,,3.10191839595441,,smi_estimate,SMI 2025
+forest_land_non_managed_series,27.,area,1000 ha,2011,all,non_managed,forest_land,other,,,,,,,,,,,,,3.50206016220825,,smi_estimate,SMI 2025
+forest_land_non_managed_series,27.,area,1000 ha,2011,all,non_managed,forest_land,pine,,,,,,,,,,,,,115.792626708525,,smi_estimate,SMI 2025
+forest_land_non_managed_series,27.,area,1000 ha,2011,all,non_managed,forest_land,spruce,,,,,,,,,,,,,22.2522152397469,,smi_estimate,SMI 2025
+forest_land_non_managed_series,27.,area,1000 ha,2011,all,non_managed,forest_land,total,,,,,,,,,,,,,226.71440626384845,,smi_estimate,SMI 2025
+forest_land_non_managed_series,27.,area,1000 ha,2012,all,non_managed,forest_land,aspen,,,,,,,,,,,,,9.12828085433212,,smi_estimate,SMI 2025
+forest_land_non_managed_series,27.,area,1000 ha,2012,all,non_managed,forest_land,birch,,,,,,,,,,,,,66.1761549892163,,smi_estimate,SMI 2025
+forest_land_non_managed_series,27.,area,1000 ha,2012,all,non_managed,forest_land,black_alder,,,,,,,,,,,,,10.7334845987173,,smi_estimate,SMI 2025
+forest_land_non_managed_series,27.,area,1000 ha,2012,all,non_managed,forest_land,grey_alder,,,,,,,,,,,,,3.3232489567159,,smi_estimate,SMI 2025
+forest_land_non_managed_series,27.,area,1000 ha,2012,all,non_managed,forest_land,other,,,,,,,,,,,,,3.51667361146578,,smi_estimate,SMI 2025
+forest_land_non_managed_series,27.,area,1000 ha,2012,all,non_managed,forest_land,pine,,,,,,,,,,,,,123.69623367879,,smi_estimate,SMI 2025
+forest_land_non_managed_series,27.,area,1000 ha,2012,all,non_managed,forest_land,spruce,,,,,,,,,,,,,26.5758223764682,,smi_estimate,SMI 2025
+forest_land_non_managed_series,27.,area,1000 ha,2012,all,non_managed,forest_land,total,,,,,,,,,,,,,243.1498990657056,,smi_estimate,SMI 2025
+forest_land_non_managed_series,27.,area,1000 ha,2013,all,non_managed,forest_land,aspen,,,,,,,,,,,,,10.3776299608459,,smi_estimate,SMI 2025
+forest_land_non_managed_series,27.,area,1000 ha,2013,all,non_managed,forest_land,birch,,,,,,,,,,,,,68.4117797509371,,smi_estimate,SMI 2025
+forest_land_non_managed_series,27.,area,1000 ha,2013,all,non_managed,forest_land,black_alder,,,,,,,,,,,,,11.0938833739895,,smi_estimate,SMI 2025
+forest_land_non_managed_series,27.,area,1000 ha,2013,all,non_managed,forest_land,grey_alder,,,,,,,,,,,,,4.96341264785211,,smi_estimate,SMI 2025
+forest_land_non_managed_series,27.,area,1000 ha,2013,all,non_managed,forest_land,other,,,,,,,,,,,,,3.91356005050533,,smi_estimate,SMI 2025
+forest_land_non_managed_series,27.,area,1000 ha,2013,all,non_managed,forest_land,pine,,,,,,,,,,,,,127.397630582252,,smi_estimate,SMI 2025
+forest_land_non_managed_series,27.,area,1000 ha,2013,all,non_managed,forest_land,spruce,,,,,,,,,,,,,31.5653455558818,,smi_estimate,SMI 2025
+forest_land_non_managed_series,27.,area,1000 ha,2013,all,non_managed,forest_land,total,,,,,,,,,,,,,257.72324192226375,,smi_estimate,SMI 2025
+forest_land_non_managed_series,27.,area,1000 ha,2014,all,non_managed,forest_land,aspen,,,,,,,,,,,,,10.508110514702,,smi_estimate,SMI 2025
+forest_land_non_managed_series,27.,area,1000 ha,2014,all,non_managed,forest_land,birch,,,,,,,,,,,,,65.1345989226084,,smi_estimate,SMI 2025
+forest_land_non_managed_series,27.,area,1000 ha,2014,all,non_managed,forest_land,black_alder,,,,,,,,,,,,,11.6152177547544,,smi_estimate,SMI 2025
+forest_land_non_managed_series,27.,area,1000 ha,2014,all,non_managed,forest_land,grey_alder,,,,,,,,,,,,,5.0370243333785,,smi_estimate,SMI 2025
+forest_land_non_managed_series,27.,area,1000 ha,2014,all,non_managed,forest_land,other,,,,,,,,,,,,,4.83048911149582,,smi_estimate,SMI 2025
+forest_land_non_managed_series,27.,area,1000 ha,2014,all,non_managed,forest_land,pine,,,,,,,,,,,,,128.048458747347,,smi_estimate,SMI 2025
+forest_land_non_managed_series,27.,area,1000 ha,2014,all,non_managed,forest_land,spruce,,,,,,,,,,,,,34.2651953052075,,smi_estimate,SMI 2025
+forest_land_non_managed_series,27.,area,1000 ha,2014,all,non_managed,forest_land,total,,,,,,,,,,,,,259.43909468949363,,smi_estimate,SMI 2025
+forest_land_non_managed_series,27.,area,1000 ha,2015,all,non_managed,forest_land,aspen,,,,,,,,,,,,,13.0398317053405,,smi_estimate,SMI 2025
+forest_land_non_managed_series,27.,area,1000 ha,2015,all,non_managed,forest_land,birch,,,,,,,,,,,,,74.837928013958,,smi_estimate,SMI 2025
+forest_land_non_managed_series,27.,area,1000 ha,2015,all,non_managed,forest_land,black_alder,,,,,,,,,,,,,13.0988753776622,,smi_estimate,SMI 2025
+forest_land_non_managed_series,27.,area,1000 ha,2015,all,non_managed,forest_land,grey_alder,,,,,,,,,,,,,5.22701528945024,,smi_estimate,SMI 2025
+forest_land_non_managed_series,27.,area,1000 ha,2015,all,non_managed,forest_land,other,,,,,,,,,,,,,4.92807460936918,,smi_estimate,SMI 2025
+forest_land_non_managed_series,27.,area,1000 ha,2015,all,non_managed,forest_land,pine,,,,,,,,,,,,,136.251121923288,,smi_estimate,SMI 2025
+forest_land_non_managed_series,27.,area,1000 ha,2015,all,non_managed,forest_land,spruce,,,,,,,,,,,,,40.8100878181077,,smi_estimate,SMI 2025
+forest_land_non_managed_series,27.,area,1000 ha,2015,all,non_managed,forest_land,total,,,,,,,,,,,,,288.1929347371758,,smi_estimate,SMI 2025
+forest_land_non_managed_series,27.,area,1000 ha,2016,all,non_managed,forest_land,aspen,,,,,,,,,,,,,14.2590031780683,,smi_estimate,SMI 2025
+forest_land_non_managed_series,27.,area,1000 ha,2016,all,non_managed,forest_land,birch,,,,,,,,,,,,,80.8944723851386,,smi_estimate,SMI 2025
+forest_land_non_managed_series,27.,area,1000 ha,2016,all,non_managed,forest_land,black_alder,,,,,,,,,,,,,16.5409212844106,,smi_estimate,SMI 2025
+forest_land_non_managed_series,27.,area,1000 ha,2016,all,non_managed,forest_land,grey_alder,,,,,,,,,,,,,5.7733111204117,,smi_estimate,SMI 2025
+forest_land_non_managed_series,27.,area,1000 ha,2016,all,non_managed,forest_land,other,,,,,,,,,,,,,5.45193913594736,,smi_estimate,SMI 2025
+forest_land_non_managed_series,27.,area,1000 ha,2016,all,non_managed,forest_land,pine,,,,,,,,,,,,,143.19877814093,,smi_estimate,SMI 2025
+forest_land_non_managed_series,27.,area,1000 ha,2016,all,non_managed,forest_land,spruce,,,,,,,,,,,,,49.1726730001655,,smi_estimate,SMI 2025
+forest_land_non_managed_series,27.,area,1000 ha,2016,all,non_managed,forest_land,total,,,,,,,,,,,,,315.2910982450721,,smi_estimate,SMI 2025
+forest_land_non_managed_series,27.,area,1000 ha,2017,all,non_managed,forest_land,aspen,,,,,,,,,,,,,16.0370194628109,,smi_estimate,SMI 2025
+forest_land_non_managed_series,27.,area,1000 ha,2017,all,non_managed,forest_land,birch,,,,,,,,,,,,,88.1397064514664,,smi_estimate,SMI 2025
+forest_land_non_managed_series,27.,area,1000 ha,2017,all,non_managed,forest_land,black_alder,,,,,,,,,,,,,15.7513654755229,,smi_estimate,SMI 2025
+forest_land_non_managed_series,27.,area,1000 ha,2017,all,non_managed,forest_land,grey_alder,,,,,,,,,,,,,6.39683574306372,,smi_estimate,SMI 2025
+forest_land_non_managed_series,27.,area,1000 ha,2017,all,non_managed,forest_land,other,,,,,,,,,,,,,5.63304032346686,,smi_estimate,SMI 2025
+forest_land_non_managed_series,27.,area,1000 ha,2017,all,non_managed,forest_land,pine,,,,,,,,,,,,,159.942973981638,,smi_estimate,SMI 2025
+forest_land_non_managed_series,27.,area,1000 ha,2017,all,non_managed,forest_land,spruce,,,,,,,,,,,,,56.7688195794719,,smi_estimate,SMI 2025
+forest_land_non_managed_series,27.,area,1000 ha,2017,all,non_managed,forest_land,total,,,,,,,,,,,,,348.6697610174407,,smi_estimate,SMI 2025
+forest_land_non_managed_series,27.,area,1000 ha,2018,all,non_managed,forest_land,aspen,,,,,,,,,,,,,15.9062668723326,,smi_estimate,SMI 2025
+forest_land_non_managed_series,27.,area,1000 ha,2018,all,non_managed,forest_land,birch,,,,,,,,,,,,,74.9645961249629,,smi_estimate,SMI 2025
+forest_land_non_managed_series,27.,area,1000 ha,2018,all,non_managed,forest_land,black_alder,,,,,,,,,,,,,13.2659150810463,,smi_estimate,SMI 2025
+forest_land_non_managed_series,27.,area,1000 ha,2018,all,non_managed,forest_land,grey_alder,,,,,,,,,,,,,6.97064807469658,,smi_estimate,SMI 2025
+forest_land_non_managed_series,27.,area,1000 ha,2018,all,non_managed,forest_land,other,,,,,,,,,,,,,4.20140605107689,,smi_estimate,SMI 2025
+forest_land_non_managed_series,27.,area,1000 ha,2018,all,non_managed,forest_land,pine,,,,,,,,,,,,,146.059407910424,,smi_estimate,SMI 2025
+forest_land_non_managed_series,27.,area,1000 ha,2018,all,non_managed,forest_land,spruce,,,,,,,,,,,,,46.466030048287,,smi_estimate,SMI 2025
+forest_land_non_managed_series,27.,area,1000 ha,2018,all,non_managed,forest_land,total,,,,,,,,,,,,,307.8342701628262,,smi_estimate,SMI 2025
+forest_land_non_managed_series,27.,area,1000 ha,2019,all,non_managed,forest_land,aspen,,,,,,,,,,,,,17.0012759564898,,smi_estimate,SMI 2025
+forest_land_non_managed_series,27.,area,1000 ha,2019,all,non_managed,forest_land,birch,,,,,,,,,,,,,83.5260513281623,,smi_estimate,SMI 2025
+forest_land_non_managed_series,27.,area,1000 ha,2019,all,non_managed,forest_land,black_alder,,,,,,,,,,,,,14.1251024315993,,smi_estimate,SMI 2025
+forest_land_non_managed_series,27.,area,1000 ha,2019,all,non_managed,forest_land,grey_alder,,,,,,,,,,,,,7.51787926905401,,smi_estimate,SMI 2025
+forest_land_non_managed_series,27.,area,1000 ha,2019,all,non_managed,forest_land,other,,,,,,,,,,,,,4.44472384253062,,smi_estimate,SMI 2025
+forest_land_non_managed_series,27.,area,1000 ha,2019,all,non_managed,forest_land,pine,,,,,,,,,,,,,149.922482659265,,smi_estimate,SMI 2025
+forest_land_non_managed_series,27.,area,1000 ha,2019,all,non_managed,forest_land,spruce,,,,,,,,,,,,,52.2476153631834,,smi_estimate,SMI 2025
+forest_land_non_managed_series,27.,area,1000 ha,2019,all,non_managed,forest_land,total,,,,,,,,,,,,,328.7851308502844,,smi_estimate,SMI 2025
+forest_land_non_managed_series,27.,area,1000 ha,2020,all,non_managed,forest_land,aspen,,,,,,,,,,,,,17.4543100654322,,smi_estimate,SMI 2025
+forest_land_non_managed_series,27.,area,1000 ha,2020,all,non_managed,forest_land,birch,,,,,,,,,,,,,85.2601371804859,,smi_estimate,SMI 2025
+forest_land_non_managed_series,27.,area,1000 ha,2020,all,non_managed,forest_land,black_alder,,,,,,,,,,,,,15.0533104388868,,smi_estimate,SMI 2025
+forest_land_non_managed_series,27.,area,1000 ha,2020,all,non_managed,forest_land,grey_alder,,,,,,,,,,,,,8.42234258338629,,smi_estimate,SMI 2025
+forest_land_non_managed_series,27.,area,1000 ha,2020,all,non_managed,forest_land,other,,,,,,,,,,,,,4.60376277735403,,smi_estimate,SMI 2025
+forest_land_non_managed_series,27.,area,1000 ha,2020,all,non_managed,forest_land,pine,,,,,,,,,,,,,155.217830160773,,smi_estimate,SMI 2025
+forest_land_non_managed_series,27.,area,1000 ha,2020,all,non_managed,forest_land,spruce,,,,,,,,,,,,,59.7306879090355,,smi_estimate,SMI 2025
+forest_land_non_managed_series,27.,area,1000 ha,2020,all,non_managed,forest_land,total,,,,,,,,,,,,,345.7423811153537,,smi_estimate,SMI 2025
+forest_land_non_managed_series,27.,area,1000 ha,2021,all,non_managed,forest_land,aspen,,,,,,,,,,,,,20.7476205957884,,smi_estimate,SMI 2025
+forest_land_non_managed_series,27.,area,1000 ha,2021,all,non_managed,forest_land,birch,,,,,,,,,,,,,98.314174451439,,smi_estimate,SMI 2025
+forest_land_non_managed_series,27.,area,1000 ha,2021,all,non_managed,forest_land,black_alder,,,,,,,,,,,,,16.4949711732315,,smi_estimate,SMI 2025
+forest_land_non_managed_series,27.,area,1000 ha,2021,all,non_managed,forest_land,grey_alder,,,,,,,,,,,,,9.89565477623265,,smi_estimate,SMI 2025
+forest_land_non_managed_series,27.,area,1000 ha,2021,all,non_managed,forest_land,other,,,,,,,,,,,,,4.8887892845645,,smi_estimate,SMI 2025
+forest_land_non_managed_series,27.,area,1000 ha,2021,all,non_managed,forest_land,pine,,,,,,,,,,,,,189.257740848733,,smi_estimate,SMI 2025
+forest_land_non_managed_series,27.,area,1000 ha,2021,all,non_managed,forest_land,spruce,,,,,,,,,,,,,67.9552318353437,,smi_estimate,SMI 2025
+forest_land_non_managed_series,27.,area,1000 ha,2021,all,non_managed,forest_land,total,,,,,,,,,,,,,407.55418296533276,,smi_estimate,SMI 2025
+forest_land_non_managed_series,27.,area,1000 ha,2022,all,non_managed,forest_land,aspen,,,,,,,,,,,,,24.2510877895208,,smi_estimate,SMI 2025
+forest_land_non_managed_series,27.,area,1000 ha,2022,all,non_managed,forest_land,birch,,,,,,,,,,,,,101.482207741992,,smi_estimate,SMI 2025
+forest_land_non_managed_series,27.,area,1000 ha,2022,all,non_managed,forest_land,black_alder,,,,,,,,,,,,,19.2380569689066,,smi_estimate,SMI 2025
+forest_land_non_managed_series,27.,area,1000 ha,2022,all,non_managed,forest_land,grey_alder,,,,,,,,,,,,,11.9796490333303,,smi_estimate,SMI 2025
+forest_land_non_managed_series,27.,area,1000 ha,2022,all,non_managed,forest_land,other,,,,,,,,,,,,,6.13542270100773,,smi_estimate,SMI 2025
+forest_land_non_managed_series,27.,area,1000 ha,2022,all,non_managed,forest_land,pine,,,,,,,,,,,,,192.843104883081,,smi_estimate,SMI 2025
+forest_land_non_managed_series,27.,area,1000 ha,2022,all,non_managed,forest_land,spruce,,,,,,,,,,,,,65.7331339780092,,smi_estimate,SMI 2025
+forest_land_non_managed_series,27.,area,1000 ha,2022,all,non_managed,forest_land,total,,,,,,,,,,,,,421.6626630958476,,smi_estimate,SMI 2025
+forest_land_non_managed_series,27.,area,1000 ha,2023,all,non_managed,forest_land,aspen,,,,,,,,,,,,,25.3371568448319,,smi_estimate,SMI 2025
+forest_land_non_managed_series,27.,area,1000 ha,2023,all,non_managed,forest_land,birch,,,,,,,,,,,,,104.937580660645,,smi_estimate,SMI 2025
+forest_land_non_managed_series,27.,area,1000 ha,2023,all,non_managed,forest_land,black_alder,,,,,,,,,,,,,20.8926375319031,,smi_estimate,SMI 2025
+forest_land_non_managed_series,27.,area,1000 ha,2023,all,non_managed,forest_land,grey_alder,,,,,,,,,,,,,11.7862311350233,,smi_estimate,SMI 2025
+forest_land_non_managed_series,27.,area,1000 ha,2023,all,non_managed,forest_land,other,,,,,,,,,,,,,6.45802391305031,,smi_estimate,SMI 2025
+forest_land_non_managed_series,27.,area,1000 ha,2023,all,non_managed,forest_land,pine,,,,,,,,,,,,,195.069101973241,,smi_estimate,SMI 2025
+forest_land_non_managed_series,27.,area,1000 ha,2023,all,non_managed,forest_land,spruce,,,,,,,,,,,,,65.1296757668665,,smi_estimate,SMI 2025
+forest_land_non_managed_series,27.,area,1000 ha,2023,all,non_managed,forest_land,total,,,,,,,,,,,,,429.6104078255611,,smi_estimate,SMI 2025
+forest_land_non_managed_series,27.,area,1000 ha,2024,all,non_managed,forest_land,aspen,,,,,,,,,,,,,28.4069048175095,,smi_estimate,SMI 2025
+forest_land_non_managed_series,27.,area,1000 ha,2024,all,non_managed,forest_land,birch,,,,,,,,,,,,,108.053865392079,,smi_estimate,SMI 2025
+forest_land_non_managed_series,27.,area,1000 ha,2024,all,non_managed,forest_land,black_alder,,,,,,,,,,,,,21.7582841191551,,smi_estimate,SMI 2025
+forest_land_non_managed_series,27.,area,1000 ha,2024,all,non_managed,forest_land,grey_alder,,,,,,,,,,,,,11.4679241510428,,smi_estimate,SMI 2025
+forest_land_non_managed_series,27.,area,1000 ha,2024,all,non_managed,forest_land,other,,,,,,,,,,,,,6.30689417149289,,smi_estimate,SMI 2025
+forest_land_non_managed_series,27.,area,1000 ha,2024,all,non_managed,forest_land,pine,,,,,,,,,,,,,216.603885564359,,smi_estimate,SMI 2025
+forest_land_non_managed_series,27.,area,1000 ha,2024,all,non_managed,forest_land,spruce,,,,,,,,,,,,,70.4393144226535,,smi_estimate,SMI 2025
+forest_land_non_managed_series,27.,area,1000 ha,2024,all,non_managed,forest_land,total,,,,,,,,,,,,,463.03707263829176,,smi_estimate,SMI 2025
+forest_land_non_managed_series,27.,area,1000 ha,2025,all,non_managed,forest_land,aspen,,,,,,,,,,,,,27.3422643654428,,smi_estimate,SMI 2025
+forest_land_non_managed_series,27.,area,1000 ha,2025,all,non_managed,forest_land,birch,,,,,,,,,,,,,111.682197629681,,smi_estimate,SMI 2025
+forest_land_non_managed_series,27.,area,1000 ha,2025,all,non_managed,forest_land,black_alder,,,,,,,,,,,,,22.1249328825232,,smi_estimate,SMI 2025
+forest_land_non_managed_series,27.,area,1000 ha,2025,all,non_managed,forest_land,grey_alder,,,,,,,,,,,,,11.6937835235982,,smi_estimate,SMI 2025
+forest_land_non_managed_series,27.,area,1000 ha,2025,all,non_managed,forest_land,other,,,,,,,,,,,,,5.84473674955834,,smi_estimate,SMI 2025
+forest_land_non_managed_series,27.,area,1000 ha,2025,all,non_managed,forest_land,pine,,,,,,,,,,,,,228.43150052666,,smi_estimate,SMI 2025
+forest_land_non_managed_series,27.,area,1000 ha,2025,all,non_managed,forest_land,spruce,,,,,,,,,,,,,69.0335215755343,,smi_estimate,SMI 2025
+forest_land_non_managed_series,27.,area,1000 ha,2025,all,non_managed,forest_land,total,,,,,,,,,,,,,476.15293725299784,,smi_estimate,SMI 2025
+forest_land_non_managed_series,27.,growing_stock,1000 m3,1999,all,non_managed,forest_land,aspen,,,,,,,,,,,,,4440.545873623,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,growing_stock,1000 m3,1999,all,non_managed,forest_land,birch,,,,,,,,,,,,,7265.2534773598,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,growing_stock,1000 m3,1999,all,non_managed,forest_land,black_alder,,,,,,,,,,,,,2456.87694544977,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,growing_stock,1000 m3,1999,all,non_managed,forest_land,grey_alder,,,,,,,,,,,,,263.427161331038,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,growing_stock,1000 m3,1999,all,non_managed,forest_land,other,,,,,,,,,,,,,1730.86676435346,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,growing_stock,1000 m3,1999,all,non_managed,forest_land,pine,,,,,,,,,,,,,20325.6208306433,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,growing_stock,1000 m3,1999,all,non_managed,forest_land,spruce,,,,,,,,,,,,,3405.21554410231,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,growing_stock,1000 m3,1999,all,non_managed,forest_land,total,,,,,,,,,,,,,39887.806596862676,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,growing_stock,1000 m3,2000,all,non_managed,forest_land,aspen,,,,,,,,,,,,,2889.21913585323,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,growing_stock,1000 m3,2000,all,non_managed,forest_land,birch,,,,,,,,,,,,,9561.47898309514,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,growing_stock,1000 m3,2000,all,non_managed,forest_land,black_alder,,,,,,,,,,,,,1313.46446123303,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,growing_stock,1000 m3,2000,all,non_managed,forest_land,grey_alder,,,,,,,,,,,,,654.671720616383,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,growing_stock,1000 m3,2000,all,non_managed,forest_land,other,,,,,,,,,,,,,1561.38196922904,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,growing_stock,1000 m3,2000,all,non_managed,forest_land,pine,,,,,,,,,,,,,21618.9359420117,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,growing_stock,1000 m3,2000,all,non_managed,forest_land,spruce,,,,,,,,,,,,,5103.43558220883,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,growing_stock,1000 m3,2000,all,non_managed,forest_land,total,,,,,,,,,,,,,42702.58779424735,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,growing_stock,1000 m3,2001,all,non_managed,forest_land,aspen,,,,,,,,,,,,,2981.49121952649,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,growing_stock,1000 m3,2001,all,non_managed,forest_land,birch,,,,,,,,,,,,,7236.98051452228,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,growing_stock,1000 m3,2001,all,non_managed,forest_land,black_alder,,,,,,,,,,,,,1018.52337420842,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,growing_stock,1000 m3,2001,all,non_managed,forest_land,grey_alder,,,,,,,,,,,,,998.973707838665,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,growing_stock,1000 m3,2001,all,non_managed,forest_land,other,,,,,,,,,,,,,1327.12290425648,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,growing_stock,1000 m3,2001,all,non_managed,forest_land,pine,,,,,,,,,,,,,20362.4057968249,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,growing_stock,1000 m3,2001,all,non_managed,forest_land,spruce,,,,,,,,,,,,,4339.70655791337,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,growing_stock,1000 m3,2001,all,non_managed,forest_land,total,,,,,,,,,,,,,38265.20407509061,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,growing_stock,1000 m3,2002,all,non_managed,forest_land,aspen,,,,,,,,,,,,,2614.12815835545,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,growing_stock,1000 m3,2002,all,non_managed,forest_land,birch,,,,,,,,,,,,,7596.94655787387,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,growing_stock,1000 m3,2002,all,non_managed,forest_land,black_alder,,,,,,,,,,,,,910.282604059255,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,growing_stock,1000 m3,2002,all,non_managed,forest_land,grey_alder,,,,,,,,,,,,,880.786601147167,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,growing_stock,1000 m3,2002,all,non_managed,forest_land,other,,,,,,,,,,,,,1349.10008235316,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,growing_stock,1000 m3,2002,all,non_managed,forest_land,pine,,,,,,,,,,,,,20374.8906978059,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,growing_stock,1000 m3,2002,all,non_managed,forest_land,spruce,,,,,,,,,,,,,4793.92206592415,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,growing_stock,1000 m3,2002,all,non_managed,forest_land,total,,,,,,,,,,,,,38520.056767518945,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,growing_stock,1000 m3,2003,all,non_managed,forest_land,aspen,,,,,,,,,,,,,2193.12413394753,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,growing_stock,1000 m3,2003,all,non_managed,forest_land,birch,,,,,,,,,,,,,8342.27573998598,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,growing_stock,1000 m3,2003,all,non_managed,forest_land,black_alder,,,,,,,,,,,,,1095.7892756269,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,growing_stock,1000 m3,2003,all,non_managed,forest_land,grey_alder,,,,,,,,,,,,,839.126818381263,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,growing_stock,1000 m3,2003,all,non_managed,forest_land,other,,,,,,,,,,,,,1279.1618090205,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,growing_stock,1000 m3,2003,all,non_managed,forest_land,pine,,,,,,,,,,,,,20383.59537507,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,growing_stock,1000 m3,2003,all,non_managed,forest_land,spruce,,,,,,,,,,,,,4894.18808820697,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,growing_stock,1000 m3,2003,all,non_managed,forest_land,total,,,,,,,,,,,,,39027.261240239146,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,growing_stock,1000 m3,2004,all,non_managed,forest_land,aspen,,,,,,,,,,,,,2045.95573316886,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,growing_stock,1000 m3,2004,all,non_managed,forest_land,birch,,,,,,,,,,,,,9217.34133389882,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,growing_stock,1000 m3,2004,all,non_managed,forest_land,black_alder,,,,,,,,,,,,,1837.68574560852,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,growing_stock,1000 m3,2004,all,non_managed,forest_land,grey_alder,,,,,,,,,,,,,1080.30855161146,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,growing_stock,1000 m3,2004,all,non_managed,forest_land,other,,,,,,,,,,,,,1210.88237735546,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,growing_stock,1000 m3,2004,all,non_managed,forest_land,pine,,,,,,,,,,,,,22488.5498404667,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,growing_stock,1000 m3,2004,all,non_managed,forest_land,spruce,,,,,,,,,,,,,6001.80625498954,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,growing_stock,1000 m3,2004,all,non_managed,forest_land,total,,,,,,,,,,,,,43882.52983709936,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,growing_stock,1000 m3,2005,all,non_managed,forest_land,aspen,,,,,,,,,,,,,2133.28009744312,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,growing_stock,1000 m3,2005,all,non_managed,forest_land,birch,,,,,,,,,,,,,10328.2056437035,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,growing_stock,1000 m3,2005,all,non_managed,forest_land,black_alder,,,,,,,,,,,,,2009.22052349915,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,growing_stock,1000 m3,2005,all,non_managed,forest_land,grey_alder,,,,,,,,,,,,,1220.72316736253,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,growing_stock,1000 m3,2005,all,non_managed,forest_land,other,,,,,,,,,,,,,927.552465641339,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,growing_stock,1000 m3,2005,all,non_managed,forest_land,pine,,,,,,,,,,,,,22808.1961368396,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,growing_stock,1000 m3,2005,all,non_managed,forest_land,spruce,,,,,,,,,,,,,6188.2413767884,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,growing_stock,1000 m3,2005,all,non_managed,forest_land,total,,,,,,,,,,,,,45615.41941127764,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,growing_stock,1000 m3,2006,all,non_managed,forest_land,aspen,,,,,,,,,,,,,2034.94213560346,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,growing_stock,1000 m3,2006,all,non_managed,forest_land,birch,,,,,,,,,,,,,11248.2076876009,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,growing_stock,1000 m3,2006,all,non_managed,forest_land,black_alder,,,,,,,,,,,,,2056.43011422801,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,growing_stock,1000 m3,2006,all,non_managed,forest_land,grey_alder,,,,,,,,,,,,,1174.88326699008,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,growing_stock,1000 m3,2006,all,non_managed,forest_land,other,,,,,,,,,,,,,819.928069536566,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,growing_stock,1000 m3,2006,all,non_managed,forest_land,pine,,,,,,,,,,,,,22608.559007502,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,growing_stock,1000 m3,2006,all,non_managed,forest_land,spruce,,,,,,,,,,,,,6323.69518811453,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,growing_stock,1000 m3,2006,all,non_managed,forest_land,total,,,,,,,,,,,,,46266.645469575546,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,growing_stock,1000 m3,2007,all,non_managed,forest_land,aspen,,,,,,,,,,,,,2654.34188781423,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,growing_stock,1000 m3,2007,all,non_managed,forest_land,birch,,,,,,,,,,,,,12154.8368036717,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,growing_stock,1000 m3,2007,all,non_managed,forest_land,black_alder,,,,,,,,,,,,,2437.54542675527,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,growing_stock,1000 m3,2007,all,non_managed,forest_land,grey_alder,,,,,,,,,,,,,1139.91071516445,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,growing_stock,1000 m3,2007,all,non_managed,forest_land,other,,,,,,,,,,,,,872.991797675009,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,growing_stock,1000 m3,2007,all,non_managed,forest_land,pine,,,,,,,,,,,,,23150.6780674637,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,growing_stock,1000 m3,2007,all,non_managed,forest_land,spruce,,,,,,,,,,,,,5960.07949955773,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,growing_stock,1000 m3,2007,all,non_managed,forest_land,total,,,,,,,,,,,,,48370.38419810209,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,growing_stock,1000 m3,2008,all,non_managed,forest_land,aspen,,,,,,,,,,,,,2974.58563206757,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,growing_stock,1000 m3,2008,all,non_managed,forest_land,birch,,,,,,,,,,,,,11743.4461877071,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,growing_stock,1000 m3,2008,all,non_managed,forest_land,black_alder,,,,,,,,,,,,,2328.90950556016,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,growing_stock,1000 m3,2008,all,non_managed,forest_land,grey_alder,,,,,,,,,,,,,1005.83201100062,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,growing_stock,1000 m3,2008,all,non_managed,forest_land,other,,,,,,,,,,,,,789.784436684963,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,growing_stock,1000 m3,2008,all,non_managed,forest_land,pine,,,,,,,,,,,,,23985.8660823382,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,growing_stock,1000 m3,2008,all,non_managed,forest_land,spruce,,,,,,,,,,,,,6039.10594687523,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,growing_stock,1000 m3,2008,all,non_managed,forest_land,total,,,,,,,,,,,,,48867.52980223383,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,growing_stock,1000 m3,2009,all,non_managed,forest_land,aspen,,,,,,,,,,,,,3277.24208030875,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,growing_stock,1000 m3,2009,all,non_managed,forest_land,birch,,,,,,,,,,,,,12890.1804463655,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,growing_stock,1000 m3,2009,all,non_managed,forest_land,black_alder,,,,,,,,,,,,,2049.83204918544,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,growing_stock,1000 m3,2009,all,non_managed,forest_land,grey_alder,,,,,,,,,,,,,852.839190981517,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,growing_stock,1000 m3,2009,all,non_managed,forest_land,other,,,,,,,,,,,,,651.719087624661,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,growing_stock,1000 m3,2009,all,non_managed,forest_land,pine,,,,,,,,,,,,,24519.8329718566,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,growing_stock,1000 m3,2009,all,non_managed,forest_land,spruce,,,,,,,,,,,,,5934.58048986285,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,growing_stock,1000 m3,2009,all,non_managed,forest_land,total,,,,,,,,,,,,,50176.22631618532,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,growing_stock,1000 m3,2010,all,non_managed,forest_land,aspen,,,,,,,,,,,,,3580.0484958449,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,growing_stock,1000 m3,2010,all,non_managed,forest_land,birch,,,,,,,,,,,,,12621.7250421465,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,growing_stock,1000 m3,2010,all,non_managed,forest_land,black_alder,,,,,,,,,,,,,2019.21878271131,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,growing_stock,1000 m3,2010,all,non_managed,forest_land,grey_alder,,,,,,,,,,,,,679.083762456391,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,growing_stock,1000 m3,2010,all,non_managed,forest_land,other,,,,,,,,,,,,,650.1652556168,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,growing_stock,1000 m3,2010,all,non_managed,forest_land,pine,,,,,,,,,,,,,23984.5679382388,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,growing_stock,1000 m3,2010,all,non_managed,forest_land,spruce,,,,,,,,,,,,,5643.23097970978,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,growing_stock,1000 m3,2010,all,non_managed,forest_land,total,,,,,,,,,,,,,49178.04025672448,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,growing_stock,1000 m3,2011,all,non_managed,forest_land,aspen,,,,,,,,,,,,,3718.94800249294,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,growing_stock,1000 m3,2011,all,non_managed,forest_land,birch,,,,,,,,,,,,,13787.912625917,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,growing_stock,1000 m3,2011,all,non_managed,forest_land,black_alder,,,,,,,,,,,,,2244.52475285163,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,growing_stock,1000 m3,2011,all,non_managed,forest_land,grey_alder,,,,,,,,,,,,,586.599690255347,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,growing_stock,1000 m3,2011,all,non_managed,forest_land,other,,,,,,,,,,,,,875.151010386969,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,growing_stock,1000 m3,2011,all,non_managed,forest_land,pine,,,,,,,,,,,,,26091.7631025007,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,growing_stock,1000 m3,2011,all,non_managed,forest_land,spruce,,,,,,,,,,,,,6403.95645724982,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,growing_stock,1000 m3,2011,all,non_managed,forest_land,total,,,,,,,,,,,,,53708.8556416544,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,growing_stock,1000 m3,2012,all,non_managed,forest_land,aspen,,,,,,,,,,,,,3582.01801632921,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,growing_stock,1000 m3,2012,all,non_managed,forest_land,birch,,,,,,,,,,,,,14647.9623780258,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,growing_stock,1000 m3,2012,all,non_managed,forest_land,black_alder,,,,,,,,,,,,,2922.31627307795,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,growing_stock,1000 m3,2012,all,non_managed,forest_land,grey_alder,,,,,,,,,,,,,599.921662144455,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,growing_stock,1000 m3,2012,all,non_managed,forest_land,other,,,,,,,,,,,,,829.863261042496,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,growing_stock,1000 m3,2012,all,non_managed,forest_land,pine,,,,,,,,,,,,,28203.9481468316,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,growing_stock,1000 m3,2012,all,non_managed,forest_land,spruce,,,,,,,,,,,,,7679.36003678731,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,growing_stock,1000 m3,2012,all,non_managed,forest_land,total,,,,,,,,,,,,,58465.38977423882,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,growing_stock,1000 m3,2013,all,non_managed,forest_land,aspen,,,,,,,,,,,,,3825.30979426501,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,growing_stock,1000 m3,2013,all,non_managed,forest_land,birch,,,,,,,,,,,,,15573.9978671771,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,growing_stock,1000 m3,2013,all,non_managed,forest_land,black_alder,,,,,,,,,,,,,3405.19053223865,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,growing_stock,1000 m3,2013,all,non_managed,forest_land,grey_alder,,,,,,,,,,,,,865.347726249158,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,growing_stock,1000 m3,2013,all,non_managed,forest_land,other,,,,,,,,,,,,,1057.23353513212,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,growing_stock,1000 m3,2013,all,non_managed,forest_land,pine,,,,,,,,,,,,,29017.8123839253,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,growing_stock,1000 m3,2013,all,non_managed,forest_land,spruce,,,,,,,,,,,,,8840.55842140856,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,growing_stock,1000 m3,2013,all,non_managed,forest_land,total,,,,,,,,,,,,,62585.450260395904,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,growing_stock,1000 m3,2014,all,non_managed,forest_land,aspen,,,,,,,,,,,,,3885.14564527848,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,growing_stock,1000 m3,2014,all,non_managed,forest_land,birch,,,,,,,,,,,,,14825.8346822635,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,growing_stock,1000 m3,2014,all,non_managed,forest_land,black_alder,,,,,,,,,,,,,3708.52856999909,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,growing_stock,1000 m3,2014,all,non_managed,forest_land,grey_alder,,,,,,,,,,,,,979.97614678055,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,growing_stock,1000 m3,2014,all,non_managed,forest_land,other,,,,,,,,,,,,,1183.80260030861,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,growing_stock,1000 m3,2014,all,non_managed,forest_land,pine,,,,,,,,,,,,,29966.6450301274,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,growing_stock,1000 m3,2014,all,non_managed,forest_land,spruce,,,,,,,,,,,,,9798.8919904592,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,growing_stock,1000 m3,2014,all,non_managed,forest_land,total,,,,,,,,,,,,,64348.82466521684,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,growing_stock,1000 m3,2015,all,non_managed,forest_land,aspen,,,,,,,,,,,,,4829.29525006863,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,growing_stock,1000 m3,2015,all,non_managed,forest_land,birch,,,,,,,,,,,,,16904.0228809491,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,growing_stock,1000 m3,2015,all,non_managed,forest_land,black_alder,,,,,,,,,,,,,4113.6744177063,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,growing_stock,1000 m3,2015,all,non_managed,forest_land,grey_alder,,,,,,,,,,,,,977.679816428055,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,growing_stock,1000 m3,2015,all,non_managed,forest_land,other,,,,,,,,,,,,,1232.48331399636,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,growing_stock,1000 m3,2015,all,non_managed,forest_land,pine,,,,,,,,,,,,,32684.9790903326,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,growing_stock,1000 m3,2015,all,non_managed,forest_land,spruce,,,,,,,,,,,,,11453.8238324242,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,growing_stock,1000 m3,2015,all,non_managed,forest_land,total,,,,,,,,,,,,,72195.95860190522,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,growing_stock,1000 m3,2016,all,non_managed,forest_land,aspen,,,,,,,,,,,,,5542.79155376785,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,growing_stock,1000 m3,2016,all,non_managed,forest_land,birch,,,,,,,,,,,,,18499.2806262643,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,growing_stock,1000 m3,2016,all,non_managed,forest_land,black_alder,,,,,,,,,,,,,5185.25134806933,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,growing_stock,1000 m3,2016,all,non_managed,forest_land,grey_alder,,,,,,,,,,,,,1082.40314835809,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,growing_stock,1000 m3,2016,all,non_managed,forest_land,other,,,,,,,,,,,,,1388.22984116261,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,growing_stock,1000 m3,2016,all,non_managed,forest_land,pine,,,,,,,,,,,,,33958.7820788545,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,growing_stock,1000 m3,2016,all,non_managed,forest_land,spruce,,,,,,,,,,,,,13760.8855508277,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,growing_stock,1000 m3,2016,all,non_managed,forest_land,total,,,,,,,,,,,,,79417.62414730438,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,growing_stock,1000 m3,2017,all,non_managed,forest_land,aspen,,,,,,,,,,,,,6041.83208125677,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,growing_stock,1000 m3,2017,all,non_managed,forest_land,birch,,,,,,,,,,,,,19868.7590709078,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,growing_stock,1000 m3,2017,all,non_managed,forest_land,black_alder,,,,,,,,,,,,,4814.92403784512,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,growing_stock,1000 m3,2017,all,non_managed,forest_land,grey_alder,,,,,,,,,,,,,1246.0471651173,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,growing_stock,1000 m3,2017,all,non_managed,forest_land,other,,,,,,,,,,,,,1480.70470216642,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,growing_stock,1000 m3,2017,all,non_managed,forest_land,pine,,,,,,,,,,,,,38246.8092714581,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,growing_stock,1000 m3,2017,all,non_managed,forest_land,spruce,,,,,,,,,,,,,15826.5740668398,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,growing_stock,1000 m3,2017,all,non_managed,forest_land,total,,,,,,,,,,,,,87525.6503955913,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,growing_stock,1000 m3,2018,all,non_managed,forest_land,aspen,,,,,,,,,,,,,5945.28289606947,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,growing_stock,1000 m3,2018,all,non_managed,forest_land,birch,,,,,,,,,,,,,16541.7954276569,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,growing_stock,1000 m3,2018,all,non_managed,forest_land,black_alder,,,,,,,,,,,,,3834.97211913317,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,growing_stock,1000 m3,2018,all,non_managed,forest_land,grey_alder,,,,,,,,,,,,,1331.32529940465,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,growing_stock,1000 m3,2018,all,non_managed,forest_land,other,,,,,,,,,,,,,1061.2281691779,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,growing_stock,1000 m3,2018,all,non_managed,forest_land,pine,,,,,,,,,,,,,33857.1434647117,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,growing_stock,1000 m3,2018,all,non_managed,forest_land,spruce,,,,,,,,,,,,,13470.4727099195,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,growing_stock,1000 m3,2018,all,non_managed,forest_land,total,,,,,,,,,,,,,76042.22008607328,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,growing_stock,1000 m3,2019,all,non_managed,forest_land,aspen,,,,,,,,,,,,,6121.07043636248,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,growing_stock,1000 m3,2019,all,non_managed,forest_land,birch,,,,,,,,,,,,,18701.4113515569,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,growing_stock,1000 m3,2019,all,non_managed,forest_land,black_alder,,,,,,,,,,,,,4153.94690263159,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,growing_stock,1000 m3,2019,all,non_managed,forest_land,grey_alder,,,,,,,,,,,,,1457.16397002146,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,growing_stock,1000 m3,2019,all,non_managed,forest_land,other,,,,,,,,,,,,,1218.37355903871,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,growing_stock,1000 m3,2019,all,non_managed,forest_land,pine,,,,,,,,,,,,,35631.7177984351,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,growing_stock,1000 m3,2019,all,non_managed,forest_land,spruce,,,,,,,,,,,,,15069.4997000071,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,growing_stock,1000 m3,2019,all,non_managed,forest_land,total,,,,,,,,,,,,,82353.18371805335,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,growing_stock,1000 m3,2020,all,non_managed,forest_land,aspen,,,,,,,,,,,,,6101.52315691995,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,growing_stock,1000 m3,2020,all,non_managed,forest_land,birch,,,,,,,,,,,,,19113.1996881847,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,growing_stock,1000 m3,2020,all,non_managed,forest_land,black_alder,,,,,,,,,,,,,4497.7030167985,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,growing_stock,1000 m3,2020,all,non_managed,forest_land,grey_alder,,,,,,,,,,,,,1615.02398248697,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,growing_stock,1000 m3,2020,all,non_managed,forest_land,other,,,,,,,,,,,,,1283.17127632647,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,growing_stock,1000 m3,2020,all,non_managed,forest_land,pine,,,,,,,,,,,,,37436.6480143594,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,growing_stock,1000 m3,2020,all,non_managed,forest_land,spruce,,,,,,,,,,,,,17199.3930464699,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,growing_stock,1000 m3,2020,all,non_managed,forest_land,total,,,,,,,,,,,,,87246.6621815459,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,growing_stock,1000 m3,2021,all,non_managed,forest_land,aspen,,,,,,,,,,,,,7272.93892610217,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,growing_stock,1000 m3,2021,all,non_managed,forest_land,birch,,,,,,,,,,,,,21882.321813082,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,growing_stock,1000 m3,2021,all,non_managed,forest_land,black_alder,,,,,,,,,,,,,4837.492788558,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,growing_stock,1000 m3,2021,all,non_managed,forest_land,grey_alder,,,,,,,,,,,,,1927.49918229489,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,growing_stock,1000 m3,2021,all,non_managed,forest_land,other,,,,,,,,,,,,,1299.4798331242,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,growing_stock,1000 m3,2021,all,non_managed,forest_land,pine,,,,,,,,,,,,,47119.6021364754,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,growing_stock,1000 m3,2021,all,non_managed,forest_land,spruce,,,,,,,,,,,,,20066.3961959777,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,growing_stock,1000 m3,2021,all,non_managed,forest_land,total,,,,,,,,,,,,,104405.73087561438,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,growing_stock,1000 m3,2022,all,non_managed,forest_land,aspen,,,,,,,,,,,,,8756.69709183866,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,growing_stock,1000 m3,2022,all,non_managed,forest_land,birch,,,,,,,,,,,,,23215.9927181875,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,growing_stock,1000 m3,2022,all,non_managed,forest_land,black_alder,,,,,,,,,,,,,5835.36389929516,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,growing_stock,1000 m3,2022,all,non_managed,forest_land,grey_alder,,,,,,,,,,,,,2298.23914691166,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,growing_stock,1000 m3,2022,all,non_managed,forest_land,other,,,,,,,,,,,,,1539.94243193822,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,growing_stock,1000 m3,2022,all,non_managed,forest_land,pine,,,,,,,,,,,,,48618.7533581368,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,growing_stock,1000 m3,2022,all,non_managed,forest_land,spruce,,,,,,,,,,,,,19718.7384684843,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,growing_stock,1000 m3,2022,all,non_managed,forest_land,total,,,,,,,,,,,,,109983.72711479229,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,growing_stock,1000 m3,2023,all,non_managed,forest_land,aspen,,,,,,,,,,,,,10123.7832216058,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,growing_stock,1000 m3,2023,all,non_managed,forest_land,birch,,,,,,,,,,,,,24355.1130929954,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,growing_stock,1000 m3,2023,all,non_managed,forest_land,black_alder,,,,,,,,,,,,,6360.91727157353,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,growing_stock,1000 m3,2023,all,non_managed,forest_land,grey_alder,,,,,,,,,,,,,2245.28658933707,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,growing_stock,1000 m3,2023,all,non_managed,forest_land,other,,,,,,,,,,,,,1727.31383641233,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,growing_stock,1000 m3,2023,all,non_managed,forest_land,pine,,,,,,,,,,,,,50453.1442324513,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,growing_stock,1000 m3,2023,all,non_managed,forest_land,spruce,,,,,,,,,,,,,19706.1837291604,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,growing_stock,1000 m3,2023,all,non_managed,forest_land,total,,,,,,,,,,,,,114971.74197353584,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,growing_stock,1000 m3,2024,all,non_managed,forest_land,aspen,,,,,,,,,,,,,11070.6363815591,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,growing_stock,1000 m3,2024,all,non_managed,forest_land,birch,,,,,,,,,,,,,25077.1746091931,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,growing_stock,1000 m3,2024,all,non_managed,forest_land,black_alder,,,,,,,,,,,,,6529.8062274852,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,growing_stock,1000 m3,2024,all,non_managed,forest_land,grey_alder,,,,,,,,,,,,,2177.55403849564,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,growing_stock,1000 m3,2024,all,non_managed,forest_land,other,,,,,,,,,,,,,1750.85023521367,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,growing_stock,1000 m3,2024,all,non_managed,forest_land,pine,,,,,,,,,,,,,54726.3865914317,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,growing_stock,1000 m3,2024,all,non_managed,forest_land,spruce,,,,,,,,,,,,,20988.2944402153,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,growing_stock,1000 m3,2024,all,non_managed,forest_land,total,,,,,,,,,,,,,122320.7025235937,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,growing_stock,1000 m3,2025,all,non_managed,forest_land,aspen,,,,,,,,,,,,,10996.2857565807,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,growing_stock,1000 m3,2025,all,non_managed,forest_land,birch,,,,,,,,,,,,,26416.8652130991,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,growing_stock,1000 m3,2025,all,non_managed,forest_land,black_alder,,,,,,,,,,,,,6734.96478629322,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,growing_stock,1000 m3,2025,all,non_managed,forest_land,grey_alder,,,,,,,,,,,,,2202.93155260777,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,growing_stock,1000 m3,2025,all,non_managed,forest_land,other,,,,,,,,,,,,,1474.96886983761,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,growing_stock,1000 m3,2025,all,non_managed,forest_land,pine,,,,,,,,,,,,,58687.106825287,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,growing_stock,1000 m3,2025,all,non_managed,forest_land,spruce,,,,,,,,,,,,,20779.3966486408,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,growing_stock,1000 m3,2025,all,non_managed,forest_land,total,,,,,,,,,,,,,127292.51965234621,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,stock_per_ha,m3/ha,1999,all,non_managed,forest_land,aspen,,,,,,,,,,,,,323.97612541666547,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,stock_per_ha,m3/ha,1999,all,non_managed,forest_land,birch,,,,,,,,,,,,,139.91181610422615,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,stock_per_ha,m3/ha,1999,all,non_managed,forest_land,black_alder,,,,,,,,,,,,,172.84918460351665,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,stock_per_ha,m3/ha,1999,all,non_managed,forest_land,grey_alder,,,,,,,,,,,,,147.50969283658486,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,stock_per_ha,m3/ha,1999,all,non_managed,forest_land,other,,,,,,,,,,,,,252.56332166666598,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,stock_per_ha,m3/ha,1999,all,non_managed,forest_land,pine,,,,,,,,,,,,,189.7366357473547,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,stock_per_ha,m3/ha,1999,all,non_managed,forest_land,spruce,,,,,,,,,,,,,193.6334989133894,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,stock_per_ha,m3/ha,1999,all,non_managed,forest_land,total,,,,,,,,,,,,,187.0926777943985,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2000,all,non_managed,forest_land,aspen,,,,,,,,,,,,,303.17403852941214,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2000,all,non_managed,forest_land,birch,,,,,,,,,,,,,168.99818131695847,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2000,all,non_managed,forest_land,black_alder,,,,,,,,,,,,,169.09772516278036,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2000,all,non_managed,forest_land,grey_alder,,,,,,,,,,,,,194.74416958211026,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2000,all,non_managed,forest_land,other,,,,,,,,,,,,,278.52847900000046,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2000,all,non_managed,forest_land,pine,,,,,,,,,,,,,202.82522108902532,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2000,all,non_managed,forest_land,spruce,,,,,,,,,,,,,249.78551845554472,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2000,all,non_managed,forest_land,total,,,,,,,,,,,,,203.47880146680953,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2001,all,non_managed,forest_land,aspen,,,,,,,,,,,,,373.88721397971585,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2001,all,non_managed,forest_land,birch,,,,,,,,,,,,,163.57378254727385,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2001,all,non_managed,forest_land,black_alder,,,,,,,,,,,,,183.26992445042868,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2001,all,non_managed,forest_land,grey_alder,,,,,,,,,,,,,222.59410268988407,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2001,all,non_managed,forest_land,other,,,,,,,,,,,,,272.8932584615376,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2001,all,non_managed,forest_land,pine,,,,,,,,,,,,,194.48771270102137,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2001,all,non_managed,forest_land,spruce,,,,,,,,,,,,,249.76546367088963,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2001,all,non_managed,forest_land,total,,,,,,,,,,,,,202.24895555364935,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2002,all,non_managed,forest_land,aspen,,,,,,,,,,,,,364.93483797999255,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2002,all,non_managed,forest_land,birch,,,,,,,,,,,,,172.50603760498927,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2002,all,non_managed,forest_land,black_alder,,,,,,,,,,,,,206.76943413752426,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2002,all,non_managed,forest_land,grey_alder,,,,,,,,,,,,,211.53321582937684,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2002,all,non_managed,forest_land,other,,,,,,,,,,,,,269.9467702777782,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2002,all,non_managed,forest_land,pine,,,,,,,,,,,,,195.46165224737877,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2002,all,non_managed,forest_land,spruce,,,,,,,,,,,,,252.25872489301904,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2002,all,non_managed,forest_land,total,,,,,,,,,,,,,204.88334117730608,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2003,all,non_managed,forest_land,aspen,,,,,,,,,,,,,360.1566993550336,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2003,all,non_managed,forest_land,birch,,,,,,,,,,,,,174.83597117134244,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2003,all,non_managed,forest_land,black_alder,,,,,,,,,,,,,220.604759514219,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2003,all,non_managed,forest_land,grey_alder,,,,,,,,,,,,,212.86478880412062,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2003,all,non_managed,forest_land,other,,,,,,,,,,,,,253.90377956521755,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2003,all,non_managed,forest_land,pine,,,,,,,,,,,,,188.35596640833475,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2003,all,non_managed,forest_land,spruce,,,,,,,,,,,,,244.89919886415066,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2003,all,non_managed,forest_land,total,,,,,,,,,,,,,199.1649593727986,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2004,all,non_managed,forest_land,aspen,,,,,,,,,,,,,367.46603538773326,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2004,all,non_managed,forest_land,birch,,,,,,,,,,,,,182.6857259027638,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2004,all,non_managed,forest_land,black_alder,,,,,,,,,,,,,238.68390196648187,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2004,all,non_managed,forest_land,grey_alder,,,,,,,,,,,,,223.14833111490486,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2004,all,non_managed,forest_land,other,,,,,,,,,,,,,255.04585590909096,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2004,all,non_managed,forest_land,pine,,,,,,,,,,,,,194.79778099059513,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2004,all,non_managed,forest_land,spruce,,,,,,,,,,,,,240.8593217157468,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2004,all,non_managed,forest_land,total,,,,,,,,,,,,,205.37096552089778,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2005,all,non_managed,forest_land,aspen,,,,,,,,,,,,,402.58691492304405,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2005,all,non_managed,forest_land,birch,,,,,,,,,,,,,185.89289445579914,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2005,all,non_managed,forest_land,black_alder,,,,,,,,,,,,,239.48675252691905,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2005,all,non_managed,forest_land,grey_alder,,,,,,,,,,,,,243.80658845062274,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2005,all,non_managed,forest_land,other,,,,,,,,,,,,,241.17244277777766,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2005,all,non_managed,forest_land,pine,,,,,,,,,,,,,195.71644391048244,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2005,all,non_managed,forest_land,spruce,,,,,,,,,,,,,235.35685946757442,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2005,all,non_managed,forest_land,total,,,,,,,,,,,,,206.46859991140153,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2006,all,non_managed,forest_land,aspen,,,,,,,,,,,,,366.4121633587959,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2006,all,non_managed,forest_land,birch,,,,,,,,,,,,,195.26918571047278,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2006,all,non_managed,forest_land,black_alder,,,,,,,,,,,,,232.01760763748868,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2006,all,non_managed,forest_land,grey_alder,,,,,,,,,,,,,253.5520020618927,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2006,all,non_managed,forest_land,other,,,,,,,,,,,,,246.28206628936042,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2006,all,non_managed,forest_land,pine,,,,,,,,,,,,,196.660740149108,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2006,all,non_managed,forest_land,spruce,,,,,,,,,,,,,239.1258204322411,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2006,all,non_managed,forest_land,total,,,,,,,,,,,,,208.9818276333552,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2007,all,non_managed,forest_land,aspen,,,,,,,,,,,,,397.6257426381946,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2007,all,non_managed,forest_land,birch,,,,,,,,,,,,,196.98973162412602,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2007,all,non_managed,forest_land,black_alder,,,,,,,,,,,,,242.22080920248862,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2007,all,non_managed,forest_land,grey_alder,,,,,,,,,,,,,247.42642866013182,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2007,all,non_managed,forest_land,other,,,,,,,,,,,,,248.10825238597488,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2007,all,non_managed,forest_land,pine,,,,,,,,,,,,,198.76055675684597,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2007,all,non_managed,forest_land,spruce,,,,,,,,,,,,,243.33377813971038,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2007,all,non_managed,forest_land,total,,,,,,,,,,,,,212.5834340680402,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2008,all,non_managed,forest_land,aspen,,,,,,,,,,,,,418.9581769415525,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2008,all,non_managed,forest_land,birch,,,,,,,,,,,,,198.8008746617605,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2008,all,non_managed,forest_land,black_alder,,,,,,,,,,,,,231.18177918748947,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2008,all,non_managed,forest_land,grey_alder,,,,,,,,,,,,,242.25656290373777,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2008,all,non_managed,forest_land,other,,,,,,,,,,,,,254.37021584127172,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2008,all,non_managed,forest_land,pine,,,,,,,,,,,,,207.86805161472202,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2008,all,non_managed,forest_land,spruce,,,,,,,,,,,,,253.33680671036282,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2008,all,non_managed,forest_land,total,,,,,,,,,,,,,219.40235726224597,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2009,all,non_managed,forest_land,aspen,,,,,,,,,,,,,425.8535891127225,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2009,all,non_managed,forest_land,birch,,,,,,,,,,,,,206.46845855051689,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2009,all,non_managed,forest_land,black_alder,,,,,,,,,,,,,241.8672222307264,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2009,all,non_managed,forest_land,grey_alder,,,,,,,,,,,,,232.94116553116334,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2009,all,non_managed,forest_land,other,,,,,,,,,,,,,263.9669400363769,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2009,all,non_managed,forest_land,pine,,,,,,,,,,,,,212.27055251186258,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2009,all,non_managed,forest_land,spruce,,,,,,,,,,,,,276.35320489177894,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2009,all,non_managed,forest_land,total,,,,,,,,,,,,,226.30511446110356,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2010,all,non_managed,forest_land,aspen,,,,,,,,,,,,,420.8373245649322,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2010,all,non_managed,forest_land,birch,,,,,,,,,,,,,215.90056543269716,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2010,all,non_managed,forest_land,black_alder,,,,,,,,,,,,,251.14604716807864,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2010,all,non_managed,forest_land,grey_alder,,,,,,,,,,,,,209.7463023574027,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2010,all,non_managed,forest_land,other,,,,,,,,,,,,,263.9669400363767,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2010,all,non_managed,forest_land,pine,,,,,,,,,,,,,215.41827671128675,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2010,all,non_managed,forest_land,spruce,,,,,,,,,,,,,277.74560929282035,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2010,all,non_managed,forest_land,total,,,,,,,,,,,,,231.57208385966854,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2011,all,non_managed,forest_land,aspen,,,,,,,,,,,,,391.1044785273597,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2011,all,non_managed,forest_land,birch,,,,,,,,,,,,,215.8084061065562,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2011,all,non_managed,forest_land,black_alder,,,,,,,,,,,,,258.9691477038306,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2011,all,non_managed,forest_land,grey_alder,,,,,,,,,,,,,189.10867900986796,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2011,all,non_managed,forest_land,other,,,,,,,,,,,,,249.89605256670862,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2011,all,non_managed,forest_land,pine,,,,,,,,,,,,,225.33181813190308,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2011,all,non_managed,forest_land,spruce,,,,,,,,,,,,,287.78961502273603,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2011,all,non_managed,forest_land,total,,,,,,,,,,,,,236.9009386159098,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2012,all,non_managed,forest_land,aspen,,,,,,,,,,,,,392.40883069775924,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2012,all,non_managed,forest_land,birch,,,,,,,,,,,,,221.34804266601392,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2012,all,non_managed,forest_land,black_alder,,,,,,,,,,,,,272.2616542839387,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2012,all,non_managed,forest_land,grey_alder,,,,,,,,,,,,,180.52263611851382,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2012,all,non_managed,forest_land,other,,,,,,,,,,,,,235.97960821180723,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2012,all,non_managed,forest_land,pine,,,,,,,,,,,,,228.00975670828115,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2012,all,non_managed,forest_land,spruce,,,,,,,,,,,,,288.9603914416236,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2012,all,non_managed,forest_land,total,,,,,,,,,,,,,240.44998578609284,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2013,all,non_managed,forest_land,aspen,,,,,,,,,,,,,368.6111191763097,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2013,all,non_managed,forest_land,birch,,,,,,,,,,,,,227.65082159646298,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2013,all,non_managed,forest_land,black_alder,,,,,,,,,,,,,306.94306199598174,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2013,all,non_managed,forest_land,grey_alder,,,,,,,,,,,,,174.34531191430005,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2013,all,non_managed,forest_land,other,,,,,,,,,,,,,270.1462406321342,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2013,all,non_managed,forest_land,pine,,,,,,,,,,,,,227.77356416523355,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2013,all,non_managed,forest_land,spruce,,,,,,,,,,,,,280.07165027728433,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2013,all,non_managed,forest_land,total,,,,,,,,,,,,,242.83976017682315,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2014,all,non_managed,forest_land,aspen,,,,,,,,,,,,,369.7282817727064,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2014,all,non_managed,forest_land,birch,,,,,,,,,,,,,227.61842288887436,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2014,all,non_managed,forest_land,black_alder,,,,,,,,,,,,,319.28188074486127,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2014,all,non_managed,forest_land,grey_alder,,,,,,,,,,,,,194.55457864013286,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2014,all,non_managed,forest_land,other,,,,,,,,,,,,,245.06888908854845,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2014,all,non_managed,forest_land,pine,,,,,,,,,,,,,234.02581587689957,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2014,all,non_managed,forest_land,spruce,,,,,,,,,,,,,285.97216222403966,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2014,all,non_managed,forest_land,total,,,,,,,,,,,,,248.03056278866495,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2015,all,non_managed,forest_land,aspen,,,,,,,,,,,,,370.3495075086573,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2015,all,non_managed,forest_land,birch,,,,,,,,,,,,,225.87507871404907,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2015,all,non_managed,forest_land,black_alder,,,,,,,,,,,,,314.04790862591454,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2015,all,non_managed,forest_land,grey_alder,,,,,,,,,,,,,187.0436113705885,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2015,all,non_managed,forest_land,other,,,,,,,,,,,,,250.0942886808535,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2015,all,non_managed,forest_land,pine,,,,,,,,,,,,,239.8877794836425,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2015,all,non_managed,forest_land,spruce,,,,,,,,,,,,,280.6615825840508,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2015,all,non_managed,forest_land,total,,,,,,,,,,,,,250.51259035113404,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2016,all,non_managed,forest_land,aspen,,,,,,,,,,,,,388.7222328621954,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2016,all,non_managed,forest_land,birch,,,,,,,,,,,,,228.684112533539,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2016,all,non_managed,forest_land,black_alder,,,,,,,,,,,,,313.4802021551422,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2016,all,non_managed,forest_land,grey_alder,,,,,,,,,,,,,187.4839456566309,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2016,all,non_managed,forest_land,other,,,,,,,,,,,,,254.63047303835742,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2016,all,non_managed,forest_land,pine,,,,,,,,,,,,,237.1443563955116,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2016,all,non_managed,forest_land,spruce,,,,,,,,,,,,,279.84823096318934,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2016,all,non_managed,forest_land,total,,,,,,,,,,,,,251.8866678740609,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2017,all,non_managed,forest_land,aspen,,,,,,,,,,,,,376.74282900681743,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2017,all,non_managed,forest_land,birch,,,,,,,,,,,,,225.4234767828324,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2017,all,non_managed,forest_land,black_alder,,,,,,,,,,,,,305.68296096788265,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2017,all,non_managed,forest_land,grey_alder,,,,,,,,,,,,,194.79117725797886,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2017,all,non_managed,forest_land,other,,,,,,,,,,,,,262.86066087578064,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2017,all,non_managed,forest_land,pine,,,,,,,,,,,,,239.12778610612156,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2017,all,non_managed,forest_land,spruce,,,,,,,,,,,,,278.7899093917892,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2017,all,non_managed,forest_land,total,,,,,,,,,,,,,251.0273622243175,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2018,all,non_managed,forest_land,aspen,,,,,,,,,,,,,373.76984453911746,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2018,all,non_managed,forest_land,birch,,,,,,,,,,,,,220.66143596748535,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2018,all,non_managed,forest_land,black_alder,,,,,,,,,,,,,289.0846274609728,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2018,all,non_managed,forest_land,grey_alder,,,,,,,,,,,,,190.99017553867833,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2018,all,non_managed,forest_land,other,,,,,,,,,,,,,252.58881342970642,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2018,all,non_managed,forest_land,pine,,,,,,,,,,,,,231.80392108309633,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2018,all,non_managed,forest_land,spruce,,,,,,,,,,,,,289.899367256491,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2018,all,non_managed,forest_land,total,,,,,,,,,,,,,247.02324418217447,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2019,all,non_managed,forest_land,aspen,,,,,,,,,,,,,360.0359438919594,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2019,all,non_managed,forest_land,birch,,,,,,,,,,,,,223.8991434909528,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2019,all,non_managed,forest_land,black_alder,,,,,,,,,,,,,294.0826038428426,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2019,all,non_managed,forest_land,grey_alder,,,,,,,,,,,,,193.8264659316374,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2019,all,non_managed,forest_land,other,,,,,,,,,,,,,274.1168185479493,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2019,all,non_managed,forest_land,pine,,,,,,,,,,,,,237.66760772910072,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2019,all,non_managed,forest_land,spruce,,,,,,,,,,,,,288.42464091913206,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2019,all,non_managed,forest_land,total,,,,,,,,,,,,,250.477214419875,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2020,all,non_managed,forest_land,aspen,,,,,,,,,,,,,349.5711451238543,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2020,all,non_managed,forest_land,birch,,,,,,,,,,,,,224.17509894130544,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2020,all,non_managed,forest_land,black_alder,,,,,,,,,,,,,298.784977235287,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2020,all,non_managed,forest_land,grey_alder,,,,,,,,,,,,,191.75472459084332,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2020,all,non_managed,forest_land,other,,,,,,,,,,,,,278.7222840061192,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2020,all,non_managed,forest_land,pine,,,,,,,,,,,,,241.1878066816352,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2020,all,non_managed,forest_land,spruce,,,,,,,,,,,,,287.9490199855565,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2020,all,non_managed,forest_land,total,,,,,,,,,,,,,252.34587064533713,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2021,all,non_managed,forest_land,aspen,,,,,,,,,,,,,350.54327760256604,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2021,all,non_managed,forest_land,birch,,,,,,,,,,,,,222.57545196486885,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2021,all,non_managed,forest_land,black_alder,,,,,,,,,,,,,293.2707634196062,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2021,all,non_managed,forest_land,grey_alder,,,,,,,,,,,,,194.78237932515097,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2021,all,non_managed,forest_land,other,,,,,,,,,,,,,265.80810861026083,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2021,all,non_managed,forest_land,pine,,,,,,,,,,,,,248.97054104717665,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2021,all,non_managed,forest_land,spruce,,,,,,,,,,,,,295.28846645095416,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2021,all,non_managed,forest_land,total,,,,,,,,,,,,,256.1763202035281,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2022,all,non_managed,forest_land,aspen,,,,,,,,,,,,,361.08471371838993,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2022,all,non_managed,forest_land,birch,,,,,,,,,,,,,228.76909395991618,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2022,all,non_managed,forest_land,black_alder,,,,,,,,,,,,,303.3239743871501,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2022,all,non_managed,forest_land,grey_alder,,,,,,,,,,,,,191.84528198759406,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2022,all,non_managed,forest_land,other,,,,,,,,,,,,,250.99206802577558,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2022,all,non_managed,forest_land,pine,,,,,,,,,,,,,252.1155910013682,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2022,all,non_managed,forest_land,spruce,,,,,,,,,,,,,299.98171812530853,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2022,all,non_managed,forest_land,total,,,,,,,,,,,,,260.8334499129984,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2023,all,non_managed,forest_land,aspen,,,,,,,,,,,,,399.56271666964005,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2023,all,non_managed,forest_land,birch,,,,,,,,,,,,,232.09142939703165,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2023,all,non_managed,forest_land,black_alder,,,,,,,,,,,,,304.45736024761817,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2023,all,non_managed,forest_land,grey_alder,,,,,,,,,,,,,190.50081095602332,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2023,all,non_managed,forest_land,other,,,,,,,,,,,,,267.46786008670415,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2023,all,non_managed,forest_land,pine,,,,,,,,,,,,,258.642418107673,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2023,all,non_managed,forest_land,spruce,,,,,,,,,,,,,302.5684297845921,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2023,all,non_managed,forest_land,total,,,,,,,,,,,,,267.6186141659281,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2024,all,non_managed,forest_land,aspen,,,,,,,,,,,,,389.7163894721596,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2024,all,non_managed,forest_land,birch,,,,,,,,,,,,,232.0803102989355,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2024,all,non_managed,forest_land,black_alder,,,,,,,,,,,,,300.10667163485687,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2024,all,non_managed,forest_land,grey_alder,,,,,,,,,,,,,189.88214517425376,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2024,all,non_managed,forest_land,other,,,,,,,,,,,,,277.6089446890513,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2024,all,non_managed,forest_land,pine,,,,,,,,,,,,,252.65653221705932,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2024,all,non_managed,forest_land,spruce,,,,,,,,,,,,,297.9627870067032,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2024,all,non_managed,forest_land,total,,,,,,,,,,,,,264.1704298678182,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2025,all,non_managed,forest_land,aspen,,,,,,,,,,,,,402.17172980298693,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2025,all,non_managed,forest_land,birch,,,,,,,,,,,,,236.53604400490838,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2025,all,non_managed,forest_land,black_alder,,,,,,,,,,,,,304.40611151472757,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2025,all,non_managed,forest_land,grey_alder,,,,,,,,,,,,,188.3848412416928,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2025,all,non_managed,forest_land,other,,,,,,,,,,,,,252.35847789878076,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2025,all,non_managed,forest_land,pine,,,,,,,,,,,,,256.9133709229288,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2025,all,non_managed,forest_land,spruce,,,,,,,,,,,,,301.00444210867386,,smi_recomputed,SMI 2025
+forest_land_non_managed_series,27.,stock_per_ha,m3/ha,2025,all,non_managed,forest_land,total,,,,,,,,,,,,,267.33536578964953,,smi_recomputed,SMI 2025

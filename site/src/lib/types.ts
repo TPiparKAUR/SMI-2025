@@ -16,6 +16,13 @@ export interface Row {
   harvest_type?: string;
   age_class?: string;
   county?: string;
+  dev_class?: string;
+  site_class?: string;
+  forest_type?: string;
+  site_type?: string;
+  naturalness?: string;
+  deadwood_type?: string;
+  period?: string;
 }
 
 export type Labels = Record<string, { et: string; en: string }>;

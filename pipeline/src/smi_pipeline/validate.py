@@ -172,6 +172,110 @@ def harvest_subtotals(frames: Frames) -> list[Failure]:
     return out
 
 
+_VALUE_COLUMNS = {"value", "rel_error_pct", "unit", "provenance", "method_version"}
+
+
+def _additivity(
+    frame: pl.DataFrame,
+    name: str,
+    dimension: str,
+    indicators: list[str],
+    tolerance: dict[str, float],
+    *,
+    total: str = "total",
+    exclude: tuple[str, ...] = (),
+    where: pl.Expr | None = None,
+) -> list[Failure]:
+    """Members of ``dimension`` (without ``total`` and ``exclude``) add up to ``total``."""
+    sub = frame.filter(pl.col("indicator").is_in(indicators))
+    if where is not None:
+        sub = sub.filter(where)
+    keys = [c for c in frame.columns if c not in _VALUE_COLUMNS and c != dimension]
+    members = (
+        sub.filter(~pl.col(dimension).is_in([total, *exclude]))
+        .group_by(keys)
+        .agg(pl.col("value").sum().alias("parts"))
+    )
+    totals = sub.filter(pl.col(dimension) == total).select(*keys, pl.col("value").alias("whole"))
+    out: list[Failure] = []
+    for row in members.join(totals, on=keys, nulls_equal=True).iter_rows(named=True):
+        if abs(row["parts"] - row["whole"]) > tolerance[row["indicator"]]:
+            out.append(
+                Failure(
+                    "additivity",
+                    f"{name} by {dimension}: {row['parts']:.2f} != {row['whole']:.2f} "
+                    f"({ {k: row[k] for k in keys if row[k] is not None} })",
+                )
+            )
+    return out
+
+
+TOL = {
+    "area": 0.3,
+    "growing_stock": 30.0,
+    "increment": 5.0,
+    "deadwood_stock": 5.0,
+    "harvest_area": 0.3,
+    "harvest_volume": 5.0,
+}
+
+
+def cross_section_additivity(frames: Frames) -> list[Failure]:
+    """Categories add up to their totals in the 2025 cross-section tables."""
+    out: list[Failure] = []
+    spec: list[tuple[str, str, list[str], tuple[str, ...]]] = [
+        ("naturalness_2025", "naturalness", ["area"], ("natural_forest",)),
+        ("species_composition_2025", "species", ["area", "growing_stock"], ()),
+        ("stands_increment_2025", "species", ["area", "growing_stock", "increment"], ()),
+        ("increment_2025", "species", ["increment"], ()),
+        ("age_species_2025", "species", ["area"], ()),
+        ("age_species_2025", "age_class", ["area"], ()),
+        ("site_class_species_2025", "species", ["area"], ()),
+        ("site_class_species_2025", "site_class", ["area"], ()),
+        ("development_class_2025", "species", ["area"], ()),
+        ("development_class_2025", "dev_class", ["area"], ()),
+        ("damaged_forest_2025", "species", ["area"], ()),
+        ("deadwood_species_2025", "species", ["deadwood_stock"], ()),
+    ]
+    for name, dimension, indicators, exclude in spec:
+        out += _additivity(frames[name], name, dimension, indicators, TOL, exclude=exclude)
+    for name in ("harvest_2024", "harvest_5y_mean"):
+        frame = frames[name]
+        out += _additivity(
+            frame,
+            name,
+            "harvest_type",
+            ["harvest_area", "harvest_volume"],
+            TOL,
+            total="subtotal",
+            where=pl.col("harvest_type") != "total",
+        )
+    return out
+
+
+def owner_split(frames: Frames) -> list[Failure]:
+    """For additive indicators, all owners = RMK + other owners in the 2025 tables."""
+    out: list[Failure] = []
+    for name, frame in frames.items():
+        if name.endswith("_series") or name.startswith("land_cover") or name == "counties_2025":
+            continue
+        sub = frame.filter(pl.col("indicator").is_in(list(TOL)))
+        if sub.is_empty() or "owner" not in sub.columns:
+            continue
+        keys = [c for c in frame.columns if c not in _VALUE_COLUMNS and c != "owner"]
+        wide = (
+            sub.group_by([*keys, "owner"])
+            .agg(pl.col("value").sum())
+            .pivot(on="owner", index=keys, values="value")
+        )
+        if not {"all", "rmk", "other"} <= set(wide.columns):
+            continue
+        for row in wide.drop_nulls(["all", "rmk", "other"]).iter_rows(named=True):
+            if abs(row["rmk"] + row["other"] - row["all"]) > 2 * TOL[row["indicator"]]:
+                out.append(Failure("owner_split", f"{name}: {row}"))
+    return out
+
+
 def no_negative_values(frames: Frames) -> list[Failure]:
     """Areas, volumes and errors are never negative."""
     out: list[Failure] = []
@@ -189,6 +293,8 @@ CHECKS: tuple[Callable[[Frames], list[Failure]], ...] = (
     counties_sum_to_total,
     age_classes_match_area,
     harvest_subtotals,
+    cross_section_additivity,
+    owner_split,
     no_negative_values,
 )
 

@@ -1,0 +1,19 @@
+dataset,source_sheet,indicator,unit,year,owner,mgmt_category,forest_scope,species,land_category,harvest_group,harvest_type,age_class,county,dev_class,site_class,forest_type,site_type,naturalness,deadwood_type,period,value,rel_error_pct,provenance,method_version
+forest_cover_2025,3.,area,1000 ha,2025,all,all,forest_land,,forest_land,,,,,,,,,,,,2360.2,,smi_estimate,SMI 2025
+forest_cover_2025,3.,area,1000 ha,2025,all,all,forest_land,,forest_land,,,,,,,,,,,,2360.2,,smi_estimate,SMI 2025
+forest_cover_2025,3.,area,1000 ha,2025,all,all,fra_forest,,fra_forest,,,,,,,,,,,,2474.96198907104,,smi_estimate,SMI 2025
+forest_cover_2025,3.,area,1000 ha,2025,all,all,fra_forest,,fra_forest,,,,,,,,,,,,2474.96198907104,,smi_estimate,SMI 2025
+forest_cover_2025,3.,area,1000 ha,2025,all,all,stands,,stands,,,,,,,,,,,,2151.2,,smi_estimate,SMI 2025
+forest_cover_2025,3.,area,1000 ha,2025,all,all,stands,,stands,,,,,,,,,,,,2151.2,,smi_estimate,SMI 2025
+forest_cover_2025,3.,area,1000 ha,2025,all,all,,,total_estonia,,,,,,,,,,,,4533.9285541,,smi_estimate,SMI 2025
+forest_cover_2025,3.,area,1000 ha,2025,all,all,,,total_estonia,,,,,,,,,,,,4533.9285541,,smi_estimate,SMI 2025
+forest_cover_2025,3.,area,1000 ha,2025,all,all,,,total_estonia,,,,,,,,,,,,4533.9285541,,smi_estimate,SMI 2025
+forest_cover_2025,3.,area,1000 ha,2025,all,all,,,total_excl_large_lakes,,,,,,,,,,,,4346.66256291882,,smi_estimate,SMI 2025
+forest_cover_2025,3.,area,1000 ha,2025,all,all,,,total_excl_large_lakes,,,,,,,,,,,,4346.66256291882,,smi_estimate,SMI 2025
+forest_cover_2025,3.,area,1000 ha,2025,all,all,,,total_excl_large_lakes,,,,,,,,,,,,4346.66256291882,,smi_estimate,SMI 2025
+forest_cover_2025,3.,forest_cover,%,2025,all,all,forest_land,,total_estonia,,,,,,,,,,,,52.05640035650071,,smi_estimate,SMI 2025
+forest_cover_2025,3.,forest_cover,%,2025,all,all,forest_land,,total_excl_large_lakes,,,,,,,,,,,,54.29913101915843,,smi_estimate,SMI 2025
+forest_cover_2025,3.,forest_cover,%,2025,all,all,fra_forest,,total_estonia,,,,,,,,,,,,54.58758248038447,,smi_estimate,SMI 2025
+forest_cover_2025,3.,forest_cover,%,2025,all,all,fra_forest,,total_excl_large_lakes,,,,,,,,,,,,56.93936332175467,,smi_estimate,SMI 2025
+forest_cover_2025,3.,forest_cover,%,2025,all,all,stands,,total_estonia,,,,,,,,,,,,47.4467114850031,,smi_estimate,SMI 2025
+forest_cover_2025,3.,forest_cover,%,2025,all,all,stands,,total_excl_large_lakes,,,,,,,,,,,,49.49084427099975,,smi_estimate,SMI 2025

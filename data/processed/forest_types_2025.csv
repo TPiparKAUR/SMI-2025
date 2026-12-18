@@ -1,0 +1,445 @@
+dataset,source_sheet,indicator,unit,year,owner,mgmt_category,forest_scope,species,land_category,harvest_group,harvest_type,age_class,county,dev_class,site_class,forest_type,site_type,naturalness,deadwood_type,period,value,rel_error_pct,provenance,method_version
+forest_types_2025,18.,area,1000 ha,2025,all,all,forest_land,,,,,,,,,alvar,KL,,,,32.277,13.244379964245,smi_estimate,SMI 2025
+forest_types_2025,18.,area,1000 ha,2025,all,all,forest_land,,,,,,,,,alvar,LL,,,,0.937,47.0905794635036,smi_estimate,SMI 2025
+forest_types_2025,18.,area,1000 ha,2025,all,all,forest_land,,,,,,,,,alvar,LU,,,,1.776,31.8652310439391,smi_estimate,SMI 2025
+forest_types_2025,18.,area,1000 ha,2025,all,all,forest_land,,,,,,,,,alvar,total,,,,34.99,13.3869970337147,smi_estimate,SMI 2025
+forest_types_2025,18.,area,1000 ha,2025,all,all,forest_land,,,,,,,,,boreonemoral,JK,,,,252.624,3.67006600772986,smi_estimate,SMI 2025
+forest_types_2025,18.,area,1000 ha,2025,all,all,forest_land,,,,,,,,,boreonemoral,SL,,,,212.227,5.51017923087276,smi_estimate,SMI 2025
+forest_types_2025,18.,area,1000 ha,2025,all,all,forest_land,,,,,,,,,boreonemoral,total,,,,464.851,3.11671059438473,smi_estimate,SMI 2025
+forest_types_2025,18.,area,1000 ha,2025,all,all,forest_land,,,,,,,,,drained_mire,JO,,,,210.391,4.52820150588593,smi_estimate,SMI 2025
+forest_types_2025,18.,area,1000 ha,2025,all,all,forest_land,,,,,,,,,drained_mire,MO,,,,154.864,4.98717181047069,smi_estimate,SMI 2025
+forest_types_2025,18.,area,1000 ha,2025,all,all,forest_land,,,,,,,,,drained_mire,total,,,,365.255,3.64390395363177,smi_estimate,SMI 2025
+forest_types_2025,18.,area,1000 ha,2025,all,all,forest_land,,,,,,,,,dry_boreal,JM,,,,207.635,3.87218741335262,smi_estimate,SMI 2025
+forest_types_2025,18.,area,1000 ha,2025,all,all,forest_land,,,,,,,,,dry_boreal,JP,,,,68.029,7.580381477854,smi_estimate,SMI 2025
+forest_types_2025,18.,area,1000 ha,2025,all,all,forest_land,,,,,,,,,dry_boreal,KM,,,,46.974,7.57658760811265,smi_estimate,SMI 2025
+forest_types_2025,18.,area,1000 ha,2025,all,all,forest_land,,,,,,,,,dry_boreal,MS,,,,127.684,5.80844138697096,smi_estimate,SMI 2025
+forest_types_2025,18.,area,1000 ha,2025,all,all,forest_land,,,,,,,,,dry_boreal,PH,,,,69.182,8.64153723872481,smi_estimate,SMI 2025
+forest_types_2025,18.,area,1000 ha,2025,all,all,forest_land,,,,,,,,,dry_boreal,total,,,,519.504,3.21336010867898,smi_estimate,SMI 2025
+forest_types_2025,18.,area,1000 ha,2025,all,all,forest_land,,,,,,,,,fen_edge,AN,,,,284.588,4.05069619919693,smi_estimate,SMI 2025
+forest_types_2025,18.,area,1000 ha,2025,all,all,forest_land,,,,,,,,,fen_edge,OS,,,,9.62,19.2703865229565,smi_estimate,SMI 2025
+forest_types_2025,18.,area,1000 ha,2025,all,all,forest_land,,,,,,,,,fen_edge,TA,,,,163.054,4.99791446969173,smi_estimate,SMI 2025
+forest_types_2025,18.,area,1000 ha,2025,all,all,forest_land,,,,,,,,,fen_edge,TR,,,,31.463,12.9232543814754,smi_estimate,SMI 2025
+forest_types_2025,18.,area,1000 ha,2025,all,all,forest_land,,,,,,,,,fen_edge,total,,,,488.725,3.14220370090265,smi_estimate,SMI 2025
+forest_types_2025,18.,area,1000 ha,2025,all,all,forest_land,,,,,,,,,heath,KN,,,,3.528,25.854823490201,smi_estimate,SMI 2025
+forest_types_2025,18.,area,1000 ha,2025,all,all,forest_land,,,,,,,,,heath,SM,,,,5.013,44.3414464586224,smi_estimate,SMI 2025
+forest_types_2025,18.,area,1000 ha,2025,all,all,forest_land,,,,,,,,,heath,total,,,,8.541,30.300582577503,smi_estimate,SMI 2025
+forest_types_2025,18.,area,1000 ha,2025,all,all,forest_land,,,,,,,,,mire,LD,,,,16.647,15.2310489553857,smi_estimate,SMI 2025
+forest_types_2025,18.,area,1000 ha,2025,all,all,forest_land,,,,,,,,,mire,MD,,,,25.629,12.0746023301477,smi_estimate,SMI 2025
+forest_types_2025,18.,area,1000 ha,2025,all,all,forest_land,,,,,,,,,mire,RB,,,,67.207,8.33082193743525,smi_estimate,SMI 2025
+forest_types_2025,18.,area,1000 ha,2025,all,all,forest_land,,,,,,,,,mire,SS,,,,62.961,9.4018106736254,smi_estimate,SMI 2025
+forest_types_2025,18.,area,1000 ha,2025,all,all,forest_land,,,,,,,,,mire,total,,,,172.444,5.51141391615033,smi_estimate,SMI 2025
+forest_types_2025,18.,area,1000 ha,2025,all,all,forest_land,,,,,,,,,nemoral,ND,,,,263.864,3.77974185187326,smi_estimate,SMI 2025
+forest_types_2025,18.,area,1000 ha,2025,all,all,forest_land,,,,,,,,,nemoral,SJ,,,,4.958,22.3478264919498,smi_estimate,SMI 2025
+forest_types_2025,18.,area,1000 ha,2025,all,all,forest_land,,,,,,,,,nemoral,total,,,,268.821,3.73955525224728,smi_estimate,SMI 2025
+forest_types_2025,18.,area,1000 ha,2025,all,all,forest_land,,,,,,,,,paludifying,KR,,,,5.168,23.3660124268769,smi_estimate,SMI 2025
+forest_types_2025,18.,area,1000 ha,2025,all,all,forest_land,,,,,,,,,paludifying,SN,,,,4.68,22.2888999510649,smi_estimate,SMI 2025
+forest_types_2025,18.,area,1000 ha,2025,all,all,forest_land,,,,,,,,,paludifying,total,,,,9.849,16.2222132257356,smi_estimate,SMI 2025
+forest_types_2025,18.,area,1000 ha,2025,all,all,forest_land,,,,,,,,,spoil_heaps,PU,,,,27.221,14.9466796191693,smi_estimate,SMI 2025
+forest_types_2025,18.,area,1000 ha,2025,all,all,forest_land,,,,,,,,,total,total,,,,2360.2,1.20217270792949,smi_estimate,SMI 2025
+forest_types_2025,18.,area,1000 ha,2025,all,managed,forest_land,,,,,,,,,alvar,KL,,,,23.807,13.5845142904093,smi_estimate,SMI 2025
+forest_types_2025,18.,area,1000 ha,2025,all,managed,forest_land,,,,,,,,,alvar,LL,,,,0.312,70.6600699228364,smi_estimate,SMI 2025
+forest_types_2025,18.,area,1000 ha,2025,all,managed,forest_land,,,,,,,,,alvar,LU,,,,1.308,38.0046743094605,smi_estimate,SMI 2025
+forest_types_2025,18.,area,1000 ha,2025,all,managed,forest_land,,,,,,,,,alvar,total,,,,25.427,13.6490959082018,smi_estimate,SMI 2025
+forest_types_2025,18.,area,1000 ha,2025,all,managed,forest_land,,,,,,,,,boreonemoral,JK,,,,226.707,3.78937967686804,smi_estimate,SMI 2025
+forest_types_2025,18.,area,1000 ha,2025,all,managed,forest_land,,,,,,,,,boreonemoral,SL,,,,181.577,5.74497833047464,smi_estimate,SMI 2025
+forest_types_2025,18.,area,1000 ha,2025,all,managed,forest_land,,,,,,,,,boreonemoral,total,,,,408.284,3.24796463480075,smi_estimate,SMI 2025
+forest_types_2025,18.,area,1000 ha,2025,all,managed,forest_land,,,,,,,,,drained_mire,JO,,,,178.137,4.94261915889102,smi_estimate,SMI 2025
+forest_types_2025,18.,area,1000 ha,2025,all,managed,forest_land,,,,,,,,,drained_mire,MO,,,,111.96,5.80231373654125,smi_estimate,SMI 2025
+forest_types_2025,18.,area,1000 ha,2025,all,managed,forest_land,,,,,,,,,drained_mire,total,,,,290.097,4.19464762928803,smi_estimate,SMI 2025
+forest_types_2025,18.,area,1000 ha,2025,all,managed,forest_land,,,,,,,,,dry_boreal,JM,,,,167.465,4.39379322950831,smi_estimate,SMI 2025
+forest_types_2025,18.,area,1000 ha,2025,all,managed,forest_land,,,,,,,,,dry_boreal,JP,,,,57.207,8.04258184536344,smi_estimate,SMI 2025
+forest_types_2025,18.,area,1000 ha,2025,all,managed,forest_land,,,,,,,,,dry_boreal,KM,,,,31.105,8.70506651125769,smi_estimate,SMI 2025
+forest_types_2025,18.,area,1000 ha,2025,all,managed,forest_land,,,,,,,,,dry_boreal,MS,,,,89.095,6.35583373060611,smi_estimate,SMI 2025
+forest_types_2025,18.,area,1000 ha,2025,all,managed,forest_land,,,,,,,,,dry_boreal,PH,,,,48.096,9.93716304061382,smi_estimate,SMI 2025
+forest_types_2025,18.,area,1000 ha,2025,all,managed,forest_land,,,,,,,,,dry_boreal,total,,,,392.969,3.62253065441732,smi_estimate,SMI 2025
+forest_types_2025,18.,area,1000 ha,2025,all,managed,forest_land,,,,,,,,,fen_edge,AN,,,,247.412,4.19152987934383,smi_estimate,SMI 2025
+forest_types_2025,18.,area,1000 ha,2025,all,managed,forest_land,,,,,,,,,fen_edge,OS,,,,6.185,19.9635623618467,smi_estimate,SMI 2025
+forest_types_2025,18.,area,1000 ha,2025,all,managed,forest_land,,,,,,,,,fen_edge,TA,,,,142.222,5.38634951649774,smi_estimate,SMI 2025
+forest_types_2025,18.,area,1000 ha,2025,all,managed,forest_land,,,,,,,,,fen_edge,TR,,,,24.504,15.5930417673025,smi_estimate,SMI 2025
+forest_types_2025,18.,area,1000 ha,2025,all,managed,forest_land,,,,,,,,,fen_edge,total,,,,420.322,3.34449890782483,smi_estimate,SMI 2025
+forest_types_2025,18.,area,1000 ha,2025,all,managed,forest_land,,,,,,,,,heath,KN,,,,1.137,39.3266114379082,smi_estimate,SMI 2025
+forest_types_2025,18.,area,1000 ha,2025,all,managed,forest_land,,,,,,,,,heath,SM,,,,1.313,41.4878648788768,smi_estimate,SMI 2025
+forest_types_2025,18.,area,1000 ha,2025,all,managed,forest_land,,,,,,,,,heath,total,,,,2.45,27.0347991500224,smi_estimate,SMI 2025
+forest_types_2025,18.,area,1000 ha,2025,all,managed,forest_land,,,,,,,,,mire,LD,,,,7.857,13.4503195542692,smi_estimate,SMI 2025
+forest_types_2025,18.,area,1000 ha,2025,all,managed,forest_land,,,,,,,,,mire,MD,,,,15.323,15.0275790984601,smi_estimate,SMI 2025
+forest_types_2025,18.,area,1000 ha,2025,all,managed,forest_land,,,,,,,,,mire,RB,,,,28.46,12.9240193495116,smi_estimate,SMI 2025
+forest_types_2025,18.,area,1000 ha,2025,all,managed,forest_land,,,,,,,,,mire,SS,,,,26.612,12.0094785069115,smi_estimate,SMI 2025
+forest_types_2025,18.,area,1000 ha,2025,all,managed,forest_land,,,,,,,,,mire,total,,,,78.251,7.5916826534101,smi_estimate,SMI 2025
+forest_types_2025,18.,area,1000 ha,2025,all,managed,forest_land,,,,,,,,,nemoral,ND,,,,232.104,3.95264649811125,smi_estimate,SMI 2025
+forest_types_2025,18.,area,1000 ha,2025,all,managed,forest_land,,,,,,,,,nemoral,SJ,,,,3.227,22.3954323820593,smi_estimate,SMI 2025
+forest_types_2025,18.,area,1000 ha,2025,all,managed,forest_land,,,,,,,,,nemoral,total,,,,235.332,3.92391783753425,smi_estimate,SMI 2025
+forest_types_2025,18.,area,1000 ha,2025,all,managed,forest_land,,,,,,,,,paludifying,KR,,,,2.982,33.4886788326686,smi_estimate,SMI 2025
+forest_types_2025,18.,area,1000 ha,2025,all,managed,forest_land,,,,,,,,,paludifying,SN,,,,2.139,31.7072462257388,smi_estimate,SMI 2025
+forest_types_2025,18.,area,1000 ha,2025,all,managed,forest_land,,,,,,,,,paludifying,total,,,,5.121,23.5504769040292,smi_estimate,SMI 2025
+forest_types_2025,18.,area,1000 ha,2025,all,managed,forest_land,,,,,,,,,spoil_heaps,PU,,,,25.795,15.52685889,smi_estimate,SMI 2025
+forest_types_2025,18.,area,1000 ha,2025,all,managed,forest_land,,,,,,,,,total,total,,,,1884.047,1.47649020320734,smi_estimate,SMI 2025
+forest_types_2025,18.,area,1000 ha,2025,other,all,forest_land,,,,,,,,,alvar,KL,,,,20.23,13.4510916015658,smi_estimate,SMI 2025
+forest_types_2025,18.,area,1000 ha,2025,other,all,forest_land,,,,,,,,,alvar,LL,,,,0.312,70.6600699228364,smi_estimate,SMI 2025
+forest_types_2025,18.,area,1000 ha,2025,other,all,forest_land,,,,,,,,,alvar,LU,,,,1.249,39.5200543820433,smi_estimate,SMI 2025
+forest_types_2025,18.,area,1000 ha,2025,other,all,forest_land,,,,,,,,,alvar,total,,,,21.792,13.5234036254555,smi_estimate,SMI 2025
+forest_types_2025,18.,area,1000 ha,2025,other,all,forest_land,,,,,,,,,boreonemoral,JK,,,,175.117,4.19856161717122,smi_estimate,SMI 2025
+forest_types_2025,18.,area,1000 ha,2025,other,all,forest_land,,,,,,,,,boreonemoral,SL,,,,150.546,5.85951914538393,smi_estimate,SMI 2025
+forest_types_2025,18.,area,1000 ha,2025,other,all,forest_land,,,,,,,,,boreonemoral,total,,,,325.662,3.42788856476047,smi_estimate,SMI 2025
+forest_types_2025,18.,area,1000 ha,2025,other,all,forest_land,,,,,,,,,drained_mire,JO,,,,109.284,5.56995715378173,smi_estimate,SMI 2025
+forest_types_2025,18.,area,1000 ha,2025,other,all,forest_land,,,,,,,,,drained_mire,MO,,,,55.317,7.63927064331549,smi_estimate,SMI 2025
+forest_types_2025,18.,area,1000 ha,2025,other,all,forest_land,,,,,,,,,drained_mire,total,,,,164.601,4.73576493500722,smi_estimate,SMI 2025
+forest_types_2025,18.,area,1000 ha,2025,other,all,forest_land,,,,,,,,,dry_boreal,JM,,,,96.765,5.36078423728072,smi_estimate,SMI 2025
+forest_types_2025,18.,area,1000 ha,2025,other,all,forest_land,,,,,,,,,dry_boreal,JP,,,,35.08,9.80152320445454,smi_estimate,SMI 2025
+forest_types_2025,18.,area,1000 ha,2025,other,all,forest_land,,,,,,,,,dry_boreal,KM,,,,15.104,13.6429714741408,smi_estimate,SMI 2025
+forest_types_2025,18.,area,1000 ha,2025,other,all,forest_land,,,,,,,,,dry_boreal,MS,,,,43.817,8.45924935344699,smi_estimate,SMI 2025
+forest_types_2025,18.,area,1000 ha,2025,other,all,forest_land,,,,,,,,,dry_boreal,PH,,,,21.48,15.1004166460785,smi_estimate,SMI 2025
+forest_types_2025,18.,area,1000 ha,2025,other,all,forest_land,,,,,,,,,dry_boreal,total,,,,212.245,4.8636182871266,smi_estimate,SMI 2025
+forest_types_2025,18.,area,1000 ha,2025,other,all,forest_land,,,,,,,,,fen_edge,AN,,,,173.013,4.81056173774394,smi_estimate,SMI 2025
+forest_types_2025,18.,area,1000 ha,2025,other,all,forest_land,,,,,,,,,fen_edge,OS,,,,4.623,24.5922432192106,smi_estimate,SMI 2025
+forest_types_2025,18.,area,1000 ha,2025,other,all,forest_land,,,,,,,,,fen_edge,TA,,,,105.818,5.93976207482959,smi_estimate,SMI 2025
+forest_types_2025,18.,area,1000 ha,2025,other,all,forest_land,,,,,,,,,fen_edge,TR,,,,18.484,16.0239066128433,smi_estimate,SMI 2025
+forest_types_2025,18.,area,1000 ha,2025,other,all,forest_land,,,,,,,,,fen_edge,total,,,,301.938,3.79419696512882,smi_estimate,SMI 2025
+forest_types_2025,18.,area,1000 ha,2025,other,all,forest_land,,,,,,,,,heath,KN,,,,0.874,48.465092638323,smi_estimate,SMI 2025
+forest_types_2025,18.,area,1000 ha,2025,other,all,forest_land,,,,,,,,,heath,SM,,,,0.688,43.9474857098119,smi_estimate,SMI 2025
+forest_types_2025,18.,area,1000 ha,2025,other,all,forest_land,,,,,,,,,heath,total,,,,1.562,33.301034010324,smi_estimate,SMI 2025
+forest_types_2025,18.,area,1000 ha,2025,other,all,forest_land,,,,,,,,,mire,LD,,,,5.129,16.4104747781891,smi_estimate,SMI 2025
+forest_types_2025,18.,area,1000 ha,2025,other,all,forest_land,,,,,,,,,mire,MD,,,,8.608,17.8273638543952,smi_estimate,SMI 2025
+forest_types_2025,18.,area,1000 ha,2025,other,all,forest_land,,,,,,,,,mire,RB,,,,11.102,19.3676533308125,smi_estimate,SMI 2025
+forest_types_2025,18.,area,1000 ha,2025,other,all,forest_land,,,,,,,,,mire,SS,,,,14.669,13.641099899118,smi_estimate,SMI 2025
+forest_types_2025,18.,area,1000 ha,2025,other,all,forest_land,,,,,,,,,mire,total,,,,39.508,8.77049092224454,smi_estimate,SMI 2025
+forest_types_2025,18.,area,1000 ha,2025,other,all,forest_land,,,,,,,,,nemoral,ND,,,,186.636,4.27146605605319,smi_estimate,SMI 2025
+forest_types_2025,18.,area,1000 ha,2025,other,all,forest_land,,,,,,,,,nemoral,SJ,,,,1.775,29.0802907169837,smi_estimate,SMI 2025
+forest_types_2025,18.,area,1000 ha,2025,other,all,forest_land,,,,,,,,,nemoral,total,,,,188.411,4.25757167440223,smi_estimate,SMI 2025
+forest_types_2025,18.,area,1000 ha,2025,other,all,forest_land,,,,,,,,,paludifying,KR,,,,1.093,42.7990822224335,smi_estimate,SMI 2025
+forest_types_2025,18.,area,1000 ha,2025,other,all,forest_land,,,,,,,,,paludifying,SN,,,,1.249,43.3036997630384,smi_estimate,SMI 2025
+forest_types_2025,18.,area,1000 ha,2025,other,all,forest_land,,,,,,,,,paludifying,total,,,,2.342,30.5143359988651,smi_estimate,SMI 2025
+forest_types_2025,18.,area,1000 ha,2025,other,all,forest_land,,,,,,,,,spoil_heaps,PU,,,,14.03,19.1754527017412,smi_estimate,SMI 2025
+forest_types_2025,18.,area,1000 ha,2025,other,all,forest_land,,,,,,,,,total,total,,,,1272.092,1.79959690028889,smi_estimate,SMI 2025
+forest_types_2025,18.,area,1000 ha,2025,other,managed,forest_land,,,,,,,,,alvar,KL,,,,18.787,14.1442283059493,smi_estimate,SMI 2025
+forest_types_2025,18.,area,1000 ha,2025,other,managed,forest_land,,,,,,,,,alvar,LL,,,,0.312,70.6600699228364,smi_estimate,SMI 2025
+forest_types_2025,18.,area,1000 ha,2025,other,managed,forest_land,,,,,,,,,alvar,LU,,,,0.937,47.1125083931556,smi_estimate,SMI 2025
+forest_types_2025,18.,area,1000 ha,2025,other,managed,forest_land,,,,,,,,,alvar,total,,,,20.037,14.3710111140334,smi_estimate,SMI 2025
+forest_types_2025,18.,area,1000 ha,2025,other,managed,forest_land,,,,,,,,,boreonemoral,JK,,,,170.868,4.17630884678282,smi_estimate,SMI 2025
+forest_types_2025,18.,area,1000 ha,2025,other,managed,forest_land,,,,,,,,,boreonemoral,SL,,,,141.491,6.00153518161602,smi_estimate,SMI 2025
+forest_types_2025,18.,area,1000 ha,2025,other,managed,forest_land,,,,,,,,,boreonemoral,total,,,,312.359,3.47874797790694,smi_estimate,SMI 2025
+forest_types_2025,18.,area,1000 ha,2025,other,managed,forest_land,,,,,,,,,drained_mire,JO,,,,102.945,5.73522868886624,smi_estimate,SMI 2025
+forest_types_2025,18.,area,1000 ha,2025,other,managed,forest_land,,,,,,,,,drained_mire,MO,,,,51.375,8.13247251507378,smi_estimate,SMI 2025
+forest_types_2025,18.,area,1000 ha,2025,other,managed,forest_land,,,,,,,,,drained_mire,total,,,,154.32,4.98780086751502,smi_estimate,SMI 2025
+forest_types_2025,18.,area,1000 ha,2025,other,managed,forest_land,,,,,,,,,dry_boreal,JM,,,,92.287,5.48543381915448,smi_estimate,SMI 2025
+forest_types_2025,18.,area,1000 ha,2025,other,managed,forest_land,,,,,,,,,dry_boreal,JP,,,,33.987,9.59390375056584,smi_estimate,SMI 2025
+forest_types_2025,18.,area,1000 ha,2025,other,managed,forest_land,,,,,,,,,dry_boreal,KM,,,,13.23,13.3320604297862,smi_estimate,SMI 2025
+forest_types_2025,18.,area,1000 ha,2025,other,managed,forest_land,,,,,,,,,dry_boreal,MS,,,,38.879,8.58785027682778,smi_estimate,SMI 2025
+forest_types_2025,18.,area,1000 ha,2025,other,managed,forest_land,,,,,,,,,dry_boreal,PH,,,,20.302,15.636156623993,smi_estimate,SMI 2025
+forest_types_2025,18.,area,1000 ha,2025,other,managed,forest_land,,,,,,,,,dry_boreal,total,,,,198.684,4.79724072291233,smi_estimate,SMI 2025
+forest_types_2025,18.,area,1000 ha,2025,other,managed,forest_land,,,,,,,,,fen_edge,AN,,,,163.953,4.87119099214595,smi_estimate,SMI 2025
+forest_types_2025,18.,area,1000 ha,2025,other,managed,forest_land,,,,,,,,,fen_edge,OS,,,,3.999,27.0690702329827,smi_estimate,SMI 2025
+forest_types_2025,18.,area,1000 ha,2025,other,managed,forest_land,,,,,,,,,fen_edge,TA,,,,98.427,6.13533266950633,smi_estimate,SMI 2025
+forest_types_2025,18.,area,1000 ha,2025,other,managed,forest_land,,,,,,,,,fen_edge,TR,,,,16.522,17.4321366171882,smi_estimate,SMI 2025
+forest_types_2025,18.,area,1000 ha,2025,other,managed,forest_land,,,,,,,,,fen_edge,total,,,,282.902,3.863609794949,smi_estimate,SMI 2025
+forest_types_2025,18.,area,1000 ha,2025,other,managed,forest_land,,,,,,,,,heath,KN,,,,0.561,50.9340343492762,smi_estimate,SMI 2025
+forest_types_2025,18.,area,1000 ha,2025,other,managed,forest_land,,,,,,,,,heath,SM,,,,0.532,52.1993919207727,smi_estimate,SMI 2025
+forest_types_2025,18.,area,1000 ha,2025,other,managed,forest_land,,,,,,,,,heath,total,,,,1.093,36.445399415186,smi_estimate,SMI 2025
+forest_types_2025,18.,area,1000 ha,2025,other,managed,forest_land,,,,,,,,,mire,LD,,,,4.505,17.7061991128841,smi_estimate,SMI 2025
+forest_types_2025,18.,area,1000 ha,2025,other,managed,forest_land,,,,,,,,,mire,MD,,,,8.295,18.1581480405973,smi_estimate,SMI 2025
+forest_types_2025,18.,area,1000 ha,2025,other,managed,forest_land,,,,,,,,,mire,RB,,,,9.54,21.7526521638226,smi_estimate,SMI 2025
+forest_types_2025,18.,area,1000 ha,2025,other,managed,forest_land,,,,,,,,,mire,SS,,,,11.389,13.8292262781478,smi_estimate,SMI 2025
+forest_types_2025,18.,area,1000 ha,2025,other,managed,forest_land,,,,,,,,,mire,total,,,,33.73,9.24357682755214,smi_estimate,SMI 2025
+forest_types_2025,18.,area,1000 ha,2025,other,managed,forest_land,,,,,,,,,nemoral,ND,,,,180.321,4.3258365174797,smi_estimate,SMI 2025
+forest_types_2025,18.,area,1000 ha,2025,other,managed,forest_land,,,,,,,,,nemoral,SJ,,,,1.51,31.7777021103239,smi_estimate,SMI 2025
+forest_types_2025,18.,area,1000 ha,2025,other,managed,forest_land,,,,,,,,,nemoral,total,,,,181.831,4.31852074864364,smi_estimate,SMI 2025
+forest_types_2025,18.,area,1000 ha,2025,other,managed,forest_land,,,,,,,,,paludifying,KR,,,,0.781,52.8715072595559,smi_estimate,SMI 2025
+forest_types_2025,18.,area,1000 ha,2025,other,managed,forest_land,,,,,,,,,paludifying,SN,,,,0.937,47.1426838028772,smi_estimate,SMI 2025
+forest_types_2025,18.,area,1000 ha,2025,other,managed,forest_land,,,,,,,,,paludifying,total,,,,1.718,35.1808412728822,smi_estimate,SMI 2025
+forest_types_2025,18.,area,1000 ha,2025,other,managed,forest_land,,,,,,,,,spoil_heaps,PU,,,,13.405,20.9943146528632,smi_estimate,SMI 2025
+forest_types_2025,18.,area,1000 ha,2025,other,managed,forest_land,,,,,,,,,total,total,,,,1200.078,1.84152450706718,smi_estimate,SMI 2025
+forest_types_2025,18.,area,1000 ha,2025,rmk,all,forest_land,,,,,,,,,alvar,KL,,,,12.047,26.9272294577885,smi_estimate,SMI 2025
+forest_types_2025,18.,area,1000 ha,2025,rmk,all,forest_land,,,,,,,,,alvar,LL,,,,0.625,61.2088877306999,smi_estimate,SMI 2025
+forest_types_2025,18.,area,1000 ha,2025,rmk,all,forest_land,,,,,,,,,alvar,LU,,,,0.527,52.5273814129188,smi_estimate,SMI 2025
+forest_types_2025,18.,area,1000 ha,2025,rmk,all,forest_land,,,,,,,,,alvar,total,,,,13.198,26.6247691970813,smi_estimate,SMI 2025
+forest_types_2025,18.,area,1000 ha,2025,rmk,all,forest_land,,,,,,,,,boreonemoral,JK,,,,77.507,6.76803829521277,smi_estimate,SMI 2025
+forest_types_2025,18.,area,1000 ha,2025,rmk,all,forest_land,,,,,,,,,boreonemoral,SL,,,,61.682,11.0032486477311,smi_estimate,SMI 2025
+forest_types_2025,18.,area,1000 ha,2025,rmk,all,forest_land,,,,,,,,,boreonemoral,total,,,,139.189,6.28264951030876,smi_estimate,SMI 2025
+forest_types_2025,18.,area,1000 ha,2025,rmk,all,forest_land,,,,,,,,,drained_mire,JO,,,,101.107,6.96224542704807,smi_estimate,SMI 2025
+forest_types_2025,18.,area,1000 ha,2025,rmk,all,forest_land,,,,,,,,,drained_mire,MO,,,,99.547,6.204937627249,smi_estimate,SMI 2025
+forest_types_2025,18.,area,1000 ha,2025,rmk,all,forest_land,,,,,,,,,drained_mire,total,,,,200.654,5.18443678688103,smi_estimate,SMI 2025
+forest_types_2025,18.,area,1000 ha,2025,rmk,all,forest_land,,,,,,,,,dry_boreal,JM,,,,110.87,5.63335275854244,smi_estimate,SMI 2025
+forest_types_2025,18.,area,1000 ha,2025,rmk,all,forest_land,,,,,,,,,dry_boreal,JP,,,,32.95,10.7799066074968,smi_estimate,SMI 2025
+forest_types_2025,18.,area,1000 ha,2025,rmk,all,forest_land,,,,,,,,,dry_boreal,KM,,,,31.87,9.07738992359327,smi_estimate,SMI 2025
+forest_types_2025,18.,area,1000 ha,2025,rmk,all,forest_land,,,,,,,,,dry_boreal,MS,,,,83.867,7.50734129739597,smi_estimate,SMI 2025
+forest_types_2025,18.,area,1000 ha,2025,rmk,all,forest_land,,,,,,,,,dry_boreal,PH,,,,47.703,10.5584381852355,smi_estimate,SMI 2025
+forest_types_2025,18.,area,1000 ha,2025,rmk,all,forest_land,,,,,,,,,dry_boreal,total,,,,307.259,4.4596386378174,smi_estimate,SMI 2025
+forest_types_2025,18.,area,1000 ha,2025,rmk,all,forest_land,,,,,,,,,fen_edge,AN,,,,111.575,6.87765219873975,smi_estimate,SMI 2025
+forest_types_2025,18.,area,1000 ha,2025,rmk,all,forest_land,,,,,,,,,fen_edge,OS,,,,4.997,35.4283248373197,smi_estimate,SMI 2025
+forest_types_2025,18.,area,1000 ha,2025,rmk,all,forest_land,,,,,,,,,fen_edge,TA,,,,57.236,8.54417952510386,smi_estimate,SMI 2025
+forest_types_2025,18.,area,1000 ha,2025,rmk,all,forest_land,,,,,,,,,fen_edge,TR,,,,12.979,18.6116240763723,smi_estimate,SMI 2025
+forest_types_2025,18.,area,1000 ha,2025,rmk,all,forest_land,,,,,,,,,fen_edge,total,,,,186.787,5.53006135355273,smi_estimate,SMI 2025
+forest_types_2025,18.,area,1000 ha,2025,rmk,all,forest_land,,,,,,,,,heath,KN,,,,2.654,30.4375529731121,smi_estimate,SMI 2025
+forest_types_2025,18.,area,1000 ha,2025,rmk,all,forest_land,,,,,,,,,heath,SM,,,,4.325,50.3186159315677,smi_estimate,SMI 2025
+forest_types_2025,18.,area,1000 ha,2025,rmk,all,forest_land,,,,,,,,,heath,total,,,,6.979,35.8980067723355,smi_estimate,SMI 2025
+forest_types_2025,18.,area,1000 ha,2025,rmk,all,forest_land,,,,,,,,,mire,LD,,,,11.517,20.3744384123824,smi_estimate,SMI 2025
+forest_types_2025,18.,area,1000 ha,2025,rmk,all,forest_land,,,,,,,,,mire,MD,,,,17.021,15.6039911695442,smi_estimate,SMI 2025
+forest_types_2025,18.,area,1000 ha,2025,rmk,all,forest_land,,,,,,,,,mire,RB,,,,56.105,8.7536239636952,smi_estimate,SMI 2025
+forest_types_2025,18.,area,1000 ha,2025,rmk,all,forest_land,,,,,,,,,mire,SS,,,,48.292,11.5099437356796,smi_estimate,SMI 2025
+forest_types_2025,18.,area,1000 ha,2025,rmk,all,forest_land,,,,,,,,,mire,total,,,,132.936,6.60067227111471,smi_estimate,SMI 2025
+forest_types_2025,18.,area,1000 ha,2025,rmk,all,forest_land,,,,,,,,,nemoral,ND,,,,77.228,7.1301405882932,smi_estimate,SMI 2025
+forest_types_2025,18.,area,1000 ha,2025,rmk,all,forest_land,,,,,,,,,nemoral,SJ,,,,3.182,31.8475344212926,smi_estimate,SMI 2025
+forest_types_2025,18.,area,1000 ha,2025,rmk,all,forest_land,,,,,,,,,nemoral,total,,,,80.41,6.94832497029494,smi_estimate,SMI 2025
+forest_types_2025,18.,area,1000 ha,2025,rmk,all,forest_land,,,,,,,,,paludifying,KR,,,,4.075,23.2893692932761,smi_estimate,SMI 2025
+forest_types_2025,18.,area,1000 ha,2025,rmk,all,forest_land,,,,,,,,,paludifying,SN,,,,3.431,25.802427139173,smi_estimate,SMI 2025
+forest_types_2025,18.,area,1000 ha,2025,rmk,all,forest_land,,,,,,,,,paludifying,total,,,,7.506,17.4626304546101,smi_estimate,SMI 2025
+forest_types_2025,18.,area,1000 ha,2025,rmk,all,forest_land,,,,,,,,,spoil_heaps,PU,,,,13.191,22.8984825604211,smi_estimate,SMI 2025
+forest_types_2025,18.,area,1000 ha,2025,rmk,all,forest_land,,,,,,,,,total,total,,,,1088.108,2.48353203396799,smi_estimate,SMI 2025
+forest_types_2025,18.,area,1000 ha,2025,rmk,managed,forest_land,,,,,,,,,alvar,KL,,,,5.02,28.7996116433896,smi_estimate,SMI 2025
+forest_types_2025,18.,area,1000 ha,2025,rmk,managed,forest_land,,,,,,,,,alvar,LL,,,,0.0,,smi_estimate,SMI 2025
+forest_types_2025,18.,area,1000 ha,2025,rmk,managed,forest_land,,,,,,,,,alvar,LU,,,,0.371,61.6317962943894,smi_estimate,SMI 2025
+forest_types_2025,18.,area,1000 ha,2025,rmk,managed,forest_land,,,,,,,,,alvar,total,,,,5.39,27.1510616813511,smi_estimate,SMI 2025
+forest_types_2025,18.,area,1000 ha,2025,rmk,managed,forest_land,,,,,,,,,boreonemoral,JK,,,,55.839,7.97157881807318,smi_estimate,SMI 2025
+forest_types_2025,18.,area,1000 ha,2025,rmk,managed,forest_land,,,,,,,,,boreonemoral,SL,,,,40.086,12.7715452349227,smi_estimate,SMI 2025
+forest_types_2025,18.,area,1000 ha,2025,rmk,managed,forest_land,,,,,,,,,boreonemoral,total,,,,95.925,7.30820626496225,smi_estimate,SMI 2025
+forest_types_2025,18.,area,1000 ha,2025,rmk,managed,forest_land,,,,,,,,,drained_mire,JO,,,,75.192,8.26937980074402,smi_estimate,SMI 2025
+forest_types_2025,18.,area,1000 ha,2025,rmk,managed,forest_land,,,,,,,,,drained_mire,MO,,,,60.585,7.81107092316927,smi_estimate,SMI 2025
+forest_types_2025,18.,area,1000 ha,2025,rmk,managed,forest_land,,,,,,,,,drained_mire,total,,,,135.777,6.49469435870186,smi_estimate,SMI 2025
+forest_types_2025,18.,area,1000 ha,2025,rmk,managed,forest_land,,,,,,,,,dry_boreal,JM,,,,75.178,6.9598353760849,smi_estimate,SMI 2025
+forest_types_2025,18.,area,1000 ha,2025,rmk,managed,forest_land,,,,,,,,,dry_boreal,JP,,,,23.221,12.2959600535842,smi_estimate,SMI 2025
+forest_types_2025,18.,area,1000 ha,2025,rmk,managed,forest_land,,,,,,,,,dry_boreal,KM,,,,17.875,11.9725948338437,smi_estimate,SMI 2025
+forest_types_2025,18.,area,1000 ha,2025,rmk,managed,forest_land,,,,,,,,,dry_boreal,MS,,,,50.216,8.39752904695092,smi_estimate,SMI 2025
+forest_types_2025,18.,area,1000 ha,2025,rmk,managed,forest_land,,,,,,,,,dry_boreal,PH,,,,27.795,12.7941255687518,smi_estimate,SMI 2025
+forest_types_2025,18.,area,1000 ha,2025,rmk,managed,forest_land,,,,,,,,,dry_boreal,total,,,,194.284,5.28741792539288,smi_estimate,SMI 2025
+forest_types_2025,18.,area,1000 ha,2025,rmk,managed,forest_land,,,,,,,,,fen_edge,AN,,,,83.458,7.46855467302466,smi_estimate,SMI 2025
+forest_types_2025,18.,area,1000 ha,2025,rmk,managed,forest_land,,,,,,,,,fen_edge,OS,,,,2.186,41.9592814278476,smi_estimate,SMI 2025
+forest_types_2025,18.,area,1000 ha,2025,rmk,managed,forest_land,,,,,,,,,fen_edge,TA,,,,43.794,9.75305325258774,smi_estimate,SMI 2025
+forest_types_2025,18.,area,1000 ha,2025,rmk,managed,forest_land,,,,,,,,,fen_edge,TR,,,,7.982,25.6819014312594,smi_estimate,SMI 2025
+forest_types_2025,18.,area,1000 ha,2025,rmk,managed,forest_land,,,,,,,,,fen_edge,total,,,,137.42,6.21646526661398,smi_estimate,SMI 2025
+forest_types_2025,18.,area,1000 ha,2025,rmk,managed,forest_land,,,,,,,,,heath,KN,,,,0.576,59.7196892351481,smi_estimate,SMI 2025
+forest_types_2025,18.,area,1000 ha,2025,rmk,managed,forest_land,,,,,,,,,heath,SM,,,,0.781,60.0119318278334,smi_estimate,SMI 2025
+forest_types_2025,18.,area,1000 ha,2025,rmk,managed,forest_land,,,,,,,,,heath,total,,,,1.357,37.2645484515195,smi_estimate,SMI 2025
+forest_types_2025,18.,area,1000 ha,2025,rmk,managed,forest_land,,,,,,,,,mire,LD,,,,3.352,20.107326185118,smi_estimate,SMI 2025
+forest_types_2025,18.,area,1000 ha,2025,rmk,managed,forest_land,,,,,,,,,mire,MD,,,,7.027,23.0908741982005,smi_estimate,SMI 2025
+forest_types_2025,18.,area,1000 ha,2025,rmk,managed,forest_land,,,,,,,,,mire,RB,,,,18.919,14.8010607931569,smi_estimate,SMI 2025
+forest_types_2025,18.,area,1000 ha,2025,rmk,managed,forest_land,,,,,,,,,mire,SS,,,,15.222,18.3264387714503,smi_estimate,SMI 2025
+forest_types_2025,18.,area,1000 ha,2025,rmk,managed,forest_land,,,,,,,,,mire,total,,,,44.521,10.7035706167026,smi_estimate,SMI 2025
+forest_types_2025,18.,area,1000 ha,2025,rmk,managed,forest_land,,,,,,,,,nemoral,ND,,,,51.784,7.94803352417808,smi_estimate,SMI 2025
+forest_types_2025,18.,area,1000 ha,2025,rmk,managed,forest_land,,,,,,,,,nemoral,SJ,,,,1.718,32.7707346861506,smi_estimate,SMI 2025
+forest_types_2025,18.,area,1000 ha,2025,rmk,managed,forest_land,,,,,,,,,nemoral,total,,,,53.501,7.76116971611102,smi_estimate,SMI 2025
+forest_types_2025,18.,area,1000 ha,2025,rmk,managed,forest_land,,,,,,,,,paludifying,KR,,,,2.201,32.4772487998652,smi_estimate,SMI 2025
+forest_types_2025,18.,area,1000 ha,2025,rmk,managed,forest_land,,,,,,,,,paludifying,SN,,,,1.202,42.8324864090089,smi_estimate,SMI 2025
+forest_types_2025,18.,area,1000 ha,2025,rmk,managed,forest_land,,,,,,,,,paludifying,total,,,,3.404,25.8658959272002,smi_estimate,SMI 2025
+forest_types_2025,18.,area,1000 ha,2025,rmk,managed,forest_land,,,,,,,,,spoil_heaps,PU,,,,12.39,24.2305380055872,smi_estimate,SMI 2025
+forest_types_2025,18.,area,1000 ha,2025,rmk,managed,forest_land,,,,,,,,,total,total,,,,683.969,3.21545528955349,smi_estimate,SMI 2025
+forest_types_2025,18.,share,%,2025,all,all,forest_land,,,,,,,,,alvar,KL,,,,1.367553597152784,,smi_estimate,SMI 2025
+forest_types_2025,18.,share,%,2025,all,all,forest_land,,,,,,,,,alvar,LL,,,,0.03970002542157445,,smi_estimate,SMI 2025
+forest_types_2025,18.,share,%,2025,all,all,forest_land,,,,,,,,,alvar,LU,,,,0.07524786035081774,,smi_estimate,SMI 2025
+forest_types_2025,18.,share,%,2025,all,all,forest_land,,,,,,,,,alvar,total,,,,1.482501482925176,,smi_estimate,SMI 2025
+forest_types_2025,18.,share,%,2025,all,all,forest_land,,,,,,,,,boreonemoral,JK,,,,10.703499703414964,,smi_estimate,SMI 2025
+forest_types_2025,18.,share,%,2025,all,all,forest_land,,,,,,,,,boreonemoral,SL,,,,8.99190746546903,,smi_estimate,SMI 2025
+forest_types_2025,18.,share,%,2025,all,all,forest_land,,,,,,,,,boreonemoral,total,,,,19.695407168883992,,smi_estimate,SMI 2025
+forest_types_2025,18.,share,%,2025,all,all,forest_land,,,,,,,,,drained_mire,JO,,,,8.914117447673926,,smi_estimate,SMI 2025
+forest_types_2025,18.,share,%,2025,all,all,forest_land,,,,,,,,,drained_mire,MO,,,,6.561477840860945,,smi_estimate,SMI 2025
+forest_types_2025,18.,share,%,2025,all,all,forest_land,,,,,,,,,drained_mire,total,,,,15.47559528853487,,smi_estimate,SMI 2025
+forest_types_2025,18.,share,%,2025,all,all,forest_land,,,,,,,,,dry_boreal,JM,,,,8.797347682399797,,smi_estimate,SMI 2025
+forest_types_2025,18.,share,%,2025,all,all,forest_land,,,,,,,,,dry_boreal,JP,,,,2.882340479620371,,smi_estimate,SMI 2025
+forest_types_2025,18.,share,%,2025,all,all,forest_land,,,,,,,,,dry_boreal,KM,,,,1.9902550631302431,,smi_estimate,SMI 2025
+forest_types_2025,18.,share,%,2025,all,all,forest_land,,,,,,,,,dry_boreal,MS,,,,5.409880518600119,,smi_estimate,SMI 2025
+forest_types_2025,18.,share,%,2025,all,all,forest_land,,,,,,,,,dry_boreal,PH,,,,2.9311922718413697,,smi_estimate,SMI 2025
+forest_types_2025,18.,share,%,2025,all,all,forest_land,,,,,,,,,dry_boreal,total,,,,22.011016015591903,,smi_estimate,SMI 2025
+forest_types_2025,18.,share,%,2025,all,all,forest_land,,,,,,,,,fen_edge,AN,,,,12.057791712566733,,smi_estimate,SMI 2025
+forest_types_2025,18.,share,%,2025,all,all,forest_land,,,,,,,,,fen_edge,OS,,,,0.4075925769002626,,smi_estimate,SMI 2025
+forest_types_2025,18.,share,%,2025,all,all,forest_land,,,,,,,,,fen_edge,TA,,,,6.908482332005763,,smi_estimate,SMI 2025
+forest_types_2025,18.,share,%,2025,all,all,forest_land,,,,,,,,,fen_edge,TR,,,,1.3330649944919923,,smi_estimate,SMI 2025
+forest_types_2025,18.,share,%,2025,all,all,forest_land,,,,,,,,,fen_edge,total,,,,20.706931615964752,,smi_estimate,SMI 2025
+forest_types_2025,18.,share,%,2025,all,all,forest_land,,,,,,,,,heath,KN,,,,0.14947885772392172,,smi_estimate,SMI 2025
+forest_types_2025,18.,share,%,2025,all,all,forest_land,,,,,,,,,heath,SM,,,,0.2123972544699602,,smi_estimate,SMI 2025
+forest_types_2025,18.,share,%,2025,all,all,forest_land,,,,,,,,,heath,total,,,,0.36187611219388194,,smi_estimate,SMI 2025
+forest_types_2025,18.,share,%,2025,all,all,forest_land,,,,,,,,,mire,LD,,,,0.705321582916702,,smi_estimate,SMI 2025
+forest_types_2025,18.,share,%,2025,all,all,forest_land,,,,,,,,,mire,MD,,,,1.0858825523260742,,smi_estimate,SMI 2025
+forest_types_2025,18.,share,%,2025,all,all,forest_land,,,,,,,,,mire,RB,,,,2.847512922633675,,smi_estimate,SMI 2025
+forest_types_2025,18.,share,%,2025,all,all,forest_land,,,,,,,,,mire,SS,,,,2.6676129141598173,,smi_estimate,SMI 2025
+forest_types_2025,18.,share,%,2025,all,all,forest_land,,,,,,,,,mire,total,,,,7.306329972036268,,smi_estimate,SMI 2025
+forest_types_2025,18.,share,%,2025,all,all,forest_land,,,,,,,,,nemoral,ND,,,,11.179730531310906,,smi_estimate,SMI 2025
+forest_types_2025,18.,share,%,2025,all,all,forest_land,,,,,,,,,nemoral,SJ,,,,0.2100669434793662,,smi_estimate,SMI 2025
+forest_types_2025,18.,share,%,2025,all,all,forest_land,,,,,,,,,nemoral,total,,,,11.389755105499535,,smi_estimate,SMI 2025
+forest_types_2025,18.,share,%,2025,all,all,forest_land,,,,,,,,,paludifying,KR,,,,0.2189644945343615,,smi_estimate,SMI 2025
+forest_types_2025,18.,share,%,2025,all,all,forest_land,,,,,,,,,paludifying,SN,,,,0.19828828065418186,,smi_estimate,SMI 2025
+forest_types_2025,18.,share,%,2025,all,all,forest_land,,,,,,,,,paludifying,total,,,,0.4172951444792815,,smi_estimate,SMI 2025
+forest_types_2025,18.,share,%,2025,all,all,forest_land,,,,,,,,,spoil_heaps,PU,,,,1.1533344631810865,,smi_estimate,SMI 2025
+forest_types_2025,18.,share,%,2025,all,all,forest_land,,,,,,,,,total,total,,,,100.00004236929074,,smi_estimate,SMI 2025
+forest_types_2025,18.,share,%,2025,all,managed,forest_land,,,,,,,,,alvar,KL,,,,1.2636096657885922,,smi_estimate,SMI 2025
+forest_types_2025,18.,share,%,2025,all,managed,forest_land,,,,,,,,,alvar,LL,,,,0.01656009643071537,,smi_estimate,SMI 2025
+forest_types_2025,18.,share,%,2025,all,managed,forest_land,,,,,,,,,alvar,LU,,,,0.0694250196518452,,smi_estimate,SMI 2025
+forest_types_2025,18.,share,%,2025,all,managed,forest_land,,,,,,,,,alvar,total,,,,1.349594781871153,,smi_estimate,SMI 2025
+forest_types_2025,18.,share,%,2025,all,managed,forest_land,,,,,,,,,boreonemoral,JK,,,,12.032980068968554,,smi_estimate,SMI 2025
+forest_types_2025,18.,share,%,2025,all,managed,forest_land,,,,,,,,,boreonemoral,SL,,,,9.637604582051297,,smi_estimate,SMI 2025
+forest_types_2025,18.,share,%,2025,all,managed,forest_land,,,,,,,,,boreonemoral,total,,,,21.67058465101985,,smi_estimate,SMI 2025
+forest_types_2025,18.,share,%,2025,all,managed,forest_land,,,,,,,,,drained_mire,JO,,,,9.45501890345623,,smi_estimate,SMI 2025
+forest_types_2025,18.,share,%,2025,all,managed,forest_land,,,,,,,,,drained_mire,MO,,,,5.94252691148363,,smi_estimate,SMI 2025
+forest_types_2025,18.,share,%,2025,all,managed,forest_land,,,,,,,,,drained_mire,total,,,,15.397545814939859,,smi_estimate,SMI 2025
+forest_types_2025,18.,share,%,2025,all,managed,forest_land,,,,,,,,,dry_boreal,JM,,,,8.888578681954325,,smi_estimate,SMI 2025
+forest_types_2025,18.,share,%,2025,all,managed,forest_land,,,,,,,,,dry_boreal,JP,,,,3.0363892195895326,,smi_estimate,SMI 2025
+forest_types_2025,18.,share,%,2025,all,managed,forest_land,,,,,,,,,dry_boreal,KM,,,,1.6509673060173127,,smi_estimate,SMI 2025
+forest_types_2025,18.,share,%,2025,all,managed,forest_land,,,,,,,,,dry_boreal,MS,,,,4.728915998380083,,smi_estimate,SMI 2025
+forest_types_2025,18.,share,%,2025,all,managed,forest_land,,,,,,,,,dry_boreal,PH,,,,2.552802557473354,,smi_estimate,SMI 2025
+forest_types_2025,18.,share,%,2025,all,managed,forest_land,,,,,,,,,dry_boreal,total,,,,20.857706840646756,,smi_estimate,SMI 2025
+forest_types_2025,18.,share,%,2025,all,managed,forest_land,,,,,,,,,fen_edge,AN,,,,13.13194416062869,,smi_estimate,SMI 2025
+forest_types_2025,18.,share,%,2025,all,managed,forest_land,,,,,,,,,fen_edge,OS,,,,0.32828268084607226,,smi_estimate,SMI 2025
+forest_types_2025,18.,share,%,2025,all,managed,forest_land,,,,,,,,,fen_edge,TA,,,,7.548750110798723,,smi_estimate,SMI 2025
+forest_types_2025,18.,share,%,2025,all,managed,forest_land,,,,,,,,,fen_edge,TR,,,,1.3006044965969532,,smi_estimate,SMI 2025
+forest_types_2025,18.,share,%,2025,all,managed,forest_land,,,,,,,,,fen_edge,total,,,,22.309528371638287,,smi_estimate,SMI 2025
+forest_types_2025,18.,share,%,2025,all,managed,forest_land,,,,,,,,,heath,KN,,,,0.06034881295424158,,smi_estimate,SMI 2025
+forest_types_2025,18.,share,%,2025,all,managed,forest_land,,,,,,,,,heath,SM,,,,0.06969040581259385,,smi_estimate,SMI 2025
+forest_types_2025,18.,share,%,2025,all,managed,forest_land,,,,,,,,,heath,total,,,,0.13003921876683544,,smi_estimate,SMI 2025
+forest_types_2025,18.,share,%,2025,all,managed,forest_land,,,,,,,,,mire,LD,,,,0.41702781300041875,,smi_estimate,SMI 2025
+forest_types_2025,18.,share,%,2025,all,managed,forest_land,,,,,,,,,mire,MD,,,,0.8133024282302938,,smi_estimate,SMI 2025
+forest_types_2025,18.,share,%,2025,all,managed,forest_land,,,,,,,,,mire,RB,,,,1.51057802698128,,smi_estimate,SMI 2025
+forest_types_2025,18.,share,%,2025,all,managed,forest_land,,,,,,,,,mire,SS,,,,1.4124913019685814,,smi_estimate,SMI 2025
+forest_types_2025,18.,share,%,2025,all,managed,forest_land,,,,,,,,,mire,total,,,,4.153346492948424,,smi_estimate,SMI 2025
+forest_types_2025,18.,share,%,2025,all,managed,forest_land,,,,,,,,,nemoral,ND,,,,12.319437890880643,,smi_estimate,SMI 2025
+forest_types_2025,18.,share,%,2025,all,managed,forest_land,,,,,,,,,nemoral,SJ,,,,0.17128022814717467,,smi_estimate,SMI 2025
+forest_types_2025,18.,share,%,2025,all,managed,forest_land,,,,,,,,,nemoral,total,,,,12.490771196259965,,smi_estimate,SMI 2025
+forest_types_2025,18.,share,%,2025,all,managed,forest_land,,,,,,,,,paludifying,KR,,,,0.15827630627049113,,smi_estimate,SMI 2025
+forest_types_2025,18.,share,%,2025,all,managed,forest_land,,,,,,,,,paludifying,SN,,,,0.11353219956826979,,smi_estimate,SMI 2025
+forest_types_2025,18.,share,%,2025,all,managed,forest_land,,,,,,,,,paludifying,total,,,,0.2718085058387609,,smi_estimate,SMI 2025
+forest_types_2025,18.,share,%,2025,all,managed,forest_land,,,,,,,,,spoil_heaps,PU,,,,1.3691272033022532,,smi_estimate,SMI 2025
+forest_types_2025,18.,share,%,2025,all,managed,forest_land,,,,,,,,,total,total,,,,100.00005307723214,,smi_estimate,SMI 2025
+forest_types_2025,18.,share,%,2025,other,all,forest_land,,,,,,,,,alvar,KL,,,,1.590293783782934,,smi_estimate,SMI 2025
+forest_types_2025,18.,share,%,2025,other,all,forest_land,,,,,,,,,alvar,LL,,,,0.024526527955525224,,smi_estimate,SMI 2025
+forest_types_2025,18.,share,%,2025,other,all,forest_land,,,,,,,,,alvar,LU,,,,0.09818472248862503,,smi_estimate,SMI 2025
+forest_types_2025,18.,share,%,2025,other,all,forest_land,,,,,,,,,alvar,total,,,,1.7130836448936082,,smi_estimate,SMI 2025
+forest_types_2025,18.,share,%,2025,other,all,forest_land,,,,,,,,,boreonemoral,JK,,,,13.766064089704203,,smi_estimate,SMI 2025
+forest_types_2025,18.,share,%,2025,other,all,forest_land,,,,,,,,,boreonemoral,SL,,,,11.834521402540066,,smi_estimate,SMI 2025
+forest_types_2025,18.,share,%,2025,other,all,forest_land,,,,,,,,,boreonemoral,total,,,,25.600506881577743,,smi_estimate,SMI 2025
+forest_types_2025,18.,share,%,2025,other,all,forest_land,,,,,,,,,drained_mire,JO,,,,8.590888080421855,,smi_estimate,SMI 2025
+forest_types_2025,18.,share,%,2025,other,all,forest_land,,,,,,,,,drained_mire,MO,,,,4.348506240114709,,smi_estimate,SMI 2025
+forest_types_2025,18.,share,%,2025,other,all,forest_land,,,,,,,,,drained_mire,total,,,,12.939394320536564,,smi_estimate,SMI 2025
+forest_types_2025,18.,share,%,2025,other,all,forest_land,,,,,,,,,dry_boreal,JM,,,,7.606761146206406,,smi_estimate,SMI 2025
+forest_types_2025,18.,share,%,2025,other,all,forest_land,,,,,,,,,dry_boreal,JP,,,,2.7576621816661055,,smi_estimate,SMI 2025
+forest_types_2025,18.,share,%,2025,other,all,forest_land,,,,,,,,,dry_boreal,KM,,,,1.187335507180298,,smi_estimate,SMI 2025
+forest_types_2025,18.,share,%,2025,other,all,forest_land,,,,,,,,,dry_boreal,MS,,,,3.4444835750873364,,smi_estimate,SMI 2025
+forest_types_2025,18.,share,%,2025,other,all,forest_land,,,,,,,,,dry_boreal,PH,,,,1.688557116938083,,smi_estimate,SMI 2025
+forest_types_2025,18.,share,%,2025,other,all,forest_land,,,,,,,,,dry_boreal,total,,,,16.684720916411706,,smi_estimate,SMI 2025
+forest_types_2025,18.,share,%,2025,other,all,forest_land,,,,,,,,,fen_edge,AN,,,,13.600667247337455,,smi_estimate,SMI 2025
+forest_types_2025,18.,share,%,2025,other,all,forest_land,,,,,,,,,fen_edge,OS,,,,0.36341711134100363,,smi_estimate,SMI 2025
+forest_types_2025,18.,share,%,2025,other,all,forest_land,,,,,,,,,fen_edge,TA,,,,8.318423510249257,,smi_estimate,SMI 2025
+forest_types_2025,18.,share,%,2025,other,all,forest_land,,,,,,,,,fen_edge,TR,,,,1.4530395600318218,,smi_estimate,SMI 2025
+forest_types_2025,18.,share,%,2025,other,all,forest_land,,,,,,,,,fen_edge,total,,,,23.73554742895954,,smi_estimate,SMI 2025
+forest_types_2025,18.,share,%,2025,other,all,forest_land,,,,,,,,,heath,KN,,,,0.06870572254208028,,smi_estimate,SMI 2025
+forest_types_2025,18.,share,%,2025,other,all,forest_land,,,,,,,,,heath,SM,,,,0.05408413856859409,,smi_estimate,SMI 2025
+forest_types_2025,18.,share,%,2025,other,all,forest_land,,,,,,,,,heath,total,,,,0.12278986111067439,,smi_estimate,SMI 2025
+forest_types_2025,18.,share,%,2025,other,all,forest_land,,,,,,,,,mire,LD,,,,0.403194108602208,,smi_estimate,SMI 2025
+forest_types_2025,18.,share,%,2025,other,all,forest_land,,,,,,,,,mire,MD,,,,0.6766806174396192,,smi_estimate,SMI 2025
+forest_types_2025,18.,share,%,2025,other,all,forest_land,,,,,,,,,mire,RB,,,,0.8727356197507727,,smi_estimate,SMI 2025
+forest_types_2025,18.,share,%,2025,other,all,forest_land,,,,,,,,,mire,SS,,,,1.1531398672423063,,smi_estimate,SMI 2025
+forest_types_2025,18.,share,%,2025,other,all,forest_land,,,,,,,,,mire,total,,,,3.105750213034906,,smi_estimate,SMI 2025
+forest_types_2025,18.,share,%,2025,other,all,forest_land,,,,,,,,,nemoral,ND,,,,14.671580357395534,,smi_estimate,SMI 2025
+forest_types_2025,18.,share,%,2025,other,all,forest_land,,,,,,,,,nemoral,SJ,,,,0.13953393308031178,,smi_estimate,SMI 2025
+forest_types_2025,18.,share,%,2025,other,all,forest_land,,,,,,,,,nemoral,total,,,,14.811114290475846,,smi_estimate,SMI 2025
+forest_types_2025,18.,share,%,2025,other,all,forest_land,,,,,,,,,paludifying,KR,,,,0.08592145851086241,,smi_estimate,SMI 2025
+forest_types_2025,18.,share,%,2025,other,all,forest_land,,,,,,,,,paludifying,SN,,,,0.09818472248862503,,smi_estimate,SMI 2025
+forest_types_2025,18.,share,%,2025,other,all,forest_land,,,,,,,,,paludifying,total,,,,0.18410618099948745,,smi_estimate,SMI 2025
+forest_types_2025,18.,share,%,2025,other,all,forest_land,,,,,,,,,spoil_heaps,PU,,,,1.102907651333394,,smi_estimate,SMI 2025
+forest_types_2025,18.,share,%,2025,other,all,forest_land,,,,,,,,,total,total,,,,99.99992138933348,,smi_estimate,SMI 2025
+forest_types_2025,18.,share,%,2025,other,managed,forest_land,,,,,,,,,alvar,KL,,,,1.5654815770308264,,smi_estimate,SMI 2025
+forest_types_2025,18.,share,%,2025,other,managed,forest_land,,,,,,,,,alvar,LL,,,,0.02599831010984286,,smi_estimate,SMI 2025
+forest_types_2025,18.,share,%,2025,other,managed,forest_land,,,,,,,,,alvar,LU,,,,0.07807825824654731,,smi_estimate,SMI 2025
+forest_types_2025,18.,share,%,2025,other,managed,forest_land,,,,,,,,,alvar,total,,,,1.6696414733042353,,smi_estimate,SMI 2025
+forest_types_2025,18.,share,%,2025,other,managed,forest_land,,,,,,,,,boreonemoral,JK,,,,14.238074525155863,,smi_estimate,SMI 2025
+forest_types_2025,18.,share,%,2025,other,managed,forest_land,,,,,,,,,boreonemoral,SL,,,,11.79015030689672,,smi_estimate,SMI 2025
+forest_types_2025,18.,share,%,2025,other,managed,forest_land,,,,,,,,,boreonemoral,total,,,,26.028224832052583,,smi_estimate,SMI 2025
+forest_types_2025,18.,share,%,2025,other,managed,forest_land,,,,,,,,,drained_mire,JO,,,,8.578192417492863,,smi_estimate,SMI 2025
+forest_types_2025,18.,share,%,2025,other,managed,forest_land,,,,,,,,,drained_mire,MO,,,,4.280971736837106,,smi_estimate,SMI 2025
+forest_types_2025,18.,share,%,2025,other,managed,forest_land,,,,,,,,,drained_mire,total,,,,12.859164154329969,,smi_estimate,SMI 2025
+forest_types_2025,18.,share,%,2025,other,managed,forest_land,,,,,,,,,dry_boreal,JM,,,,7.69008347790727,,smi_estimate,SMI 2025
+forest_types_2025,18.,share,%,2025,other,managed,forest_land,,,,,,,,,dry_boreal,JP,,,,2.8320659157154786,,smi_estimate,SMI 2025
+forest_types_2025,18.,share,%,2025,other,managed,forest_land,,,,,,,,,dry_boreal,KM,,,,1.1024283421577599,,smi_estimate,SMI 2025
+forest_types_2025,18.,share,%,2025,other,managed,forest_land,,,,,,,,,dry_boreal,MS,,,,3.2397060857710915,,smi_estimate,SMI 2025
+forest_types_2025,18.,share,%,2025,other,managed,forest_land,,,,,,,,,dry_boreal,PH,,,,1.691723371314198,,smi_estimate,SMI 2025
+forest_types_2025,18.,share,%,2025,other,managed,forest_land,,,,,,,,,dry_boreal,total,,,,16.55592386494878,,smi_estimate,SMI 2025
+forest_types_2025,18.,share,%,2025,other,managed,forest_land,,,,,,,,,fen_edge,AN,,,,13.661861978971368,,smi_estimate,SMI 2025
+forest_types_2025,18.,share,%,2025,other,managed,forest_land,,,,,,,,,fen_edge,OS,,,,0.33322834015788977,,smi_estimate,SMI 2025
+forest_types_2025,18.,share,%,2025,other,managed,forest_land,,,,,,,,,fen_edge,TA,,,,8.201716888402256,,smi_estimate,SMI 2025
+forest_types_2025,18.,share,%,2025,other,managed,forest_land,,,,,,,,,fen_edge,TR,,,,1.3767438449834093,,smi_estimate,SMI 2025
+forest_types_2025,18.,share,%,2025,other,managed,forest_land,,,,,,,,,fen_edge,total,,,,23.573634380431937,,smi_estimate,SMI 2025
+forest_types_2025,18.,share,%,2025,other,managed,forest_land,,,,,,,,,heath,KN,,,,0.04674696144750592,,smi_estimate,SMI 2025
+forest_types_2025,18.,share,%,2025,other,managed,forest_land,,,,,,,,,heath,SM,,,,0.04433045185396283,,smi_estimate,SMI 2025
+forest_types_2025,18.,share,%,2025,other,managed,forest_land,,,,,,,,,heath,total,,,,0.09107741330146873,,smi_estimate,SMI 2025
+forest_types_2025,18.,share,%,2025,other,managed,forest_land,,,,,,,,,mire,LD,,,,0.37539226616936566,,smi_estimate,SMI 2025
+forest_types_2025,18.,share,%,2025,other,managed,forest_land,,,,,,,,,mire,MD,,,,0.6912050716703414,,smi_estimate,SMI 2025
+forest_types_2025,18.,share,%,2025,other,managed,forest_land,,,,,,,,,mire,RB,,,,0.7949483283586566,,smi_estimate,SMI 2025
+forest_types_2025,18.,share,%,2025,other,managed,forest_land,,,,,,,,,mire,SS,,,,0.9490216469262831,,smi_estimate,SMI 2025
+forest_types_2025,18.,share,%,2025,other,managed,forest_land,,,,,,,,,mire,total,,,,2.8106506410416654,,smi_estimate,SMI 2025
+forest_types_2025,18.,share,%,2025,other,managed,forest_land,,,,,,,,,nemoral,ND,,,,15.025773324733894,,smi_estimate,SMI 2025
+forest_types_2025,18.,share,%,2025,other,managed,forest_land,,,,,,,,,nemoral,SJ,,,,0.12582515469827796,,smi_estimate,SMI 2025
+forest_types_2025,18.,share,%,2025,other,managed,forest_land,,,,,,,,,nemoral,total,,,,15.151598479432169,,smi_estimate,SMI 2025
+forest_types_2025,18.,share,%,2025,other,managed,forest_land,,,,,,,,,paludifying,KR,,,,0.06507910319162588,,smi_estimate,SMI 2025
+forest_types_2025,18.,share,%,2025,other,managed,forest_land,,,,,,,,,paludifying,SN,,,,0.07807825824654731,,smi_estimate,SMI 2025
+forest_types_2025,18.,share,%,2025,other,managed,forest_land,,,,,,,,,paludifying,total,,,,0.1431573614381732,,smi_estimate,SMI 2025
+forest_types_2025,18.,share,%,2025,other,managed,forest_land,,,,,,,,,spoil_heaps,PU,,,,1.1170107276360368,,smi_estimate,SMI 2025
+forest_types_2025,18.,share,%,2025,other,managed,forest_land,,,,,,,,,total,total,,,,100.00008332791701,,smi_estimate,SMI 2025
+forest_types_2025,18.,share,%,2025,rmk,all,forest_land,,,,,,,,,alvar,KL,,,,1.1071511283806388,,smi_estimate,SMI 2025
+forest_types_2025,18.,share,%,2025,rmk,all,forest_land,,,,,,,,,alvar,LL,,,,0.057439151260720446,,smi_estimate,SMI 2025
+forest_types_2025,18.,share,%,2025,rmk,all,forest_land,,,,,,,,,alvar,LU,,,,0.04843269234303948,,smi_estimate,SMI 2025
+forest_types_2025,18.,share,%,2025,rmk,all,forest_land,,,,,,,,,alvar,total,,,,1.2129310693423816,,smi_estimate,SMI 2025
+forest_types_2025,18.,share,%,2025,rmk,all,forest_land,,,,,,,,,boreonemoral,JK,,,,7.123098074823456,,smi_estimate,SMI 2025
+forest_types_2025,18.,share,%,2025,rmk,all,forest_land,,,,,,,,,boreonemoral,SL,,,,5.668738764902014,,smi_estimate,SMI 2025
+forest_types_2025,18.,share,%,2025,rmk,all,forest_land,,,,,,,,,boreonemoral,total,,,,12.791836839725468,,smi_estimate,SMI 2025
+forest_types_2025,18.,share,%,2025,rmk,all,forest_land,,,,,,,,,drained_mire,JO,,,,9.29200042642826,,smi_estimate,SMI 2025
+forest_types_2025,18.,share,%,2025,rmk,all,forest_land,,,,,,,,,drained_mire,MO,,,,9.148632304881502,,smi_estimate,SMI 2025
+forest_types_2025,18.,share,%,2025,rmk,all,forest_land,,,,,,,,,drained_mire,total,,,,18.440632731309762,,smi_estimate,SMI 2025
+forest_types_2025,18.,share,%,2025,rmk,all,forest_land,,,,,,,,,dry_boreal,JM,,,,10.189245920441723,,smi_estimate,SMI 2025
+forest_types_2025,18.,share,%,2025,rmk,all,forest_land,,,,,,,,,dry_boreal,JP,,,,3.028192054465182,,smi_estimate,SMI 2025
+forest_types_2025,18.,share,%,2025,rmk,all,forest_land,,,,,,,,,dry_boreal,KM,,,,2.928937201086657,,smi_estimate,SMI 2025
+forest_types_2025,18.,share,%,2025,rmk,all,forest_land,,,,,,,,,dry_boreal,MS,,,,7.707598878052548,,smi_estimate,SMI 2025
+forest_types_2025,18.,share,%,2025,rmk,all,forest_land,,,,,,,,,dry_boreal,PH,,,,4.384031732144236,,smi_estimate,SMI 2025
+forest_types_2025,18.,share,%,2025,rmk,all,forest_land,,,,,,,,,dry_boreal,total,,,,28.237913883548327,,smi_estimate,SMI 2025
+forest_types_2025,18.,share,%,2025,rmk,all,forest_land,,,,,,,,,fen_edge,AN,,,,10.254037283063814,,smi_estimate,SMI 2025
+forest_types_2025,18.,share,%,2025,rmk,all,forest_land,,,,,,,,,fen_edge,OS,,,,0.4592375021597121,,smi_estimate,SMI 2025
+forest_types_2025,18.,share,%,2025,rmk,all,forest_land,,,,,,,,,fen_edge,TA,,,,5.260139618493753,,smi_estimate,SMI 2025
+forest_types_2025,18.,share,%,2025,rmk,all,forest_land,,,,,,,,,fen_edge,TR,,,,1.192804390740625,,smi_estimate,SMI 2025
+forest_types_2025,18.,share,%,2025,rmk,all,forest_land,,,,,,,,,fen_edge,total,,,,17.166218794457905,,smi_estimate,SMI 2025
+forest_types_2025,18.,share,%,2025,rmk,all,forest_land,,,,,,,,,heath,KN,,,,0.24390961191352328,,smi_estimate,SMI 2025
+forest_types_2025,18.,share,%,2025,rmk,all,forest_land,,,,,,,,,heath,SM,,,,0.3974789267241855,,smi_estimate,SMI 2025
+forest_types_2025,18.,share,%,2025,rmk,all,forest_land,,,,,,,,,heath,total,,,,0.6413885386377087,,smi_estimate,SMI 2025
+forest_types_2025,18.,share,%,2025,rmk,all,forest_land,,,,,,,,,mire,LD,,,,1.0584427281115476,,smi_estimate,SMI 2025
+forest_types_2025,18.,share,%,2025,rmk,all,forest_land,,,,,,,,,mire,MD,,,,1.5642748697739566,,smi_estimate,SMI 2025
+forest_types_2025,18.,share,%,2025,rmk,all,forest_land,,,,,,,,,mire,RB,,,,5.1561977303723525,,smi_estimate,SMI 2025
+forest_types_2025,18.,share,%,2025,rmk,all,forest_land,,,,,,,,,mire,SS,,,,4.438162388292339,,smi_estimate,SMI 2025
+forest_types_2025,18.,share,%,2025,rmk,all,forest_land,,,,,,,,,mire,total,,,,12.217169619192214,,smi_estimate,SMI 2025
+forest_types_2025,18.,share,%,2025,rmk,all,forest_land,,,,,,,,,nemoral,ND,,,,7.097457237700669,,smi_estimate,SMI 2025
+forest_types_2025,18.,share,%,2025,rmk,all,forest_land,,,,,,,,,nemoral,SJ,,,,0.2924342068985799,,smi_estimate,SMI 2025
+forest_types_2025,18.,share,%,2025,rmk,all,forest_land,,,,,,,,,nemoral,total,,,,7.3898914445992485,,smi_estimate,SMI 2025
+forest_types_2025,18.,share,%,2025,rmk,all,forest_land,,,,,,,,,paludifying,KR,,,,0.3745032662198973,,smi_estimate,SMI 2025
+forest_types_2025,18.,share,%,2025,rmk,all,forest_land,,,,,,,,,paludifying,SN,,,,0.31531796476085094,,smi_estimate,SMI 2025
+forest_types_2025,18.,share,%,2025,rmk,all,forest_land,,,,,,,,,paludifying,total,,,,0.6898212309807482,,smi_estimate,SMI 2025
+forest_types_2025,18.,share,%,2025,rmk,all,forest_land,,,,,,,,,spoil_heaps,PU,,,,1.2122877508482615,,smi_estimate,SMI 2025
+forest_types_2025,18.,share,%,2025,rmk,all,forest_land,,,,,,,,,total,total,,,,100.00009190264203,,smi_estimate,SMI 2025
+forest_types_2025,18.,share,%,2025,rmk,managed,forest_land,,,,,,,,,alvar,KL,,,,0.733951392533872,,smi_estimate,SMI 2025
+forest_types_2025,18.,share,%,2025,rmk,managed,forest_land,,,,,,,,,alvar,LL,,,,0.0,,smi_estimate,SMI 2025
+forest_types_2025,18.,share,%,2025,rmk,managed,forest_land,,,,,,,,,alvar,LU,,,,0.0542422244283001,,smi_estimate,SMI 2025
+forest_types_2025,18.,share,%,2025,rmk,managed,forest_land,,,,,,,,,alvar,total,,,,0.7880474115054921,,smi_estimate,SMI 2025
+forest_types_2025,18.,share,%,2025,rmk,managed,forest_land,,,,,,,,,boreonemoral,JK,,,,8.163966495557547,,smi_estimate,SMI 2025
+forest_types_2025,18.,share,%,2025,rmk,managed,forest_land,,,,,,,,,boreonemoral,SL,,,,5.8607919364766525,,smi_estimate,SMI 2025
+forest_types_2025,18.,share,%,2025,rmk,managed,forest_land,,,,,,,,,boreonemoral,total,,,,14.024758432034199,,smi_estimate,SMI 2025
+forest_types_2025,18.,share,%,2025,rmk,managed,forest_land,,,,,,,,,drained_mire,JO,,,,10.993480698686636,,smi_estimate,SMI 2025
+forest_types_2025,18.,share,%,2025,rmk,managed,forest_land,,,,,,,,,drained_mire,MO,,,,8.857857592961084,,smi_estimate,SMI 2025
+forest_types_2025,18.,share,%,2025,rmk,managed,forest_land,,,,,,,,,drained_mire,total,,,,19.851338291647718,,smi_estimate,SMI 2025
+forest_types_2025,18.,share,%,2025,rmk,managed,forest_land,,,,,,,,,dry_boreal,JM,,,,10.991433822293114,,smi_estimate,SMI 2025
+forest_types_2025,18.,share,%,2025,rmk,managed,forest_land,,,,,,,,,dry_boreal,JP,,,,3.3950369095675383,,smi_estimate,SMI 2025
+forest_types_2025,18.,share,%,2025,rmk,managed,forest_land,,,,,,,,,dry_boreal,KM,,,,2.6134225381559686,,smi_estimate,SMI 2025
+forest_types_2025,18.,share,%,2025,rmk,managed,forest_land,,,,,,,,,dry_boreal,MS,,,,7.341853212645602,,smi_estimate,SMI 2025
+forest_types_2025,18.,share,%,2025,rmk,managed,forest_land,,,,,,,,,dry_boreal,PH,,,,4.0637806684221065,,smi_estimate,SMI 2025
+forest_types_2025,18.,share,%,2025,rmk,managed,forest_land,,,,,,,,,dry_boreal,total,,,,28.405380945627652,,smi_estimate,SMI 2025
+forest_types_2025,18.,share,%,2025,rmk,managed,forest_land,,,,,,,,,fen_edge,AN,,,,12.202015003603965,,smi_estimate,SMI 2025
+forest_types_2025,18.,share,%,2025,rmk,managed,forest_land,,,,,,,,,fen_edge,OS,,,,0.31960512830259846,,smi_estimate,SMI 2025
+forest_types_2025,18.,share,%,2025,rmk,managed,forest_land,,,,,,,,,fen_edge,TA,,,,6.402921769846294,,smi_estimate,SMI 2025
+forest_types_2025,18.,share,%,2025,rmk,managed,forest_land,,,,,,,,,fen_edge,TR,,,,1.1670119552201925,,smi_estimate,SMI 2025
+forest_types_2025,18.,share,%,2025,rmk,managed,forest_land,,,,,,,,,fen_edge,total,,,,20.091553856973047,,smi_estimate,SMI 2025
+forest_types_2025,18.,share,%,2025,rmk,managed,forest_land,,,,,,,,,heath,KN,,,,0.08421434304771121,,smi_estimate,SMI 2025
+forest_types_2025,18.,share,%,2025,rmk,managed,forest_land,,,,,,,,,heath,SM,,,,0.11418646166712235,,smi_estimate,SMI 2025
+forest_types_2025,18.,share,%,2025,rmk,managed,forest_land,,,,,,,,,heath,total,,,,0.19840080471483354,,smi_estimate,SMI 2025
+forest_types_2025,18.,share,%,2025,rmk,managed,forest_land,,,,,,,,,mire,LD,,,,0.4900806907915417,,smi_estimate,SMI 2025
+forest_types_2025,18.,share,%,2025,rmk,managed,forest_land,,,,,,,,,mire,MD,,,,1.0273857440907408,,smi_estimate,SMI 2025
+forest_types_2025,18.,share,%,2025,rmk,managed,forest_land,,,,,,,,,mire,RB,,,,2.7660610349299457,,smi_estimate,SMI 2025
+forest_types_2025,18.,share,%,2025,rmk,managed,forest_land,,,,,,,,,mire,SS,,,,2.225539461583785,,smi_estimate,SMI 2025
+forest_types_2025,18.,share,%,2025,rmk,managed,forest_land,,,,,,,,,mire,total,,,,6.509213136852693,,smi_estimate,SMI 2025
+forest_types_2025,18.,share,%,2025,rmk,managed,forest_land,,,,,,,,,nemoral,ND,,,,7.5711033687199265,,smi_estimate,SMI 2025
+forest_types_2025,18.,share,%,2025,rmk,managed,forest_land,,,,,,,,,nemoral,SJ,,,,0.2511809745763331,,smi_estimate,SMI 2025
+forest_types_2025,18.,share,%,2025,rmk,managed,forest_land,,,,,,,,,nemoral,total,,,,7.82213813783958,,smi_estimate,SMI 2025
+forest_types_2025,18.,share,%,2025,rmk,managed,forest_land,,,,,,,,,paludifying,KR,,,,0.3217982101527993,,smi_estimate,SMI 2025
+forest_types_2025,18.,share,%,2025,rmk,managed,forest_land,,,,,,,,,paludifying,SN,,,,0.17573895892942515,,smi_estimate,SMI 2025
+forest_types_2025,18.,share,%,2025,rmk,managed,forest_land,,,,,,,,,paludifying,total,,,,0.4976833745389045,,smi_estimate,SMI 2025
+forest_types_2025,18.,share,%,2025,rmk,managed,forest_land,,,,,,,,,spoil_heaps,PU,,,,1.8114856082658715,,smi_estimate,SMI 2025
+forest_types_2025,18.,share,%,2025,rmk,managed,forest_land,,,,,,,,,total,total,,,,100.0,,smi_estimate,SMI 2025

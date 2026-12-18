@@ -1,0 +1,49 @@
+dataset,source_sheet,indicator,unit,year,owner,mgmt_category,forest_scope,species,land_category,harvest_group,harvest_type,age_class,county,dev_class,site_class,forest_type,site_type,naturalness,deadwood_type,period,value,rel_error_pct,provenance,method_version
+damaged_forest_2025,21.,area,1000 ha,2025,all,all,forest_land,aspen,,,,,,,,,,,,,99.847,5.23855934228419,smi_estimate,SMI 2025
+damaged_forest_2025,21.,area,1000 ha,2025,all,all,forest_land,birch,,,,,,,,,,,,,274.983,3.40777944042868,smi_estimate,SMI 2025
+damaged_forest_2025,21.,area,1000 ha,2025,all,all,forest_land,black_alder,,,,,,,,,,,,,37.489,8.18293751374651,smi_estimate,SMI 2025
+damaged_forest_2025,21.,area,1000 ha,2025,all,all,forest_land,grey_alder,,,,,,,,,,,,,79.739,5.69830262113459,smi_estimate,SMI 2025
+damaged_forest_2025,21.,area,1000 ha,2025,all,all,forest_land,other,,,,,,,,,,,,,21.519,9.74667707101154,smi_estimate,SMI 2025
+damaged_forest_2025,21.,area,1000 ha,2025,all,all,forest_land,pine,,,,,,,,,,,,,288.605,3.81715455886467,smi_estimate,SMI 2025
+damaged_forest_2025,21.,area,1000 ha,2025,all,all,forest_land,spruce,,,,,,,,,,,,,213.263,3.72694595269332,smi_estimate,SMI 2025
+damaged_forest_2025,21.,area,1000 ha,2025,all,all,forest_land,total,,,,,,,,,,,,,1015.444,2.04138040244059,smi_estimate,SMI 2025
+damaged_forest_2025,21.,area,1000 ha,2025,other,all,forest_land,aspen,,,,,,,,,,,,,59.538,6.39212331406027,smi_estimate,SMI 2025
+damaged_forest_2025,21.,area,1000 ha,2025,other,all,forest_land,birch,,,,,,,,,,,,,145.778,4.18866248709085,smi_estimate,SMI 2025
+damaged_forest_2025,21.,area,1000 ha,2025,other,all,forest_land,black_alder,,,,,,,,,,,,,19.224,10.9456869064029,smi_estimate,SMI 2025
+damaged_forest_2025,21.,area,1000 ha,2025,other,all,forest_land,grey_alder,,,,,,,,,,,,,64.045,6.19929677980624,smi_estimate,SMI 2025
+damaged_forest_2025,21.,area,1000 ha,2025,other,all,forest_land,other,,,,,,,,,,,,,17.585,10.3718956840044,smi_estimate,SMI 2025
+damaged_forest_2025,21.,area,1000 ha,2025,other,all,forest_land,pine,,,,,,,,,,,,,93.252,5.44469528996016,smi_estimate,SMI 2025
+damaged_forest_2025,21.,area,1000 ha,2025,other,all,forest_land,spruce,,,,,,,,,,,,,93.77,5.2862136526149,smi_estimate,SMI 2025
+damaged_forest_2025,21.,area,1000 ha,2025,other,all,forest_land,total,,,,,,,,,,,,,493.193,2.78268666239347,smi_estimate,SMI 2025
+damaged_forest_2025,21.,area,1000 ha,2025,rmk,all,forest_land,aspen,,,,,,,,,,,,,40.309,8.62986113121599,smi_estimate,SMI 2025
+damaged_forest_2025,21.,area,1000 ha,2025,rmk,all,forest_land,birch,,,,,,,,,,,,,129.204,5.23377317507755,smi_estimate,SMI 2025
+damaged_forest_2025,21.,area,1000 ha,2025,rmk,all,forest_land,black_alder,,,,,,,,,,,,,18.265,11.4652553278478,smi_estimate,SMI 2025
+damaged_forest_2025,21.,area,1000 ha,2025,rmk,all,forest_land,grey_alder,,,,,,,,,,,,,15.693,12.203135514178,smi_estimate,SMI 2025
+damaged_forest_2025,21.,area,1000 ha,2025,rmk,all,forest_land,other,,,,,,,,,,,,,3.933,21.7569348580572,smi_estimate,SMI 2025
+damaged_forest_2025,21.,area,1000 ha,2025,rmk,all,forest_land,pine,,,,,,,,,,,,,195.353,4.93097389240473,smi_estimate,SMI 2025
+damaged_forest_2025,21.,area,1000 ha,2025,rmk,all,forest_land,spruce,,,,,,,,,,,,,119.493,4.91297855315576,smi_estimate,SMI 2025
+damaged_forest_2025,21.,area,1000 ha,2025,rmk,all,forest_land,total,,,,,,,,,,,,,522.251,3.16511852460376,smi_estimate,SMI 2025
+damaged_forest_2025,21.,share,%,2025,all,all,forest_land,aspen,,,,,,,,,,,,,9.832841594415843,,smi_estimate,SMI 2025
+damaged_forest_2025,21.,share,%,2025,all,all,forest_land,birch,,,,,,,,,,,,,27.08007531680723,,smi_estimate,SMI 2025
+damaged_forest_2025,21.,share,%,2025,all,all,forest_land,black_alder,,,,,,,,,,,,,3.691882565656009,,smi_estimate,SMI 2025
+damaged_forest_2025,21.,share,%,2025,all,all,forest_land,grey_alder,,,,,,,,,,,,,7.8526240738041695,,smi_estimate,SMI 2025
+damaged_forest_2025,21.,share,%,2025,all,all,forest_land,other,,,,,,,,,,,,,2.1191715151204793,,smi_estimate,SMI 2025
+damaged_forest_2025,21.,share,%,2025,all,all,forest_land,pine,,,,,,,,,,,,,28.421557466487567,,smi_estimate,SMI 2025
+damaged_forest_2025,21.,share,%,2025,all,all,forest_land,spruce,,,,,,,,,,,,,21.001945946797658,,smi_estimate,SMI 2025
+damaged_forest_2025,21.,share,%,2025,all,all,forest_land,total,,,,,,,,,,,,,100.00009847908895,,smi_estimate,SMI 2025
+damaged_forest_2025,21.,share,%,2025,other,all,forest_land,aspen,,,,,,,,,,,,,12.071947493172045,,smi_estimate,SMI 2025
+damaged_forest_2025,21.,share,%,2025,other,all,forest_land,birch,,,,,,,,,,,,,29.558002648050557,,smi_estimate,SMI 2025
+damaged_forest_2025,21.,share,%,2025,other,all,forest_land,black_alder,,,,,,,,,,,,,3.8978655414817327,,smi_estimate,SMI 2025
+damaged_forest_2025,21.,share,%,2025,other,all,forest_land,grey_alder,,,,,,,,,,,,,12.985788524979066,,smi_estimate,SMI 2025
+damaged_forest_2025,21.,share,%,2025,other,all,forest_land,other,,,,,,,,,,,,,3.565541278971924,,smi_estimate,SMI 2025
+damaged_forest_2025,21.,share,%,2025,other,all,forest_land,pine,,,,,,,,,,,,,18.90781093811145,,smi_estimate,SMI 2025
+damaged_forest_2025,21.,share,%,2025,other,all,forest_land,spruce,,,,,,,,,,,,,19.012840814853416,,smi_estimate,SMI 2025
+damaged_forest_2025,21.,share,%,2025,other,all,forest_land,total,,,,,,,,,,,,,99.9997972396202,,smi_estimate,SMI 2025
+damaged_forest_2025,21.,share,%,2025,rmk,all,forest_land,aspen,,,,,,,,,,,,,7.718319352188891,,smi_estimate,SMI 2025
+damaged_forest_2025,21.,share,%,2025,rmk,all,forest_land,birch,,,,,,,,,,,,,24.739828166915913,,smi_estimate,SMI 2025
+damaged_forest_2025,21.,share,%,2025,rmk,all,forest_land,black_alder,,,,,,,,,,,,,3.497360464604185,,smi_estimate,SMI 2025
+damaged_forest_2025,21.,share,%,2025,rmk,all,forest_land,grey_alder,,,,,,,,,,,,,3.004876965290636,,smi_estimate,SMI 2025
+damaged_forest_2025,21.,share,%,2025,rmk,all,forest_land,other,,,,,,,,,,,,,0.7530861597201346,,smi_estimate,SMI 2025
+damaged_forest_2025,21.,share,%,2025,rmk,all,forest_land,pine,,,,,,,,,,,,,37.405959969439984,,smi_estimate,SMI 2025
+damaged_forest_2025,21.,share,%,2025,rmk,all,forest_land,spruce,,,,,,,,,,,,,22.880377443030266,,smi_estimate,SMI 2025
+damaged_forest_2025,21.,share,%,2025,rmk,all,forest_land,total,,,,,,,,,,,,,99.99980852119,,smi_estimate,SMI 2025

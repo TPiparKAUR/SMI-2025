@@ -278,3 +278,13 @@ DATASETS: tuple[Dataset, ...] = (
         _harvest("harvest_removal_per_ha"),
     ),
 )
+
+
+def _with_cross_section_datasets() -> tuple[Dataset, ...]:
+    """Append the 2025 cross-section datasets (sheets 3 and 5-23)."""
+    from smi_pipeline.datasets_cross import CROSS_DATASETS
+
+    return DATASETS + CROSS_DATASETS
+
+
+DATASETS = _with_cross_section_datasets()

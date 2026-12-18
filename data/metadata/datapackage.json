@@ -90,6 +90,34 @@
             "type": "string"
           },
           {
+            "name": "dev_class",
+            "type": "string"
+          },
+          {
+            "name": "site_class",
+            "type": "string"
+          },
+          {
+            "name": "forest_type",
+            "type": "string"
+          },
+          {
+            "name": "site_type",
+            "type": "string"
+          },
+          {
+            "name": "naturalness",
+            "type": "string"
+          },
+          {
+            "name": "deadwood_type",
+            "type": "string"
+          },
+          {
+            "name": "period",
+            "type": "string"
+          },
+          {
             "name": "value",
             "type": "number"
           },
@@ -180,6 +208,34 @@
             "type": "string"
           },
           {
+            "name": "dev_class",
+            "type": "string"
+          },
+          {
+            "name": "site_class",
+            "type": "string"
+          },
+          {
+            "name": "forest_type",
+            "type": "string"
+          },
+          {
+            "name": "site_type",
+            "type": "string"
+          },
+          {
+            "name": "naturalness",
+            "type": "string"
+          },
+          {
+            "name": "deadwood_type",
+            "type": "string"
+          },
+          {
+            "name": "period",
+            "type": "string"
+          },
+          {
             "name": "value",
             "type": "number"
           },
@@ -267,6 +323,34 @@
           },
           {
             "name": "county",
+            "type": "string"
+          },
+          {
+            "name": "dev_class",
+            "type": "string"
+          },
+          {
+            "name": "site_class",
+            "type": "string"
+          },
+          {
+            "name": "forest_type",
+            "type": "string"
+          },
+          {
+            "name": "site_type",
+            "type": "string"
+          },
+          {
+            "name": "naturalness",
+            "type": "string"
+          },
+          {
+            "name": "deadwood_type",
+            "type": "string"
+          },
+          {
+            "name": "period",
             "type": "string"
           },
           {
@@ -363,6 +447,34 @@
             "type": "string"
           },
           {
+            "name": "dev_class",
+            "type": "string"
+          },
+          {
+            "name": "site_class",
+            "type": "string"
+          },
+          {
+            "name": "forest_type",
+            "type": "string"
+          },
+          {
+            "name": "site_type",
+            "type": "string"
+          },
+          {
+            "name": "naturalness",
+            "type": "string"
+          },
+          {
+            "name": "deadwood_type",
+            "type": "string"
+          },
+          {
+            "name": "period",
+            "type": "string"
+          },
+          {
             "name": "value",
             "type": "number"
           },
@@ -451,6 +563,34 @@
           },
           {
             "name": "county",
+            "type": "string"
+          },
+          {
+            "name": "dev_class",
+            "type": "string"
+          },
+          {
+            "name": "site_class",
+            "type": "string"
+          },
+          {
+            "name": "forest_type",
+            "type": "string"
+          },
+          {
+            "name": "site_type",
+            "type": "string"
+          },
+          {
+            "name": "naturalness",
+            "type": "string"
+          },
+          {
+            "name": "deadwood_type",
+            "type": "string"
+          },
+          {
+            "name": "period",
             "type": "string"
           },
           {
@@ -545,6 +685,34 @@
             "type": "string"
           },
           {
+            "name": "dev_class",
+            "type": "string"
+          },
+          {
+            "name": "site_class",
+            "type": "string"
+          },
+          {
+            "name": "forest_type",
+            "type": "string"
+          },
+          {
+            "name": "site_type",
+            "type": "string"
+          },
+          {
+            "name": "naturalness",
+            "type": "string"
+          },
+          {
+            "name": "deadwood_type",
+            "type": "string"
+          },
+          {
+            "name": "period",
+            "type": "string"
+          },
+          {
             "name": "value",
             "type": "number"
           },
@@ -633,6 +801,34 @@
           },
           {
             "name": "county",
+            "type": "string"
+          },
+          {
+            "name": "dev_class",
+            "type": "string"
+          },
+          {
+            "name": "site_class",
+            "type": "string"
+          },
+          {
+            "name": "forest_type",
+            "type": "string"
+          },
+          {
+            "name": "site_type",
+            "type": "string"
+          },
+          {
+            "name": "naturalness",
+            "type": "string"
+          },
+          {
+            "name": "deadwood_type",
+            "type": "string"
+          },
+          {
+            "name": "period",
             "type": "string"
           },
           {
@@ -727,6 +923,34 @@
             "type": "string"
           },
           {
+            "name": "dev_class",
+            "type": "string"
+          },
+          {
+            "name": "site_class",
+            "type": "string"
+          },
+          {
+            "name": "forest_type",
+            "type": "string"
+          },
+          {
+            "name": "site_type",
+            "type": "string"
+          },
+          {
+            "name": "naturalness",
+            "type": "string"
+          },
+          {
+            "name": "deadwood_type",
+            "type": "string"
+          },
+          {
+            "name": "period",
+            "type": "string"
+          },
+          {
             "name": "value",
             "type": "number"
           },
@@ -815,6 +1039,34 @@
           },
           {
             "name": "county",
+            "type": "string"
+          },
+          {
+            "name": "dev_class",
+            "type": "string"
+          },
+          {
+            "name": "site_class",
+            "type": "string"
+          },
+          {
+            "name": "forest_type",
+            "type": "string"
+          },
+          {
+            "name": "site_type",
+            "type": "string"
+          },
+          {
+            "name": "naturalness",
+            "type": "string"
+          },
+          {
+            "name": "deadwood_type",
+            "type": "string"
+          },
+          {
+            "name": "period",
             "type": "string"
           },
           {
@@ -909,6 +1161,34 @@
             "type": "string"
           },
           {
+            "name": "dev_class",
+            "type": "string"
+          },
+          {
+            "name": "site_class",
+            "type": "string"
+          },
+          {
+            "name": "forest_type",
+            "type": "string"
+          },
+          {
+            "name": "site_type",
+            "type": "string"
+          },
+          {
+            "name": "naturalness",
+            "type": "string"
+          },
+          {
+            "name": "deadwood_type",
+            "type": "string"
+          },
+          {
+            "name": "period",
+            "type": "string"
+          },
+          {
             "name": "value",
             "type": "number"
           },
@@ -995,6 +1275,34 @@
           },
           {
             "name": "county",
+            "type": "string"
+          },
+          {
+            "name": "dev_class",
+            "type": "string"
+          },
+          {
+            "name": "site_class",
+            "type": "string"
+          },
+          {
+            "name": "forest_type",
+            "type": "string"
+          },
+          {
+            "name": "site_type",
+            "type": "string"
+          },
+          {
+            "name": "naturalness",
+            "type": "string"
+          },
+          {
+            "name": "deadwood_type",
+            "type": "string"
+          },
+          {
+            "name": "period",
             "type": "string"
           },
           {
@@ -1087,6 +1395,34 @@
             "type": "string"
           },
           {
+            "name": "dev_class",
+            "type": "string"
+          },
+          {
+            "name": "site_class",
+            "type": "string"
+          },
+          {
+            "name": "forest_type",
+            "type": "string"
+          },
+          {
+            "name": "site_type",
+            "type": "string"
+          },
+          {
+            "name": "naturalness",
+            "type": "string"
+          },
+          {
+            "name": "deadwood_type",
+            "type": "string"
+          },
+          {
+            "name": "period",
+            "type": "string"
+          },
+          {
             "name": "value",
             "type": "number"
           },
@@ -1173,6 +1509,34 @@
           },
           {
             "name": "county",
+            "type": "string"
+          },
+          {
+            "name": "dev_class",
+            "type": "string"
+          },
+          {
+            "name": "site_class",
+            "type": "string"
+          },
+          {
+            "name": "forest_type",
+            "type": "string"
+          },
+          {
+            "name": "site_type",
+            "type": "string"
+          },
+          {
+            "name": "naturalness",
+            "type": "string"
+          },
+          {
+            "name": "deadwood_type",
+            "type": "string"
+          },
+          {
+            "name": "period",
             "type": "string"
           },
           {
@@ -1265,6 +1629,34 @@
             "type": "string"
           },
           {
+            "name": "dev_class",
+            "type": "string"
+          },
+          {
+            "name": "site_class",
+            "type": "string"
+          },
+          {
+            "name": "forest_type",
+            "type": "string"
+          },
+          {
+            "name": "site_type",
+            "type": "string"
+          },
+          {
+            "name": "naturalness",
+            "type": "string"
+          },
+          {
+            "name": "deadwood_type",
+            "type": "string"
+          },
+          {
+            "name": "period",
+            "type": "string"
+          },
+          {
             "name": "value",
             "type": "number"
           },
@@ -1351,6 +1743,2409 @@
           },
           {
             "name": "county",
+            "type": "string"
+          },
+          {
+            "name": "dev_class",
+            "type": "string"
+          },
+          {
+            "name": "site_class",
+            "type": "string"
+          },
+          {
+            "name": "forest_type",
+            "type": "string"
+          },
+          {
+            "name": "site_type",
+            "type": "string"
+          },
+          {
+            "name": "naturalness",
+            "type": "string"
+          },
+          {
+            "name": "deadwood_type",
+            "type": "string"
+          },
+          {
+            "name": "period",
+            "type": "string"
+          },
+          {
+            "name": "value",
+            "type": "number"
+          },
+          {
+            "name": "rel_error_pct",
+            "type": "number"
+          },
+          {
+            "name": "provenance",
+            "type": "string"
+          },
+          {
+            "name": "method_version",
+            "type": "string"
+          }
+        ]
+      }
+    },
+    {
+      "name": "forest_cover_2025",
+      "path": "../processed/forest_cover_2025.csv",
+      "format": "csv",
+      "title": "Forest cover of Estonia, 2025",
+      "title_et": "Eesti metsasus 2025",
+      "description": "Forest land and stands as a share of Estonia's area, with and without Lake Peipsi and Lake Võrtsjärv, and forest land by the FRA definition. SMI 2025.",
+      "source_sheet": "3.",
+      "rows": 18,
+      "indicators": [
+        "area",
+        "forest_cover"
+      ],
+      "schema": {
+        "fields": [
+          {
+            "name": "dataset",
+            "type": "string"
+          },
+          {
+            "name": "source_sheet",
+            "type": "string"
+          },
+          {
+            "name": "indicator",
+            "type": "string"
+          },
+          {
+            "name": "unit",
+            "type": "string"
+          },
+          {
+            "name": "year",
+            "type": "integer"
+          },
+          {
+            "name": "owner",
+            "type": "string"
+          },
+          {
+            "name": "mgmt_category",
+            "type": "string"
+          },
+          {
+            "name": "forest_scope",
+            "type": "string"
+          },
+          {
+            "name": "species",
+            "type": "string"
+          },
+          {
+            "name": "land_category",
+            "type": "string"
+          },
+          {
+            "name": "harvest_group",
+            "type": "string"
+          },
+          {
+            "name": "harvest_type",
+            "type": "string"
+          },
+          {
+            "name": "age_class",
+            "type": "string"
+          },
+          {
+            "name": "county",
+            "type": "string"
+          },
+          {
+            "name": "dev_class",
+            "type": "string"
+          },
+          {
+            "name": "site_class",
+            "type": "string"
+          },
+          {
+            "name": "forest_type",
+            "type": "string"
+          },
+          {
+            "name": "site_type",
+            "type": "string"
+          },
+          {
+            "name": "naturalness",
+            "type": "string"
+          },
+          {
+            "name": "deadwood_type",
+            "type": "string"
+          },
+          {
+            "name": "period",
+            "type": "string"
+          },
+          {
+            "name": "value",
+            "type": "number"
+          },
+          {
+            "name": "rel_error_pct",
+            "type": "number"
+          },
+          {
+            "name": "provenance",
+            "type": "string"
+          },
+          {
+            "name": "method_version",
+            "type": "string"
+          }
+        ]
+      }
+    },
+    {
+      "name": "naturalness_2025",
+      "path": "../processed/naturalness_2025.csv",
+      "format": "csv",
+      "title": "Forest land by naturalness class, 2025",
+      "title_et": "Metsamaa looduslikkus 2025",
+      "description": "Forest land area (1000 ha) by naturalness class (FRA 2005), with relative error and share. 'natural_forest' is a subset of 'primary'. SMI 2025.",
+      "source_sheet": "5.",
+      "rows": 36,
+      "indicators": [
+        "area",
+        "share"
+      ],
+      "schema": {
+        "fields": [
+          {
+            "name": "dataset",
+            "type": "string"
+          },
+          {
+            "name": "source_sheet",
+            "type": "string"
+          },
+          {
+            "name": "indicator",
+            "type": "string"
+          },
+          {
+            "name": "unit",
+            "type": "string"
+          },
+          {
+            "name": "year",
+            "type": "integer"
+          },
+          {
+            "name": "owner",
+            "type": "string"
+          },
+          {
+            "name": "mgmt_category",
+            "type": "string"
+          },
+          {
+            "name": "forest_scope",
+            "type": "string"
+          },
+          {
+            "name": "species",
+            "type": "string"
+          },
+          {
+            "name": "land_category",
+            "type": "string"
+          },
+          {
+            "name": "harvest_group",
+            "type": "string"
+          },
+          {
+            "name": "harvest_type",
+            "type": "string"
+          },
+          {
+            "name": "age_class",
+            "type": "string"
+          },
+          {
+            "name": "county",
+            "type": "string"
+          },
+          {
+            "name": "dev_class",
+            "type": "string"
+          },
+          {
+            "name": "site_class",
+            "type": "string"
+          },
+          {
+            "name": "forest_type",
+            "type": "string"
+          },
+          {
+            "name": "site_type",
+            "type": "string"
+          },
+          {
+            "name": "naturalness",
+            "type": "string"
+          },
+          {
+            "name": "deadwood_type",
+            "type": "string"
+          },
+          {
+            "name": "period",
+            "type": "string"
+          },
+          {
+            "name": "value",
+            "type": "number"
+          },
+          {
+            "name": "rel_error_pct",
+            "type": "number"
+          },
+          {
+            "name": "provenance",
+            "type": "string"
+          },
+          {
+            "name": "method_version",
+            "type": "string"
+          }
+        ]
+      }
+    },
+    {
+      "name": "species_composition_2025",
+      "path": "../processed/species_composition_2025.csv",
+      "format": "csv",
+      "title": "Forest land area and growing stock by dominant species, 2025",
+      "title_et": "Metsamaa pindala ja tagavara enamuspuuliigiti 2025",
+      "description": "Area, growing stock and stock per ha by dominant species for all forest land and for managed (FAWS) forest land, by owner group. SMI 2025.",
+      "source_sheet": "6.",
+      "rows": 240,
+      "indicators": [
+        "area",
+        "growing_stock",
+        "share",
+        "share_growing_stock",
+        "stock_per_ha"
+      ],
+      "schema": {
+        "fields": [
+          {
+            "name": "dataset",
+            "type": "string"
+          },
+          {
+            "name": "source_sheet",
+            "type": "string"
+          },
+          {
+            "name": "indicator",
+            "type": "string"
+          },
+          {
+            "name": "unit",
+            "type": "string"
+          },
+          {
+            "name": "year",
+            "type": "integer"
+          },
+          {
+            "name": "owner",
+            "type": "string"
+          },
+          {
+            "name": "mgmt_category",
+            "type": "string"
+          },
+          {
+            "name": "forest_scope",
+            "type": "string"
+          },
+          {
+            "name": "species",
+            "type": "string"
+          },
+          {
+            "name": "land_category",
+            "type": "string"
+          },
+          {
+            "name": "harvest_group",
+            "type": "string"
+          },
+          {
+            "name": "harvest_type",
+            "type": "string"
+          },
+          {
+            "name": "age_class",
+            "type": "string"
+          },
+          {
+            "name": "county",
+            "type": "string"
+          },
+          {
+            "name": "dev_class",
+            "type": "string"
+          },
+          {
+            "name": "site_class",
+            "type": "string"
+          },
+          {
+            "name": "forest_type",
+            "type": "string"
+          },
+          {
+            "name": "site_type",
+            "type": "string"
+          },
+          {
+            "name": "naturalness",
+            "type": "string"
+          },
+          {
+            "name": "deadwood_type",
+            "type": "string"
+          },
+          {
+            "name": "period",
+            "type": "string"
+          },
+          {
+            "name": "value",
+            "type": "number"
+          },
+          {
+            "name": "rel_error_pct",
+            "type": "number"
+          },
+          {
+            "name": "provenance",
+            "type": "string"
+          },
+          {
+            "name": "method_version",
+            "type": "string"
+          }
+        ]
+      }
+    },
+    {
+      "name": "stand_age_2025",
+      "path": "../processed/stand_age_2025.csv",
+      "format": "csv",
+      "title": "Mean stand age, 2025",
+      "title_et": "Puistute keskmine vanus 2025",
+      "description": "Mean age (years) of stands by dominant species and owner group, for all stands and for managed stands. SMI 2025.",
+      "source_sheet": "7.",
+      "rows": 48,
+      "indicators": [
+        "stand_age"
+      ],
+      "schema": {
+        "fields": [
+          {
+            "name": "dataset",
+            "type": "string"
+          },
+          {
+            "name": "source_sheet",
+            "type": "string"
+          },
+          {
+            "name": "indicator",
+            "type": "string"
+          },
+          {
+            "name": "unit",
+            "type": "string"
+          },
+          {
+            "name": "year",
+            "type": "integer"
+          },
+          {
+            "name": "owner",
+            "type": "string"
+          },
+          {
+            "name": "mgmt_category",
+            "type": "string"
+          },
+          {
+            "name": "forest_scope",
+            "type": "string"
+          },
+          {
+            "name": "species",
+            "type": "string"
+          },
+          {
+            "name": "land_category",
+            "type": "string"
+          },
+          {
+            "name": "harvest_group",
+            "type": "string"
+          },
+          {
+            "name": "harvest_type",
+            "type": "string"
+          },
+          {
+            "name": "age_class",
+            "type": "string"
+          },
+          {
+            "name": "county",
+            "type": "string"
+          },
+          {
+            "name": "dev_class",
+            "type": "string"
+          },
+          {
+            "name": "site_class",
+            "type": "string"
+          },
+          {
+            "name": "forest_type",
+            "type": "string"
+          },
+          {
+            "name": "site_type",
+            "type": "string"
+          },
+          {
+            "name": "naturalness",
+            "type": "string"
+          },
+          {
+            "name": "deadwood_type",
+            "type": "string"
+          },
+          {
+            "name": "period",
+            "type": "string"
+          },
+          {
+            "name": "value",
+            "type": "number"
+          },
+          {
+            "name": "rel_error_pct",
+            "type": "number"
+          },
+          {
+            "name": "provenance",
+            "type": "string"
+          },
+          {
+            "name": "method_version",
+            "type": "string"
+          }
+        ]
+      }
+    },
+    {
+      "name": "site_index_2025",
+      "path": "../processed/site_index_2025.csv",
+      "format": "csv",
+      "title": "Mean site index of stands, 2025",
+      "title_et": "Puistute keskmine boniteet 2025",
+      "description": "Mean site index (boniteet; lower value = more productive site) of stands by dominant species and owner group, for all and managed stands. SMI 2025.",
+      "source_sheet": "8.",
+      "rows": 48,
+      "indicators": [
+        "site_index"
+      ],
+      "schema": {
+        "fields": [
+          {
+            "name": "dataset",
+            "type": "string"
+          },
+          {
+            "name": "source_sheet",
+            "type": "string"
+          },
+          {
+            "name": "indicator",
+            "type": "string"
+          },
+          {
+            "name": "unit",
+            "type": "string"
+          },
+          {
+            "name": "year",
+            "type": "integer"
+          },
+          {
+            "name": "owner",
+            "type": "string"
+          },
+          {
+            "name": "mgmt_category",
+            "type": "string"
+          },
+          {
+            "name": "forest_scope",
+            "type": "string"
+          },
+          {
+            "name": "species",
+            "type": "string"
+          },
+          {
+            "name": "land_category",
+            "type": "string"
+          },
+          {
+            "name": "harvest_group",
+            "type": "string"
+          },
+          {
+            "name": "harvest_type",
+            "type": "string"
+          },
+          {
+            "name": "age_class",
+            "type": "string"
+          },
+          {
+            "name": "county",
+            "type": "string"
+          },
+          {
+            "name": "dev_class",
+            "type": "string"
+          },
+          {
+            "name": "site_class",
+            "type": "string"
+          },
+          {
+            "name": "forest_type",
+            "type": "string"
+          },
+          {
+            "name": "site_type",
+            "type": "string"
+          },
+          {
+            "name": "naturalness",
+            "type": "string"
+          },
+          {
+            "name": "deadwood_type",
+            "type": "string"
+          },
+          {
+            "name": "period",
+            "type": "string"
+          },
+          {
+            "name": "value",
+            "type": "number"
+          },
+          {
+            "name": "rel_error_pct",
+            "type": "number"
+          },
+          {
+            "name": "provenance",
+            "type": "string"
+          },
+          {
+            "name": "method_version",
+            "type": "string"
+          }
+        ]
+      }
+    },
+    {
+      "name": "stocking_basal_area_2025",
+      "path": "../processed/stocking_basal_area_2025.csv",
+      "format": "csv",
+      "title": "Mean relative stocking and basal area, 2025",
+      "title_et": "Keskmine täius ja rinnaspindala 2025",
+      "description": "Mean relative stocking (täius, %) and basal area (m2/ha) of stands by dominant species and owner group. SMI 2025.",
+      "source_sheet": "9.",
+      "rows": 48,
+      "indicators": [
+        "basal_area",
+        "relative_stocking"
+      ],
+      "schema": {
+        "fields": [
+          {
+            "name": "dataset",
+            "type": "string"
+          },
+          {
+            "name": "source_sheet",
+            "type": "string"
+          },
+          {
+            "name": "indicator",
+            "type": "string"
+          },
+          {
+            "name": "unit",
+            "type": "string"
+          },
+          {
+            "name": "year",
+            "type": "integer"
+          },
+          {
+            "name": "owner",
+            "type": "string"
+          },
+          {
+            "name": "mgmt_category",
+            "type": "string"
+          },
+          {
+            "name": "forest_scope",
+            "type": "string"
+          },
+          {
+            "name": "species",
+            "type": "string"
+          },
+          {
+            "name": "land_category",
+            "type": "string"
+          },
+          {
+            "name": "harvest_group",
+            "type": "string"
+          },
+          {
+            "name": "harvest_type",
+            "type": "string"
+          },
+          {
+            "name": "age_class",
+            "type": "string"
+          },
+          {
+            "name": "county",
+            "type": "string"
+          },
+          {
+            "name": "dev_class",
+            "type": "string"
+          },
+          {
+            "name": "site_class",
+            "type": "string"
+          },
+          {
+            "name": "forest_type",
+            "type": "string"
+          },
+          {
+            "name": "site_type",
+            "type": "string"
+          },
+          {
+            "name": "naturalness",
+            "type": "string"
+          },
+          {
+            "name": "deadwood_type",
+            "type": "string"
+          },
+          {
+            "name": "period",
+            "type": "string"
+          },
+          {
+            "name": "value",
+            "type": "number"
+          },
+          {
+            "name": "rel_error_pct",
+            "type": "number"
+          },
+          {
+            "name": "provenance",
+            "type": "string"
+          },
+          {
+            "name": "method_version",
+            "type": "string"
+          }
+        ]
+      }
+    },
+    {
+      "name": "stock_per_ha_2025",
+      "path": "../processed/stock_per_ha_2025.csv",
+      "format": "csv",
+      "title": "Mean stock per hectare of stands, 2025",
+      "title_et": "Puistute keskmine hektaritagavara 2025",
+      "description": "Mean growing stock per hectare (m3/ha) of stands by dominant species and owner group. SMI 2025.",
+      "source_sheet": "10.",
+      "rows": 24,
+      "indicators": [
+        "stock_per_ha"
+      ],
+      "schema": {
+        "fields": [
+          {
+            "name": "dataset",
+            "type": "string"
+          },
+          {
+            "name": "source_sheet",
+            "type": "string"
+          },
+          {
+            "name": "indicator",
+            "type": "string"
+          },
+          {
+            "name": "unit",
+            "type": "string"
+          },
+          {
+            "name": "year",
+            "type": "integer"
+          },
+          {
+            "name": "owner",
+            "type": "string"
+          },
+          {
+            "name": "mgmt_category",
+            "type": "string"
+          },
+          {
+            "name": "forest_scope",
+            "type": "string"
+          },
+          {
+            "name": "species",
+            "type": "string"
+          },
+          {
+            "name": "land_category",
+            "type": "string"
+          },
+          {
+            "name": "harvest_group",
+            "type": "string"
+          },
+          {
+            "name": "harvest_type",
+            "type": "string"
+          },
+          {
+            "name": "age_class",
+            "type": "string"
+          },
+          {
+            "name": "county",
+            "type": "string"
+          },
+          {
+            "name": "dev_class",
+            "type": "string"
+          },
+          {
+            "name": "site_class",
+            "type": "string"
+          },
+          {
+            "name": "forest_type",
+            "type": "string"
+          },
+          {
+            "name": "site_type",
+            "type": "string"
+          },
+          {
+            "name": "naturalness",
+            "type": "string"
+          },
+          {
+            "name": "deadwood_type",
+            "type": "string"
+          },
+          {
+            "name": "period",
+            "type": "string"
+          },
+          {
+            "name": "value",
+            "type": "number"
+          },
+          {
+            "name": "rel_error_pct",
+            "type": "number"
+          },
+          {
+            "name": "provenance",
+            "type": "string"
+          },
+          {
+            "name": "method_version",
+            "type": "string"
+          }
+        ]
+      }
+    },
+    {
+      "name": "increment_2025",
+      "path": "../processed/increment_2025.csv",
+      "format": "csv",
+      "title": "Annual increment of forest land by dominant species, 2025",
+      "title_et": "Metsamaa tagavara juurdekasv enamuspuuliigiti 2025",
+      "description": "Annual growing stock increment (1000 m3/a) and increment per ha by dominant species and owner group. Model-based, without the University of Tartu mathematicians' supplement (source footnote), so not comparable with the series figures. SMI 2025.",
+      "source_sheet": "11.",
+      "rows": 72,
+      "indicators": [
+        "increment",
+        "increment_per_ha",
+        "share_increment"
+      ],
+      "schema": {
+        "fields": [
+          {
+            "name": "dataset",
+            "type": "string"
+          },
+          {
+            "name": "source_sheet",
+            "type": "string"
+          },
+          {
+            "name": "indicator",
+            "type": "string"
+          },
+          {
+            "name": "unit",
+            "type": "string"
+          },
+          {
+            "name": "year",
+            "type": "integer"
+          },
+          {
+            "name": "owner",
+            "type": "string"
+          },
+          {
+            "name": "mgmt_category",
+            "type": "string"
+          },
+          {
+            "name": "forest_scope",
+            "type": "string"
+          },
+          {
+            "name": "species",
+            "type": "string"
+          },
+          {
+            "name": "land_category",
+            "type": "string"
+          },
+          {
+            "name": "harvest_group",
+            "type": "string"
+          },
+          {
+            "name": "harvest_type",
+            "type": "string"
+          },
+          {
+            "name": "age_class",
+            "type": "string"
+          },
+          {
+            "name": "county",
+            "type": "string"
+          },
+          {
+            "name": "dev_class",
+            "type": "string"
+          },
+          {
+            "name": "site_class",
+            "type": "string"
+          },
+          {
+            "name": "forest_type",
+            "type": "string"
+          },
+          {
+            "name": "site_type",
+            "type": "string"
+          },
+          {
+            "name": "naturalness",
+            "type": "string"
+          },
+          {
+            "name": "deadwood_type",
+            "type": "string"
+          },
+          {
+            "name": "period",
+            "type": "string"
+          },
+          {
+            "name": "value",
+            "type": "number"
+          },
+          {
+            "name": "rel_error_pct",
+            "type": "number"
+          },
+          {
+            "name": "provenance",
+            "type": "string"
+          },
+          {
+            "name": "method_version",
+            "type": "string"
+          }
+        ]
+      }
+    },
+    {
+      "name": "stands_increment_2025",
+      "path": "../processed/stands_increment_2025.csv",
+      "format": "csv",
+      "title": "Stand area, growing stock and increment by dominant species, 2025",
+      "title_et": "Puistute pindala, tagavara ja juurdekasv enamuspuuliigiti 2025",
+      "description": "Area, growing stock and annual increment of stands by dominant species, for all and managed stands, by owner group. Increment is model-based without the University of Tartu supplement (source footnote). SMI 2025.",
+      "source_sheet": "12.",
+      "rows": 288,
+      "indicators": [
+        "area",
+        "growing_stock",
+        "increment",
+        "share",
+        "share_growing_stock",
+        "share_increment"
+      ],
+      "schema": {
+        "fields": [
+          {
+            "name": "dataset",
+            "type": "string"
+          },
+          {
+            "name": "source_sheet",
+            "type": "string"
+          },
+          {
+            "name": "indicator",
+            "type": "string"
+          },
+          {
+            "name": "unit",
+            "type": "string"
+          },
+          {
+            "name": "year",
+            "type": "integer"
+          },
+          {
+            "name": "owner",
+            "type": "string"
+          },
+          {
+            "name": "mgmt_category",
+            "type": "string"
+          },
+          {
+            "name": "forest_scope",
+            "type": "string"
+          },
+          {
+            "name": "species",
+            "type": "string"
+          },
+          {
+            "name": "land_category",
+            "type": "string"
+          },
+          {
+            "name": "harvest_group",
+            "type": "string"
+          },
+          {
+            "name": "harvest_type",
+            "type": "string"
+          },
+          {
+            "name": "age_class",
+            "type": "string"
+          },
+          {
+            "name": "county",
+            "type": "string"
+          },
+          {
+            "name": "dev_class",
+            "type": "string"
+          },
+          {
+            "name": "site_class",
+            "type": "string"
+          },
+          {
+            "name": "forest_type",
+            "type": "string"
+          },
+          {
+            "name": "site_type",
+            "type": "string"
+          },
+          {
+            "name": "naturalness",
+            "type": "string"
+          },
+          {
+            "name": "deadwood_type",
+            "type": "string"
+          },
+          {
+            "name": "period",
+            "type": "string"
+          },
+          {
+            "name": "value",
+            "type": "number"
+          },
+          {
+            "name": "rel_error_pct",
+            "type": "number"
+          },
+          {
+            "name": "provenance",
+            "type": "string"
+          },
+          {
+            "name": "method_version",
+            "type": "string"
+          }
+        ]
+      }
+    },
+    {
+      "name": "age_species_2025",
+      "path": "../processed/age_species_2025.csv",
+      "format": "csv",
+      "title": "Stand area by age class and dominant species, 2025",
+      "title_et": "Puistute jagunemine vanuseklassidesse enamuspuuliigiti 2025",
+      "description": "Stand area (1000 ha) by 10-year age class and dominant species, for all and managed stands, by owner group. SMI 2025.",
+      "source_sheet": "13.",
+      "rows": 1440,
+      "indicators": [
+        "area",
+        "share"
+      ],
+      "schema": {
+        "fields": [
+          {
+            "name": "dataset",
+            "type": "string"
+          },
+          {
+            "name": "source_sheet",
+            "type": "string"
+          },
+          {
+            "name": "indicator",
+            "type": "string"
+          },
+          {
+            "name": "unit",
+            "type": "string"
+          },
+          {
+            "name": "year",
+            "type": "integer"
+          },
+          {
+            "name": "owner",
+            "type": "string"
+          },
+          {
+            "name": "mgmt_category",
+            "type": "string"
+          },
+          {
+            "name": "forest_scope",
+            "type": "string"
+          },
+          {
+            "name": "species",
+            "type": "string"
+          },
+          {
+            "name": "land_category",
+            "type": "string"
+          },
+          {
+            "name": "harvest_group",
+            "type": "string"
+          },
+          {
+            "name": "harvest_type",
+            "type": "string"
+          },
+          {
+            "name": "age_class",
+            "type": "string"
+          },
+          {
+            "name": "county",
+            "type": "string"
+          },
+          {
+            "name": "dev_class",
+            "type": "string"
+          },
+          {
+            "name": "site_class",
+            "type": "string"
+          },
+          {
+            "name": "forest_type",
+            "type": "string"
+          },
+          {
+            "name": "site_type",
+            "type": "string"
+          },
+          {
+            "name": "naturalness",
+            "type": "string"
+          },
+          {
+            "name": "deadwood_type",
+            "type": "string"
+          },
+          {
+            "name": "period",
+            "type": "string"
+          },
+          {
+            "name": "value",
+            "type": "number"
+          },
+          {
+            "name": "rel_error_pct",
+            "type": "number"
+          },
+          {
+            "name": "provenance",
+            "type": "string"
+          },
+          {
+            "name": "method_version",
+            "type": "string"
+          }
+        ]
+      }
+    },
+    {
+      "name": "site_class_species_2025",
+      "path": "../processed/site_class_species_2025.csv",
+      "format": "csv",
+      "title": "Stand area by site class and dominant species, 2025",
+      "title_et": "Puistute jagunemine boniteediklassidesse enamuspuuliigiti 2025",
+      "description": "Stand area (1000 ha) by site class (boniteediklass) and dominant species, by owner group. SMI 2025.",
+      "source_sheet": "14.",
+      "rows": 384,
+      "indicators": [
+        "area",
+        "share"
+      ],
+      "schema": {
+        "fields": [
+          {
+            "name": "dataset",
+            "type": "string"
+          },
+          {
+            "name": "source_sheet",
+            "type": "string"
+          },
+          {
+            "name": "indicator",
+            "type": "string"
+          },
+          {
+            "name": "unit",
+            "type": "string"
+          },
+          {
+            "name": "year",
+            "type": "integer"
+          },
+          {
+            "name": "owner",
+            "type": "string"
+          },
+          {
+            "name": "mgmt_category",
+            "type": "string"
+          },
+          {
+            "name": "forest_scope",
+            "type": "string"
+          },
+          {
+            "name": "species",
+            "type": "string"
+          },
+          {
+            "name": "land_category",
+            "type": "string"
+          },
+          {
+            "name": "harvest_group",
+            "type": "string"
+          },
+          {
+            "name": "harvest_type",
+            "type": "string"
+          },
+          {
+            "name": "age_class",
+            "type": "string"
+          },
+          {
+            "name": "county",
+            "type": "string"
+          },
+          {
+            "name": "dev_class",
+            "type": "string"
+          },
+          {
+            "name": "site_class",
+            "type": "string"
+          },
+          {
+            "name": "forest_type",
+            "type": "string"
+          },
+          {
+            "name": "site_type",
+            "type": "string"
+          },
+          {
+            "name": "naturalness",
+            "type": "string"
+          },
+          {
+            "name": "deadwood_type",
+            "type": "string"
+          },
+          {
+            "name": "period",
+            "type": "string"
+          },
+          {
+            "name": "value",
+            "type": "number"
+          },
+          {
+            "name": "rel_error_pct",
+            "type": "number"
+          },
+          {
+            "name": "provenance",
+            "type": "string"
+          },
+          {
+            "name": "method_version",
+            "type": "string"
+          }
+        ]
+      }
+    },
+    {
+      "name": "stock_per_ha_age_2025",
+      "path": "../processed/stock_per_ha_age_2025.csv",
+      "format": "csv",
+      "title": "Stock per hectare by age class and dominant species, 2025",
+      "title_et": "Puistute hektaritagavara vanuseklassiti ja enamuspuuliigiti 2025",
+      "description": "Mean growing stock per hectare (m3/ha) of stands by 10-year age class and dominant species, for all and managed stands, by owner group. SMI 2025.",
+      "source_sheet": "15.",
+      "rows": 627,
+      "indicators": [
+        "stock_per_ha"
+      ],
+      "schema": {
+        "fields": [
+          {
+            "name": "dataset",
+            "type": "string"
+          },
+          {
+            "name": "source_sheet",
+            "type": "string"
+          },
+          {
+            "name": "indicator",
+            "type": "string"
+          },
+          {
+            "name": "unit",
+            "type": "string"
+          },
+          {
+            "name": "year",
+            "type": "integer"
+          },
+          {
+            "name": "owner",
+            "type": "string"
+          },
+          {
+            "name": "mgmt_category",
+            "type": "string"
+          },
+          {
+            "name": "forest_scope",
+            "type": "string"
+          },
+          {
+            "name": "species",
+            "type": "string"
+          },
+          {
+            "name": "land_category",
+            "type": "string"
+          },
+          {
+            "name": "harvest_group",
+            "type": "string"
+          },
+          {
+            "name": "harvest_type",
+            "type": "string"
+          },
+          {
+            "name": "age_class",
+            "type": "string"
+          },
+          {
+            "name": "county",
+            "type": "string"
+          },
+          {
+            "name": "dev_class",
+            "type": "string"
+          },
+          {
+            "name": "site_class",
+            "type": "string"
+          },
+          {
+            "name": "forest_type",
+            "type": "string"
+          },
+          {
+            "name": "site_type",
+            "type": "string"
+          },
+          {
+            "name": "naturalness",
+            "type": "string"
+          },
+          {
+            "name": "deadwood_type",
+            "type": "string"
+          },
+          {
+            "name": "period",
+            "type": "string"
+          },
+          {
+            "name": "value",
+            "type": "number"
+          },
+          {
+            "name": "rel_error_pct",
+            "type": "number"
+          },
+          {
+            "name": "provenance",
+            "type": "string"
+          },
+          {
+            "name": "method_version",
+            "type": "string"
+          }
+        ]
+      }
+    },
+    {
+      "name": "development_class_2025",
+      "path": "../processed/development_class_2025.csv",
+      "format": "csv",
+      "title": "Forest land area by development class and dominant species, 2025",
+      "title_et": "Metsamaa pindala jagunemine arenguklassidesse enamuspuuliigiti 2025",
+      "description": "Forest land area (1000 ha) by development class (open area, unclassified area, young stand, pole stand, middle-aged, maturing, mature) and dominant species, for all and managed forest land, by owner group. SMI 2025.",
+      "source_sheet": "16.",
+      "rows": 756,
+      "indicators": [
+        "area",
+        "share"
+      ],
+      "schema": {
+        "fields": [
+          {
+            "name": "dataset",
+            "type": "string"
+          },
+          {
+            "name": "source_sheet",
+            "type": "string"
+          },
+          {
+            "name": "indicator",
+            "type": "string"
+          },
+          {
+            "name": "unit",
+            "type": "string"
+          },
+          {
+            "name": "year",
+            "type": "integer"
+          },
+          {
+            "name": "owner",
+            "type": "string"
+          },
+          {
+            "name": "mgmt_category",
+            "type": "string"
+          },
+          {
+            "name": "forest_scope",
+            "type": "string"
+          },
+          {
+            "name": "species",
+            "type": "string"
+          },
+          {
+            "name": "land_category",
+            "type": "string"
+          },
+          {
+            "name": "harvest_group",
+            "type": "string"
+          },
+          {
+            "name": "harvest_type",
+            "type": "string"
+          },
+          {
+            "name": "age_class",
+            "type": "string"
+          },
+          {
+            "name": "county",
+            "type": "string"
+          },
+          {
+            "name": "dev_class",
+            "type": "string"
+          },
+          {
+            "name": "site_class",
+            "type": "string"
+          },
+          {
+            "name": "forest_type",
+            "type": "string"
+          },
+          {
+            "name": "site_type",
+            "type": "string"
+          },
+          {
+            "name": "naturalness",
+            "type": "string"
+          },
+          {
+            "name": "deadwood_type",
+            "type": "string"
+          },
+          {
+            "name": "period",
+            "type": "string"
+          },
+          {
+            "name": "value",
+            "type": "number"
+          },
+          {
+            "name": "rel_error_pct",
+            "type": "number"
+          },
+          {
+            "name": "provenance",
+            "type": "string"
+          },
+          {
+            "name": "method_version",
+            "type": "string"
+          }
+        ]
+      }
+    },
+    {
+      "name": "stock_per_ha_development_2025",
+      "path": "../processed/stock_per_ha_development_2025.csv",
+      "format": "csv",
+      "title": "Stock per hectare by development class and dominant species, 2025",
+      "title_et": "Metsamaa hektaritagavara arenguklassides ja enamuspuuliigiti 2025",
+      "description": "Mean growing stock per hectare (m3/ha) of forest land by development class and dominant species, for all and managed forest land, by owner group. SMI 2025.",
+      "source_sheet": "17.",
+      "rows": 373,
+      "indicators": [
+        "stock_per_ha"
+      ],
+      "schema": {
+        "fields": [
+          {
+            "name": "dataset",
+            "type": "string"
+          },
+          {
+            "name": "source_sheet",
+            "type": "string"
+          },
+          {
+            "name": "indicator",
+            "type": "string"
+          },
+          {
+            "name": "unit",
+            "type": "string"
+          },
+          {
+            "name": "year",
+            "type": "integer"
+          },
+          {
+            "name": "owner",
+            "type": "string"
+          },
+          {
+            "name": "mgmt_category",
+            "type": "string"
+          },
+          {
+            "name": "forest_scope",
+            "type": "string"
+          },
+          {
+            "name": "species",
+            "type": "string"
+          },
+          {
+            "name": "land_category",
+            "type": "string"
+          },
+          {
+            "name": "harvest_group",
+            "type": "string"
+          },
+          {
+            "name": "harvest_type",
+            "type": "string"
+          },
+          {
+            "name": "age_class",
+            "type": "string"
+          },
+          {
+            "name": "county",
+            "type": "string"
+          },
+          {
+            "name": "dev_class",
+            "type": "string"
+          },
+          {
+            "name": "site_class",
+            "type": "string"
+          },
+          {
+            "name": "forest_type",
+            "type": "string"
+          },
+          {
+            "name": "site_type",
+            "type": "string"
+          },
+          {
+            "name": "naturalness",
+            "type": "string"
+          },
+          {
+            "name": "deadwood_type",
+            "type": "string"
+          },
+          {
+            "name": "period",
+            "type": "string"
+          },
+          {
+            "name": "value",
+            "type": "number"
+          },
+          {
+            "name": "rel_error_pct",
+            "type": "number"
+          },
+          {
+            "name": "provenance",
+            "type": "string"
+          },
+          {
+            "name": "method_version",
+            "type": "string"
+          }
+        ]
+      }
+    },
+    {
+      "name": "forest_types_2025",
+      "path": "../processed/forest_types_2025.csv",
+      "format": "csv",
+      "title": "Forest land by forest site type (KKT), 2025",
+      "title_et": "Metsamaa tüpoloogiline jagunemine (kasvukohatüübid) 2025",
+      "description": "Forest land area (1000 ha) by forest type group and forest site type (KKT code), with group subtotals ('total'), for all and managed forests, by owner group. SMI 2025.",
+      "source_sheet": "18.",
+      "rows": 444,
+      "indicators": [
+        "area",
+        "share"
+      ],
+      "schema": {
+        "fields": [
+          {
+            "name": "dataset",
+            "type": "string"
+          },
+          {
+            "name": "source_sheet",
+            "type": "string"
+          },
+          {
+            "name": "indicator",
+            "type": "string"
+          },
+          {
+            "name": "unit",
+            "type": "string"
+          },
+          {
+            "name": "year",
+            "type": "integer"
+          },
+          {
+            "name": "owner",
+            "type": "string"
+          },
+          {
+            "name": "mgmt_category",
+            "type": "string"
+          },
+          {
+            "name": "forest_scope",
+            "type": "string"
+          },
+          {
+            "name": "species",
+            "type": "string"
+          },
+          {
+            "name": "land_category",
+            "type": "string"
+          },
+          {
+            "name": "harvest_group",
+            "type": "string"
+          },
+          {
+            "name": "harvest_type",
+            "type": "string"
+          },
+          {
+            "name": "age_class",
+            "type": "string"
+          },
+          {
+            "name": "county",
+            "type": "string"
+          },
+          {
+            "name": "dev_class",
+            "type": "string"
+          },
+          {
+            "name": "site_class",
+            "type": "string"
+          },
+          {
+            "name": "forest_type",
+            "type": "string"
+          },
+          {
+            "name": "site_type",
+            "type": "string"
+          },
+          {
+            "name": "naturalness",
+            "type": "string"
+          },
+          {
+            "name": "deadwood_type",
+            "type": "string"
+          },
+          {
+            "name": "period",
+            "type": "string"
+          },
+          {
+            "name": "value",
+            "type": "number"
+          },
+          {
+            "name": "rel_error_pct",
+            "type": "number"
+          },
+          {
+            "name": "provenance",
+            "type": "string"
+          },
+          {
+            "name": "method_version",
+            "type": "string"
+          }
+        ]
+      }
+    },
+    {
+      "name": "tree_species_stock_2025",
+      "path": "../processed/tree_species_stock_2025.csv",
+      "format": "csv",
+      "title": "Growing stock by tree species and dead wood stock, 2025",
+      "title_et": "Puuliikide tagavara metsamaal 2025",
+      "description": "Growing stock of living trees (1000 m3) by tree species, and the stock of dead wood (standing dry trees, broken and downed trees). Shares are of living growing stock. SMI 2025.",
+      "source_sheet": "19.",
+      "rows": 141,
+      "indicators": [
+        "deadwood_per_ha",
+        "deadwood_stock",
+        "growing_stock",
+        "share_growing_stock",
+        "stock_per_ha"
+      ],
+      "schema": {
+        "fields": [
+          {
+            "name": "dataset",
+            "type": "string"
+          },
+          {
+            "name": "source_sheet",
+            "type": "string"
+          },
+          {
+            "name": "indicator",
+            "type": "string"
+          },
+          {
+            "name": "unit",
+            "type": "string"
+          },
+          {
+            "name": "year",
+            "type": "integer"
+          },
+          {
+            "name": "owner",
+            "type": "string"
+          },
+          {
+            "name": "mgmt_category",
+            "type": "string"
+          },
+          {
+            "name": "forest_scope",
+            "type": "string"
+          },
+          {
+            "name": "species",
+            "type": "string"
+          },
+          {
+            "name": "land_category",
+            "type": "string"
+          },
+          {
+            "name": "harvest_group",
+            "type": "string"
+          },
+          {
+            "name": "harvest_type",
+            "type": "string"
+          },
+          {
+            "name": "age_class",
+            "type": "string"
+          },
+          {
+            "name": "county",
+            "type": "string"
+          },
+          {
+            "name": "dev_class",
+            "type": "string"
+          },
+          {
+            "name": "site_class",
+            "type": "string"
+          },
+          {
+            "name": "forest_type",
+            "type": "string"
+          },
+          {
+            "name": "site_type",
+            "type": "string"
+          },
+          {
+            "name": "naturalness",
+            "type": "string"
+          },
+          {
+            "name": "deadwood_type",
+            "type": "string"
+          },
+          {
+            "name": "period",
+            "type": "string"
+          },
+          {
+            "name": "value",
+            "type": "number"
+          },
+          {
+            "name": "rel_error_pct",
+            "type": "number"
+          },
+          {
+            "name": "provenance",
+            "type": "string"
+          },
+          {
+            "name": "method_version",
+            "type": "string"
+          }
+        ]
+      }
+    },
+    {
+      "name": "deadwood_species_2025",
+      "path": "../processed/deadwood_species_2025.csv",
+      "format": "csv",
+      "title": "Dead wood stock by dominant species, 2025",
+      "title_et": "Surnud metsa tagavara metsamaal puuliikide lõikes 2025",
+      "description": "Dead wood stock (1000 m3) of standing dry trees and downed trees by species, with the share of the type's total, and decayed wood (kõdupuit) for the whole forest. SMI 2025.",
+      "source_sheet": "20.",
+      "rows": 102,
+      "indicators": [
+        "deadwood_per_ha",
+        "deadwood_stock",
+        "share_deadwood"
+      ],
+      "schema": {
+        "fields": [
+          {
+            "name": "dataset",
+            "type": "string"
+          },
+          {
+            "name": "source_sheet",
+            "type": "string"
+          },
+          {
+            "name": "indicator",
+            "type": "string"
+          },
+          {
+            "name": "unit",
+            "type": "string"
+          },
+          {
+            "name": "year",
+            "type": "integer"
+          },
+          {
+            "name": "owner",
+            "type": "string"
+          },
+          {
+            "name": "mgmt_category",
+            "type": "string"
+          },
+          {
+            "name": "forest_scope",
+            "type": "string"
+          },
+          {
+            "name": "species",
+            "type": "string"
+          },
+          {
+            "name": "land_category",
+            "type": "string"
+          },
+          {
+            "name": "harvest_group",
+            "type": "string"
+          },
+          {
+            "name": "harvest_type",
+            "type": "string"
+          },
+          {
+            "name": "age_class",
+            "type": "string"
+          },
+          {
+            "name": "county",
+            "type": "string"
+          },
+          {
+            "name": "dev_class",
+            "type": "string"
+          },
+          {
+            "name": "site_class",
+            "type": "string"
+          },
+          {
+            "name": "forest_type",
+            "type": "string"
+          },
+          {
+            "name": "site_type",
+            "type": "string"
+          },
+          {
+            "name": "naturalness",
+            "type": "string"
+          },
+          {
+            "name": "deadwood_type",
+            "type": "string"
+          },
+          {
+            "name": "period",
+            "type": "string"
+          },
+          {
+            "name": "value",
+            "type": "number"
+          },
+          {
+            "name": "rel_error_pct",
+            "type": "number"
+          },
+          {
+            "name": "provenance",
+            "type": "string"
+          },
+          {
+            "name": "method_version",
+            "type": "string"
+          }
+        ]
+      }
+    },
+    {
+      "name": "damaged_forest_2025",
+      "path": "../processed/damaged_forest_2025.csv",
+      "format": "csv",
+      "title": "Damaged forest land area by dominant species, 2025",
+      "title_et": "Kahjustatud metsamaa pindala enamuspuuliigi järgi 2025",
+      "description": "Area (1000 ha) of forest land with recorded damage, by dominant species and owner group, with relative error and share. SMI 2025.",
+      "source_sheet": "21.",
+      "rows": 48,
+      "indicators": [
+        "area",
+        "share"
+      ],
+      "schema": {
+        "fields": [
+          {
+            "name": "dataset",
+            "type": "string"
+          },
+          {
+            "name": "source_sheet",
+            "type": "string"
+          },
+          {
+            "name": "indicator",
+            "type": "string"
+          },
+          {
+            "name": "unit",
+            "type": "string"
+          },
+          {
+            "name": "year",
+            "type": "integer"
+          },
+          {
+            "name": "owner",
+            "type": "string"
+          },
+          {
+            "name": "mgmt_category",
+            "type": "string"
+          },
+          {
+            "name": "forest_scope",
+            "type": "string"
+          },
+          {
+            "name": "species",
+            "type": "string"
+          },
+          {
+            "name": "land_category",
+            "type": "string"
+          },
+          {
+            "name": "harvest_group",
+            "type": "string"
+          },
+          {
+            "name": "harvest_type",
+            "type": "string"
+          },
+          {
+            "name": "age_class",
+            "type": "string"
+          },
+          {
+            "name": "county",
+            "type": "string"
+          },
+          {
+            "name": "dev_class",
+            "type": "string"
+          },
+          {
+            "name": "site_class",
+            "type": "string"
+          },
+          {
+            "name": "forest_type",
+            "type": "string"
+          },
+          {
+            "name": "site_type",
+            "type": "string"
+          },
+          {
+            "name": "naturalness",
+            "type": "string"
+          },
+          {
+            "name": "deadwood_type",
+            "type": "string"
+          },
+          {
+            "name": "period",
+            "type": "string"
+          },
+          {
+            "name": "value",
+            "type": "number"
+          },
+          {
+            "name": "rel_error_pct",
+            "type": "number"
+          },
+          {
+            "name": "provenance",
+            "type": "string"
+          },
+          {
+            "name": "method_version",
+            "type": "string"
+          }
+        ]
+      }
+    },
+    {
+      "name": "harvest_2024",
+      "path": "../processed/harvest_2024.csv",
+      "format": "csv",
+      "title": "Cuttings on forest land, 2024",
+      "title_et": "2024. a raiete maht metsamaal",
+      "description": "Area, volume (incl. dead trees), share and removal per hectare by cutting group and type, by owner group. Cutting year 2024.",
+      "source_sheet": "22.",
+      "rows": 197,
+      "indicators": [
+        "harvest_area",
+        "harvest_removal_per_ha",
+        "harvest_volume",
+        "harvest_volume_dead",
+        "share",
+        "share_volume"
+      ],
+      "schema": {
+        "fields": [
+          {
+            "name": "dataset",
+            "type": "string"
+          },
+          {
+            "name": "source_sheet",
+            "type": "string"
+          },
+          {
+            "name": "indicator",
+            "type": "string"
+          },
+          {
+            "name": "unit",
+            "type": "string"
+          },
+          {
+            "name": "year",
+            "type": "integer"
+          },
+          {
+            "name": "owner",
+            "type": "string"
+          },
+          {
+            "name": "mgmt_category",
+            "type": "string"
+          },
+          {
+            "name": "forest_scope",
+            "type": "string"
+          },
+          {
+            "name": "species",
+            "type": "string"
+          },
+          {
+            "name": "land_category",
+            "type": "string"
+          },
+          {
+            "name": "harvest_group",
+            "type": "string"
+          },
+          {
+            "name": "harvest_type",
+            "type": "string"
+          },
+          {
+            "name": "age_class",
+            "type": "string"
+          },
+          {
+            "name": "county",
+            "type": "string"
+          },
+          {
+            "name": "dev_class",
+            "type": "string"
+          },
+          {
+            "name": "site_class",
+            "type": "string"
+          },
+          {
+            "name": "forest_type",
+            "type": "string"
+          },
+          {
+            "name": "site_type",
+            "type": "string"
+          },
+          {
+            "name": "naturalness",
+            "type": "string"
+          },
+          {
+            "name": "deadwood_type",
+            "type": "string"
+          },
+          {
+            "name": "period",
+            "type": "string"
+          },
+          {
+            "name": "value",
+            "type": "number"
+          },
+          {
+            "name": "rel_error_pct",
+            "type": "number"
+          },
+          {
+            "name": "provenance",
+            "type": "string"
+          },
+          {
+            "name": "method_version",
+            "type": "string"
+          }
+        ]
+      }
+    },
+    {
+      "name": "harvest_5y_mean",
+      "path": "../processed/harvest_5y_mean.csv",
+      "format": "csv",
+      "title": "Cuttings on forest land, five-year mean",
+      "title_et": "Viie aasta keskmine raiete maht metsamaal",
+      "description": "As harvest_2024, as a five-year mean. The workbook does not state the years; `year` holds 2024 and `period` is 'mean_5y' (to be confirmed with the publisher).",
+      "source_sheet": "23.",
+      "rows": 197,
+      "indicators": [
+        "harvest_area",
+        "harvest_removal_per_ha",
+        "harvest_volume",
+        "harvest_volume_dead",
+        "share",
+        "share_volume"
+      ],
+      "schema": {
+        "fields": [
+          {
+            "name": "dataset",
+            "type": "string"
+          },
+          {
+            "name": "source_sheet",
+            "type": "string"
+          },
+          {
+            "name": "indicator",
+            "type": "string"
+          },
+          {
+            "name": "unit",
+            "type": "string"
+          },
+          {
+            "name": "year",
+            "type": "integer"
+          },
+          {
+            "name": "owner",
+            "type": "string"
+          },
+          {
+            "name": "mgmt_category",
+            "type": "string"
+          },
+          {
+            "name": "forest_scope",
+            "type": "string"
+          },
+          {
+            "name": "species",
+            "type": "string"
+          },
+          {
+            "name": "land_category",
+            "type": "string"
+          },
+          {
+            "name": "harvest_group",
+            "type": "string"
+          },
+          {
+            "name": "harvest_type",
+            "type": "string"
+          },
+          {
+            "name": "age_class",
+            "type": "string"
+          },
+          {
+            "name": "county",
+            "type": "string"
+          },
+          {
+            "name": "dev_class",
+            "type": "string"
+          },
+          {
+            "name": "site_class",
+            "type": "string"
+          },
+          {
+            "name": "forest_type",
+            "type": "string"
+          },
+          {
+            "name": "site_type",
+            "type": "string"
+          },
+          {
+            "name": "naturalness",
+            "type": "string"
+          },
+          {
+            "name": "deadwood_type",
+            "type": "string"
+          },
+          {
+            "name": "period",
             "type": "string"
           },
           {

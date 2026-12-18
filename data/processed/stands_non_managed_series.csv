@@ -1,649 +1,649 @@
-dataset,source_sheet,indicator,unit,year,owner,mgmt_category,forest_scope,species,land_category,harvest_group,harvest_type,age_class,county,value,rel_error_pct,provenance,method_version
-stands_non_managed_series,30.,area,1000 ha,1999,all,non_managed,stands,aspen,,,,,,12.564198608522,,smi_estimate,SMI 2025
-stands_non_managed_series,30.,area,1000 ha,1999,all,non_managed,stands,birch,,,,,,47.6427558035912,,smi_estimate,SMI 2025
-stands_non_managed_series,30.,area,1000 ha,1999,all,non_managed,stands,black_alder,,,,,,13.0717922323062,,smi_estimate,SMI 2025
-stands_non_managed_series,30.,area,1000 ha,1999,all,non_managed,stands,grey_alder,,,,,,1.78582950222037,,smi_estimate,SMI 2025
-stands_non_managed_series,30.,area,1000 ha,1999,all,non_managed,stands,other,,,,,,5.71099936750998,,smi_estimate,SMI 2025
-stands_non_managed_series,30.,area,1000 ha,1999,all,non_managed,stands,pine,,,,,,105.440696462501,,smi_estimate,SMI 2025
-stands_non_managed_series,30.,area,1000 ha,1999,all,non_managed,stands,spruce,,,,,,16.4436804788715,,smi_estimate,SMI 2025
-stands_non_managed_series,30.,area,1000 ha,1999,all,non_managed,stands,total,,,,,,202.65995245552222,,smi_estimate,SMI 2025
-stands_non_managed_series,30.,area,1000 ha,2000,all,non_managed,stands,aspen,,,,,,8.9693203357006,,smi_estimate,SMI 2025
-stands_non_managed_series,30.,area,1000 ha,2000,all,non_managed,stands,birch,,,,,,53.353385376142,,smi_estimate,SMI 2025
-stands_non_managed_series,30.,area,1000 ha,2000,all,non_managed,stands,black_alder,,,,,,7.20690494798753,,smi_estimate,SMI 2025
-stands_non_managed_series,30.,area,1000 ha,2000,all,non_managed,stands,grey_alder,,,,,,3.36170126182059,,smi_estimate,SMI 2025
-stands_non_managed_series,30.,area,1000 ha,2000,all,non_managed,stands,other,,,,,,5.04524268883159,,smi_estimate,SMI 2025
-stands_non_managed_series,30.,area,1000 ha,2000,all,non_managed,stands,pine,,,,,,104.080385583235,,smi_estimate,SMI 2025
-stands_non_managed_series,30.,area,1000 ha,2000,all,non_managed,stands,spruce,,,,,,19.3101058089819,,smi_estimate,SMI 2025
-stands_non_managed_series,30.,area,1000 ha,2000,all,non_managed,stands,total,,,,,,201.32704600269923,,smi_estimate,SMI 2025
-stands_non_managed_series,30.,area,1000 ha,2001,all,non_managed,stands,aspen,,,,,,7.60021740273148,,smi_estimate,SMI 2025
-stands_non_managed_series,30.,area,1000 ha,2001,all,non_managed,stands,birch,,,,,,41.7173623610194,,smi_estimate,SMI 2025
-stands_non_managed_series,30.,area,1000 ha,2001,all,non_managed,stands,black_alder,,,,,,5.18341515578333,,smi_estimate,SMI 2025
-stands_non_managed_series,30.,area,1000 ha,2001,all,non_managed,stands,grey_alder,,,,,,4.48787140255205,,smi_estimate,SMI 2025
-stands_non_managed_series,30.,area,1000 ha,2001,all,non_managed,stands,other,,,,,,4.48906848748204,,smi_estimate,SMI 2025
-stands_non_managed_series,30.,area,1000 ha,2001,all,non_managed,stands,pine,,,,,,102.481131545248,,smi_estimate,SMI 2025
-stands_non_managed_series,30.,area,1000 ha,2001,all,non_managed,stands,spruce,,,,,,16.6269485440726,,smi_estimate,SMI 2025
-stands_non_managed_series,30.,area,1000 ha,2001,all,non_managed,stands,total,,,,,,182.58601489888892,,smi_estimate,SMI 2025
-stands_non_managed_series,30.,area,1000 ha,2002,all,non_managed,stands,aspen,,,,,,6.6079790917786,,smi_estimate,SMI 2025
-stands_non_managed_series,30.,area,1000 ha,2002,all,non_managed,stands,birch,,,,,,41.6089810561174,,smi_estimate,SMI 2025
-stands_non_managed_series,30.,area,1000 ha,2002,all,non_managed,stands,black_alder,,,,,,4.12475675046416,,smi_estimate,SMI 2025
-stands_non_managed_series,30.,area,1000 ha,2002,all,non_managed,stands,grey_alder,,,,,,4.16382173217473,,smi_estimate,SMI 2025
-stands_non_managed_series,30.,area,1000 ha,2002,all,non_managed,stands,other,,,,,,4.72000489750949,,smi_estimate,SMI 2025
-stands_non_managed_series,30.,area,1000 ha,2002,all,non_managed,stands,pine,,,,,,102.039453641544,,smi_estimate,SMI 2025
-stands_non_managed_series,30.,area,1000 ha,2002,all,non_managed,stands,spruce,,,,,,17.893399742785,,smi_estimate,SMI 2025
-stands_non_managed_series,30.,area,1000 ha,2002,all,non_managed,stands,total,,,,,,181.15839691237338,,smi_estimate,SMI 2025
-stands_non_managed_series,30.,area,1000 ha,2003,all,non_managed,stands,aspen,,,,,,5.65127583457021,,smi_estimate,SMI 2025
-stands_non_managed_series,30.,area,1000 ha,2003,all,non_managed,stands,birch,,,,,,45.2837830684404,,smi_estimate,SMI 2025
-stands_non_managed_series,30.,area,1000 ha,2003,all,non_managed,stands,black_alder,,,,,,4.74816340909829,,smi_estimate,SMI 2025
-stands_non_managed_series,30.,area,1000 ha,2003,all,non_managed,stands,grey_alder,,,,,,3.94206492814287,,smi_estimate,SMI 2025
-stands_non_managed_series,30.,area,1000 ha,2003,all,non_managed,stands,other,,,,,,4.81893605636242,,smi_estimate,SMI 2025
-stands_non_managed_series,30.,area,1000 ha,2003,all,non_managed,stands,pine,,,,,,105.803683883301,,smi_estimate,SMI 2025
-stands_non_managed_series,30.,area,1000 ha,2003,all,non_managed,stands,spruce,,,,,,18.8892874579842,,smi_estimate,SMI 2025
-stands_non_managed_series,30.,area,1000 ha,2003,all,non_managed,stands,total,,,,,,189.1371946378994,,smi_estimate,SMI 2025
-stands_non_managed_series,30.,area,1000 ha,2004,all,non_managed,stands,aspen,,,,,,5.35193630593122,,smi_estimate,SMI 2025
-stands_non_managed_series,30.,area,1000 ha,2004,all,non_managed,stands,birch,,,,,,48.8690080069579,,smi_estimate,SMI 2025
-stands_non_managed_series,30.,area,1000 ha,2004,all,non_managed,stands,black_alder,,,,,,7.48343985609404,,smi_estimate,SMI 2025
-stands_non_managed_series,30.,area,1000 ha,2004,all,non_managed,stands,grey_alder,,,,,,4.84121277633567,,smi_estimate,SMI 2025
-stands_non_managed_series,30.,area,1000 ha,2004,all,non_managed,stands,other,,,,,,4.74770457665099,,smi_estimate,SMI 2025
-stands_non_managed_series,30.,area,1000 ha,2004,all,non_managed,stands,pine,,,,,,112.850714998033,,smi_estimate,SMI 2025
-stands_non_managed_series,30.,area,1000 ha,2004,all,non_managed,stands,spruce,,,,,,23.6234773691726,,smi_estimate,SMI 2025
-stands_non_managed_series,30.,area,1000 ha,2004,all,non_managed,stands,total,,,,,,207.76749388917543,,smi_estimate,SMI 2025
-stands_non_managed_series,30.,area,1000 ha,2005,all,non_managed,stands,aspen,,,,,,5.08526312190982,,smi_estimate,SMI 2025
-stands_non_managed_series,30.,area,1000 ha,2005,all,non_managed,stands,birch,,,,,,53.7763920324326,,smi_estimate,SMI 2025
-stands_non_managed_series,30.,area,1000 ha,2005,all,non_managed,stands,black_alder,,,,,,8.17602638719085,,smi_estimate,SMI 2025
-stands_non_managed_series,30.,area,1000 ha,2005,all,non_managed,stands,grey_alder,,,,,,5.00693264739135,,smi_estimate,SMI 2025
-stands_non_managed_series,30.,area,1000 ha,2005,all,non_managed,stands,other,,,,,,3.84601347881196,,smi_estimate,SMI 2025
-stands_non_managed_series,30.,area,1000 ha,2005,all,non_managed,stands,pine,,,,,,114.395077077829,,smi_estimate,SMI 2025
-stands_non_managed_series,30.,area,1000 ha,2005,all,non_managed,stands,spruce,,,,,,24.7973428385725,,smi_estimate,SMI 2025
-stands_non_managed_series,30.,area,1000 ha,2005,all,non_managed,stands,total,,,,,,215.0830475841381,,smi_estimate,SMI 2025
-stands_non_managed_series,30.,area,1000 ha,2006,all,non_managed,stands,aspen,,,,,,5.34399138257887,,smi_estimate,SMI 2025
-stands_non_managed_series,30.,area,1000 ha,2006,all,non_managed,stands,birch,,,,,,55.8530803480166,,smi_estimate,SMI 2025
-stands_non_managed_series,30.,area,1000 ha,2006,all,non_managed,stands,black_alder,,,,,,8.65354460373632,,smi_estimate,SMI 2025
-stands_non_managed_series,30.,area,1000 ha,2006,all,non_managed,stands,grey_alder,,,,,,4.63369745628468,,smi_estimate,SMI 2025
-stands_non_managed_series,30.,area,1000 ha,2006,all,non_managed,stands,other,,,,,,3.32922360888925,,smi_estimate,SMI 2025
-stands_non_managed_series,30.,area,1000 ha,2006,all,non_managed,stands,pine,,,,,,112.535064124471,,smi_estimate,SMI 2025
-stands_non_managed_series,30.,area,1000 ha,2006,all,non_managed,stands,spruce,,,,,,24.6625559854108,,smi_estimate,SMI 2025
-stands_non_managed_series,30.,area,1000 ha,2006,all,non_managed,stands,total,,,,,,215.01115750938752,,smi_estimate,SMI 2025
-stands_non_managed_series,30.,area,1000 ha,2007,all,non_managed,stands,aspen,,,,,,6.67547797635792,,smi_estimate,SMI 2025
-stands_non_managed_series,30.,area,1000 ha,2007,all,non_managed,stands,birch,,,,,,60.3794382960001,,smi_estimate,SMI 2025
-stands_non_managed_series,30.,area,1000 ha,2007,all,non_managed,stands,black_alder,,,,,,9.85481911408933,,smi_estimate,SMI 2025
-stands_non_managed_series,30.,area,1000 ha,2007,all,non_managed,stands,grey_alder,,,,,,4.60706934718864,,smi_estimate,SMI 2025
-stands_non_managed_series,30.,area,1000 ha,2007,all,non_managed,stands,other,,,,,,3.51859234539656,,smi_estimate,SMI 2025
-stands_non_managed_series,30.,area,1000 ha,2007,all,non_managed,stands,pine,,,,,,114.270486138621,,smi_estimate,SMI 2025
-stands_non_managed_series,30.,area,1000 ha,2007,all,non_managed,stands,spruce,,,,,,23.1381791959152,,smi_estimate,SMI 2025
-stands_non_managed_series,30.,area,1000 ha,2007,all,non_managed,stands,total,,,,,,222.44406241356873,,smi_estimate,SMI 2025
-stands_non_managed_series,30.,area,1000 ha,2008,all,non_managed,stands,aspen,,,,,,7.09995841060418,,smi_estimate,SMI 2025
-stands_non_managed_series,30.,area,1000 ha,2008,all,non_managed,stands,birch,,,,,,58.0277989994621,,smi_estimate,SMI 2025
-stands_non_managed_series,30.,area,1000 ha,2008,all,non_managed,stands,black_alder,,,,,,9.86521152228291,,smi_estimate,SMI 2025
-stands_non_managed_series,30.,area,1000 ha,2008,all,non_managed,stands,grey_alder,,,,,,4.15192884330772,,smi_estimate,SMI 2025
-stands_non_managed_series,30.,area,1000 ha,2008,all,non_managed,stands,other,,,,,,3.1048620770043,,smi_estimate,SMI 2025
-stands_non_managed_series,30.,area,1000 ha,2008,all,non_managed,stands,pine,,,,,,113.340437783612,,smi_estimate,SMI 2025
-stands_non_managed_series,30.,area,1000 ha,2008,all,non_managed,stands,spruce,,,,,,22.6902870586289,,smi_estimate,SMI 2025
-stands_non_managed_series,30.,area,1000 ha,2008,all,non_managed,stands,total,,,,,,218.28048469490216,,smi_estimate,SMI 2025
-stands_non_managed_series,30.,area,1000 ha,2009,all,non_managed,stands,aspen,,,,,,7.48780278571346,,smi_estimate,SMI 2025
-stands_non_managed_series,30.,area,1000 ha,2009,all,non_managed,stands,birch,,,,,,61.1843254075101,,smi_estimate,SMI 2025
-stands_non_managed_series,30.,area,1000 ha,2009,all,non_managed,stands,black_alder,,,,,,8.26713169300969,,smi_estimate,SMI 2025
-stands_non_managed_series,30.,area,1000 ha,2009,all,non_managed,stands,grey_alder,,,,,,3.66117851705959,,smi_estimate,SMI 2025
-stands_non_managed_series,30.,area,1000 ha,2009,all,non_managed,stands,other,,,,,,2.46894208621295,,smi_estimate,SMI 2025
-stands_non_managed_series,30.,area,1000 ha,2009,all,non_managed,stands,pine,,,,,,113.470816964921,,smi_estimate,SMI 2025
-stands_non_managed_series,30.,area,1000 ha,2009,all,non_managed,stands,spruce,,,,,,20.5390775939689,,smi_estimate,SMI 2025
-stands_non_managed_series,30.,area,1000 ha,2009,all,non_managed,stands,total,,,,,,217.07927504839571,,smi_estimate,SMI 2025
-stands_non_managed_series,30.,area,1000 ha,2010,all,non_managed,stands,aspen,,,,,,8.09215928089887,,smi_estimate,SMI 2025
-stands_non_managed_series,30.,area,1000 ha,2010,all,non_managed,stands,birch,,,,,,57.4238094711986,,smi_estimate,SMI 2025
-stands_non_managed_series,30.,area,1000 ha,2010,all,non_managed,stands,black_alder,,,,,,7.83261518622848,,smi_estimate,SMI 2025
-stands_non_managed_series,30.,area,1000 ha,2010,all,non_managed,stands,grey_alder,,,,,,3.23764354758087,,smi_estimate,SMI 2025
-stands_non_managed_series,30.,area,1000 ha,2010,all,non_managed,stands,other,,,,,,2.46305562176537,,smi_estimate,SMI 2025
-stands_non_managed_series,30.,area,1000 ha,2010,all,non_managed,stands,pine,,,,,,109.510434983798,,smi_estimate,SMI 2025
-stands_non_managed_series,30.,area,1000 ha,2010,all,non_managed,stands,spruce,,,,,,19.7994770215722,,smi_estimate,SMI 2025
-stands_non_managed_series,30.,area,1000 ha,2010,all,non_managed,stands,total,,,,,,208.3591951130424,,smi_estimate,SMI 2025
-stands_non_managed_series,30.,area,1000 ha,2011,all,non_managed,stands,aspen,,,,,,9.09379335815072,,smi_estimate,SMI 2025
-stands_non_managed_series,30.,area,1000 ha,2011,all,non_managed,stands,birch,,,,,,62.8519950443612,,smi_estimate,SMI 2025
-stands_non_managed_series,30.,area,1000 ha,2011,all,non_managed,stands,black_alder,,,,,,8.45963029234058,,smi_estimate,SMI 2025
-stands_non_managed_series,30.,area,1000 ha,2011,all,non_managed,stands,grey_alder,,,,,,3.10191839595441,,smi_estimate,SMI 2025
-stands_non_managed_series,30.,area,1000 ha,2011,all,non_managed,stands,other,,,,,,3.50206016220825,,smi_estimate,SMI 2025
-stands_non_managed_series,30.,area,1000 ha,2011,all,non_managed,stands,pine,,,,,,114.170020925754,,smi_estimate,SMI 2025
-stands_non_managed_series,30.,area,1000 ha,2011,all,non_managed,stands,spruce,,,,,,21.9028745856074,,smi_estimate,SMI 2025
-stands_non_managed_series,30.,area,1000 ha,2011,all,non_managed,stands,total,,,,,,223.08229276437655,,smi_estimate,SMI 2025
-stands_non_managed_series,30.,area,1000 ha,2012,all,non_managed,stands,aspen,,,,,,8.71150719617681,,smi_estimate,SMI 2025
-stands_non_managed_series,30.,area,1000 ha,2012,all,non_managed,stands,birch,,,,,,64.5090603565951,,smi_estimate,SMI 2025
-stands_non_managed_series,30.,area,1000 ha,2012,all,non_managed,stands,black_alder,,,,,,10.5250977696396,,smi_estimate,SMI 2025
-stands_non_managed_series,30.,area,1000 ha,2012,all,non_managed,stands,grey_alder,,,,,,3.3232489567159,,smi_estimate,SMI 2025
-stands_non_managed_series,30.,area,1000 ha,2012,all,non_managed,stands,other,,,,,,3.51667361146578,,smi_estimate,SMI 2025
-stands_non_managed_series,30.,area,1000 ha,2012,all,non_managed,stands,pine,,,,,,122.066857062232,,smi_estimate,SMI 2025
-stands_non_managed_series,30.,area,1000 ha,2012,all,non_managed,stands,spruce,,,,,,26.2250239883989,,smi_estimate,SMI 2025
-stands_non_managed_series,30.,area,1000 ha,2012,all,non_managed,stands,total,,,,,,238.8774689412241,,smi_estimate,SMI 2025
-stands_non_managed_series,30.,area,1000 ha,2013,all,non_managed,stands,aspen,,,,,,9.96296347954923,,smi_estimate,SMI 2025
-stands_non_managed_series,30.,area,1000 ha,2013,all,non_managed,stands,birch,,,,,,66.9604470663989,,smi_estimate,SMI 2025
-stands_non_managed_series,30.,area,1000 ha,2013,all,non_managed,stands,black_alder,,,,,,10.8865501333412,,smi_estimate,SMI 2025
-stands_non_managed_series,30.,area,1000 ha,2013,all,non_managed,stands,grey_alder,,,,,,4.86341582588743,,smi_estimate,SMI 2025
-stands_non_managed_series,30.,area,1000 ha,2013,all,non_managed,stands,other,,,,,,3.91356005050533,,smi_estimate,SMI 2025
-stands_non_managed_series,30.,area,1000 ha,2013,all,non_managed,stands,pine,,,,,,125.718003266436,,smi_estimate,SMI 2025
-stands_non_managed_series,30.,area,1000 ha,2013,all,non_managed,stands,spruce,,,,,,29.7741314899488,,smi_estimate,SMI 2025
-stands_non_managed_series,30.,area,1000 ha,2013,all,non_managed,stands,total,,,,,,252.0790713120669,,smi_estimate,SMI 2025
-stands_non_managed_series,30.,area,1000 ha,2014,all,non_managed,stands,aspen,,,,,,10.1197404096199,,smi_estimate,SMI 2025
-stands_non_managed_series,30.,area,1000 ha,2014,all,non_managed,stands,birch,,,,,,63.5811185022799,,smi_estimate,SMI 2025
-stands_non_managed_series,30.,area,1000 ha,2014,all,non_managed,stands,black_alder,,,,,,11.6152177547544,,smi_estimate,SMI 2025
-stands_non_managed_series,30.,area,1000 ha,2014,all,non_managed,stands,grey_alder,,,,,,4.94336888253794,,smi_estimate,SMI 2025
-stands_non_managed_series,30.,area,1000 ha,2014,all,non_managed,stands,other,,,,,,4.83048911149582,,smi_estimate,SMI 2025
-stands_non_managed_series,30.,area,1000 ha,2014,all,non_managed,stands,pine,,,,,,126.863716323288,,smi_estimate,SMI 2025
-stands_non_managed_series,30.,area,1000 ha,2014,all,non_managed,stands,spruce,,,,,,32.3933873282484,,smi_estimate,SMI 2025
-stands_non_managed_series,30.,area,1000 ha,2014,all,non_managed,stands,total,,,,,,254.34703831222438,,smi_estimate,SMI 2025
-stands_non_managed_series,30.,area,1000 ha,2015,all,non_managed,stands,aspen,,,,,,12.8564662633475,,smi_estimate,SMI 2025
-stands_non_managed_series,30.,area,1000 ha,2015,all,non_managed,stands,birch,,,,,,73.1876390360217,,smi_estimate,SMI 2025
-stands_non_managed_series,30.,area,1000 ha,2015,all,non_managed,stands,black_alder,,,,,,13.0988753776622,,smi_estimate,SMI 2025
-stands_non_managed_series,30.,area,1000 ha,2015,all,non_managed,stands,grey_alder,,,,,,5.13857813677705,,smi_estimate,SMI 2025
-stands_non_managed_series,30.,area,1000 ha,2015,all,non_managed,stands,other,,,,,,4.92807460936918,,smi_estimate,SMI 2025
-stands_non_managed_series,30.,area,1000 ha,2015,all,non_managed,stands,pine,,,,,,134.765660141159,,smi_estimate,SMI 2025
-stands_non_managed_series,30.,area,1000 ha,2015,all,non_managed,stands,spruce,,,,,,38.0749355391645,,smi_estimate,SMI 2025
-stands_non_managed_series,30.,area,1000 ha,2015,all,non_managed,stands,total,,,,,,282.05022910350107,,smi_estimate,SMI 2025
-stands_non_managed_series,30.,area,1000 ha,2016,all,non_managed,stands,aspen,,,,,,13.9119117162859,,smi_estimate,SMI 2025
-stands_non_managed_series,30.,area,1000 ha,2016,all,non_managed,stands,birch,,,,,,78.8119236144441,,smi_estimate,SMI 2025
-stands_non_managed_series,30.,area,1000 ha,2016,all,non_managed,stands,black_alder,,,,,,16.5409212844106,,smi_estimate,SMI 2025
-stands_non_managed_series,30.,area,1000 ha,2016,all,non_managed,stands,grey_alder,,,,,,5.68961001440287,,smi_estimate,SMI 2025
-stands_non_managed_series,30.,area,1000 ha,2016,all,non_managed,stands,other,,,,,,5.45193913594736,,smi_estimate,SMI 2025
-stands_non_managed_series,30.,area,1000 ha,2016,all,non_managed,stands,pine,,,,,,141.763988810787,,smi_estimate,SMI 2025
-stands_non_managed_series,30.,area,1000 ha,2016,all,non_managed,stands,spruce,,,,,,46.0084136888261,,smi_estimate,SMI 2025
-stands_non_managed_series,30.,area,1000 ha,2016,all,non_managed,stands,total,,,,,,308.178708265104,,smi_estimate,SMI 2025
-stands_non_managed_series,30.,area,1000 ha,2017,all,non_managed,stands,aspen,,,,,,15.7096598624351,,smi_estimate,SMI 2025
-stands_non_managed_series,30.,area,1000 ha,2017,all,non_managed,stands,birch,,,,,,86.3392286493994,,smi_estimate,SMI 2025
-stands_non_managed_series,30.,area,1000 ha,2017,all,non_managed,stands,black_alder,,,,,,15.4240058751471,,smi_estimate,SMI 2025
-stands_non_managed_series,30.,area,1000 ha,2017,all,non_managed,stands,grey_alder,,,,,,6.31789297543309,,smi_estimate,SMI 2025
-stands_non_managed_series,30.,area,1000 ha,2017,all,non_managed,stands,other,,,,,,5.63304032346686,,smi_estimate,SMI 2025
-stands_non_managed_series,30.,area,1000 ha,2017,all,non_managed,stands,pine,,,,,,158.262391633209,,smi_estimate,SMI 2025
-stands_non_managed_series,30.,area,1000 ha,2017,all,non_managed,stands,spruce,,,,,,52.9921864457963,,smi_estimate,SMI 2025
-stands_non_managed_series,30.,area,1000 ha,2017,all,non_managed,stands,total,,,,,,340.67840576488686,,smi_estimate,SMI 2025
-stands_non_managed_series,30.,area,1000 ha,2018,all,non_managed,stands,aspen,,,,,,15.4044369470257,,smi_estimate,SMI 2025
-stands_non_managed_series,30.,area,1000 ha,2018,all,non_managed,stands,birch,,,,,,73.0900563261511,,smi_estimate,SMI 2025
-stands_non_managed_series,30.,area,1000 ha,2018,all,non_managed,stands,black_alder,,,,,,13.1097034311453,,smi_estimate,SMI 2025
-stands_non_managed_series,30.,area,1000 ha,2018,all,non_managed,stands,grey_alder,,,,,,6.76258977819346,,smi_estimate,SMI 2025
-stands_non_managed_series,30.,area,1000 ha,2018,all,non_managed,stands,other,,,,,,4.20140605107689,,smi_estimate,SMI 2025
-stands_non_managed_series,30.,area,1000 ha,2018,all,non_managed,stands,pine,,,,,,144.750057482119,,smi_estimate,SMI 2025
-stands_non_managed_series,30.,area,1000 ha,2018,all,non_managed,stands,spruce,,,,,,44.5499379506015,,smi_estimate,SMI 2025
-stands_non_managed_series,30.,area,1000 ha,2018,all,non_managed,stands,total,,,,,,301.868187966313,,smi_estimate,SMI 2025
-stands_non_managed_series,30.,area,1000 ha,2019,all,non_managed,stands,aspen,,,,,,16.3755889823521,,smi_estimate,SMI 2025
-stands_non_managed_series,30.,area,1000 ha,2019,all,non_managed,stands,birch,,,,,,81.8054121492837,,smi_estimate,SMI 2025
-stands_non_managed_series,30.,area,1000 ha,2019,all,non_managed,stands,black_alder,,,,,,13.8122589445305,,smi_estimate,SMI 2025
-stands_non_managed_series,30.,area,1000 ha,2019,all,non_managed,stands,grey_alder,,,,,,7.46596289237494,,smi_estimate,SMI 2025
-stands_non_managed_series,30.,area,1000 ha,2019,all,non_managed,stands,other,,,,,,4.44472384253062,,smi_estimate,SMI 2025
-stands_non_managed_series,30.,area,1000 ha,2019,all,non_managed,stands,pine,,,,,,148.101780491047,,smi_estimate,SMI 2025
-stands_non_managed_series,30.,area,1000 ha,2019,all,non_managed,stands,spruce,,,,,,49.8829252974761,,smi_estimate,SMI 2025
-stands_non_managed_series,30.,area,1000 ha,2019,all,non_managed,stands,total,,,,,,321.888652599595,,smi_estimate,SMI 2025
-stands_non_managed_series,30.,area,1000 ha,2020,all,non_managed,stands,aspen,,,,,,16.5671916633135,,smi_estimate,SMI 2025
-stands_non_managed_series,30.,area,1000 ha,2020,all,non_managed,stands,birch,,,,,,83.0689871249715,,smi_estimate,SMI 2025
-stands_non_managed_series,30.,area,1000 ha,2020,all,non_managed,stands,black_alder,,,,,,14.7402890023847,,smi_estimate,SMI 2025
-stands_non_managed_series,30.,area,1000 ha,2020,all,non_managed,stands,grey_alder,,,,,,8.37039667599877,,smi_estimate,SMI 2025
-stands_non_managed_series,30.,area,1000 ha,2020,all,non_managed,stands,other,,,,,,4.60376277735403,,smi_estimate,SMI 2025
-stands_non_managed_series,30.,area,1000 ha,2020,all,non_managed,stands,pine,,,,,,153.552603071798,,smi_estimate,SMI 2025
-stands_non_managed_series,30.,area,1000 ha,2020,all,non_managed,stands,spruce,,,,,,56.9152322494896,,smi_estimate,SMI 2025
-stands_non_managed_series,30.,area,1000 ha,2020,all,non_managed,stands,total,,,,,,337.8184625653101,,smi_estimate,SMI 2025
-stands_non_managed_series,30.,area,1000 ha,2021,all,non_managed,stands,aspen,,,,,,19.8102598619674,,smi_estimate,SMI 2025
-stands_non_managed_series,30.,area,1000 ha,2021,all,non_managed,stands,birch,,,,,,95.9707726168865,,smi_estimate,SMI 2025
-stands_non_managed_series,30.,area,1000 ha,2021,all,non_managed,stands,black_alder,,,,,,16.026290806321,,smi_estimate,SMI 2025
-stands_non_managed_series,30.,area,1000 ha,2021,all,non_managed,stands,grey_alder,,,,,,9.68757631600329,,smi_estimate,SMI 2025
-stands_non_managed_series,30.,area,1000 ha,2021,all,non_managed,stands,other,,,,,,4.8887892845645,,smi_estimate,SMI 2025
-stands_non_managed_series,30.,area,1000 ha,2021,all,non_managed,stands,pine,,,,,,186.215489719081,,smi_estimate,SMI 2025
-stands_non_managed_series,30.,area,1000 ha,2021,all,non_managed,stands,spruce,,,,,,64.9886569622681,,smi_estimate,SMI 2025
-stands_non_managed_series,30.,area,1000 ha,2021,all,non_managed,stands,total,,,,,,397.5878355670918,,smi_estimate,SMI 2025
-stands_non_managed_series,30.,area,1000 ha,2022,all,non_managed,stands,aspen,,,,,,23.0019211052582,,smi_estimate,SMI 2025
-stands_non_managed_series,30.,area,1000 ha,2022,all,non_managed,stands,birch,,,,,,98.0698278814249,,smi_estimate,SMI 2025
-stands_non_managed_series,30.,area,1000 ha,2022,all,non_managed,stands,black_alder,,,,,,19.0124886948958,,smi_estimate,SMI 2025
-stands_non_managed_series,30.,area,1000 ha,2022,all,non_managed,stands,grey_alder,,,,,,11.7716783949841,,smi_estimate,SMI 2025
-stands_non_managed_series,30.,area,1000 ha,2022,all,non_managed,stands,other,,,,,,6.13542270100773,,smi_estimate,SMI 2025
-stands_non_managed_series,30.,area,1000 ha,2022,all,non_managed,stands,pine,,,,,,188.084825993138,,smi_estimate,SMI 2025
-stands_non_managed_series,30.,area,1000 ha,2022,all,non_managed,stands,spruce,,,,,,63.2115973383238,,smi_estimate,SMI 2025
-stands_non_managed_series,30.,area,1000 ha,2022,all,non_managed,stands,total,,,,,,409.28776210903254,,smi_estimate,SMI 2025
-stands_non_managed_series,30.,area,1000 ha,2023,all,non_managed,stands,aspen,,,,,,24.4018394135828,,smi_estimate,SMI 2025
-stands_non_managed_series,30.,area,1000 ha,2023,all,non_managed,stands,birch,,,,,,101.530873980806,,smi_estimate,SMI 2025
-stands_non_managed_series,30.,area,1000 ha,2023,all,non_managed,stands,black_alder,,,,,,20.667444271706,,smi_estimate,SMI 2025
-stands_non_managed_series,30.,area,1000 ha,2023,all,non_managed,stands,grey_alder,,,,,,11.6303448964817,,smi_estimate,SMI 2025
-stands_non_managed_series,30.,area,1000 ha,2023,all,non_managed,stands,other,,,,,,6.45802391305031,,smi_estimate,SMI 2025
-stands_non_managed_series,30.,area,1000 ha,2023,all,non_managed,stands,pine,,,,,,191.171946009703,,smi_estimate,SMI 2025
-stands_non_managed_series,30.,area,1000 ha,2023,all,non_managed,stands,spruce,,,,,,63.1031546658268,,smi_estimate,SMI 2025
-stands_non_managed_series,30.,area,1000 ha,2023,all,non_managed,stands,total,,,,,,418.96362715115663,,smi_estimate,SMI 2025
-stands_non_managed_series,30.,area,1000 ha,2024,all,non_managed,stands,aspen,,,,,,27.3148775689219,,smi_estimate,SMI 2025
-stands_non_managed_series,30.,area,1000 ha,2024,all,non_managed,stands,birch,,,,,,104.757409537936,,smi_estimate,SMI 2025
-stands_non_managed_series,30.,area,1000 ha,2024,all,non_managed,stands,black_alder,,,,,,21.3769170031697,,smi_estimate,SMI 2025
-stands_non_managed_series,30.,area,1000 ha,2024,all,non_managed,stands,grey_alder,,,,,,11.1559163657321,,smi_estimate,SMI 2025
-stands_non_managed_series,30.,area,1000 ha,2024,all,non_managed,stands,other,,,,,,6.30689417149289,,smi_estimate,SMI 2025
-stands_non_managed_series,30.,area,1000 ha,2024,all,non_managed,stands,pine,,,,,,212.235776570009,,smi_estimate,SMI 2025
-stands_non_managed_series,30.,area,1000 ha,2024,all,non_managed,stands,spruce,,,,,,68.0702237083997,,smi_estimate,SMI 2025
-stands_non_managed_series,30.,area,1000 ha,2024,all,non_managed,stands,total,,,,,,451.2180149256613,,smi_estimate,SMI 2025
-stands_non_managed_series,30.,area,1000 ha,2025,all,non_managed,stands,aspen,,,,,,26.4053025216435,,smi_estimate,SMI 2025
-stands_non_managed_series,30.,area,1000 ha,2025,all,non_managed,stands,birch,,,,,,108.85091756215,,smi_estimate,SMI 2025
-stands_non_managed_series,30.,area,1000 ha,2025,all,non_managed,stands,black_alder,,,,,,21.4308627806981,,smi_estimate,SMI 2025
-stands_non_managed_series,30.,area,1000 ha,2025,all,non_managed,stands,grey_alder,,,,,,11.3814629089984,,smi_estimate,SMI 2025
-stands_non_managed_series,30.,area,1000 ha,2025,all,non_managed,stands,other,,,,,,5.84473674955834,,smi_estimate,SMI 2025
-stands_non_managed_series,30.,area,1000 ha,2025,all,non_managed,stands,pine,,,,,,224.371332536863,,smi_estimate,SMI 2025
-stands_non_managed_series,30.,area,1000 ha,2025,all,non_managed,stands,spruce,,,,,,66.8182158401475,,smi_estimate,SMI 2025
-stands_non_managed_series,30.,area,1000 ha,2025,all,non_managed,stands,total,,,,,,465.10283090005885,,smi_estimate,SMI 2025
-stands_non_managed_series,30.,growing_stock,1000 m3,1999,all,non_managed,stands,aspen,,,,,,4440.545873623,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,growing_stock,1000 m3,1999,all,non_managed,stands,birch,,,,,,7240.75393541611,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,growing_stock,1000 m3,1999,all,non_managed,stands,black_alder,,,,,,2456.87694544977,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,growing_stock,1000 m3,1999,all,non_managed,stands,grey_alder,,,,,,263.427161331038,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,growing_stock,1000 m3,1999,all,non_managed,stands,other,,,,,,1587.09943691562,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,growing_stock,1000 m3,1999,all,non_managed,stands,pine,,,,,,20291.9248350076,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,growing_stock,1000 m3,1999,all,non_managed,stands,spruce,,,,,,3385.98613521895,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,growing_stock,1000 m3,1999,all,non_managed,stands,total,,,,,,39666.61432296209,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,growing_stock,1000 m3,2000,all,non_managed,stands,aspen,,,,,,2889.21913585323,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,growing_stock,1000 m3,2000,all,non_managed,stands,birch,,,,,,9548.71846839626,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,growing_stock,1000 m3,2000,all,non_managed,stands,black_alder,,,,,,1313.46446123303,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,growing_stock,1000 m3,2000,all,non_managed,stands,grey_alder,,,,,,654.671720616383,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,growing_stock,1000 m3,2000,all,non_managed,stands,other,,,,,,1490.82212001215,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,growing_stock,1000 m3,2000,all,non_managed,stands,pine,,,,,,21592.7598957629,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,growing_stock,1000 m3,2000,all,non_managed,stands,spruce,,,,,,5090.92163412597,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,growing_stock,1000 m3,2000,all,non_managed,stands,total,,,,,,42580.57743599992,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,growing_stock,1000 m3,2001,all,non_managed,stands,aspen,,,,,,2981.49121952649,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,growing_stock,1000 m3,2001,all,non_managed,stands,birch,,,,,,7228.37764309797,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,growing_stock,1000 m3,2001,all,non_managed,stands,black_alder,,,,,,1018.52337420842,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,growing_stock,1000 m3,2001,all,non_managed,stands,grey_alder,,,,,,998.973707838665,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,growing_stock,1000 m3,2001,all,non_managed,stands,other,,,,,,1280.03676562005,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,growing_stock,1000 m3,2001,all,non_managed,stands,pine,,,,,,20334.6242379238,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,growing_stock,1000 m3,2001,all,non_managed,stands,spruce,,,,,,4331.35572523929,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,growing_stock,1000 m3,2001,all,non_managed,stands,total,,,,,,38173.38267345468,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,growing_stock,1000 m3,2002,all,non_managed,stands,aspen,,,,,,2597.08447055315,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,growing_stock,1000 m3,2002,all,non_managed,stands,birch,,,,,,7568.13357395379,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,growing_stock,1000 m3,2002,all,non_managed,stands,black_alder,,,,,,910.282604059255,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,growing_stock,1000 m3,2002,all,non_managed,stands,grey_alder,,,,,,880.786601147167,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,growing_stock,1000 m3,2002,all,non_managed,stands,other,,,,,,1314.15294397412,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,growing_stock,1000 m3,2002,all,non_managed,stands,pine,,,,,,20351.6707565989,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,growing_stock,1000 m3,2002,all,non_managed,stands,spruce,,,,,,4779.65674098117,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,growing_stock,1000 m3,2002,all,non_managed,stands,total,,,,,,38401.76769126756,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,growing_stock,1000 m3,2003,all,non_managed,stands,aspen,,,,,,2179.67796619074,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,growing_stock,1000 m3,2003,all,non_managed,stands,birch,,,,,,8319.47825935379,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,growing_stock,1000 m3,2003,all,non_managed,stands,black_alder,,,,,,1095.7892756269,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,growing_stock,1000 m3,2003,all,non_managed,stands,grey_alder,,,,,,839.126818381263,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,growing_stock,1000 m3,2003,all,non_managed,stands,other,,,,,,1251.59118635272,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,growing_stock,1000 m3,2003,all,non_managed,stands,pine,,,,,,20360.4684388626,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,growing_stock,1000 m3,2003,all,non_managed,stands,spruce,,,,,,4881.16304070086,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,growing_stock,1000 m3,2003,all,non_managed,stands,total,,,,,,38927.29498546888,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,growing_stock,1000 m3,2004,all,non_managed,stands,aspen,,,,,,2032.70832099101,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,growing_stock,1000 m3,2004,all,non_managed,stands,birch,,,,,,9199.50972603979,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,growing_stock,1000 m3,2004,all,non_managed,stands,black_alder,,,,,,1834.71381094737,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,growing_stock,1000 m3,2004,all,non_managed,stands,grey_alder,,,,,,1080.30855161146,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,growing_stock,1000 m3,2004,all,non_managed,stands,other,,,,,,1210.88237735546,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,growing_stock,1000 m3,2004,all,non_managed,stands,pine,,,,,,22453.4024527855,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,growing_stock,1000 m3,2004,all,non_managed,stands,spruce,,,,,,5964.69915958666,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,growing_stock,1000 m3,2004,all,non_managed,stands,total,,,,,,43776.22439931725,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,growing_stock,1000 m3,2005,all,non_managed,stands,aspen,,,,,,2120.16388810914,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,growing_stock,1000 m3,2005,all,non_managed,stands,birch,,,,,,10309.5500426296,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,growing_stock,1000 m3,2005,all,non_managed,stands,black_alder,,,,,,2006.27802298514,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,growing_stock,1000 m3,2005,all,non_managed,stands,grey_alder,,,,,,1220.72316736253,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,growing_stock,1000 m3,2005,all,non_managed,stands,other,,,,,,927.552465641339,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,growing_stock,1000 m3,2005,all,non_managed,stands,pine,,,,,,22773.1848920665,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,growing_stock,1000 m3,2005,all,non_managed,stands,spruce,,,,,,6144.98263935634,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,growing_stock,1000 m3,2005,all,non_managed,stands,total,,,,,,45502.43511815059,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,growing_stock,1000 m3,2006,all,non_managed,stands,aspen,,,,,,2022.06912506675,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,growing_stock,1000 m3,2006,all,non_managed,stands,birch,,,,,,11229.463506813,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,growing_stock,1000 m3,2006,all,non_managed,stands,black_alder,,,,,,2053.54217311968,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,growing_stock,1000 m3,2006,all,non_managed,stands,grey_alder,,,,,,1174.88326699008,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,growing_stock,1000 m3,2006,all,non_managed,stands,other,,,,,,819.928069536566,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,growing_stock,1000 m3,2006,all,non_managed,stands,pine,,,,,,22575.1438198008,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,growing_stock,1000 m3,2006,all,non_managed,stands,spruce,,,,,,6273.10441251654,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,growing_stock,1000 m3,2006,all,non_managed,stands,total,,,,,,46148.134373843415,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,growing_stock,1000 m3,2007,all,non_managed,stands,aspen,,,,,,2654.34188781423,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,growing_stock,1000 m3,2007,all,non_managed,stands,birch,,,,,,12153.0427224178,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,growing_stock,1000 m3,2007,all,non_managed,stands,black_alder,,,,,,2434.67408155369,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,growing_stock,1000 m3,2007,all,non_managed,stands,grey_alder,,,,,,1139.91071516445,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,growing_stock,1000 m3,2007,all,non_managed,stands,other,,,,,,872.991797675009,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,growing_stock,1000 m3,2007,all,non_managed,stands,pine,,,,,,23119.4078233697,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,growing_stock,1000 m3,2007,all,non_managed,stands,spruce,,,,,,5915.83767888444,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,growing_stock,1000 m3,2007,all,non_managed,stands,total,,,,,,48290.20670687932,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,growing_stock,1000 m3,2008,all,non_managed,stands,aspen,,,,,,2974.58563206757,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,growing_stock,1000 m3,2008,all,non_managed,stands,birch,,,,,,11740.9413153835,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,growing_stock,1000 m3,2008,all,non_managed,stands,black_alder,,,,,,2326.03513237896,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,growing_stock,1000 m3,2008,all,non_managed,stands,grey_alder,,,,,,1005.83201100062,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,growing_stock,1000 m3,2008,all,non_managed,stands,other,,,,,,789.784436684963,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,growing_stock,1000 m3,2008,all,non_managed,stands,pine,,,,,,23949.6012053595,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,growing_stock,1000 m3,2008,all,non_managed,stands,spruce,,,,,,5996.50481990056,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,growing_stock,1000 m3,2008,all,non_managed,stands,total,,,,,,48783.28455277566,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,growing_stock,1000 m3,2009,all,non_managed,stands,aspen,,,,,,3259.4340634283,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,growing_stock,1000 m3,2009,all,non_managed,stands,birch,,,,,,12886.3755163218,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,growing_stock,1000 m3,2009,all,non_managed,stands,black_alder,,,,,,2046.52458944416,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,growing_stock,1000 m3,2009,all,non_managed,stands,grey_alder,,,,,,852.839190981517,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,growing_stock,1000 m3,2009,all,non_managed,stands,other,,,,,,651.719087624661,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,growing_stock,1000 m3,2009,all,non_managed,stands,pine,,,,,,24481.5351494201,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,growing_stock,1000 m3,2009,all,non_managed,stands,spruce,,,,,,5918.59888451741,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,growing_stock,1000 m3,2009,all,non_managed,stands,total,,,,,,50097.02648173795,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,growing_stock,1000 m3,2010,all,non_managed,stands,aspen,,,,,,3562.18189019609,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,growing_stock,1000 m3,2010,all,non_managed,stands,birch,,,,,,12611.5032358373,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,growing_stock,1000 m3,2010,all,non_managed,stands,black_alder,,,,,,2015.91920863259,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,growing_stock,1000 m3,2010,all,non_managed,stands,grey_alder,,,,,,679.083762456391,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,growing_stock,1000 m3,2010,all,non_managed,stands,other,,,,,,650.1652556168,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,growing_stock,1000 m3,2010,all,non_managed,stands,pine,,,,,,23950.1331329374,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,growing_stock,1000 m3,2010,all,non_managed,stands,spruce,,,,,,5634.75366271671,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,growing_stock,1000 m3,2010,all,non_managed,stands,total,,,,,,49103.74014839328,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,growing_stock,1000 m3,2011,all,non_managed,stands,aspen,,,,,,3701.07124055493,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,growing_stock,1000 m3,2011,all,non_managed,stands,birch,,,,,,13777.0499951108,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,growing_stock,1000 m3,2011,all,non_managed,stands,black_alder,,,,,,2241.22330312684,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,growing_stock,1000 m3,2011,all,non_managed,stands,grey_alder,,,,,,586.599690255347,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,growing_stock,1000 m3,2011,all,non_managed,stands,other,,,,,,875.151010386969,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,growing_stock,1000 m3,2011,all,non_managed,stands,pine,,,,,,26054.4020866438,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,growing_stock,1000 m3,2011,all,non_managed,stands,spruce,,,,,,6400.0998301238,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,growing_stock,1000 m3,2011,all,non_managed,stands,total,,,,,,53635.59715620248,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,growing_stock,1000 m3,2012,all,non_managed,stands,aspen,,,,,,3564.06665797041,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,growing_stock,1000 m3,2012,all,non_managed,stands,birch,,,,,,14623.6370792228,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,growing_stock,1000 m3,2012,all,non_managed,stands,black_alder,,,,,,2919.00104701416,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,growing_stock,1000 m3,2012,all,non_managed,stands,grey_alder,,,,,,599.921662144455,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,growing_stock,1000 m3,2012,all,non_managed,stands,other,,,,,,829.863261042496,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,growing_stock,1000 m3,2012,all,non_managed,stands,pine,,,,,,28166.4312303665,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,growing_stock,1000 m3,2012,all,non_managed,stands,spruce,,,,,,7675.48731666968,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,growing_stock,1000 m3,2012,all,non_managed,stands,total,,,,,,58378.408254430506,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,growing_stock,1000 m3,2013,all,non_managed,stands,aspen,,,,,,3807.44919664931,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,growing_stock,1000 m3,2013,all,non_managed,stands,birch,,,,,,15550.5624394802,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,growing_stock,1000 m3,2013,all,non_managed,stands,black_alder,,,,,,3401.89206771318,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,growing_stock,1000 m3,2013,all,non_managed,stands,grey_alder,,,,,,865.347726249158,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,growing_stock,1000 m3,2013,all,non_managed,stands,other,,,,,,1057.23353513212,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,growing_stock,1000 m3,2013,all,non_managed,stands,pine,,,,,,28974.7281775791,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,growing_stock,1000 m3,2013,all,non_managed,stands,spruce,,,,,,8830.12431419433,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,growing_stock,1000 m3,2013,all,non_managed,stands,total,,,,,,62487.337456997404,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,growing_stock,1000 m3,2014,all,non_managed,stands,aspen,,,,,,3863.23607591487,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,growing_stock,1000 m3,2014,all,non_managed,stands,birch,,,,,,14803.3166971479,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,growing_stock,1000 m3,2014,all,non_managed,stands,black_alder,,,,,,3708.52856999909,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,growing_stock,1000 m3,2014,all,non_managed,stands,grey_alder,,,,,,979.97614678055,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,growing_stock,1000 m3,2014,all,non_managed,stands,other,,,,,,1183.80260030861,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,growing_stock,1000 m3,2014,all,non_managed,stands,pine,,,,,,29940.6897445757,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,growing_stock,1000 m3,2014,all,non_managed,stands,spruce,,,,,,9784.18120888551,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,growing_stock,1000 m3,2014,all,non_managed,stands,total,,,,,,64263.731043612235,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,growing_stock,1000 m3,2015,all,non_managed,stands,aspen,,,,,,4808.69577461316,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,growing_stock,1000 m3,2015,all,non_managed,stands,birch,,,,,,16881.5030164692,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,growing_stock,1000 m3,2015,all,non_managed,stands,black_alder,,,,,,4113.6744177063,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,growing_stock,1000 m3,2015,all,non_managed,stands,grey_alder,,,,,,977.679816428055,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,growing_stock,1000 m3,2015,all,non_managed,stands,other,,,,,,1232.48331399636,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,growing_stock,1000 m3,2015,all,non_managed,stands,pine,,,,,,32650.8575900541,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,growing_stock,1000 m3,2015,all,non_managed,stands,spruce,,,,,,11414.9366905314,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,growing_stock,1000 m3,2015,all,non_managed,stands,total,,,,,,72079.83061979857,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,growing_stock,1000 m3,2016,all,non_managed,stands,aspen,,,,,,5523.29136538943,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,growing_stock,1000 m3,2016,all,non_managed,stands,birch,,,,,,18436.8163824984,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,growing_stock,1000 m3,2016,all,non_managed,stands,black_alder,,,,,,5185.25134806933,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,growing_stock,1000 m3,2016,all,non_managed,stands,grey_alder,,,,,,1082.40314835809,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,growing_stock,1000 m3,2016,all,non_managed,stands,other,,,,,,1388.22984116261,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,growing_stock,1000 m3,2016,all,non_managed,stands,pine,,,,,,33932.8130960123,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,growing_stock,1000 m3,2016,all,non_managed,stands,spruce,,,,,,13721.2629221718,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,growing_stock,1000 m3,2016,all,non_managed,stands,total,,,,,,79270.06810366196,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,growing_stock,1000 m3,2017,all,non_managed,stands,aspen,,,,,,6023.44046239633,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,growing_stock,1000 m3,2017,all,non_managed,stands,birch,,,,,,19820.3846697257,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,growing_stock,1000 m3,2017,all,non_managed,stands,black_alder,,,,,,4812.1520737802,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,growing_stock,1000 m3,2017,all,non_managed,stands,grey_alder,,,,,,1246.0471651173,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,growing_stock,1000 m3,2017,all,non_managed,stands,other,,,,,,1480.70470216642,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,growing_stock,1000 m3,2017,all,non_managed,stands,pine,,,,,,38217.311840952,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,growing_stock,1000 m3,2017,all,non_managed,stands,spruce,,,,,,15772.6594774132,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,growing_stock,1000 m3,2017,all,non_managed,stands,total,,,,,,87372.70039155116,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,growing_stock,1000 m3,2018,all,non_managed,stands,aspen,,,,,,5908.3868915714,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,growing_stock,1000 m3,2018,all,non_managed,stands,birch,,,,,,16490.3932875531,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,growing_stock,1000 m3,2018,all,non_managed,stands,black_alder,,,,,,3832.34422678308,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,growing_stock,1000 m3,2018,all,non_managed,stands,grey_alder,,,,,,1327.92132492716,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,growing_stock,1000 m3,2018,all,non_managed,stands,other,,,,,,1061.2281691779,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,growing_stock,1000 m3,2018,all,non_managed,stands,pine,,,,,,33842.0276655835,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,growing_stock,1000 m3,2018,all,non_managed,stands,spruce,,,,,,13444.8712408436,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,growing_stock,1000 m3,2018,all,non_managed,stands,total,,,,,,75907.17280643975,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,growing_stock,1000 m3,2019,all,non_managed,stands,aspen,,,,,,6083.62939039878,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,growing_stock,1000 m3,2019,all,non_managed,stands,birch,,,,,,18649.7233600087,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,growing_stock,1000 m3,2019,all,non_managed,stands,black_alder,,,,,,4151.29785582463,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,growing_stock,1000 m3,2019,all,non_managed,stands,grey_alder,,,,,,1457.16397002146,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,growing_stock,1000 m3,2019,all,non_managed,stands,other,,,,,,1218.37355903871,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,growing_stock,1000 m3,2019,all,non_managed,stands,pine,,,,,,35614.0898443428,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,growing_stock,1000 m3,2019,all,non_managed,stands,spruce,,,,,,15004.977877334,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,growing_stock,1000 m3,2019,all,non_managed,stands,total,,,,,,82179.25585696907,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,growing_stock,1000 m3,2020,all,non_managed,stands,aspen,,,,,,6060.069724755,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,growing_stock,1000 m3,2020,all,non_managed,stands,birch,,,,,,19054.5846798877,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,growing_stock,1000 m3,2020,all,non_managed,stands,black_alder,,,,,,4495.05246317936,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,growing_stock,1000 m3,2020,all,non_managed,stands,grey_alder,,,,,,1615.02398248697,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,growing_stock,1000 m3,2020,all,non_managed,stands,other,,,,,,1283.17127632647,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,growing_stock,1000 m3,2020,all,non_managed,stands,pine,,,,,,37427.2146459558,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,growing_stock,1000 m3,2020,all,non_managed,stands,spruce,,,,,,17129.5395911931,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,growing_stock,1000 m3,2020,all,non_managed,stands,total,,,,,,87064.65636378438,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,growing_stock,1000 m3,2021,all,non_managed,stands,aspen,,,,,,7227.7105801729,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,growing_stock,1000 m3,2021,all,non_managed,stands,birch,,,,,,21855.6838605972,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,growing_stock,1000 m3,2021,all,non_managed,stands,black_alder,,,,,,4829.43425302357,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,growing_stock,1000 m3,2021,all,non_managed,stands,grey_alder,,,,,,1927.48027885343,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,growing_stock,1000 m3,2021,all,non_managed,stands,other,,,,,,1299.4798331242,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,growing_stock,1000 m3,2021,all,non_managed,stands,pine,,,,,,47071.9983712888,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,growing_stock,1000 m3,2021,all,non_managed,stands,spruce,,,,,,19985.3820269997,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,growing_stock,1000 m3,2021,all,non_managed,stands,total,,,,,,104197.16920405981,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,growing_stock,1000 m3,2022,all,non_managed,stands,aspen,,,,,,8702.9261372979,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,growing_stock,1000 m3,2022,all,non_managed,stands,birch,,,,,,23167.4542092757,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,growing_stock,1000 m3,2022,all,non_managed,stands,black_alder,,,,,,5828.69146011188,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,growing_stock,1000 m3,2022,all,non_managed,stands,grey_alder,,,,,,2298.22025326556,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,growing_stock,1000 m3,2022,all,non_managed,stands,other,,,,,,1539.94243193822,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,growing_stock,1000 m3,2022,all,non_managed,stands,pine,,,,,,48562.6732851043,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,growing_stock,1000 m3,2022,all,non_managed,stands,spruce,,,,,,19641.9120098333,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,growing_stock,1000 m3,2022,all,non_managed,stands,total,,,,,,109741.81978682686,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,growing_stock,1000 m3,2023,all,non_managed,stands,aspen,,,,,,10090.6716976987,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,growing_stock,1000 m3,2023,all,non_managed,stands,birch,,,,,,24308.7457845941,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,growing_stock,1000 m3,2023,all,non_managed,stands,black_alder,,,,,,6354.25592551438,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,growing_stock,1000 m3,2023,all,non_managed,stands,grey_alder,,,,,,2245.26772710221,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,growing_stock,1000 m3,2023,all,non_managed,stands,other,,,,,,1727.31383641233,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,growing_stock,1000 m3,2023,all,non_managed,stands,pine,,,,,,50400.0452275741,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,growing_stock,1000 m3,2023,all,non_managed,stands,spruce,,,,,,19659.7503380029,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,growing_stock,1000 m3,2023,all,non_managed,stands,total,,,,,,114786.05053689872,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,growing_stock,1000 m3,2024,all,non_managed,stands,aspen,,,,,,11033.0985923051,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,growing_stock,1000 m3,2024,all,non_managed,stands,birch,,,,,,25025.2642755506,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,growing_stock,1000 m3,2024,all,non_managed,stands,black_alder,,,,,,6523.1398538189,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,growing_stock,1000 m3,2024,all,non_managed,stands,grey_alder,,,,,,2173.05402430995,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,growing_stock,1000 m3,2024,all,non_managed,stands,other,,,,,,1750.85023521367,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,growing_stock,1000 m3,2024,all,non_managed,stands,pine,,,,,,54659.4972337286,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,growing_stock,1000 m3,2024,all,non_managed,stands,spruce,,,,,,20914.0166324478,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,growing_stock,1000 m3,2024,all,non_managed,stands,total,,,,,,122078.92084737463,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,growing_stock,1000 m3,2025,all,non_managed,stands,aspen,,,,,,10959.4340556462,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,growing_stock,1000 m3,2025,all,non_managed,stands,birch,,,,,,26356.2987953794,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,growing_stock,1000 m3,2025,all,non_managed,stands,black_alder,,,,,,6719.40598234475,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,growing_stock,1000 m3,2025,all,non_managed,stands,grey_alder,,,,,,2198.42702655955,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,growing_stock,1000 m3,2025,all,non_managed,stands,other,,,,,,1474.96886983761,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,growing_stock,1000 m3,2025,all,non_managed,stands,pine,,,,,,58647.1468393238,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,growing_stock,1000 m3,2025,all,non_managed,stands,spruce,,,,,,20672.1863383683,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,growing_stock,1000 m3,2025,all,non_managed,stands,total,,,,,,127027.86790745963,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,stock_per_ha,m3/ha,1999,all,non_managed,stands,aspen,,,,,,353.4285004545441,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,stock_per_ha,m3/ha,1999,all,non_managed,stands,birch,,,,,,151.98016599346923,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,stock_per_ha,m3/ha,1999,all,non_managed,stands,black_alder,,,,,,187.95257006745692,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,stock_per_ha,m3/ha,1999,all,non_managed,stands,grey_alder,,,,,,147.50969283658486,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,stock_per_ha,m3/ha,1999,all,non_managed,stands,other,,,,,,277.9022260000008,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,stock_per_ha,m3/ha,1999,all,non_managed,stands,pine,,,,,,192.44869880221472,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,stock_per_ha,m3/ha,1999,all,non_managed,stands,spruce,,,,,,205.91412850484457,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,stock_per_ha,m3/ha,1999,all,non_managed,stands,total,,,,,,195.729910336714,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,stock_per_ha,m3/ha,2000,all,non_managed,stands,aspen,,,,,,322.1224159375005,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,stock_per_ha,m3/ha,2000,all,non_managed,stands,birch,,,,,,178.97118244845538,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,stock_per_ha,m3/ha,2000,all,non_managed,stands,black_alder,,,,,,182.25083731676028,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,stock_per_ha,m3/ha,2000,all,non_managed,stands,grey_alder,,,,,,194.74416958211026,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,stock_per_ha,m3/ha,2000,all,non_managed,stands,other,,,,,,295.4906655555561,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,stock_per_ha,m3/ha,2000,all,non_managed,stands,pine,,,,,,207.46233572025704,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,stock_per_ha,m3/ha,2000,all,non_managed,stands,spruce,,,,,,263.6402764690176,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,stock_per_ha,m3/ha,2000,all,non_managed,stands,total,,,,,,211.49953909038646,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,stock_per_ha,m3/ha,2001,all,non_managed,stands,aspen,,,,,,392.2902545465288,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,stock_per_ha,m3/ha,2001,all,non_managed,stands,birch,,,,,,173.2702461038656,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,stock_per_ha,m3/ha,2001,all,non_managed,stands,black_alder,,,,,,196.49658450992786,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,stock_per_ha,m3/ha,2001,all,non_managed,stands,grey_alder,,,,,,222.59410268988407,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,stock_per_ha,m3/ha,2001,all,non_managed,stands,other,,,,,,285.1452966666664,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,stock_per_ha,m3/ha,2001,all,non_managed,stands,pine,,,,,,198.42310414913354,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,stock_per_ha,m3/ha,2001,all,non_managed,stands,spruce,,,,,,260.50214287716614,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,stock_per_ha,m3/ha,2001,all,non_managed,stands,total,,,,,,209.07068208150577,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,stock_per_ha,m3/ha,2002,all,non_managed,stands,aspen,,,,,,393.02250120378636,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,stock_per_ha,m3/ha,2002,all,non_managed,stands,birch,,,,,,181.8870201062305,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,stock_per_ha,m3/ha,2002,all,non_managed,stands,black_alder,,,,,,220.68758453618403,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,stock_per_ha,m3/ha,2002,all,non_managed,stands,grey_alder,,,,,,211.53321582937684,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,stock_per_ha,m3/ha,2002,all,non_managed,stands,other,,,,,,278.42194500000045,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,stock_per_ha,m3/ha,2002,all,non_managed,stands,pine,,,,,,199.44903691950964,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,stock_per_ha,m3/ha,2002,all,non_managed,stands,spruce,,,,,,267.118424094249,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,stock_per_ha,m3/ha,2002,all,non_managed,stands,total,,,,,,211.97895513417774,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,stock_per_ha,m3/ha,2003,all,non_managed,stands,aspen,,,,,,385.69661612641994,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,stock_per_ha,m3/ha,2003,all,non_managed,stands,birch,,,,,,183.71871110635803,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,stock_per_ha,m3/ha,2003,all,non_managed,stands,black_alder,,,,,,230.78171099317706,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,stock_per_ha,m3/ha,2003,all,non_managed,stands,grey_alder,,,,,,212.86478880412062,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,stock_per_ha,m3/ha,2003,all,non_managed,stands,other,,,,,,259.72355136363547,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,stock_per_ha,m3/ha,2003,all,non_managed,stands,pine,,,,,,192.43629041612314,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,stock_per_ha,m3/ha,2003,all,non_managed,stands,spruce,,,,,,258.40906130303347,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,stock_per_ha,m3/ha,2003,all,non_managed,stands,total,,,,,,205.81512303803945,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,stock_per_ha,m3/ha,2004,all,non_managed,stands,aspen,,,,,,379.80801803233066,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,stock_per_ha,m3/ha,2004,all,non_managed,stands,birch,,,,,,188.24834186791713,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,stock_per_ha,m3/ha,2004,all,non_managed,stands,black_alder,,,,,,245.16984785456586,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,stock_per_ha,m3/ha,2004,all,non_managed,stands,grey_alder,,,,,,223.14833111490486,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,stock_per_ha,m3/ha,2004,all,non_managed,stands,other,,,,,,255.04585590909096,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,stock_per_ha,m3/ha,2004,all,non_managed,stands,pine,,,,,,198.9655311725483,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,stock_per_ha,m3/ha,2004,all,non_managed,stands,spruce,,,,,,252.49031149708213,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,stock_per_ha,m3/ha,2004,all,non_managed,stands,total,,,,,,210.6981394436407,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,stock_per_ha,m3/ha,2005,all,non_managed,stands,aspen,,,,,,416.92314385354587,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,stock_per_ha,m3/ha,2005,all,non_managed,stands,birch,,,,,,191.71144907623963,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,stock_per_ha,m3/ha,2005,all,non_managed,stands,black_alder,,,,,,245.38546330138064,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,stock_per_ha,m3/ha,2005,all,non_managed,stands,grey_alder,,,,,,243.80658845062274,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,stock_per_ha,m3/ha,2005,all,non_managed,stands,other,,,,,,241.17244277777766,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,stock_per_ha,m3/ha,2005,all,non_managed,stands,pine,,,,,,199.07486820060186,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,stock_per_ha,m3/ha,2005,all,non_managed,stands,spruce,,,,,,247.80810909295334,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,stock_per_ha,m3/ha,2005,all,non_managed,stands,total,,,,,,211.55751524466635,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,stock_per_ha,m3/ha,2006,all,non_managed,stands,aspen,,,,,,378.3818087092335,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,stock_per_ha,m3/ha,2006,all,non_managed,stands,birch,,,,,,201.05361131101463,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,stock_per_ha,m3/ha,2006,all,non_managed,stands,black_alder,,,,,,237.3064758033404,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,stock_per_ha,m3/ha,2006,all,non_managed,stands,grey_alder,,,,,,253.5520020618927,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,stock_per_ha,m3/ha,2006,all,non_managed,stands,other,,,,,,246.28206628936042,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,stock_per_ha,m3/ha,2006,all,non_managed,stands,pine,,,,,,200.6054201455934,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,stock_per_ha,m3/ha,2006,all,non_managed,stands,spruce,,,,,,254.35743222346505,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,stock_per_ha,m3/ha,2006,all,non_managed,stands,total,,,,,,214.63134708173718,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,stock_per_ha,m3/ha,2007,all,non_managed,stands,aspen,,,,,,397.6257426381946,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,stock_per_ha,m3/ha,2007,all,non_managed,stands,birch,,,,,,201.2778367171874,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,stock_per_ha,m3/ha,2007,all,non_managed,stands,black_alder,,,,,,247.05416237146983,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,stock_per_ha,m3/ha,2007,all,non_managed,stands,grey_alder,,,,,,247.42642866013182,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,stock_per_ha,m3/ha,2007,all,non_managed,stands,other,,,,,,248.10825238597488,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,stock_per_ha,m3/ha,2007,all,non_managed,stands,pine,,,,,,202.32177708007345,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,stock_per_ha,m3/ha,2007,all,non_managed,stands,spruce,,,,,,255.67429609711115,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,stock_per_ha,m3/ha,2007,all,non_managed,stands,total,,,,,,217.08921417330532,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,stock_per_ha,m3/ha,2008,all,non_managed,stands,aspen,,,,,,418.9581769415525,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,stock_per_ha,m3/ha,2008,all,non_managed,stands,birch,,,,,,202.33304584742797,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,stock_per_ha,m3/ha,2008,all,non_managed,stands,black_alder,,,,,,235.78157722468092,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,stock_per_ha,m3/ha,2008,all,non_managed,stands,grey_alder,,,,,,242.25656290373777,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,stock_per_ha,m3/ha,2008,all,non_managed,stands,other,,,,,,254.37021584127172,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,stock_per_ha,m3/ha,2008,all,non_managed,stands,pine,,,,,,211.30676459079635,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,stock_per_ha,m3/ha,2008,all,non_managed,stands,spruce,,,,,,264.2762872239708,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,stock_per_ha,m3/ha,2008,all,non_managed,stands,total,,,,,,223.48898767089355,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,stock_per_ha,m3/ha,2009,all,non_managed,stands,aspen,,,,,,435.2991333648929,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,stock_per_ha,m3/ha,2009,all,non_managed,stands,birch,,,,,,210.61563448634598,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,stock_per_ha,m3/ha,2009,all,non_managed,stands,black_alder,,,,,,247.54953295041958,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,stock_per_ha,m3/ha,2009,all,non_managed,stands,grey_alder,,,,,,232.94116553116334,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,stock_per_ha,m3/ha,2009,all,non_managed,stands,other,,,,,,263.9669400363769,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,stock_per_ha,m3/ha,2009,all,non_managed,stands,pine,,,,,,215.7518188750545,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,stock_per_ha,m3/ha,2009,all,non_managed,stands,spruce,,,,,,288.16283776323763,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,stock_per_ha,m3/ha,2009,all,non_managed,stands,total,,,,,,230.77756488070685,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,stock_per_ha,m3/ha,2010,all,non_managed,stands,aspen,,,,,,440.20165280291,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,stock_per_ha,m3/ha,2010,all,non_managed,stands,birch,,,,,,219.62150111553825,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,stock_per_ha,m3/ha,2010,all,non_managed,stands,black_alder,,,,,,257.37498405092526,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,stock_per_ha,m3/ha,2010,all,non_managed,stands,grey_alder,,,,,,209.7463023574027,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,stock_per_ha,m3/ha,2010,all,non_managed,stands,other,,,,,,263.9669400363767,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,stock_per_ha,m3/ha,2010,all,non_managed,stands,pine,,,,,,218.70183545961447,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,stock_per_ha,m3/ha,2010,all,non_managed,stands,spruce,,,,,,284.59103523681233,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,stock_per_ha,m3/ha,2010,all,non_managed,stands,total,,,,,,235.66869761496594,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,stock_per_ha,m3/ha,2011,all,non_managed,stands,aspen,,,,,,406.9887113981625,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,stock_per_ha,m3/ha,2011,all,non_managed,stands,birch,,,,,,219.1982925185891,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,stock_per_ha,m3/ha,2011,all,non_managed,stands,black_alder,,,,,,264.93158987764065,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,stock_per_ha,m3/ha,2011,all,non_managed,stands,grey_alder,,,,,,189.10867900986796,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,stock_per_ha,m3/ha,2011,all,non_managed,stands,other,,,,,,249.89605256670862,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,stock_per_ha,m3/ha,2011,all,non_managed,stands,pine,,,,,,228.20703609739425,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,stock_per_ha,m3/ha,2011,all,non_managed,stands,spruce,,,,,,292.2036468368116,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,stock_per_ha,m3/ha,2011,all,non_managed,stands,total,,,,,,240.42964814268493,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,stock_per_ha,m3/ha,2012,all,non_managed,stands,aspen,,,,,,409.12170279036906,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,stock_per_ha,m3/ha,2012,all,non_managed,stands,birch,,,,,,226.69121203108253,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,stock_per_ha,m3/ha,2012,all,non_managed,stands,black_alder,,,,,,277.3371906752475,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,stock_per_ha,m3/ha,2012,all,non_managed,stands,grey_alder,,,,,,180.52263611851382,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,stock_per_ha,m3/ha,2012,all,non_managed,stands,other,,,,,,235.97960821180723,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,stock_per_ha,m3/ha,2012,all,non_managed,stands,pine,,,,,,230.7459363519675,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,stock_per_ha,m3/ha,2012,all,non_managed,stands,spruce,,,,,,292.6779903067035,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,stock_per_ha,m3/ha,2012,all,non_managed,stands,total,,,,,,244.38641498162616,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,stock_per_ha,m3/ha,2013,all,non_managed,stands,aspen,,,,,,382.1603084729541,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,stock_per_ha,m3/ha,2013,all,non_managed,stands,birch,,,,,,232.23504502680586,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,stock_per_ha,m3/ha,2013,all,non_managed,stands,black_alder,,,,,,312.4857761224586,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,stock_per_ha,m3/ha,2013,all,non_managed,stands,grey_alder,,,,,,177.93003050304824,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,stock_per_ha,m3/ha,2013,all,non_managed,stands,other,,,,,,270.1462406321342,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,stock_per_ha,m3/ha,2013,all,non_managed,stands,pine,,,,,,230.47397687483578,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,stock_per_ha,m3/ha,2013,all,non_managed,stands,spruce,,,,,,296.5703405043139,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,stock_per_ha,m3/ha,2013,all,non_managed,stands,total,,,,,,247.8878438092935,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,stock_per_ha,m3/ha,2014,all,non_managed,stands,aspen,,,,,,381.75248766682284,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,stock_per_ha,m3/ha,2014,all,non_managed,stands,birch,,,,,,232.82567287043057,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,stock_per_ha,m3/ha,2014,all,non_managed,stands,black_alder,,,,,,319.28188074486127,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,stock_per_ha,m3/ha,2014,all,non_managed,stands,grey_alder,,,,,,198.2405460863417,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,stock_per_ha,m3/ha,2014,all,non_managed,stands,other,,,,,,245.06888908854845,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,stock_per_ha,m3/ha,2014,all,non_managed,stands,pine,,,,,,236.00672132509155,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,stock_per_ha,m3/ha,2014,all,non_managed,stands,spruce,,,,,,302.0425468241566,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,stock_per_ha,m3/ha,2014,all,non_managed,stands,total,,,,,,252.66160545862195,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,stock_per_ha,m3/ha,2015,all,non_managed,stands,aspen,,,,,,374.0293542652752,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,stock_per_ha,m3/ha,2015,all,non_managed,stands,birch,,,,,,230.6605765511908,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,stock_per_ha,m3/ha,2015,all,non_managed,stands,black_alder,,,,,,314.04790862591454,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,stock_per_ha,m3/ha,2015,all,non_managed,stands,grey_alder,,,,,,190.26271283699157,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,stock_per_ha,m3/ha,2015,all,non_managed,stands,other,,,,,,250.0942886808535,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,stock_per_ha,m3/ha,2015,all,non_managed,stands,pine,,,,,,242.2787641588686,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,stock_per_ha,m3/ha,2015,all,non_managed,stands,spruce,,,,,,299.8018651611323,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,stock_per_ha,m3/ha,2015,all,non_managed,stands,total,,,,,,255.55671714539957,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,stock_per_ha,m3/ha,2016,all,non_managed,stands,aspen,,,,,,397.01886254235075,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,stock_per_ha,m3/ha,2016,all,non_managed,stands,birch,,,,,,233.9343532926968,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,stock_per_ha,m3/ha,2016,all,non_managed,stands,black_alder,,,,,,313.4802021551422,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,stock_per_ha,m3/ha,2016,all,non_managed,stands,grey_alder,,,,,,190.24206327288834,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,stock_per_ha,m3/ha,2016,all,non_managed,stands,other,,,,,,254.63047303835742,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,stock_per_ha,m3/ha,2016,all,non_managed,stands,pine,,,,,,239.36130311134636,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,stock_per_ha,m3/ha,2016,all,non_managed,stands,spruce,,,,,,298.2337755649296,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,stock_per_ha,m3/ha,2016,all,non_managed,stands,total,,,,,,257.2211057341172,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,stock_per_ha,m3/ha,2017,all,non_managed,stands,aspen,,,,,,383.42271666871454,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,stock_per_ha,m3/ha,2017,all,non_managed,stands,birch,,,,,,229.56406930864532,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,stock_per_ha,m3/ha,2017,all,non_managed,stands,black_alder,,,,,,311.9910685157403,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,stock_per_ha,m3/ha,2017,all,non_managed,stands,grey_alder,,,,,,197.22511444282318,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,stock_per_ha,m3/ha,2017,all,non_managed,stands,other,,,,,,262.86066087578064,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,stock_per_ha,m3/ha,2017,all,non_managed,stands,pine,,,,,,241.48069194812211,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,stock_per_ha,m3/ha,2017,all,non_managed,stands,spruce,,,,,,297.64122855256136,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,stock_per_ha,m3/ha,2017,all,non_managed,stands,total,,,,,,256.4667995183994,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,stock_per_ha,m3/ha,2018,all,non_managed,stands,aspen,,,,,,383.55098027209596,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,stock_per_ha,m3/ha,2018,all,non_managed,stands,birch,,,,,,225.6174658556523,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,stock_per_ha,m3/ha,2018,all,non_managed,stands,black_alder,,,,,,292.3288270334484,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,stock_per_ha,m3/ha,2018,all,non_managed,stands,grey_alder,,,,,,196.362838569501,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,stock_per_ha,m3/ha,2018,all,non_managed,stands,other,,,,,,252.58881342970642,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,stock_per_ha,m3/ha,2018,all,non_managed,stands,pine,,,,,,233.79629862851013,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,stock_per_ha,m3/ha,2018,all,non_managed,stands,spruce,,,,,,301.7932652510478,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,stock_per_ha,m3/ha,2018,all,non_managed,stands,total,,,,,,251.45800661482957,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,stock_per_ha,m3/ha,2019,all,non_managed,stands,aspen,,,,,,371.5059896138747,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,stock_per_ha,m3/ha,2019,all,non_managed,stands,birch,,,,,,227.97664445447083,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,stock_per_ha,m3/ha,2019,all,non_managed,stands,black_alder,,,,,,300.55169632252637,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,stock_per_ha,m3/ha,2019,all,non_managed,stands,grey_alder,,,,,,195.17428508915785,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,stock_per_ha,m3/ha,2019,all,non_managed,stands,other,,,,,,274.1168185479493,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,stock_per_ha,m3/ha,2019,all,non_managed,stands,pine,,,,,,240.47036927078491,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,stock_per_ha,m3/ha,2019,all,non_managed,stands,spruce,,,,,,300.8038880609353,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,stock_per_ha,m3/ha,2019,all,non_managed,stands,total,,,,,,255.30336404618097,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,stock_per_ha,m3/ha,2020,all,non_managed,stands,aspen,,,,,,365.7873855696653,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,stock_per_ha,m3/ha,2020,all,non_managed,stands,birch,,,,,,229.38265337485583,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,stock_per_ha,m3/ha,2020,all,non_managed,stands,black_alder,,,,,,304.95009035793976,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,stock_per_ha,m3/ha,2020,all,non_managed,stands,grey_alder,,,,,,192.94473667154642,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,stock_per_ha,m3/ha,2020,all,non_managed,stands,other,,,,,,278.7222840061192,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,stock_per_ha,m3/ha,2020,all,non_managed,stands,pine,,,,,,243.74197439333292,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,stock_per_ha,m3/ha,2020,all,non_managed,stands,spruce,,,,,,300.9658208211338,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,stock_per_ha,m3/ha,2020,all,non_managed,stands,total,,,,,,257.7261636401896,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,stock_per_ha,m3/ha,2021,all,non_managed,stands,aspen,,,,,,364.84683343548534,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,stock_per_ha,m3/ha,2021,all,non_managed,stands,birch,,,,,,227.73270720498076,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,stock_per_ha,m3/ha,2021,all,non_managed,stands,black_alder,,,,,,301.3444789806741,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,stock_per_ha,m3/ha,2021,all,non_managed,stands,grey_alder,,,,,,198.96413880831568,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,stock_per_ha,m3/ha,2021,all,non_managed,stands,other,,,,,,265.80810861026083,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,stock_per_ha,m3/ha,2021,all,non_managed,stands,pine,,,,,,252.78239980089828,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,stock_per_ha,m3/ha,2021,all,non_managed,stands,spruce,,,,,,307.5210807726502,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,stock_per_ha,m3/ha,2021,all,non_managed,stands,total,,,,,,262.0733329414874,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,stock_per_ha,m3/ha,2022,all,non_managed,stands,aspen,,,,,,378.35649020239555,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,stock_per_ha,m3/ha,2022,all,non_managed,stands,birch,,,,,,236.23427010891874,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,stock_per_ha,m3/ha,2022,all,non_managed,stands,black_alder,,,,,,306.57172523009484,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,stock_per_ha,m3/ha,2022,all,non_managed,stands,grey_alder,,,,,,195.23301403178237,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,stock_per_ha,m3/ha,2022,all,non_managed,stands,other,,,,,,250.99206802577558,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,stock_per_ha,m3/ha,2022,all,non_managed,stands,pine,,,,,,258.19559355030606,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,stock_per_ha,m3/ha,2022,all,non_managed,stands,spruce,,,,,,310.7327268555646,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,stock_per_ha,m3/ha,2022,all,non_managed,stands,total,,,,,,268.12875914328487,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,stock_per_ha,m3/ha,2023,all,non_managed,stands,aspen,,,,,,413.5209451498123,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,stock_per_ha,m3/ha,2023,all,non_managed,stands,birch,,,,,,239.42220559619696,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,stock_per_ha,m3/ha,2023,all,non_managed,stands,black_alder,,,,,,307.45242817533267,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,stock_per_ha,m3/ha,2023,all,non_managed,stands,grey_alder,,,,,,193.05254892152223,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,stock_per_ha,m3/ha,2023,all,non_managed,stands,other,,,,,,267.46786008670415,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,stock_per_ha,m3/ha,2023,all,non_managed,stands,pine,,,,,,263.6372453153562,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,stock_per_ha,m3/ha,2023,all,non_managed,stands,spruce,,,,,,311.54940576448774,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,stock_per_ha,m3/ha,2023,all,non_managed,stands,total,,,,,,273.97617143381615,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,stock_per_ha,m3/ha,2024,all,non_managed,stands,aspen,,,,,,403.9226814934821,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,stock_per_ha,m3/ha,2024,all,non_managed,stands,birch,,,,,,238.88777305521432,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,stock_per_ha,m3/ha,2024,all,non_managed,stands,black_alder,,,,,,305.14876644053345,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,stock_per_ha,m3/ha,2024,all,non_managed,stands,grey_alder,,,,,,194.7893792915993,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,stock_per_ha,m3/ha,2024,all,non_managed,stands,other,,,,,,277.6089446890513,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,stock_per_ha,m3/ha,2024,all,non_managed,stands,pine,,,,,,257.54139154620043,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,stock_per_ha,m3/ha,2024,all,non_managed,stands,spruce,,,,,,307.24177904923005,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,stock_per_ha,m3/ha,2024,all,non_managed,stands,total,,,,,,270.55418181272586,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,stock_per_ha,m3/ha,2025,all,non_managed,stands,aspen,,,,,,415.04671444923366,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,stock_per_ha,m3/ha,2025,all,non_managed,stands,birch,,,,,,242.1320773922819,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,stock_per_ha,m3/ha,2025,all,non_managed,stands,black_alder,,,,,,313.53875255067396,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,stock_per_ha,m3/ha,2025,all,non_managed,stands,grey_alder,,,,,,193.15856354646925,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,stock_per_ha,m3/ha,2025,all,non_managed,stands,other,,,,,,252.35847789878076,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,stock_per_ha,m3/ha,2025,all,non_managed,stands,pine,,,,,,261.3843140129695,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,stock_per_ha,m3/ha,2025,all,non_managed,stands,spruce,,,,,,309.37950195831905,,smi_recomputed,SMI 2025
-stands_non_managed_series,30.,stock_per_ha,m3/ha,2025,all,non_managed,stands,total,,,,,,273.117812810637,,smi_recomputed,SMI 2025
+dataset,source_sheet,indicator,unit,year,owner,mgmt_category,forest_scope,species,land_category,harvest_group,harvest_type,age_class,county,dev_class,site_class,forest_type,site_type,naturalness,deadwood_type,period,value,rel_error_pct,provenance,method_version
+stands_non_managed_series,30.,area,1000 ha,1999,all,non_managed,stands,aspen,,,,,,,,,,,,,12.564198608522,,smi_estimate,SMI 2025
+stands_non_managed_series,30.,area,1000 ha,1999,all,non_managed,stands,birch,,,,,,,,,,,,,47.6427558035912,,smi_estimate,SMI 2025
+stands_non_managed_series,30.,area,1000 ha,1999,all,non_managed,stands,black_alder,,,,,,,,,,,,,13.0717922323062,,smi_estimate,SMI 2025
+stands_non_managed_series,30.,area,1000 ha,1999,all,non_managed,stands,grey_alder,,,,,,,,,,,,,1.78582950222037,,smi_estimate,SMI 2025
+stands_non_managed_series,30.,area,1000 ha,1999,all,non_managed,stands,other,,,,,,,,,,,,,5.71099936750998,,smi_estimate,SMI 2025
+stands_non_managed_series,30.,area,1000 ha,1999,all,non_managed,stands,pine,,,,,,,,,,,,,105.440696462501,,smi_estimate,SMI 2025
+stands_non_managed_series,30.,area,1000 ha,1999,all,non_managed,stands,spruce,,,,,,,,,,,,,16.4436804788715,,smi_estimate,SMI 2025
+stands_non_managed_series,30.,area,1000 ha,1999,all,non_managed,stands,total,,,,,,,,,,,,,202.65995245552222,,smi_estimate,SMI 2025
+stands_non_managed_series,30.,area,1000 ha,2000,all,non_managed,stands,aspen,,,,,,,,,,,,,8.9693203357006,,smi_estimate,SMI 2025
+stands_non_managed_series,30.,area,1000 ha,2000,all,non_managed,stands,birch,,,,,,,,,,,,,53.353385376142,,smi_estimate,SMI 2025
+stands_non_managed_series,30.,area,1000 ha,2000,all,non_managed,stands,black_alder,,,,,,,,,,,,,7.20690494798753,,smi_estimate,SMI 2025
+stands_non_managed_series,30.,area,1000 ha,2000,all,non_managed,stands,grey_alder,,,,,,,,,,,,,3.36170126182059,,smi_estimate,SMI 2025
+stands_non_managed_series,30.,area,1000 ha,2000,all,non_managed,stands,other,,,,,,,,,,,,,5.04524268883159,,smi_estimate,SMI 2025
+stands_non_managed_series,30.,area,1000 ha,2000,all,non_managed,stands,pine,,,,,,,,,,,,,104.080385583235,,smi_estimate,SMI 2025
+stands_non_managed_series,30.,area,1000 ha,2000,all,non_managed,stands,spruce,,,,,,,,,,,,,19.3101058089819,,smi_estimate,SMI 2025
+stands_non_managed_series,30.,area,1000 ha,2000,all,non_managed,stands,total,,,,,,,,,,,,,201.32704600269923,,smi_estimate,SMI 2025
+stands_non_managed_series,30.,area,1000 ha,2001,all,non_managed,stands,aspen,,,,,,,,,,,,,7.60021740273148,,smi_estimate,SMI 2025
+stands_non_managed_series,30.,area,1000 ha,2001,all,non_managed,stands,birch,,,,,,,,,,,,,41.7173623610194,,smi_estimate,SMI 2025
+stands_non_managed_series,30.,area,1000 ha,2001,all,non_managed,stands,black_alder,,,,,,,,,,,,,5.18341515578333,,smi_estimate,SMI 2025
+stands_non_managed_series,30.,area,1000 ha,2001,all,non_managed,stands,grey_alder,,,,,,,,,,,,,4.48787140255205,,smi_estimate,SMI 2025
+stands_non_managed_series,30.,area,1000 ha,2001,all,non_managed,stands,other,,,,,,,,,,,,,4.48906848748204,,smi_estimate,SMI 2025
+stands_non_managed_series,30.,area,1000 ha,2001,all,non_managed,stands,pine,,,,,,,,,,,,,102.481131545248,,smi_estimate,SMI 2025
+stands_non_managed_series,30.,area,1000 ha,2001,all,non_managed,stands,spruce,,,,,,,,,,,,,16.6269485440726,,smi_estimate,SMI 2025
+stands_non_managed_series,30.,area,1000 ha,2001,all,non_managed,stands,total,,,,,,,,,,,,,182.58601489888892,,smi_estimate,SMI 2025
+stands_non_managed_series,30.,area,1000 ha,2002,all,non_managed,stands,aspen,,,,,,,,,,,,,6.6079790917786,,smi_estimate,SMI 2025
+stands_non_managed_series,30.,area,1000 ha,2002,all,non_managed,stands,birch,,,,,,,,,,,,,41.6089810561174,,smi_estimate,SMI 2025
+stands_non_managed_series,30.,area,1000 ha,2002,all,non_managed,stands,black_alder,,,,,,,,,,,,,4.12475675046416,,smi_estimate,SMI 2025
+stands_non_managed_series,30.,area,1000 ha,2002,all,non_managed,stands,grey_alder,,,,,,,,,,,,,4.16382173217473,,smi_estimate,SMI 2025
+stands_non_managed_series,30.,area,1000 ha,2002,all,non_managed,stands,other,,,,,,,,,,,,,4.72000489750949,,smi_estimate,SMI 2025
+stands_non_managed_series,30.,area,1000 ha,2002,all,non_managed,stands,pine,,,,,,,,,,,,,102.039453641544,,smi_estimate,SMI 2025
+stands_non_managed_series,30.,area,1000 ha,2002,all,non_managed,stands,spruce,,,,,,,,,,,,,17.893399742785,,smi_estimate,SMI 2025
+stands_non_managed_series,30.,area,1000 ha,2002,all,non_managed,stands,total,,,,,,,,,,,,,181.15839691237338,,smi_estimate,SMI 2025
+stands_non_managed_series,30.,area,1000 ha,2003,all,non_managed,stands,aspen,,,,,,,,,,,,,5.65127583457021,,smi_estimate,SMI 2025
+stands_non_managed_series,30.,area,1000 ha,2003,all,non_managed,stands,birch,,,,,,,,,,,,,45.2837830684404,,smi_estimate,SMI 2025
+stands_non_managed_series,30.,area,1000 ha,2003,all,non_managed,stands,black_alder,,,,,,,,,,,,,4.74816340909829,,smi_estimate,SMI 2025
+stands_non_managed_series,30.,area,1000 ha,2003,all,non_managed,stands,grey_alder,,,,,,,,,,,,,3.94206492814287,,smi_estimate,SMI 2025
+stands_non_managed_series,30.,area,1000 ha,2003,all,non_managed,stands,other,,,,,,,,,,,,,4.81893605636242,,smi_estimate,SMI 2025
+stands_non_managed_series,30.,area,1000 ha,2003,all,non_managed,stands,pine,,,,,,,,,,,,,105.803683883301,,smi_estimate,SMI 2025
+stands_non_managed_series,30.,area,1000 ha,2003,all,non_managed,stands,spruce,,,,,,,,,,,,,18.8892874579842,,smi_estimate,SMI 2025
+stands_non_managed_series,30.,area,1000 ha,2003,all,non_managed,stands,total,,,,,,,,,,,,,189.1371946378994,,smi_estimate,SMI 2025
+stands_non_managed_series,30.,area,1000 ha,2004,all,non_managed,stands,aspen,,,,,,,,,,,,,5.35193630593122,,smi_estimate,SMI 2025
+stands_non_managed_series,30.,area,1000 ha,2004,all,non_managed,stands,birch,,,,,,,,,,,,,48.8690080069579,,smi_estimate,SMI 2025
+stands_non_managed_series,30.,area,1000 ha,2004,all,non_managed,stands,black_alder,,,,,,,,,,,,,7.48343985609404,,smi_estimate,SMI 2025
+stands_non_managed_series,30.,area,1000 ha,2004,all,non_managed,stands,grey_alder,,,,,,,,,,,,,4.84121277633567,,smi_estimate,SMI 2025
+stands_non_managed_series,30.,area,1000 ha,2004,all,non_managed,stands,other,,,,,,,,,,,,,4.74770457665099,,smi_estimate,SMI 2025
+stands_non_managed_series,30.,area,1000 ha,2004,all,non_managed,stands,pine,,,,,,,,,,,,,112.850714998033,,smi_estimate,SMI 2025
+stands_non_managed_series,30.,area,1000 ha,2004,all,non_managed,stands,spruce,,,,,,,,,,,,,23.6234773691726,,smi_estimate,SMI 2025
+stands_non_managed_series,30.,area,1000 ha,2004,all,non_managed,stands,total,,,,,,,,,,,,,207.76749388917543,,smi_estimate,SMI 2025
+stands_non_managed_series,30.,area,1000 ha,2005,all,non_managed,stands,aspen,,,,,,,,,,,,,5.08526312190982,,smi_estimate,SMI 2025
+stands_non_managed_series,30.,area,1000 ha,2005,all,non_managed,stands,birch,,,,,,,,,,,,,53.7763920324326,,smi_estimate,SMI 2025
+stands_non_managed_series,30.,area,1000 ha,2005,all,non_managed,stands,black_alder,,,,,,,,,,,,,8.17602638719085,,smi_estimate,SMI 2025
+stands_non_managed_series,30.,area,1000 ha,2005,all,non_managed,stands,grey_alder,,,,,,,,,,,,,5.00693264739135,,smi_estimate,SMI 2025
+stands_non_managed_series,30.,area,1000 ha,2005,all,non_managed,stands,other,,,,,,,,,,,,,3.84601347881196,,smi_estimate,SMI 2025
+stands_non_managed_series,30.,area,1000 ha,2005,all,non_managed,stands,pine,,,,,,,,,,,,,114.395077077829,,smi_estimate,SMI 2025
+stands_non_managed_series,30.,area,1000 ha,2005,all,non_managed,stands,spruce,,,,,,,,,,,,,24.7973428385725,,smi_estimate,SMI 2025
+stands_non_managed_series,30.,area,1000 ha,2005,all,non_managed,stands,total,,,,,,,,,,,,,215.0830475841381,,smi_estimate,SMI 2025
+stands_non_managed_series,30.,area,1000 ha,2006,all,non_managed,stands,aspen,,,,,,,,,,,,,5.34399138257887,,smi_estimate,SMI 2025
+stands_non_managed_series,30.,area,1000 ha,2006,all,non_managed,stands,birch,,,,,,,,,,,,,55.8530803480166,,smi_estimate,SMI 2025
+stands_non_managed_series,30.,area,1000 ha,2006,all,non_managed,stands,black_alder,,,,,,,,,,,,,8.65354460373632,,smi_estimate,SMI 2025
+stands_non_managed_series,30.,area,1000 ha,2006,all,non_managed,stands,grey_alder,,,,,,,,,,,,,4.63369745628468,,smi_estimate,SMI 2025
+stands_non_managed_series,30.,area,1000 ha,2006,all,non_managed,stands,other,,,,,,,,,,,,,3.32922360888925,,smi_estimate,SMI 2025
+stands_non_managed_series,30.,area,1000 ha,2006,all,non_managed,stands,pine,,,,,,,,,,,,,112.535064124471,,smi_estimate,SMI 2025
+stands_non_managed_series,30.,area,1000 ha,2006,all,non_managed,stands,spruce,,,,,,,,,,,,,24.6625559854108,,smi_estimate,SMI 2025
+stands_non_managed_series,30.,area,1000 ha,2006,all,non_managed,stands,total,,,,,,,,,,,,,215.01115750938752,,smi_estimate,SMI 2025
+stands_non_managed_series,30.,area,1000 ha,2007,all,non_managed,stands,aspen,,,,,,,,,,,,,6.67547797635792,,smi_estimate,SMI 2025
+stands_non_managed_series,30.,area,1000 ha,2007,all,non_managed,stands,birch,,,,,,,,,,,,,60.3794382960001,,smi_estimate,SMI 2025
+stands_non_managed_series,30.,area,1000 ha,2007,all,non_managed,stands,black_alder,,,,,,,,,,,,,9.85481911408933,,smi_estimate,SMI 2025
+stands_non_managed_series,30.,area,1000 ha,2007,all,non_managed,stands,grey_alder,,,,,,,,,,,,,4.60706934718864,,smi_estimate,SMI 2025
+stands_non_managed_series,30.,area,1000 ha,2007,all,non_managed,stands,other,,,,,,,,,,,,,3.51859234539656,,smi_estimate,SMI 2025
+stands_non_managed_series,30.,area,1000 ha,2007,all,non_managed,stands,pine,,,,,,,,,,,,,114.270486138621,,smi_estimate,SMI 2025
+stands_non_managed_series,30.,area,1000 ha,2007,all,non_managed,stands,spruce,,,,,,,,,,,,,23.1381791959152,,smi_estimate,SMI 2025
+stands_non_managed_series,30.,area,1000 ha,2007,all,non_managed,stands,total,,,,,,,,,,,,,222.44406241356873,,smi_estimate,SMI 2025
+stands_non_managed_series,30.,area,1000 ha,2008,all,non_managed,stands,aspen,,,,,,,,,,,,,7.09995841060418,,smi_estimate,SMI 2025
+stands_non_managed_series,30.,area,1000 ha,2008,all,non_managed,stands,birch,,,,,,,,,,,,,58.0277989994621,,smi_estimate,SMI 2025
+stands_non_managed_series,30.,area,1000 ha,2008,all,non_managed,stands,black_alder,,,,,,,,,,,,,9.86521152228291,,smi_estimate,SMI 2025
+stands_non_managed_series,30.,area,1000 ha,2008,all,non_managed,stands,grey_alder,,,,,,,,,,,,,4.15192884330772,,smi_estimate,SMI 2025
+stands_non_managed_series,30.,area,1000 ha,2008,all,non_managed,stands,other,,,,,,,,,,,,,3.1048620770043,,smi_estimate,SMI 2025
+stands_non_managed_series,30.,area,1000 ha,2008,all,non_managed,stands,pine,,,,,,,,,,,,,113.340437783612,,smi_estimate,SMI 2025
+stands_non_managed_series,30.,area,1000 ha,2008,all,non_managed,stands,spruce,,,,,,,,,,,,,22.6902870586289,,smi_estimate,SMI 2025
+stands_non_managed_series,30.,area,1000 ha,2008,all,non_managed,stands,total,,,,,,,,,,,,,218.28048469490216,,smi_estimate,SMI 2025
+stands_non_managed_series,30.,area,1000 ha,2009,all,non_managed,stands,aspen,,,,,,,,,,,,,7.48780278571346,,smi_estimate,SMI 2025
+stands_non_managed_series,30.,area,1000 ha,2009,all,non_managed,stands,birch,,,,,,,,,,,,,61.1843254075101,,smi_estimate,SMI 2025
+stands_non_managed_series,30.,area,1000 ha,2009,all,non_managed,stands,black_alder,,,,,,,,,,,,,8.26713169300969,,smi_estimate,SMI 2025
+stands_non_managed_series,30.,area,1000 ha,2009,all,non_managed,stands,grey_alder,,,,,,,,,,,,,3.66117851705959,,smi_estimate,SMI 2025
+stands_non_managed_series,30.,area,1000 ha,2009,all,non_managed,stands,other,,,,,,,,,,,,,2.46894208621295,,smi_estimate,SMI 2025
+stands_non_managed_series,30.,area,1000 ha,2009,all,non_managed,stands,pine,,,,,,,,,,,,,113.470816964921,,smi_estimate,SMI 2025
+stands_non_managed_series,30.,area,1000 ha,2009,all,non_managed,stands,spruce,,,,,,,,,,,,,20.5390775939689,,smi_estimate,SMI 2025
+stands_non_managed_series,30.,area,1000 ha,2009,all,non_managed,stands,total,,,,,,,,,,,,,217.07927504839571,,smi_estimate,SMI 2025
+stands_non_managed_series,30.,area,1000 ha,2010,all,non_managed,stands,aspen,,,,,,,,,,,,,8.09215928089887,,smi_estimate,SMI 2025
+stands_non_managed_series,30.,area,1000 ha,2010,all,non_managed,stands,birch,,,,,,,,,,,,,57.4238094711986,,smi_estimate,SMI 2025
+stands_non_managed_series,30.,area,1000 ha,2010,all,non_managed,stands,black_alder,,,,,,,,,,,,,7.83261518622848,,smi_estimate,SMI 2025
+stands_non_managed_series,30.,area,1000 ha,2010,all,non_managed,stands,grey_alder,,,,,,,,,,,,,3.23764354758087,,smi_estimate,SMI 2025
+stands_non_managed_series,30.,area,1000 ha,2010,all,non_managed,stands,other,,,,,,,,,,,,,2.46305562176537,,smi_estimate,SMI 2025
+stands_non_managed_series,30.,area,1000 ha,2010,all,non_managed,stands,pine,,,,,,,,,,,,,109.510434983798,,smi_estimate,SMI 2025
+stands_non_managed_series,30.,area,1000 ha,2010,all,non_managed,stands,spruce,,,,,,,,,,,,,19.7994770215722,,smi_estimate,SMI 2025
+stands_non_managed_series,30.,area,1000 ha,2010,all,non_managed,stands,total,,,,,,,,,,,,,208.3591951130424,,smi_estimate,SMI 2025
+stands_non_managed_series,30.,area,1000 ha,2011,all,non_managed,stands,aspen,,,,,,,,,,,,,9.09379335815072,,smi_estimate,SMI 2025
+stands_non_managed_series,30.,area,1000 ha,2011,all,non_managed,stands,birch,,,,,,,,,,,,,62.8519950443612,,smi_estimate,SMI 2025
+stands_non_managed_series,30.,area,1000 ha,2011,all,non_managed,stands,black_alder,,,,,,,,,,,,,8.45963029234058,,smi_estimate,SMI 2025
+stands_non_managed_series,30.,area,1000 ha,2011,all,non_managed,stands,grey_alder,,,,,,,,,,,,,3.10191839595441,,smi_estimate,SMI 2025
+stands_non_managed_series,30.,area,1000 ha,2011,all,non_managed,stands,other,,,,,,,,,,,,,3.50206016220825,,smi_estimate,SMI 2025
+stands_non_managed_series,30.,area,1000 ha,2011,all,non_managed,stands,pine,,,,,,,,,,,,,114.170020925754,,smi_estimate,SMI 2025
+stands_non_managed_series,30.,area,1000 ha,2011,all,non_managed,stands,spruce,,,,,,,,,,,,,21.9028745856074,,smi_estimate,SMI 2025
+stands_non_managed_series,30.,area,1000 ha,2011,all,non_managed,stands,total,,,,,,,,,,,,,223.08229276437655,,smi_estimate,SMI 2025
+stands_non_managed_series,30.,area,1000 ha,2012,all,non_managed,stands,aspen,,,,,,,,,,,,,8.71150719617681,,smi_estimate,SMI 2025
+stands_non_managed_series,30.,area,1000 ha,2012,all,non_managed,stands,birch,,,,,,,,,,,,,64.5090603565951,,smi_estimate,SMI 2025
+stands_non_managed_series,30.,area,1000 ha,2012,all,non_managed,stands,black_alder,,,,,,,,,,,,,10.5250977696396,,smi_estimate,SMI 2025
+stands_non_managed_series,30.,area,1000 ha,2012,all,non_managed,stands,grey_alder,,,,,,,,,,,,,3.3232489567159,,smi_estimate,SMI 2025
+stands_non_managed_series,30.,area,1000 ha,2012,all,non_managed,stands,other,,,,,,,,,,,,,3.51667361146578,,smi_estimate,SMI 2025
+stands_non_managed_series,30.,area,1000 ha,2012,all,non_managed,stands,pine,,,,,,,,,,,,,122.066857062232,,smi_estimate,SMI 2025
+stands_non_managed_series,30.,area,1000 ha,2012,all,non_managed,stands,spruce,,,,,,,,,,,,,26.2250239883989,,smi_estimate,SMI 2025
+stands_non_managed_series,30.,area,1000 ha,2012,all,non_managed,stands,total,,,,,,,,,,,,,238.8774689412241,,smi_estimate,SMI 2025
+stands_non_managed_series,30.,area,1000 ha,2013,all,non_managed,stands,aspen,,,,,,,,,,,,,9.96296347954923,,smi_estimate,SMI 2025
+stands_non_managed_series,30.,area,1000 ha,2013,all,non_managed,stands,birch,,,,,,,,,,,,,66.9604470663989,,smi_estimate,SMI 2025
+stands_non_managed_series,30.,area,1000 ha,2013,all,non_managed,stands,black_alder,,,,,,,,,,,,,10.8865501333412,,smi_estimate,SMI 2025
+stands_non_managed_series,30.,area,1000 ha,2013,all,non_managed,stands,grey_alder,,,,,,,,,,,,,4.86341582588743,,smi_estimate,SMI 2025
+stands_non_managed_series,30.,area,1000 ha,2013,all,non_managed,stands,other,,,,,,,,,,,,,3.91356005050533,,smi_estimate,SMI 2025
+stands_non_managed_series,30.,area,1000 ha,2013,all,non_managed,stands,pine,,,,,,,,,,,,,125.718003266436,,smi_estimate,SMI 2025
+stands_non_managed_series,30.,area,1000 ha,2013,all,non_managed,stands,spruce,,,,,,,,,,,,,29.7741314899488,,smi_estimate,SMI 2025
+stands_non_managed_series,30.,area,1000 ha,2013,all,non_managed,stands,total,,,,,,,,,,,,,252.0790713120669,,smi_estimate,SMI 2025
+stands_non_managed_series,30.,area,1000 ha,2014,all,non_managed,stands,aspen,,,,,,,,,,,,,10.1197404096199,,smi_estimate,SMI 2025
+stands_non_managed_series,30.,area,1000 ha,2014,all,non_managed,stands,birch,,,,,,,,,,,,,63.5811185022799,,smi_estimate,SMI 2025
+stands_non_managed_series,30.,area,1000 ha,2014,all,non_managed,stands,black_alder,,,,,,,,,,,,,11.6152177547544,,smi_estimate,SMI 2025
+stands_non_managed_series,30.,area,1000 ha,2014,all,non_managed,stands,grey_alder,,,,,,,,,,,,,4.94336888253794,,smi_estimate,SMI 2025
+stands_non_managed_series,30.,area,1000 ha,2014,all,non_managed,stands,other,,,,,,,,,,,,,4.83048911149582,,smi_estimate,SMI 2025
+stands_non_managed_series,30.,area,1000 ha,2014,all,non_managed,stands,pine,,,,,,,,,,,,,126.863716323288,,smi_estimate,SMI 2025
+stands_non_managed_series,30.,area,1000 ha,2014,all,non_managed,stands,spruce,,,,,,,,,,,,,32.3933873282484,,smi_estimate,SMI 2025
+stands_non_managed_series,30.,area,1000 ha,2014,all,non_managed,stands,total,,,,,,,,,,,,,254.34703831222438,,smi_estimate,SMI 2025
+stands_non_managed_series,30.,area,1000 ha,2015,all,non_managed,stands,aspen,,,,,,,,,,,,,12.8564662633475,,smi_estimate,SMI 2025
+stands_non_managed_series,30.,area,1000 ha,2015,all,non_managed,stands,birch,,,,,,,,,,,,,73.1876390360217,,smi_estimate,SMI 2025
+stands_non_managed_series,30.,area,1000 ha,2015,all,non_managed,stands,black_alder,,,,,,,,,,,,,13.0988753776622,,smi_estimate,SMI 2025
+stands_non_managed_series,30.,area,1000 ha,2015,all,non_managed,stands,grey_alder,,,,,,,,,,,,,5.13857813677705,,smi_estimate,SMI 2025
+stands_non_managed_series,30.,area,1000 ha,2015,all,non_managed,stands,other,,,,,,,,,,,,,4.92807460936918,,smi_estimate,SMI 2025
+stands_non_managed_series,30.,area,1000 ha,2015,all,non_managed,stands,pine,,,,,,,,,,,,,134.765660141159,,smi_estimate,SMI 2025
+stands_non_managed_series,30.,area,1000 ha,2015,all,non_managed,stands,spruce,,,,,,,,,,,,,38.0749355391645,,smi_estimate,SMI 2025
+stands_non_managed_series,30.,area,1000 ha,2015,all,non_managed,stands,total,,,,,,,,,,,,,282.05022910350107,,smi_estimate,SMI 2025
+stands_non_managed_series,30.,area,1000 ha,2016,all,non_managed,stands,aspen,,,,,,,,,,,,,13.9119117162859,,smi_estimate,SMI 2025
+stands_non_managed_series,30.,area,1000 ha,2016,all,non_managed,stands,birch,,,,,,,,,,,,,78.8119236144441,,smi_estimate,SMI 2025
+stands_non_managed_series,30.,area,1000 ha,2016,all,non_managed,stands,black_alder,,,,,,,,,,,,,16.5409212844106,,smi_estimate,SMI 2025
+stands_non_managed_series,30.,area,1000 ha,2016,all,non_managed,stands,grey_alder,,,,,,,,,,,,,5.68961001440287,,smi_estimate,SMI 2025
+stands_non_managed_series,30.,area,1000 ha,2016,all,non_managed,stands,other,,,,,,,,,,,,,5.45193913594736,,smi_estimate,SMI 2025
+stands_non_managed_series,30.,area,1000 ha,2016,all,non_managed,stands,pine,,,,,,,,,,,,,141.763988810787,,smi_estimate,SMI 2025
+stands_non_managed_series,30.,area,1000 ha,2016,all,non_managed,stands,spruce,,,,,,,,,,,,,46.0084136888261,,smi_estimate,SMI 2025
+stands_non_managed_series,30.,area,1000 ha,2016,all,non_managed,stands,total,,,,,,,,,,,,,308.178708265104,,smi_estimate,SMI 2025
+stands_non_managed_series,30.,area,1000 ha,2017,all,non_managed,stands,aspen,,,,,,,,,,,,,15.7096598624351,,smi_estimate,SMI 2025
+stands_non_managed_series,30.,area,1000 ha,2017,all,non_managed,stands,birch,,,,,,,,,,,,,86.3392286493994,,smi_estimate,SMI 2025
+stands_non_managed_series,30.,area,1000 ha,2017,all,non_managed,stands,black_alder,,,,,,,,,,,,,15.4240058751471,,smi_estimate,SMI 2025
+stands_non_managed_series,30.,area,1000 ha,2017,all,non_managed,stands,grey_alder,,,,,,,,,,,,,6.31789297543309,,smi_estimate,SMI 2025
+stands_non_managed_series,30.,area,1000 ha,2017,all,non_managed,stands,other,,,,,,,,,,,,,5.63304032346686,,smi_estimate,SMI 2025
+stands_non_managed_series,30.,area,1000 ha,2017,all,non_managed,stands,pine,,,,,,,,,,,,,158.262391633209,,smi_estimate,SMI 2025
+stands_non_managed_series,30.,area,1000 ha,2017,all,non_managed,stands,spruce,,,,,,,,,,,,,52.9921864457963,,smi_estimate,SMI 2025
+stands_non_managed_series,30.,area,1000 ha,2017,all,non_managed,stands,total,,,,,,,,,,,,,340.67840576488686,,smi_estimate,SMI 2025
+stands_non_managed_series,30.,area,1000 ha,2018,all,non_managed,stands,aspen,,,,,,,,,,,,,15.4044369470257,,smi_estimate,SMI 2025
+stands_non_managed_series,30.,area,1000 ha,2018,all,non_managed,stands,birch,,,,,,,,,,,,,73.0900563261511,,smi_estimate,SMI 2025
+stands_non_managed_series,30.,area,1000 ha,2018,all,non_managed,stands,black_alder,,,,,,,,,,,,,13.1097034311453,,smi_estimate,SMI 2025
+stands_non_managed_series,30.,area,1000 ha,2018,all,non_managed,stands,grey_alder,,,,,,,,,,,,,6.76258977819346,,smi_estimate,SMI 2025
+stands_non_managed_series,30.,area,1000 ha,2018,all,non_managed,stands,other,,,,,,,,,,,,,4.20140605107689,,smi_estimate,SMI 2025
+stands_non_managed_series,30.,area,1000 ha,2018,all,non_managed,stands,pine,,,,,,,,,,,,,144.750057482119,,smi_estimate,SMI 2025
+stands_non_managed_series,30.,area,1000 ha,2018,all,non_managed,stands,spruce,,,,,,,,,,,,,44.5499379506015,,smi_estimate,SMI 2025
+stands_non_managed_series,30.,area,1000 ha,2018,all,non_managed,stands,total,,,,,,,,,,,,,301.868187966313,,smi_estimate,SMI 2025
+stands_non_managed_series,30.,area,1000 ha,2019,all,non_managed,stands,aspen,,,,,,,,,,,,,16.3755889823521,,smi_estimate,SMI 2025
+stands_non_managed_series,30.,area,1000 ha,2019,all,non_managed,stands,birch,,,,,,,,,,,,,81.8054121492837,,smi_estimate,SMI 2025
+stands_non_managed_series,30.,area,1000 ha,2019,all,non_managed,stands,black_alder,,,,,,,,,,,,,13.8122589445305,,smi_estimate,SMI 2025
+stands_non_managed_series,30.,area,1000 ha,2019,all,non_managed,stands,grey_alder,,,,,,,,,,,,,7.46596289237494,,smi_estimate,SMI 2025
+stands_non_managed_series,30.,area,1000 ha,2019,all,non_managed,stands,other,,,,,,,,,,,,,4.44472384253062,,smi_estimate,SMI 2025
+stands_non_managed_series,30.,area,1000 ha,2019,all,non_managed,stands,pine,,,,,,,,,,,,,148.101780491047,,smi_estimate,SMI 2025
+stands_non_managed_series,30.,area,1000 ha,2019,all,non_managed,stands,spruce,,,,,,,,,,,,,49.8829252974761,,smi_estimate,SMI 2025
+stands_non_managed_series,30.,area,1000 ha,2019,all,non_managed,stands,total,,,,,,,,,,,,,321.888652599595,,smi_estimate,SMI 2025
+stands_non_managed_series,30.,area,1000 ha,2020,all,non_managed,stands,aspen,,,,,,,,,,,,,16.5671916633135,,smi_estimate,SMI 2025
+stands_non_managed_series,30.,area,1000 ha,2020,all,non_managed,stands,birch,,,,,,,,,,,,,83.0689871249715,,smi_estimate,SMI 2025
+stands_non_managed_series,30.,area,1000 ha,2020,all,non_managed,stands,black_alder,,,,,,,,,,,,,14.7402890023847,,smi_estimate,SMI 2025
+stands_non_managed_series,30.,area,1000 ha,2020,all,non_managed,stands,grey_alder,,,,,,,,,,,,,8.37039667599877,,smi_estimate,SMI 2025
+stands_non_managed_series,30.,area,1000 ha,2020,all,non_managed,stands,other,,,,,,,,,,,,,4.60376277735403,,smi_estimate,SMI 2025
+stands_non_managed_series,30.,area,1000 ha,2020,all,non_managed,stands,pine,,,,,,,,,,,,,153.552603071798,,smi_estimate,SMI 2025
+stands_non_managed_series,30.,area,1000 ha,2020,all,non_managed,stands,spruce,,,,,,,,,,,,,56.9152322494896,,smi_estimate,SMI 2025
+stands_non_managed_series,30.,area,1000 ha,2020,all,non_managed,stands,total,,,,,,,,,,,,,337.8184625653101,,smi_estimate,SMI 2025
+stands_non_managed_series,30.,area,1000 ha,2021,all,non_managed,stands,aspen,,,,,,,,,,,,,19.8102598619674,,smi_estimate,SMI 2025
+stands_non_managed_series,30.,area,1000 ha,2021,all,non_managed,stands,birch,,,,,,,,,,,,,95.9707726168865,,smi_estimate,SMI 2025
+stands_non_managed_series,30.,area,1000 ha,2021,all,non_managed,stands,black_alder,,,,,,,,,,,,,16.026290806321,,smi_estimate,SMI 2025
+stands_non_managed_series,30.,area,1000 ha,2021,all,non_managed,stands,grey_alder,,,,,,,,,,,,,9.68757631600329,,smi_estimate,SMI 2025
+stands_non_managed_series,30.,area,1000 ha,2021,all,non_managed,stands,other,,,,,,,,,,,,,4.8887892845645,,smi_estimate,SMI 2025
+stands_non_managed_series,30.,area,1000 ha,2021,all,non_managed,stands,pine,,,,,,,,,,,,,186.215489719081,,smi_estimate,SMI 2025
+stands_non_managed_series,30.,area,1000 ha,2021,all,non_managed,stands,spruce,,,,,,,,,,,,,64.9886569622681,,smi_estimate,SMI 2025
+stands_non_managed_series,30.,area,1000 ha,2021,all,non_managed,stands,total,,,,,,,,,,,,,397.5878355670918,,smi_estimate,SMI 2025
+stands_non_managed_series,30.,area,1000 ha,2022,all,non_managed,stands,aspen,,,,,,,,,,,,,23.0019211052582,,smi_estimate,SMI 2025
+stands_non_managed_series,30.,area,1000 ha,2022,all,non_managed,stands,birch,,,,,,,,,,,,,98.0698278814249,,smi_estimate,SMI 2025
+stands_non_managed_series,30.,area,1000 ha,2022,all,non_managed,stands,black_alder,,,,,,,,,,,,,19.0124886948958,,smi_estimate,SMI 2025
+stands_non_managed_series,30.,area,1000 ha,2022,all,non_managed,stands,grey_alder,,,,,,,,,,,,,11.7716783949841,,smi_estimate,SMI 2025
+stands_non_managed_series,30.,area,1000 ha,2022,all,non_managed,stands,other,,,,,,,,,,,,,6.13542270100773,,smi_estimate,SMI 2025
+stands_non_managed_series,30.,area,1000 ha,2022,all,non_managed,stands,pine,,,,,,,,,,,,,188.084825993138,,smi_estimate,SMI 2025
+stands_non_managed_series,30.,area,1000 ha,2022,all,non_managed,stands,spruce,,,,,,,,,,,,,63.2115973383238,,smi_estimate,SMI 2025
+stands_non_managed_series,30.,area,1000 ha,2022,all,non_managed,stands,total,,,,,,,,,,,,,409.28776210903254,,smi_estimate,SMI 2025
+stands_non_managed_series,30.,area,1000 ha,2023,all,non_managed,stands,aspen,,,,,,,,,,,,,24.4018394135828,,smi_estimate,SMI 2025
+stands_non_managed_series,30.,area,1000 ha,2023,all,non_managed,stands,birch,,,,,,,,,,,,,101.530873980806,,smi_estimate,SMI 2025
+stands_non_managed_series,30.,area,1000 ha,2023,all,non_managed,stands,black_alder,,,,,,,,,,,,,20.667444271706,,smi_estimate,SMI 2025
+stands_non_managed_series,30.,area,1000 ha,2023,all,non_managed,stands,grey_alder,,,,,,,,,,,,,11.6303448964817,,smi_estimate,SMI 2025
+stands_non_managed_series,30.,area,1000 ha,2023,all,non_managed,stands,other,,,,,,,,,,,,,6.45802391305031,,smi_estimate,SMI 2025
+stands_non_managed_series,30.,area,1000 ha,2023,all,non_managed,stands,pine,,,,,,,,,,,,,191.171946009703,,smi_estimate,SMI 2025
+stands_non_managed_series,30.,area,1000 ha,2023,all,non_managed,stands,spruce,,,,,,,,,,,,,63.1031546658268,,smi_estimate,SMI 2025
+stands_non_managed_series,30.,area,1000 ha,2023,all,non_managed,stands,total,,,,,,,,,,,,,418.96362715115663,,smi_estimate,SMI 2025
+stands_non_managed_series,30.,area,1000 ha,2024,all,non_managed,stands,aspen,,,,,,,,,,,,,27.3148775689219,,smi_estimate,SMI 2025
+stands_non_managed_series,30.,area,1000 ha,2024,all,non_managed,stands,birch,,,,,,,,,,,,,104.757409537936,,smi_estimate,SMI 2025
+stands_non_managed_series,30.,area,1000 ha,2024,all,non_managed,stands,black_alder,,,,,,,,,,,,,21.3769170031697,,smi_estimate,SMI 2025
+stands_non_managed_series,30.,area,1000 ha,2024,all,non_managed,stands,grey_alder,,,,,,,,,,,,,11.1559163657321,,smi_estimate,SMI 2025
+stands_non_managed_series,30.,area,1000 ha,2024,all,non_managed,stands,other,,,,,,,,,,,,,6.30689417149289,,smi_estimate,SMI 2025
+stands_non_managed_series,30.,area,1000 ha,2024,all,non_managed,stands,pine,,,,,,,,,,,,,212.235776570009,,smi_estimate,SMI 2025
+stands_non_managed_series,30.,area,1000 ha,2024,all,non_managed,stands,spruce,,,,,,,,,,,,,68.0702237083997,,smi_estimate,SMI 2025
+stands_non_managed_series,30.,area,1000 ha,2024,all,non_managed,stands,total,,,,,,,,,,,,,451.2180149256613,,smi_estimate,SMI 2025
+stands_non_managed_series,30.,area,1000 ha,2025,all,non_managed,stands,aspen,,,,,,,,,,,,,26.4053025216435,,smi_estimate,SMI 2025
+stands_non_managed_series,30.,area,1000 ha,2025,all,non_managed,stands,birch,,,,,,,,,,,,,108.85091756215,,smi_estimate,SMI 2025
+stands_non_managed_series,30.,area,1000 ha,2025,all,non_managed,stands,black_alder,,,,,,,,,,,,,21.4308627806981,,smi_estimate,SMI 2025
+stands_non_managed_series,30.,area,1000 ha,2025,all,non_managed,stands,grey_alder,,,,,,,,,,,,,11.3814629089984,,smi_estimate,SMI 2025
+stands_non_managed_series,30.,area,1000 ha,2025,all,non_managed,stands,other,,,,,,,,,,,,,5.84473674955834,,smi_estimate,SMI 2025
+stands_non_managed_series,30.,area,1000 ha,2025,all,non_managed,stands,pine,,,,,,,,,,,,,224.371332536863,,smi_estimate,SMI 2025
+stands_non_managed_series,30.,area,1000 ha,2025,all,non_managed,stands,spruce,,,,,,,,,,,,,66.8182158401475,,smi_estimate,SMI 2025
+stands_non_managed_series,30.,area,1000 ha,2025,all,non_managed,stands,total,,,,,,,,,,,,,465.10283090005885,,smi_estimate,SMI 2025
+stands_non_managed_series,30.,growing_stock,1000 m3,1999,all,non_managed,stands,aspen,,,,,,,,,,,,,4440.545873623,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,growing_stock,1000 m3,1999,all,non_managed,stands,birch,,,,,,,,,,,,,7240.75393541611,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,growing_stock,1000 m3,1999,all,non_managed,stands,black_alder,,,,,,,,,,,,,2456.87694544977,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,growing_stock,1000 m3,1999,all,non_managed,stands,grey_alder,,,,,,,,,,,,,263.427161331038,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,growing_stock,1000 m3,1999,all,non_managed,stands,other,,,,,,,,,,,,,1587.09943691562,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,growing_stock,1000 m3,1999,all,non_managed,stands,pine,,,,,,,,,,,,,20291.9248350076,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,growing_stock,1000 m3,1999,all,non_managed,stands,spruce,,,,,,,,,,,,,3385.98613521895,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,growing_stock,1000 m3,1999,all,non_managed,stands,total,,,,,,,,,,,,,39666.61432296209,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,growing_stock,1000 m3,2000,all,non_managed,stands,aspen,,,,,,,,,,,,,2889.21913585323,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,growing_stock,1000 m3,2000,all,non_managed,stands,birch,,,,,,,,,,,,,9548.71846839626,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,growing_stock,1000 m3,2000,all,non_managed,stands,black_alder,,,,,,,,,,,,,1313.46446123303,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,growing_stock,1000 m3,2000,all,non_managed,stands,grey_alder,,,,,,,,,,,,,654.671720616383,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,growing_stock,1000 m3,2000,all,non_managed,stands,other,,,,,,,,,,,,,1490.82212001215,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,growing_stock,1000 m3,2000,all,non_managed,stands,pine,,,,,,,,,,,,,21592.7598957629,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,growing_stock,1000 m3,2000,all,non_managed,stands,spruce,,,,,,,,,,,,,5090.92163412597,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,growing_stock,1000 m3,2000,all,non_managed,stands,total,,,,,,,,,,,,,42580.57743599992,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,growing_stock,1000 m3,2001,all,non_managed,stands,aspen,,,,,,,,,,,,,2981.49121952649,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,growing_stock,1000 m3,2001,all,non_managed,stands,birch,,,,,,,,,,,,,7228.37764309797,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,growing_stock,1000 m3,2001,all,non_managed,stands,black_alder,,,,,,,,,,,,,1018.52337420842,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,growing_stock,1000 m3,2001,all,non_managed,stands,grey_alder,,,,,,,,,,,,,998.973707838665,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,growing_stock,1000 m3,2001,all,non_managed,stands,other,,,,,,,,,,,,,1280.03676562005,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,growing_stock,1000 m3,2001,all,non_managed,stands,pine,,,,,,,,,,,,,20334.6242379238,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,growing_stock,1000 m3,2001,all,non_managed,stands,spruce,,,,,,,,,,,,,4331.35572523929,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,growing_stock,1000 m3,2001,all,non_managed,stands,total,,,,,,,,,,,,,38173.38267345468,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,growing_stock,1000 m3,2002,all,non_managed,stands,aspen,,,,,,,,,,,,,2597.08447055315,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,growing_stock,1000 m3,2002,all,non_managed,stands,birch,,,,,,,,,,,,,7568.13357395379,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,growing_stock,1000 m3,2002,all,non_managed,stands,black_alder,,,,,,,,,,,,,910.282604059255,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,growing_stock,1000 m3,2002,all,non_managed,stands,grey_alder,,,,,,,,,,,,,880.786601147167,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,growing_stock,1000 m3,2002,all,non_managed,stands,other,,,,,,,,,,,,,1314.15294397412,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,growing_stock,1000 m3,2002,all,non_managed,stands,pine,,,,,,,,,,,,,20351.6707565989,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,growing_stock,1000 m3,2002,all,non_managed,stands,spruce,,,,,,,,,,,,,4779.65674098117,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,growing_stock,1000 m3,2002,all,non_managed,stands,total,,,,,,,,,,,,,38401.76769126756,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,growing_stock,1000 m3,2003,all,non_managed,stands,aspen,,,,,,,,,,,,,2179.67796619074,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,growing_stock,1000 m3,2003,all,non_managed,stands,birch,,,,,,,,,,,,,8319.47825935379,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,growing_stock,1000 m3,2003,all,non_managed,stands,black_alder,,,,,,,,,,,,,1095.7892756269,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,growing_stock,1000 m3,2003,all,non_managed,stands,grey_alder,,,,,,,,,,,,,839.126818381263,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,growing_stock,1000 m3,2003,all,non_managed,stands,other,,,,,,,,,,,,,1251.59118635272,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,growing_stock,1000 m3,2003,all,non_managed,stands,pine,,,,,,,,,,,,,20360.4684388626,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,growing_stock,1000 m3,2003,all,non_managed,stands,spruce,,,,,,,,,,,,,4881.16304070086,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,growing_stock,1000 m3,2003,all,non_managed,stands,total,,,,,,,,,,,,,38927.29498546888,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,growing_stock,1000 m3,2004,all,non_managed,stands,aspen,,,,,,,,,,,,,2032.70832099101,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,growing_stock,1000 m3,2004,all,non_managed,stands,birch,,,,,,,,,,,,,9199.50972603979,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,growing_stock,1000 m3,2004,all,non_managed,stands,black_alder,,,,,,,,,,,,,1834.71381094737,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,growing_stock,1000 m3,2004,all,non_managed,stands,grey_alder,,,,,,,,,,,,,1080.30855161146,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,growing_stock,1000 m3,2004,all,non_managed,stands,other,,,,,,,,,,,,,1210.88237735546,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,growing_stock,1000 m3,2004,all,non_managed,stands,pine,,,,,,,,,,,,,22453.4024527855,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,growing_stock,1000 m3,2004,all,non_managed,stands,spruce,,,,,,,,,,,,,5964.69915958666,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,growing_stock,1000 m3,2004,all,non_managed,stands,total,,,,,,,,,,,,,43776.22439931725,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,growing_stock,1000 m3,2005,all,non_managed,stands,aspen,,,,,,,,,,,,,2120.16388810914,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,growing_stock,1000 m3,2005,all,non_managed,stands,birch,,,,,,,,,,,,,10309.5500426296,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,growing_stock,1000 m3,2005,all,non_managed,stands,black_alder,,,,,,,,,,,,,2006.27802298514,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,growing_stock,1000 m3,2005,all,non_managed,stands,grey_alder,,,,,,,,,,,,,1220.72316736253,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,growing_stock,1000 m3,2005,all,non_managed,stands,other,,,,,,,,,,,,,927.552465641339,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,growing_stock,1000 m3,2005,all,non_managed,stands,pine,,,,,,,,,,,,,22773.1848920665,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,growing_stock,1000 m3,2005,all,non_managed,stands,spruce,,,,,,,,,,,,,6144.98263935634,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,growing_stock,1000 m3,2005,all,non_managed,stands,total,,,,,,,,,,,,,45502.43511815059,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,growing_stock,1000 m3,2006,all,non_managed,stands,aspen,,,,,,,,,,,,,2022.06912506675,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,growing_stock,1000 m3,2006,all,non_managed,stands,birch,,,,,,,,,,,,,11229.463506813,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,growing_stock,1000 m3,2006,all,non_managed,stands,black_alder,,,,,,,,,,,,,2053.54217311968,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,growing_stock,1000 m3,2006,all,non_managed,stands,grey_alder,,,,,,,,,,,,,1174.88326699008,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,growing_stock,1000 m3,2006,all,non_managed,stands,other,,,,,,,,,,,,,819.928069536566,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,growing_stock,1000 m3,2006,all,non_managed,stands,pine,,,,,,,,,,,,,22575.1438198008,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,growing_stock,1000 m3,2006,all,non_managed,stands,spruce,,,,,,,,,,,,,6273.10441251654,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,growing_stock,1000 m3,2006,all,non_managed,stands,total,,,,,,,,,,,,,46148.134373843415,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,growing_stock,1000 m3,2007,all,non_managed,stands,aspen,,,,,,,,,,,,,2654.34188781423,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,growing_stock,1000 m3,2007,all,non_managed,stands,birch,,,,,,,,,,,,,12153.0427224178,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,growing_stock,1000 m3,2007,all,non_managed,stands,black_alder,,,,,,,,,,,,,2434.67408155369,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,growing_stock,1000 m3,2007,all,non_managed,stands,grey_alder,,,,,,,,,,,,,1139.91071516445,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,growing_stock,1000 m3,2007,all,non_managed,stands,other,,,,,,,,,,,,,872.991797675009,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,growing_stock,1000 m3,2007,all,non_managed,stands,pine,,,,,,,,,,,,,23119.4078233697,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,growing_stock,1000 m3,2007,all,non_managed,stands,spruce,,,,,,,,,,,,,5915.83767888444,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,growing_stock,1000 m3,2007,all,non_managed,stands,total,,,,,,,,,,,,,48290.20670687932,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,growing_stock,1000 m3,2008,all,non_managed,stands,aspen,,,,,,,,,,,,,2974.58563206757,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,growing_stock,1000 m3,2008,all,non_managed,stands,birch,,,,,,,,,,,,,11740.9413153835,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,growing_stock,1000 m3,2008,all,non_managed,stands,black_alder,,,,,,,,,,,,,2326.03513237896,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,growing_stock,1000 m3,2008,all,non_managed,stands,grey_alder,,,,,,,,,,,,,1005.83201100062,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,growing_stock,1000 m3,2008,all,non_managed,stands,other,,,,,,,,,,,,,789.784436684963,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,growing_stock,1000 m3,2008,all,non_managed,stands,pine,,,,,,,,,,,,,23949.6012053595,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,growing_stock,1000 m3,2008,all,non_managed,stands,spruce,,,,,,,,,,,,,5996.50481990056,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,growing_stock,1000 m3,2008,all,non_managed,stands,total,,,,,,,,,,,,,48783.28455277566,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,growing_stock,1000 m3,2009,all,non_managed,stands,aspen,,,,,,,,,,,,,3259.4340634283,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,growing_stock,1000 m3,2009,all,non_managed,stands,birch,,,,,,,,,,,,,12886.3755163218,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,growing_stock,1000 m3,2009,all,non_managed,stands,black_alder,,,,,,,,,,,,,2046.52458944416,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,growing_stock,1000 m3,2009,all,non_managed,stands,grey_alder,,,,,,,,,,,,,852.839190981517,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,growing_stock,1000 m3,2009,all,non_managed,stands,other,,,,,,,,,,,,,651.719087624661,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,growing_stock,1000 m3,2009,all,non_managed,stands,pine,,,,,,,,,,,,,24481.5351494201,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,growing_stock,1000 m3,2009,all,non_managed,stands,spruce,,,,,,,,,,,,,5918.59888451741,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,growing_stock,1000 m3,2009,all,non_managed,stands,total,,,,,,,,,,,,,50097.02648173795,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,growing_stock,1000 m3,2010,all,non_managed,stands,aspen,,,,,,,,,,,,,3562.18189019609,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,growing_stock,1000 m3,2010,all,non_managed,stands,birch,,,,,,,,,,,,,12611.5032358373,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,growing_stock,1000 m3,2010,all,non_managed,stands,black_alder,,,,,,,,,,,,,2015.91920863259,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,growing_stock,1000 m3,2010,all,non_managed,stands,grey_alder,,,,,,,,,,,,,679.083762456391,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,growing_stock,1000 m3,2010,all,non_managed,stands,other,,,,,,,,,,,,,650.1652556168,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,growing_stock,1000 m3,2010,all,non_managed,stands,pine,,,,,,,,,,,,,23950.1331329374,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,growing_stock,1000 m3,2010,all,non_managed,stands,spruce,,,,,,,,,,,,,5634.75366271671,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,growing_stock,1000 m3,2010,all,non_managed,stands,total,,,,,,,,,,,,,49103.74014839328,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,growing_stock,1000 m3,2011,all,non_managed,stands,aspen,,,,,,,,,,,,,3701.07124055493,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,growing_stock,1000 m3,2011,all,non_managed,stands,birch,,,,,,,,,,,,,13777.0499951108,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,growing_stock,1000 m3,2011,all,non_managed,stands,black_alder,,,,,,,,,,,,,2241.22330312684,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,growing_stock,1000 m3,2011,all,non_managed,stands,grey_alder,,,,,,,,,,,,,586.599690255347,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,growing_stock,1000 m3,2011,all,non_managed,stands,other,,,,,,,,,,,,,875.151010386969,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,growing_stock,1000 m3,2011,all,non_managed,stands,pine,,,,,,,,,,,,,26054.4020866438,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,growing_stock,1000 m3,2011,all,non_managed,stands,spruce,,,,,,,,,,,,,6400.0998301238,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,growing_stock,1000 m3,2011,all,non_managed,stands,total,,,,,,,,,,,,,53635.59715620248,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,growing_stock,1000 m3,2012,all,non_managed,stands,aspen,,,,,,,,,,,,,3564.06665797041,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,growing_stock,1000 m3,2012,all,non_managed,stands,birch,,,,,,,,,,,,,14623.6370792228,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,growing_stock,1000 m3,2012,all,non_managed,stands,black_alder,,,,,,,,,,,,,2919.00104701416,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,growing_stock,1000 m3,2012,all,non_managed,stands,grey_alder,,,,,,,,,,,,,599.921662144455,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,growing_stock,1000 m3,2012,all,non_managed,stands,other,,,,,,,,,,,,,829.863261042496,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,growing_stock,1000 m3,2012,all,non_managed,stands,pine,,,,,,,,,,,,,28166.4312303665,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,growing_stock,1000 m3,2012,all,non_managed,stands,spruce,,,,,,,,,,,,,7675.48731666968,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,growing_stock,1000 m3,2012,all,non_managed,stands,total,,,,,,,,,,,,,58378.408254430506,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,growing_stock,1000 m3,2013,all,non_managed,stands,aspen,,,,,,,,,,,,,3807.44919664931,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,growing_stock,1000 m3,2013,all,non_managed,stands,birch,,,,,,,,,,,,,15550.5624394802,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,growing_stock,1000 m3,2013,all,non_managed,stands,black_alder,,,,,,,,,,,,,3401.89206771318,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,growing_stock,1000 m3,2013,all,non_managed,stands,grey_alder,,,,,,,,,,,,,865.347726249158,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,growing_stock,1000 m3,2013,all,non_managed,stands,other,,,,,,,,,,,,,1057.23353513212,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,growing_stock,1000 m3,2013,all,non_managed,stands,pine,,,,,,,,,,,,,28974.7281775791,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,growing_stock,1000 m3,2013,all,non_managed,stands,spruce,,,,,,,,,,,,,8830.12431419433,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,growing_stock,1000 m3,2013,all,non_managed,stands,total,,,,,,,,,,,,,62487.337456997404,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,growing_stock,1000 m3,2014,all,non_managed,stands,aspen,,,,,,,,,,,,,3863.23607591487,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,growing_stock,1000 m3,2014,all,non_managed,stands,birch,,,,,,,,,,,,,14803.3166971479,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,growing_stock,1000 m3,2014,all,non_managed,stands,black_alder,,,,,,,,,,,,,3708.52856999909,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,growing_stock,1000 m3,2014,all,non_managed,stands,grey_alder,,,,,,,,,,,,,979.97614678055,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,growing_stock,1000 m3,2014,all,non_managed,stands,other,,,,,,,,,,,,,1183.80260030861,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,growing_stock,1000 m3,2014,all,non_managed,stands,pine,,,,,,,,,,,,,29940.6897445757,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,growing_stock,1000 m3,2014,all,non_managed,stands,spruce,,,,,,,,,,,,,9784.18120888551,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,growing_stock,1000 m3,2014,all,non_managed,stands,total,,,,,,,,,,,,,64263.731043612235,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,growing_stock,1000 m3,2015,all,non_managed,stands,aspen,,,,,,,,,,,,,4808.69577461316,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,growing_stock,1000 m3,2015,all,non_managed,stands,birch,,,,,,,,,,,,,16881.5030164692,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,growing_stock,1000 m3,2015,all,non_managed,stands,black_alder,,,,,,,,,,,,,4113.6744177063,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,growing_stock,1000 m3,2015,all,non_managed,stands,grey_alder,,,,,,,,,,,,,977.679816428055,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,growing_stock,1000 m3,2015,all,non_managed,stands,other,,,,,,,,,,,,,1232.48331399636,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,growing_stock,1000 m3,2015,all,non_managed,stands,pine,,,,,,,,,,,,,32650.8575900541,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,growing_stock,1000 m3,2015,all,non_managed,stands,spruce,,,,,,,,,,,,,11414.9366905314,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,growing_stock,1000 m3,2015,all,non_managed,stands,total,,,,,,,,,,,,,72079.83061979857,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,growing_stock,1000 m3,2016,all,non_managed,stands,aspen,,,,,,,,,,,,,5523.29136538943,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,growing_stock,1000 m3,2016,all,non_managed,stands,birch,,,,,,,,,,,,,18436.8163824984,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,growing_stock,1000 m3,2016,all,non_managed,stands,black_alder,,,,,,,,,,,,,5185.25134806933,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,growing_stock,1000 m3,2016,all,non_managed,stands,grey_alder,,,,,,,,,,,,,1082.40314835809,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,growing_stock,1000 m3,2016,all,non_managed,stands,other,,,,,,,,,,,,,1388.22984116261,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,growing_stock,1000 m3,2016,all,non_managed,stands,pine,,,,,,,,,,,,,33932.8130960123,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,growing_stock,1000 m3,2016,all,non_managed,stands,spruce,,,,,,,,,,,,,13721.2629221718,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,growing_stock,1000 m3,2016,all,non_managed,stands,total,,,,,,,,,,,,,79270.06810366196,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,growing_stock,1000 m3,2017,all,non_managed,stands,aspen,,,,,,,,,,,,,6023.44046239633,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,growing_stock,1000 m3,2017,all,non_managed,stands,birch,,,,,,,,,,,,,19820.3846697257,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,growing_stock,1000 m3,2017,all,non_managed,stands,black_alder,,,,,,,,,,,,,4812.1520737802,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,growing_stock,1000 m3,2017,all,non_managed,stands,grey_alder,,,,,,,,,,,,,1246.0471651173,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,growing_stock,1000 m3,2017,all,non_managed,stands,other,,,,,,,,,,,,,1480.70470216642,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,growing_stock,1000 m3,2017,all,non_managed,stands,pine,,,,,,,,,,,,,38217.311840952,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,growing_stock,1000 m3,2017,all,non_managed,stands,spruce,,,,,,,,,,,,,15772.6594774132,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,growing_stock,1000 m3,2017,all,non_managed,stands,total,,,,,,,,,,,,,87372.70039155116,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,growing_stock,1000 m3,2018,all,non_managed,stands,aspen,,,,,,,,,,,,,5908.3868915714,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,growing_stock,1000 m3,2018,all,non_managed,stands,birch,,,,,,,,,,,,,16490.3932875531,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,growing_stock,1000 m3,2018,all,non_managed,stands,black_alder,,,,,,,,,,,,,3832.34422678308,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,growing_stock,1000 m3,2018,all,non_managed,stands,grey_alder,,,,,,,,,,,,,1327.92132492716,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,growing_stock,1000 m3,2018,all,non_managed,stands,other,,,,,,,,,,,,,1061.2281691779,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,growing_stock,1000 m3,2018,all,non_managed,stands,pine,,,,,,,,,,,,,33842.0276655835,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,growing_stock,1000 m3,2018,all,non_managed,stands,spruce,,,,,,,,,,,,,13444.8712408436,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,growing_stock,1000 m3,2018,all,non_managed,stands,total,,,,,,,,,,,,,75907.17280643975,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,growing_stock,1000 m3,2019,all,non_managed,stands,aspen,,,,,,,,,,,,,6083.62939039878,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,growing_stock,1000 m3,2019,all,non_managed,stands,birch,,,,,,,,,,,,,18649.7233600087,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,growing_stock,1000 m3,2019,all,non_managed,stands,black_alder,,,,,,,,,,,,,4151.29785582463,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,growing_stock,1000 m3,2019,all,non_managed,stands,grey_alder,,,,,,,,,,,,,1457.16397002146,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,growing_stock,1000 m3,2019,all,non_managed,stands,other,,,,,,,,,,,,,1218.37355903871,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,growing_stock,1000 m3,2019,all,non_managed,stands,pine,,,,,,,,,,,,,35614.0898443428,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,growing_stock,1000 m3,2019,all,non_managed,stands,spruce,,,,,,,,,,,,,15004.977877334,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,growing_stock,1000 m3,2019,all,non_managed,stands,total,,,,,,,,,,,,,82179.25585696907,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,growing_stock,1000 m3,2020,all,non_managed,stands,aspen,,,,,,,,,,,,,6060.069724755,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,growing_stock,1000 m3,2020,all,non_managed,stands,birch,,,,,,,,,,,,,19054.5846798877,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,growing_stock,1000 m3,2020,all,non_managed,stands,black_alder,,,,,,,,,,,,,4495.05246317936,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,growing_stock,1000 m3,2020,all,non_managed,stands,grey_alder,,,,,,,,,,,,,1615.02398248697,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,growing_stock,1000 m3,2020,all,non_managed,stands,other,,,,,,,,,,,,,1283.17127632647,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,growing_stock,1000 m3,2020,all,non_managed,stands,pine,,,,,,,,,,,,,37427.2146459558,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,growing_stock,1000 m3,2020,all,non_managed,stands,spruce,,,,,,,,,,,,,17129.5395911931,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,growing_stock,1000 m3,2020,all,non_managed,stands,total,,,,,,,,,,,,,87064.65636378438,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,growing_stock,1000 m3,2021,all,non_managed,stands,aspen,,,,,,,,,,,,,7227.7105801729,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,growing_stock,1000 m3,2021,all,non_managed,stands,birch,,,,,,,,,,,,,21855.6838605972,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,growing_stock,1000 m3,2021,all,non_managed,stands,black_alder,,,,,,,,,,,,,4829.43425302357,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,growing_stock,1000 m3,2021,all,non_managed,stands,grey_alder,,,,,,,,,,,,,1927.48027885343,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,growing_stock,1000 m3,2021,all,non_managed,stands,other,,,,,,,,,,,,,1299.4798331242,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,growing_stock,1000 m3,2021,all,non_managed,stands,pine,,,,,,,,,,,,,47071.9983712888,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,growing_stock,1000 m3,2021,all,non_managed,stands,spruce,,,,,,,,,,,,,19985.3820269997,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,growing_stock,1000 m3,2021,all,non_managed,stands,total,,,,,,,,,,,,,104197.16920405981,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,growing_stock,1000 m3,2022,all,non_managed,stands,aspen,,,,,,,,,,,,,8702.9261372979,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,growing_stock,1000 m3,2022,all,non_managed,stands,birch,,,,,,,,,,,,,23167.4542092757,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,growing_stock,1000 m3,2022,all,non_managed,stands,black_alder,,,,,,,,,,,,,5828.69146011188,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,growing_stock,1000 m3,2022,all,non_managed,stands,grey_alder,,,,,,,,,,,,,2298.22025326556,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,growing_stock,1000 m3,2022,all,non_managed,stands,other,,,,,,,,,,,,,1539.94243193822,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,growing_stock,1000 m3,2022,all,non_managed,stands,pine,,,,,,,,,,,,,48562.6732851043,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,growing_stock,1000 m3,2022,all,non_managed,stands,spruce,,,,,,,,,,,,,19641.9120098333,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,growing_stock,1000 m3,2022,all,non_managed,stands,total,,,,,,,,,,,,,109741.81978682686,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,growing_stock,1000 m3,2023,all,non_managed,stands,aspen,,,,,,,,,,,,,10090.6716976987,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,growing_stock,1000 m3,2023,all,non_managed,stands,birch,,,,,,,,,,,,,24308.7457845941,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,growing_stock,1000 m3,2023,all,non_managed,stands,black_alder,,,,,,,,,,,,,6354.25592551438,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,growing_stock,1000 m3,2023,all,non_managed,stands,grey_alder,,,,,,,,,,,,,2245.26772710221,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,growing_stock,1000 m3,2023,all,non_managed,stands,other,,,,,,,,,,,,,1727.31383641233,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,growing_stock,1000 m3,2023,all,non_managed,stands,pine,,,,,,,,,,,,,50400.0452275741,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,growing_stock,1000 m3,2023,all,non_managed,stands,spruce,,,,,,,,,,,,,19659.7503380029,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,growing_stock,1000 m3,2023,all,non_managed,stands,total,,,,,,,,,,,,,114786.05053689872,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,growing_stock,1000 m3,2024,all,non_managed,stands,aspen,,,,,,,,,,,,,11033.0985923051,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,growing_stock,1000 m3,2024,all,non_managed,stands,birch,,,,,,,,,,,,,25025.2642755506,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,growing_stock,1000 m3,2024,all,non_managed,stands,black_alder,,,,,,,,,,,,,6523.1398538189,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,growing_stock,1000 m3,2024,all,non_managed,stands,grey_alder,,,,,,,,,,,,,2173.05402430995,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,growing_stock,1000 m3,2024,all,non_managed,stands,other,,,,,,,,,,,,,1750.85023521367,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,growing_stock,1000 m3,2024,all,non_managed,stands,pine,,,,,,,,,,,,,54659.4972337286,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,growing_stock,1000 m3,2024,all,non_managed,stands,spruce,,,,,,,,,,,,,20914.0166324478,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,growing_stock,1000 m3,2024,all,non_managed,stands,total,,,,,,,,,,,,,122078.92084737463,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,growing_stock,1000 m3,2025,all,non_managed,stands,aspen,,,,,,,,,,,,,10959.4340556462,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,growing_stock,1000 m3,2025,all,non_managed,stands,birch,,,,,,,,,,,,,26356.2987953794,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,growing_stock,1000 m3,2025,all,non_managed,stands,black_alder,,,,,,,,,,,,,6719.40598234475,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,growing_stock,1000 m3,2025,all,non_managed,stands,grey_alder,,,,,,,,,,,,,2198.42702655955,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,growing_stock,1000 m3,2025,all,non_managed,stands,other,,,,,,,,,,,,,1474.96886983761,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,growing_stock,1000 m3,2025,all,non_managed,stands,pine,,,,,,,,,,,,,58647.1468393238,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,growing_stock,1000 m3,2025,all,non_managed,stands,spruce,,,,,,,,,,,,,20672.1863383683,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,growing_stock,1000 m3,2025,all,non_managed,stands,total,,,,,,,,,,,,,127027.86790745963,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,stock_per_ha,m3/ha,1999,all,non_managed,stands,aspen,,,,,,,,,,,,,353.4285004545441,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,stock_per_ha,m3/ha,1999,all,non_managed,stands,birch,,,,,,,,,,,,,151.98016599346923,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,stock_per_ha,m3/ha,1999,all,non_managed,stands,black_alder,,,,,,,,,,,,,187.95257006745692,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,stock_per_ha,m3/ha,1999,all,non_managed,stands,grey_alder,,,,,,,,,,,,,147.50969283658486,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,stock_per_ha,m3/ha,1999,all,non_managed,stands,other,,,,,,,,,,,,,277.9022260000008,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,stock_per_ha,m3/ha,1999,all,non_managed,stands,pine,,,,,,,,,,,,,192.44869880221472,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,stock_per_ha,m3/ha,1999,all,non_managed,stands,spruce,,,,,,,,,,,,,205.91412850484457,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,stock_per_ha,m3/ha,1999,all,non_managed,stands,total,,,,,,,,,,,,,195.729910336714,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,stock_per_ha,m3/ha,2000,all,non_managed,stands,aspen,,,,,,,,,,,,,322.1224159375005,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,stock_per_ha,m3/ha,2000,all,non_managed,stands,birch,,,,,,,,,,,,,178.97118244845538,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,stock_per_ha,m3/ha,2000,all,non_managed,stands,black_alder,,,,,,,,,,,,,182.25083731676028,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,stock_per_ha,m3/ha,2000,all,non_managed,stands,grey_alder,,,,,,,,,,,,,194.74416958211026,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,stock_per_ha,m3/ha,2000,all,non_managed,stands,other,,,,,,,,,,,,,295.4906655555561,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,stock_per_ha,m3/ha,2000,all,non_managed,stands,pine,,,,,,,,,,,,,207.46233572025704,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,stock_per_ha,m3/ha,2000,all,non_managed,stands,spruce,,,,,,,,,,,,,263.6402764690176,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,stock_per_ha,m3/ha,2000,all,non_managed,stands,total,,,,,,,,,,,,,211.49953909038646,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,stock_per_ha,m3/ha,2001,all,non_managed,stands,aspen,,,,,,,,,,,,,392.2902545465288,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,stock_per_ha,m3/ha,2001,all,non_managed,stands,birch,,,,,,,,,,,,,173.2702461038656,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,stock_per_ha,m3/ha,2001,all,non_managed,stands,black_alder,,,,,,,,,,,,,196.49658450992786,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,stock_per_ha,m3/ha,2001,all,non_managed,stands,grey_alder,,,,,,,,,,,,,222.59410268988407,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,stock_per_ha,m3/ha,2001,all,non_managed,stands,other,,,,,,,,,,,,,285.1452966666664,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,stock_per_ha,m3/ha,2001,all,non_managed,stands,pine,,,,,,,,,,,,,198.42310414913354,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,stock_per_ha,m3/ha,2001,all,non_managed,stands,spruce,,,,,,,,,,,,,260.50214287716614,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,stock_per_ha,m3/ha,2001,all,non_managed,stands,total,,,,,,,,,,,,,209.07068208150577,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,stock_per_ha,m3/ha,2002,all,non_managed,stands,aspen,,,,,,,,,,,,,393.02250120378636,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,stock_per_ha,m3/ha,2002,all,non_managed,stands,birch,,,,,,,,,,,,,181.8870201062305,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,stock_per_ha,m3/ha,2002,all,non_managed,stands,black_alder,,,,,,,,,,,,,220.68758453618403,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,stock_per_ha,m3/ha,2002,all,non_managed,stands,grey_alder,,,,,,,,,,,,,211.53321582937684,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,stock_per_ha,m3/ha,2002,all,non_managed,stands,other,,,,,,,,,,,,,278.42194500000045,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,stock_per_ha,m3/ha,2002,all,non_managed,stands,pine,,,,,,,,,,,,,199.44903691950964,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,stock_per_ha,m3/ha,2002,all,non_managed,stands,spruce,,,,,,,,,,,,,267.118424094249,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,stock_per_ha,m3/ha,2002,all,non_managed,stands,total,,,,,,,,,,,,,211.97895513417774,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,stock_per_ha,m3/ha,2003,all,non_managed,stands,aspen,,,,,,,,,,,,,385.69661612641994,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,stock_per_ha,m3/ha,2003,all,non_managed,stands,birch,,,,,,,,,,,,,183.71871110635803,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,stock_per_ha,m3/ha,2003,all,non_managed,stands,black_alder,,,,,,,,,,,,,230.78171099317706,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,stock_per_ha,m3/ha,2003,all,non_managed,stands,grey_alder,,,,,,,,,,,,,212.86478880412062,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,stock_per_ha,m3/ha,2003,all,non_managed,stands,other,,,,,,,,,,,,,259.72355136363547,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,stock_per_ha,m3/ha,2003,all,non_managed,stands,pine,,,,,,,,,,,,,192.43629041612314,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,stock_per_ha,m3/ha,2003,all,non_managed,stands,spruce,,,,,,,,,,,,,258.40906130303347,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,stock_per_ha,m3/ha,2003,all,non_managed,stands,total,,,,,,,,,,,,,205.81512303803945,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,stock_per_ha,m3/ha,2004,all,non_managed,stands,aspen,,,,,,,,,,,,,379.80801803233066,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,stock_per_ha,m3/ha,2004,all,non_managed,stands,birch,,,,,,,,,,,,,188.24834186791713,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,stock_per_ha,m3/ha,2004,all,non_managed,stands,black_alder,,,,,,,,,,,,,245.16984785456586,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,stock_per_ha,m3/ha,2004,all,non_managed,stands,grey_alder,,,,,,,,,,,,,223.14833111490486,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,stock_per_ha,m3/ha,2004,all,non_managed,stands,other,,,,,,,,,,,,,255.04585590909096,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,stock_per_ha,m3/ha,2004,all,non_managed,stands,pine,,,,,,,,,,,,,198.9655311725483,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,stock_per_ha,m3/ha,2004,all,non_managed,stands,spruce,,,,,,,,,,,,,252.49031149708213,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,stock_per_ha,m3/ha,2004,all,non_managed,stands,total,,,,,,,,,,,,,210.6981394436407,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,stock_per_ha,m3/ha,2005,all,non_managed,stands,aspen,,,,,,,,,,,,,416.92314385354587,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,stock_per_ha,m3/ha,2005,all,non_managed,stands,birch,,,,,,,,,,,,,191.71144907623963,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,stock_per_ha,m3/ha,2005,all,non_managed,stands,black_alder,,,,,,,,,,,,,245.38546330138064,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,stock_per_ha,m3/ha,2005,all,non_managed,stands,grey_alder,,,,,,,,,,,,,243.80658845062274,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,stock_per_ha,m3/ha,2005,all,non_managed,stands,other,,,,,,,,,,,,,241.17244277777766,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,stock_per_ha,m3/ha,2005,all,non_managed,stands,pine,,,,,,,,,,,,,199.07486820060186,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,stock_per_ha,m3/ha,2005,all,non_managed,stands,spruce,,,,,,,,,,,,,247.80810909295334,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,stock_per_ha,m3/ha,2005,all,non_managed,stands,total,,,,,,,,,,,,,211.55751524466635,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,stock_per_ha,m3/ha,2006,all,non_managed,stands,aspen,,,,,,,,,,,,,378.3818087092335,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,stock_per_ha,m3/ha,2006,all,non_managed,stands,birch,,,,,,,,,,,,,201.05361131101463,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,stock_per_ha,m3/ha,2006,all,non_managed,stands,black_alder,,,,,,,,,,,,,237.3064758033404,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,stock_per_ha,m3/ha,2006,all,non_managed,stands,grey_alder,,,,,,,,,,,,,253.5520020618927,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,stock_per_ha,m3/ha,2006,all,non_managed,stands,other,,,,,,,,,,,,,246.28206628936042,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,stock_per_ha,m3/ha,2006,all,non_managed,stands,pine,,,,,,,,,,,,,200.6054201455934,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,stock_per_ha,m3/ha,2006,all,non_managed,stands,spruce,,,,,,,,,,,,,254.35743222346505,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,stock_per_ha,m3/ha,2006,all,non_managed,stands,total,,,,,,,,,,,,,214.63134708173718,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,stock_per_ha,m3/ha,2007,all,non_managed,stands,aspen,,,,,,,,,,,,,397.6257426381946,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,stock_per_ha,m3/ha,2007,all,non_managed,stands,birch,,,,,,,,,,,,,201.2778367171874,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,stock_per_ha,m3/ha,2007,all,non_managed,stands,black_alder,,,,,,,,,,,,,247.05416237146983,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,stock_per_ha,m3/ha,2007,all,non_managed,stands,grey_alder,,,,,,,,,,,,,247.42642866013182,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,stock_per_ha,m3/ha,2007,all,non_managed,stands,other,,,,,,,,,,,,,248.10825238597488,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,stock_per_ha,m3/ha,2007,all,non_managed,stands,pine,,,,,,,,,,,,,202.32177708007345,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,stock_per_ha,m3/ha,2007,all,non_managed,stands,spruce,,,,,,,,,,,,,255.67429609711115,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,stock_per_ha,m3/ha,2007,all,non_managed,stands,total,,,,,,,,,,,,,217.08921417330532,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,stock_per_ha,m3/ha,2008,all,non_managed,stands,aspen,,,,,,,,,,,,,418.9581769415525,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,stock_per_ha,m3/ha,2008,all,non_managed,stands,birch,,,,,,,,,,,,,202.33304584742797,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,stock_per_ha,m3/ha,2008,all,non_managed,stands,black_alder,,,,,,,,,,,,,235.78157722468092,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,stock_per_ha,m3/ha,2008,all,non_managed,stands,grey_alder,,,,,,,,,,,,,242.25656290373777,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,stock_per_ha,m3/ha,2008,all,non_managed,stands,other,,,,,,,,,,,,,254.37021584127172,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,stock_per_ha,m3/ha,2008,all,non_managed,stands,pine,,,,,,,,,,,,,211.30676459079635,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,stock_per_ha,m3/ha,2008,all,non_managed,stands,spruce,,,,,,,,,,,,,264.2762872239708,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,stock_per_ha,m3/ha,2008,all,non_managed,stands,total,,,,,,,,,,,,,223.48898767089355,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,stock_per_ha,m3/ha,2009,all,non_managed,stands,aspen,,,,,,,,,,,,,435.2991333648929,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,stock_per_ha,m3/ha,2009,all,non_managed,stands,birch,,,,,,,,,,,,,210.61563448634598,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,stock_per_ha,m3/ha,2009,all,non_managed,stands,black_alder,,,,,,,,,,,,,247.54953295041958,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,stock_per_ha,m3/ha,2009,all,non_managed,stands,grey_alder,,,,,,,,,,,,,232.94116553116334,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,stock_per_ha,m3/ha,2009,all,non_managed,stands,other,,,,,,,,,,,,,263.9669400363769,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,stock_per_ha,m3/ha,2009,all,non_managed,stands,pine,,,,,,,,,,,,,215.7518188750545,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,stock_per_ha,m3/ha,2009,all,non_managed,stands,spruce,,,,,,,,,,,,,288.16283776323763,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,stock_per_ha,m3/ha,2009,all,non_managed,stands,total,,,,,,,,,,,,,230.77756488070685,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,stock_per_ha,m3/ha,2010,all,non_managed,stands,aspen,,,,,,,,,,,,,440.20165280291,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,stock_per_ha,m3/ha,2010,all,non_managed,stands,birch,,,,,,,,,,,,,219.62150111553825,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,stock_per_ha,m3/ha,2010,all,non_managed,stands,black_alder,,,,,,,,,,,,,257.37498405092526,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,stock_per_ha,m3/ha,2010,all,non_managed,stands,grey_alder,,,,,,,,,,,,,209.7463023574027,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,stock_per_ha,m3/ha,2010,all,non_managed,stands,other,,,,,,,,,,,,,263.9669400363767,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,stock_per_ha,m3/ha,2010,all,non_managed,stands,pine,,,,,,,,,,,,,218.70183545961447,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,stock_per_ha,m3/ha,2010,all,non_managed,stands,spruce,,,,,,,,,,,,,284.59103523681233,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,stock_per_ha,m3/ha,2010,all,non_managed,stands,total,,,,,,,,,,,,,235.66869761496594,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,stock_per_ha,m3/ha,2011,all,non_managed,stands,aspen,,,,,,,,,,,,,406.9887113981625,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,stock_per_ha,m3/ha,2011,all,non_managed,stands,birch,,,,,,,,,,,,,219.1982925185891,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,stock_per_ha,m3/ha,2011,all,non_managed,stands,black_alder,,,,,,,,,,,,,264.93158987764065,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,stock_per_ha,m3/ha,2011,all,non_managed,stands,grey_alder,,,,,,,,,,,,,189.10867900986796,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,stock_per_ha,m3/ha,2011,all,non_managed,stands,other,,,,,,,,,,,,,249.89605256670862,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,stock_per_ha,m3/ha,2011,all,non_managed,stands,pine,,,,,,,,,,,,,228.20703609739425,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,stock_per_ha,m3/ha,2011,all,non_managed,stands,spruce,,,,,,,,,,,,,292.2036468368116,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,stock_per_ha,m3/ha,2011,all,non_managed,stands,total,,,,,,,,,,,,,240.42964814268493,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,stock_per_ha,m3/ha,2012,all,non_managed,stands,aspen,,,,,,,,,,,,,409.12170279036906,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,stock_per_ha,m3/ha,2012,all,non_managed,stands,birch,,,,,,,,,,,,,226.69121203108253,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,stock_per_ha,m3/ha,2012,all,non_managed,stands,black_alder,,,,,,,,,,,,,277.3371906752475,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,stock_per_ha,m3/ha,2012,all,non_managed,stands,grey_alder,,,,,,,,,,,,,180.52263611851382,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,stock_per_ha,m3/ha,2012,all,non_managed,stands,other,,,,,,,,,,,,,235.97960821180723,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,stock_per_ha,m3/ha,2012,all,non_managed,stands,pine,,,,,,,,,,,,,230.7459363519675,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,stock_per_ha,m3/ha,2012,all,non_managed,stands,spruce,,,,,,,,,,,,,292.6779903067035,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,stock_per_ha,m3/ha,2012,all,non_managed,stands,total,,,,,,,,,,,,,244.38641498162616,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,stock_per_ha,m3/ha,2013,all,non_managed,stands,aspen,,,,,,,,,,,,,382.1603084729541,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,stock_per_ha,m3/ha,2013,all,non_managed,stands,birch,,,,,,,,,,,,,232.23504502680586,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,stock_per_ha,m3/ha,2013,all,non_managed,stands,black_alder,,,,,,,,,,,,,312.4857761224586,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,stock_per_ha,m3/ha,2013,all,non_managed,stands,grey_alder,,,,,,,,,,,,,177.93003050304824,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,stock_per_ha,m3/ha,2013,all,non_managed,stands,other,,,,,,,,,,,,,270.1462406321342,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,stock_per_ha,m3/ha,2013,all,non_managed,stands,pine,,,,,,,,,,,,,230.47397687483578,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,stock_per_ha,m3/ha,2013,all,non_managed,stands,spruce,,,,,,,,,,,,,296.5703405043139,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,stock_per_ha,m3/ha,2013,all,non_managed,stands,total,,,,,,,,,,,,,247.8878438092935,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,stock_per_ha,m3/ha,2014,all,non_managed,stands,aspen,,,,,,,,,,,,,381.75248766682284,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,stock_per_ha,m3/ha,2014,all,non_managed,stands,birch,,,,,,,,,,,,,232.82567287043057,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,stock_per_ha,m3/ha,2014,all,non_managed,stands,black_alder,,,,,,,,,,,,,319.28188074486127,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,stock_per_ha,m3/ha,2014,all,non_managed,stands,grey_alder,,,,,,,,,,,,,198.2405460863417,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,stock_per_ha,m3/ha,2014,all,non_managed,stands,other,,,,,,,,,,,,,245.06888908854845,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,stock_per_ha,m3/ha,2014,all,non_managed,stands,pine,,,,,,,,,,,,,236.00672132509155,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,stock_per_ha,m3/ha,2014,all,non_managed,stands,spruce,,,,,,,,,,,,,302.0425468241566,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,stock_per_ha,m3/ha,2014,all,non_managed,stands,total,,,,,,,,,,,,,252.66160545862195,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,stock_per_ha,m3/ha,2015,all,non_managed,stands,aspen,,,,,,,,,,,,,374.0293542652752,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,stock_per_ha,m3/ha,2015,all,non_managed,stands,birch,,,,,,,,,,,,,230.6605765511908,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,stock_per_ha,m3/ha,2015,all,non_managed,stands,black_alder,,,,,,,,,,,,,314.04790862591454,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,stock_per_ha,m3/ha,2015,all,non_managed,stands,grey_alder,,,,,,,,,,,,,190.26271283699157,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,stock_per_ha,m3/ha,2015,all,non_managed,stands,other,,,,,,,,,,,,,250.0942886808535,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,stock_per_ha,m3/ha,2015,all,non_managed,stands,pine,,,,,,,,,,,,,242.2787641588686,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,stock_per_ha,m3/ha,2015,all,non_managed,stands,spruce,,,,,,,,,,,,,299.8018651611323,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,stock_per_ha,m3/ha,2015,all,non_managed,stands,total,,,,,,,,,,,,,255.55671714539957,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,stock_per_ha,m3/ha,2016,all,non_managed,stands,aspen,,,,,,,,,,,,,397.01886254235075,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,stock_per_ha,m3/ha,2016,all,non_managed,stands,birch,,,,,,,,,,,,,233.9343532926968,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,stock_per_ha,m3/ha,2016,all,non_managed,stands,black_alder,,,,,,,,,,,,,313.4802021551422,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,stock_per_ha,m3/ha,2016,all,non_managed,stands,grey_alder,,,,,,,,,,,,,190.24206327288834,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,stock_per_ha,m3/ha,2016,all,non_managed,stands,other,,,,,,,,,,,,,254.63047303835742,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,stock_per_ha,m3/ha,2016,all,non_managed,stands,pine,,,,,,,,,,,,,239.36130311134636,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,stock_per_ha,m3/ha,2016,all,non_managed,stands,spruce,,,,,,,,,,,,,298.2337755649296,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,stock_per_ha,m3/ha,2016,all,non_managed,stands,total,,,,,,,,,,,,,257.2211057341172,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,stock_per_ha,m3/ha,2017,all,non_managed,stands,aspen,,,,,,,,,,,,,383.42271666871454,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,stock_per_ha,m3/ha,2017,all,non_managed,stands,birch,,,,,,,,,,,,,229.56406930864532,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,stock_per_ha,m3/ha,2017,all,non_managed,stands,black_alder,,,,,,,,,,,,,311.9910685157403,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,stock_per_ha,m3/ha,2017,all,non_managed,stands,grey_alder,,,,,,,,,,,,,197.22511444282318,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,stock_per_ha,m3/ha,2017,all,non_managed,stands,other,,,,,,,,,,,,,262.86066087578064,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,stock_per_ha,m3/ha,2017,all,non_managed,stands,pine,,,,,,,,,,,,,241.48069194812211,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,stock_per_ha,m3/ha,2017,all,non_managed,stands,spruce,,,,,,,,,,,,,297.64122855256136,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,stock_per_ha,m3/ha,2017,all,non_managed,stands,total,,,,,,,,,,,,,256.4667995183994,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,stock_per_ha,m3/ha,2018,all,non_managed,stands,aspen,,,,,,,,,,,,,383.55098027209596,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,stock_per_ha,m3/ha,2018,all,non_managed,stands,birch,,,,,,,,,,,,,225.6174658556523,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,stock_per_ha,m3/ha,2018,all,non_managed,stands,black_alder,,,,,,,,,,,,,292.3288270334484,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,stock_per_ha,m3/ha,2018,all,non_managed,stands,grey_alder,,,,,,,,,,,,,196.362838569501,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,stock_per_ha,m3/ha,2018,all,non_managed,stands,other,,,,,,,,,,,,,252.58881342970642,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,stock_per_ha,m3/ha,2018,all,non_managed,stands,pine,,,,,,,,,,,,,233.79629862851013,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,stock_per_ha,m3/ha,2018,all,non_managed,stands,spruce,,,,,,,,,,,,,301.7932652510478,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,stock_per_ha,m3/ha,2018,all,non_managed,stands,total,,,,,,,,,,,,,251.45800661482957,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,stock_per_ha,m3/ha,2019,all,non_managed,stands,aspen,,,,,,,,,,,,,371.5059896138747,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,stock_per_ha,m3/ha,2019,all,non_managed,stands,birch,,,,,,,,,,,,,227.97664445447083,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,stock_per_ha,m3/ha,2019,all,non_managed,stands,black_alder,,,,,,,,,,,,,300.55169632252637,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,stock_per_ha,m3/ha,2019,all,non_managed,stands,grey_alder,,,,,,,,,,,,,195.17428508915785,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,stock_per_ha,m3/ha,2019,all,non_managed,stands,other,,,,,,,,,,,,,274.1168185479493,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,stock_per_ha,m3/ha,2019,all,non_managed,stands,pine,,,,,,,,,,,,,240.47036927078491,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,stock_per_ha,m3/ha,2019,all,non_managed,stands,spruce,,,,,,,,,,,,,300.8038880609353,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,stock_per_ha,m3/ha,2019,all,non_managed,stands,total,,,,,,,,,,,,,255.30336404618097,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,stock_per_ha,m3/ha,2020,all,non_managed,stands,aspen,,,,,,,,,,,,,365.7873855696653,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,stock_per_ha,m3/ha,2020,all,non_managed,stands,birch,,,,,,,,,,,,,229.38265337485583,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,stock_per_ha,m3/ha,2020,all,non_managed,stands,black_alder,,,,,,,,,,,,,304.95009035793976,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,stock_per_ha,m3/ha,2020,all,non_managed,stands,grey_alder,,,,,,,,,,,,,192.94473667154642,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,stock_per_ha,m3/ha,2020,all,non_managed,stands,other,,,,,,,,,,,,,278.7222840061192,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,stock_per_ha,m3/ha,2020,all,non_managed,stands,pine,,,,,,,,,,,,,243.74197439333292,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,stock_per_ha,m3/ha,2020,all,non_managed,stands,spruce,,,,,,,,,,,,,300.9658208211338,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,stock_per_ha,m3/ha,2020,all,non_managed,stands,total,,,,,,,,,,,,,257.7261636401896,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,stock_per_ha,m3/ha,2021,all,non_managed,stands,aspen,,,,,,,,,,,,,364.84683343548534,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,stock_per_ha,m3/ha,2021,all,non_managed,stands,birch,,,,,,,,,,,,,227.73270720498076,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,stock_per_ha,m3/ha,2021,all,non_managed,stands,black_alder,,,,,,,,,,,,,301.3444789806741,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,stock_per_ha,m3/ha,2021,all,non_managed,stands,grey_alder,,,,,,,,,,,,,198.96413880831568,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,stock_per_ha,m3/ha,2021,all,non_managed,stands,other,,,,,,,,,,,,,265.80810861026083,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,stock_per_ha,m3/ha,2021,all,non_managed,stands,pine,,,,,,,,,,,,,252.78239980089828,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,stock_per_ha,m3/ha,2021,all,non_managed,stands,spruce,,,,,,,,,,,,,307.5210807726502,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,stock_per_ha,m3/ha,2021,all,non_managed,stands,total,,,,,,,,,,,,,262.0733329414874,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,stock_per_ha,m3/ha,2022,all,non_managed,stands,aspen,,,,,,,,,,,,,378.35649020239555,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,stock_per_ha,m3/ha,2022,all,non_managed,stands,birch,,,,,,,,,,,,,236.23427010891874,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,stock_per_ha,m3/ha,2022,all,non_managed,stands,black_alder,,,,,,,,,,,,,306.57172523009484,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,stock_per_ha,m3/ha,2022,all,non_managed,stands,grey_alder,,,,,,,,,,,,,195.23301403178237,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,stock_per_ha,m3/ha,2022,all,non_managed,stands,other,,,,,,,,,,,,,250.99206802577558,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,stock_per_ha,m3/ha,2022,all,non_managed,stands,pine,,,,,,,,,,,,,258.19559355030606,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,stock_per_ha,m3/ha,2022,all,non_managed,stands,spruce,,,,,,,,,,,,,310.7327268555646,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,stock_per_ha,m3/ha,2022,all,non_managed,stands,total,,,,,,,,,,,,,268.12875914328487,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,stock_per_ha,m3/ha,2023,all,non_managed,stands,aspen,,,,,,,,,,,,,413.5209451498123,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,stock_per_ha,m3/ha,2023,all,non_managed,stands,birch,,,,,,,,,,,,,239.42220559619696,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,stock_per_ha,m3/ha,2023,all,non_managed,stands,black_alder,,,,,,,,,,,,,307.45242817533267,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,stock_per_ha,m3/ha,2023,all,non_managed,stands,grey_alder,,,,,,,,,,,,,193.05254892152223,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,stock_per_ha,m3/ha,2023,all,non_managed,stands,other,,,,,,,,,,,,,267.46786008670415,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,stock_per_ha,m3/ha,2023,all,non_managed,stands,pine,,,,,,,,,,,,,263.6372453153562,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,stock_per_ha,m3/ha,2023,all,non_managed,stands,spruce,,,,,,,,,,,,,311.54940576448774,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,stock_per_ha,m3/ha,2023,all,non_managed,stands,total,,,,,,,,,,,,,273.97617143381615,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,stock_per_ha,m3/ha,2024,all,non_managed,stands,aspen,,,,,,,,,,,,,403.9226814934821,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,stock_per_ha,m3/ha,2024,all,non_managed,stands,birch,,,,,,,,,,,,,238.88777305521432,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,stock_per_ha,m3/ha,2024,all,non_managed,stands,black_alder,,,,,,,,,,,,,305.14876644053345,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,stock_per_ha,m3/ha,2024,all,non_managed,stands,grey_alder,,,,,,,,,,,,,194.7893792915993,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,stock_per_ha,m3/ha,2024,all,non_managed,stands,other,,,,,,,,,,,,,277.6089446890513,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,stock_per_ha,m3/ha,2024,all,non_managed,stands,pine,,,,,,,,,,,,,257.54139154620043,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,stock_per_ha,m3/ha,2024,all,non_managed,stands,spruce,,,,,,,,,,,,,307.24177904923005,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,stock_per_ha,m3/ha,2024,all,non_managed,stands,total,,,,,,,,,,,,,270.55418181272586,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,stock_per_ha,m3/ha,2025,all,non_managed,stands,aspen,,,,,,,,,,,,,415.04671444923366,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,stock_per_ha,m3/ha,2025,all,non_managed,stands,birch,,,,,,,,,,,,,242.1320773922819,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,stock_per_ha,m3/ha,2025,all,non_managed,stands,black_alder,,,,,,,,,,,,,313.53875255067396,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,stock_per_ha,m3/ha,2025,all,non_managed,stands,grey_alder,,,,,,,,,,,,,193.15856354646925,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,stock_per_ha,m3/ha,2025,all,non_managed,stands,other,,,,,,,,,,,,,252.35847789878076,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,stock_per_ha,m3/ha,2025,all,non_managed,stands,pine,,,,,,,,,,,,,261.3843140129695,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,stock_per_ha,m3/ha,2025,all,non_managed,stands,spruce,,,,,,,,,,,,,309.37950195831905,,smi_recomputed,SMI 2025
+stands_non_managed_series,30.,stock_per_ha,m3/ha,2025,all,non_managed,stands,total,,,,,,,,,,,,,273.117812810637,,smi_recomputed,SMI 2025
