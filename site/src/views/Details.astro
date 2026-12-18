@@ -167,14 +167,14 @@ const CROSS: number[][] = [
     >
       <svg viewBox={`0 0 ${W} ${H1}`} font-size="13" aria-hidden="true">
         <rect x={xs1(lastYear - 4)} y={m1.t} width={xs1(lastYear) - xs1(lastYear - 4)} height={H1 - m1.b - m1.t} fill={ACCENT} fill-opacity="0.08" />
-        <text x={xs1(lastYear) - 4} y={m1.t + 12} text-anchor="end" font-size="12" fill="currentColor" opacity="0.8">{t.v1Window}</text>
+        <text x={xs1(lastYear) - 4} y={m1.t + 12} text-anchor="end" font-size="12" style="fill:var(--ink-soft)">{t.v1Window}</text>
         {yt1.map((v) => (
           <g>
             <line x1={m1.l} x2={W - m1.r} y1={ys1(v)} y2={ys1(v)} stroke="currentColor" stroke-opacity="0.12" />
             <text x={m1.l - 8} y={ys1(v) + 4} text-anchor="end" fill="currentColor">{fmt(v, 0)}</text>
           </g>
         ))}
-        <text x={m1.l - 40} y={m1.t - 6} text-anchor="start" font-size="12" fill="currentColor" opacity="0.8">{t.v1Axis}</text>
+        <text x={m1.l - 40} y={m1.t - 6} text-anchor="start" font-size="12" style="fill:var(--ink-soft)">{t.v1Axis}</text>
         {xt1.map((y) => <text x={xs1(y)} y={H1 - 12} text-anchor="middle" fill="currentColor">{y}</text>)}
         <path d={v1Path} fill="none" stroke={ACCENT} stroke-width="2.5" />
         <circle cx={xs1(peak.year)} cy={ys1(peak.v)} r="4.5" fill={ACCENT} />
@@ -205,7 +205,7 @@ const CROSS: number[][] = [
             <text x={xs2(v)} y={H2 - 14} text-anchor="middle" fill="currentColor">{signed(v, 0)}</text>
           </g>
         ))}
-        <text x={W - 24} y="14" text-anchor="end" font-size="12" fill="currentColor" opacity="0.8">{t.v2Axis}</text>
+        <text x={W - 24} y="14" text-anchor="end" font-size="12" style="fill:var(--ink-soft)">{t.v2Axis}</text>
         {changes.map((c, i) => {
           const y = 40 + i * 90;
           return (
@@ -214,7 +214,7 @@ const CROSS: number[][] = [
               <rect x={xs2(-c.err)} y={y} width={xs2(c.err) - xs2(-c.err)} height="56" fill="currentColor" fill-opacity="0.1" />
               <rect x={Math.min(xs2(0), xs2(c.pct))} y={y + 8} width={Math.abs(xs2(c.pct) - xs2(0))} height="18" fill={ACCENT} />
               <text x={xs2(c.pct) + (c.pct < 0 ? -6 : 6)} y={y + 22} text-anchor={c.pct < 0 ? "end" : "start"} fill="currentColor">{signed(c.pct)} %</text>
-              <text x={xs2(c.err) + 6} y={y + 46} fill="currentColor" opacity="0.85" font-size="12">±{fmt(c.err, 2)} %</text>
+              <text x={xs2(c.err) + 6} y={y + 46} style="fill:var(--ink-soft)" font-size="12">±{fmt(c.err, 2)} %</text>
             </g>
           );
         })}
@@ -243,7 +243,7 @@ const CROSS: number[][] = [
             <text x={m3.l - 8} y={ys3(v) + 4} text-anchor="end" fill="currentColor">{fmt(v, 0)}</text>
           </g>
         ))}
-        <text x={m3.l - 40} y={m3.t - 6} text-anchor="start" font-size="12" fill="currentColor" opacity="0.8">{t.v3Axis}</text>
+        <text x={m3.l - 40} y={m3.t - 6} text-anchor="start" font-size="12" style="fill:var(--ink-soft)">{t.v3Axis}</text>
         {xt3.map((y) => <text x={xs3(y)} y={320 - 12} text-anchor="middle" fill="currentColor">{y}</text>)}
         <path d={v3Path} fill="none" stroke={ACCENT} stroke-width="2.5" />
         <circle cx={xs3(hLast.year)} cy={ys3(hLast.v)} r="4.5" fill={ACCENT} />
@@ -275,12 +275,12 @@ const CROSS: number[][] = [
             <text x={m1.l - 8} y={ys4(v) + 4} text-anchor="end" fill="currentColor">{fmt(v, 0)}</text>
           </g>
         ))}
-        <text x={m1.l - 40} y={m1.t - 6} text-anchor="start" font-size="12" fill="currentColor" opacity="0.8">{t.v1Axis}</text>
+        <text x={m1.l - 40} y={m1.t - 6} text-anchor="start" font-size="12" style="fill:var(--ink-soft)">{t.v1Axis}</text>
         {xt1.filter((y) => y >= 2000).map((y) => <text x={xs4(y)} y={H1 - 12} text-anchor="middle" fill="currentColor">{y}</text>)}
         <path d={v4Path} fill="none" stroke={ACCENT} stroke-width="2.5" />
         <rect x={xs4(2006)} y={ys4(447)} width={xs4(2025) - xs4(2006)} height={ys4(423) - ys4(447)} rx="8" fill="none" stroke="currentColor" stroke-dasharray="6 5" stroke-opacity="0.6" />
         <text x={(xs4(2006) + xs4(2025)) / 2} y={ys4(447) + 26} text-anchor="middle" fill="currentColor" font-weight="600">{t.v4Placeholder}</text>
-        <text x={(xs4(2006) + xs4(2025)) / 2} y={ys4(447) + 46} text-anchor="middle" font-size="12" fill="currentColor" opacity="0.85">{t.v4Old}</text>
+        <text x={(xs4(2006) + xs4(2025)) / 2} y={ys4(447) + 46} text-anchor="middle" font-size="12" style="fill:var(--ink-soft)">{t.v4Old}</text>
       </svg>
       <p class="legend"><span class="sw acc"></span>{t.v4New} <span class="sw dash"></span>{t.v4Old}</p>
       <h4>{t.v4TableTitle}</h4>
@@ -315,7 +315,7 @@ const CROSS: number[][] = [
               <text x="10" y={y + 24} fill="currentColor" font-weight="600">{b.label}</text>
               <rect x={xs5(0)} y={y} width={xs5(b.parts[0]!) - xs5(0)} height="36" fill={ACCENT} />
               <rect x={xs5(b.parts[0]!)} y={y} width={xs5(100) - xs5(b.parts[0]!)} height="36" fill="currentColor" fill-opacity="0.18" />
-              <text x={xs5(0) + 8} y={y + 24} fill="#fff" font-weight="600">{t.v5Rmk} {fmt(b.parts[0]!, 0)} %</text>
+              <text x={xs5(0) + 8} y={y + 24} fill="currentColor" font-weight="600">{t.v5Rmk} {fmt(b.parts[0]!, 0)} %</text>
               <text x={xs5(100) - 8} y={y + 24} text-anchor="end" fill="currentColor">{t.v5Other} {fmt(b.parts[1]!, 0)} %</text>
             </g>
           );
@@ -342,7 +342,7 @@ const CROSS: number[][] = [
             <text x={xs6(v)} y={H6 - 10} text-anchor="middle" fill="currentColor">{fmt(v, 0)}</text>
           </g>
         ))}
-        <text x={W - 40} y="10" text-anchor="end" font-size="12" fill="currentColor" opacity="0.8">{t.v6Axis}</text>
+        <text x={W - 40} y="10" text-anchor="end" font-size="12" style="fill:var(--ink-soft)">{t.v6Axis}</text>
         {items.map((it, i) => {
           const y = 12 + i * 28;
           return (
