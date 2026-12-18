@@ -28,3 +28,11 @@ Puhas: konsoolivead 0, 4xx 0, katkised sisemised lingid 0. Hüpikaken avalehel j
 | Q4 | madal | (avatud) eestikeelsed terminid `/en/data/`; ei kontrollitud uuesti | `/en/data/` |
 
 Kontrollimata: hüpikaknad `/detailid/` ja lugude lehtedel, kaardi (PR #20) sisuline kontroll, ühikud/UTC/päritolusildid.
+
+## 2026-12-18 10:12 EET (main 2ff9511, 24 lehte, ET/EN 12+12)
+
+Puhas: konsoolivead 0, 4xx 0, katkised lingid 0, ülevool 0 (1280 ja 375 px), axe-rikkumisi 0 kõigil lehtedel. Hüpikaken loetav (valge tekst #17211b taustal).
+
+Parandatud PR #24-ga: Q2 (fokuseeritavad kerimisalad), Q5 (`/en/` valiku ülevool), Q6 (`/mida-kogutakse/` ülevool), Q7 (unikaalsed regioonide nimed). Avatud: Q4 (eestikeelsed terminid `/en/data/`, tahtlikkus kinnitamata).
+
+Kontrollimata: hüpikaknad `/detailid/` ja lugude lehtedel (automaatne hover ei leia märki), kaardi sisuline kontroll, ühikud/UTC/päritolusildid.
