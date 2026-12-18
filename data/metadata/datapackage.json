@@ -2867,7 +2867,7 @@
       "title_et": "Puistute jagunemine vanuseklassidesse enamuspuuliigiti 2025",
       "description": "Stand area (1000 ha) by 10-year age class and dominant species, for all and managed stands, by owner group. SMI 2025.",
       "source_sheet": "13.",
-      "rows": 1440,
+      "rows": 1536,
       "indicators": [
         "area",
         "share"
@@ -3103,7 +3103,7 @@
       "title_et": "Puistute hektaritagavara vanuseklassiti ja enamuspuuliigiti 2025",
       "description": "Mean growing stock per hectare (m3/ha) of stands by 10-year age class and dominant species, for all and managed stands, by owner group. SMI 2025.",
       "source_sheet": "15.",
-      "rows": 627,
+      "rows": 675,
       "indicators": [
         "stock_per_ha"
       ],
@@ -3571,11 +3571,12 @@
       "format": "csv",
       "title": "Growing stock by tree species and dead wood stock, 2025",
       "title_et": "Puuliikide tagavara metsamaal 2025",
-      "description": "Growing stock of living trees (1000 m3) by tree species, and the stock of dead wood (standing dry trees, broken and downed trees). Shares are of living growing stock. SMI 2025.",
+      "description": "Growing stock of living trees (1000 m3) by tree species, and the stock of dead wood (standing dry trees, broken and downed trees). Tree species shares are of living growing stock; dead wood shares are of living plus dead stock (16106 / (461709 + 38688) = 3.22 %). SMI 2025.",
       "source_sheet": "19.",
-      "rows": 141,
+      "rows": 150,
       "indicators": [
         "deadwood_per_ha",
+        "deadwood_share_of_stock",
         "deadwood_stock",
         "growing_stock",
         "share_growing_stock",

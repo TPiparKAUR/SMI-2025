@@ -2,6 +2,12 @@
 
 ## Avaldamata
 
+- Parandus (ülevaatuse leiud C-01, C-02): tabelite 13 ja 15 „Kokku“ rida (`age_class = total`, koos
+  suhtelise veaga) on nüüd andmestikes; tabeli 19 surnud puidu osakaalu veerg on uus näitaja
+  `deadwood_share_of_stock` (surnud puidu osa elusa ja surnud puidu tagavarast; esialgne ülevaatuse
+  hinnang, et see on suhteline viga, oli vale). Andmestikud `age_species_2025`,
+  `stock_per_ha_age_2025`, `tree_species_stock_2025` said lisaridu.
+
 - KKK ja aruandluse vastavustabel (metoodika §8–9), raie ja tagavara tabel avalehel, prindivaade ja pealkirjade püsilingid.
 
 - Staatuse ja vastutuse lõik, versiooniriba, andmelitsentsi kohatäitja, avatud otsuste fail; ausamad pealkirjad ja vea selgitus.
