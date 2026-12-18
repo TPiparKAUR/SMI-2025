@@ -130,10 +130,6 @@ code { font-family: var(--font-mono); font-size: 0.9em; background: var(--bg-sof
    data line showed through. Tokens come from the design system when present. */
 .chart [aria-label="tip"] { fill: var(--tooltip-bg, #17211b); stroke: var(--tooltip-rule, #17211b); }
 .chart [aria-label="tip"] text { fill: var(--tooltip-ink, #ffffff); stroke: none; font-size: 0.9rem; }
-@media (prefers-color-scheme: dark) {
-  .chart [aria-label="tip"] { fill: var(--tooltip-bg, #f4f7f5); stroke: var(--tooltip-rule, #f4f7f5); }
-  .chart [aria-label="tip"] text { fill: var(--tooltip-ink, #111613); }
-}
 :focus-visible { scroll-margin-top: 80px; }
 
 /* Observable Plot colour legends default to 10 px; keep them readable. */

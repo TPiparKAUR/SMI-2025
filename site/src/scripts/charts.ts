@@ -30,11 +30,15 @@ interface Spec {
 
 const INK = "currentColor";
 
+/** Brand colour of the current theme (dark mode uses a lighter accent). */
+export const accent = (): string =>
+  getComputedStyle(document.documentElement).getPropertyValue("--accent").trim() || "#0B6E4F";
+
 function color(spec: Spec) {
   const order = spec.order ?? [...new Set(spec.data.map((d) => d.series ?? ""))];
   return {
     domain: order,
-    range: order.map((s) => spec.colors?.[s] ?? "#0B6E4F"),
+    range: order.map((s) => spec.colors?.[s] ?? accent()),
     tickFormat: (s: string) => spec.labels?.[s] ?? s,
   };
 }
@@ -69,7 +73,7 @@ function line(spec: Spec, width: number) {
     },
     color: multi ? { ...color(spec), legend: !directLabels } : undefined,
     marks: [
-      Plot.lineY(spec.data, { x: "x", y: "y", stroke: multi ? "series" : "#0B6E4F", strokeWidth: 2.5 }),
+      Plot.lineY(spec.data, { x: "x", y: "y", stroke: multi ? "series" : accent(), strokeWidth: 2.5 }),
       directLabels
         ? Plot.text(
             spec.data,
@@ -85,7 +89,7 @@ function line(spec: Spec, width: number) {
           )
         : multi
           ? null
-          : Plot.dot(spec.data, Plot.selectLast({ x: "x", y: "y", fill: "#0B6E4F", r: 4 })),
+          : Plot.dot(spec.data, Plot.selectLast({ x: "x", y: "y", fill: accent(), r: 4 })),
       Plot.tip(
         spec.data,
         Plot.pointerX({
@@ -210,7 +214,7 @@ function hbarError(spec: Spec, width: number) {
     x: { label: spec.xLabel ?? null, grid: true, tickFormat: (d: number) => fmt(d, 0) },
     y: { label: null, domain: sorted.map((d) => String(d.x)) },
     marks: [
-      Plot.barX(sorted, { y: "x", x: "y", fill: "#0B6E4F", fillOpacity: 0.75 }),
+      Plot.barX(sorted, { y: "x", x: "y", fill: accent(), fillOpacity: 0.75 }),
       Plot.ruleY(
         sorted.filter((d) => d.err !== undefined),
         { y: "x", x1: (d: Point) => d.y - (d.err ?? 0), x2: (d: Point) => d.y + (d.err ?? 0), stroke: "currentColor", strokeWidth: 1.5 },
@@ -369,6 +373,8 @@ export function renderAll(): void {
     window.clearTimeout(timer);
     timer = window.setTimeout(() => els.forEach(renderOne), 150);
   });
+  // Theme switch (header toggle or OS change): redraw so accent-coloured marks follow.
+  window.addEventListener("themechange", () => els.forEach(renderOne));
 }
 
 export type { Spec, Point };

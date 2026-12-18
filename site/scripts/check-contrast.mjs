@@ -9,10 +9,18 @@ import { readFileSync } from "node:fs";
 import { fileURLToPath } from "node:url";
 
 const css = readFileSync(fileURLToPath(new URL("../src/styles/tokens.css", import.meta.url)), "utf8");
-const darkStart = css.indexOf("prefers-color-scheme: dark");
+const manualStart = css.indexOf(':root[data-theme="dark"]');
+const mediaStart = css.indexOf("prefers-color-scheme: dark");
+const darkStart = manualStart;
+const norm = (t) => JSON.stringify(Object.entries(parse(t)));
+if (manualStart < 0 || mediaStart < manualStart) throw new Error("tokens.css: expected manual dark block before the prefers-color-scheme block");
 const parse = (block) => Object.fromEntries([...block.matchAll(/--([\w-]+):\s*(#[0-9a-fA-F]{6})\b/g)].map((m) => [m[1], m[2]]));
 const light = parse(css.slice(0, darkStart));
-const dark = { ...light, ...parse(css.slice(darkStart)) };
+const dark = { ...light, ...parse(css.slice(manualStart, mediaStart)) };
+if (norm(css.slice(manualStart, mediaStart)) !== norm(css.slice(mediaStart))) {
+  console.error('FAIL: the [data-theme="dark"] block and the prefers-color-scheme: dark block differ');
+  process.exit(1);
+}
 
 const lum = (hex) => {
   const c = [1, 3, 5].map((i) => parseInt(hex.slice(i, i + 2), 16) / 255)

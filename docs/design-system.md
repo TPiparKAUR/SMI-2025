@@ -10,7 +10,7 @@ Nothing on the site should hardcode a colour, font size or spacing that exists a
 - Meaning is never carried by colour alone (badges and callouts have text; chart series have direct labels or legend + table).
 - Body text 17px, nothing below 13px (`--text-xs`, chart axes and badges only). Line length `--measure` (68ch).
 - Touch targets at least 44px (`--tap`). Visible focus ring (`--focus`, 3px). Reduced motion respected.
-- Dark mode follows `prefers-color-scheme`; every colour token has a dark value.
+- Dark mode: header toggle cycles system → light → dark (`data-theme` on `<html>`, saved in localStorage `smi-theme`, set by an inline head script before first paint). No attribute = follow `prefers-color-scheme`. Every colour token has a dark value; the `[data-theme="dark"]` and media-query dark blocks in `tokens.css` must stay identical (`check:contrast` fails otherwise). Charts redraw on the `themechange` window event; read colours via CSS variables, not hex.
 
 ## Tokens
 
@@ -54,6 +54,5 @@ chart data colours, not text colours. They are used as fills/lines only and ever
 
 ## Known limits
 
-- No manual light/dark toggle (follows the OS).
 - Chart internals (`scripts/charts.ts`, `Figure.astro`) are not restyled here; they should read the `--tooltip-*` and `--chart-grid` tokens.
 - Contrast of the categorical palette against backgrounds is not tested by the script (fills only).
