@@ -144,7 +144,7 @@ def _datapackage(manifest: dict[str, Any], frames: dict[str, pl.DataFrame]) -> d
         "licenses": [
             {
                 "path": "../../LICENSE-DATA.md",
-                "title": "Data licence unconfirmed: not stated by the publisher (see LICENSE-DATA.md)",
+                "title": "Data licence unconfirmed, see LICENSE-DATA.md",
             }
         ],
         "resources": resources,
