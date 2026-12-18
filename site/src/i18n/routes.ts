@@ -15,6 +15,7 @@ export const ROUTES = {
   stories: { et: "lood", en: "stories" },
   storyDeadwood: { et: "lood/surnud-puit", en: "stories/deadwood" },
   storyBiodiversity: { et: "lood/elurikkus", en: "stories/biodiversity" },
+  details: { et: "detailid", en: "details" },
   explorer: { et: "uurija", en: "explorer" },
   methodology: { et: "metoodika", en: "methodology" },
   data: { et: "andmed", en: "data" },

@@ -2,6 +2,7 @@
 
 ## Avaldamata
 
+- Leht „Detailid“ (`/detailid/`, `/en/details/`): tagavara ja 2025. a viga, muutus vs vea suurusjärk, raie/tagavara/juurdekasv (ajutine), meetodimuutuse kohatäitja, omand, viga näitajati, aruandluse maatriks; katvusmaatriks `docs/personas/coverage.md`.
 - KKK ja aruandluse vastavustabel (metoodika §8–9), raie ja tagavara tabel avalehel, prindivaade ja pealkirjade püsilingid.
 
 - Staatuse ja vastutuse lõik, versiooniriba, andmelitsentsi kohatäitja, avatud otsuste fail; ausamad pealkirjad ja vea selgitus.
